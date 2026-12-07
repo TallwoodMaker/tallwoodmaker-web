@@ -1,6 +1,6 @@
 "use client";
 
-import { useActionState, useId } from "react";
+import { useActionState, useEffect, useId, useRef } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import {
   submitLead,
@@ -18,11 +18,17 @@ const initialState: LeadState = { status: "idle" };
  * section it sits on: "light" for the yellow bands, "dark" for black boxes.
  */
 export default function LeadForm({
+  id: anchorId,
   source,
   path,
   submitLabel,
   tone = "light",
 }: {
+  /**
+   * Makes the form a link target (/#<id>): arriving with that hash scrolls
+   * to the form and puts the cursor in the email field.
+   */
+  id?: string;
   source: LeadSource;
   path: LeadPath;
   submitLabel: string;
@@ -32,6 +38,17 @@ export default function LeadForm({
   const locale = useLocale();
   const id = useId();
   const [state, formAction, pending] = useActionState(submitLead, initialState);
+  const emailRef = useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    if (!anchorId) return;
+    const focusIfTarget = () => {
+      if (window.location.hash === `#${anchorId}`) emailRef.current?.focus();
+    };
+    focusIfTarget();
+    window.addEventListener("hashchange", focusIfTarget);
+    return () => window.removeEventListener("hashchange", focusIfTarget);
+  }, [anchorId]);
 
   if (state.status === "success") {
     return (
@@ -48,7 +65,7 @@ export default function LeadForm({
   const hasError = state.status === "invalid" || state.status === "error";
 
   return (
-    <div className="w-full">
+    <div id={anchorId} className="w-full scroll-mt-24">
       <form action={formAction} className="flex flex-col gap-3" noValidate>
         <input type="hidden" name="source" value={source} />
         <input type="hidden" name="path" value={path} />
@@ -72,6 +89,7 @@ export default function LeadForm({
             {t("emailLabel")}
           </label>
           <input
+            ref={emailRef}
             id={`${id}-email`}
             type="email"
             name="email"
@@ -116,6 +134,11 @@ export default function LeadForm({
                 </option>
               ))}
             </select>
+            <p
+              className={`w-full text-[13px] ${tone === "dark" ? "text-on-dark" : "text-ink"}`}
+            >
+              {t("englishNote")}
+            </p>
           </div>
         )}
         {/* Optional newsletter consent: unticked by default, never required.

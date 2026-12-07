@@ -126,7 +126,9 @@
     "terms": "Obchodné podmienky",
     "privacy": "Ochrana osobných údajov",
     "cookiePolicy": "Zásady používania cookies",
-    "cookieSettings": "Nastavenia cookies"
+    "cookieSettings": "Nastavenia cookies",
+    "aiCourse": "AI kurz",
+    "fromZero": "Od nuly"
   },
   "paths": {
     "home": "Robím doma",
@@ -170,7 +172,8 @@
     "error": "Niečo sa pokazilo. Skús to znova.",
     "honeypot": "Toto pole nechaj prázdne",
     "consent": "Posielaj mi najviac 1 e-mail týždenne s praktickými tipmi + skorší prístup a zľavy pri spustení workshopu a plánov TallWoodMaker. Odhlásiť sa môžem kedykoľvek.",
-    "listLanguage": "Pošli mi zoznam v jazyku:"
+    "listLanguage": "Pošli mi zoznam v jazyku:",
+    "englishNote": "Plány a návody sú zatiaľ v angličtine."
   },
   "home": {
     "hero": {

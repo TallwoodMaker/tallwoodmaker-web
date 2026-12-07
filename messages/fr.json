@@ -126,7 +126,9 @@
     "terms": "Conditions générales",
     "privacy": "Politique de confidentialité",
     "cookiePolicy": "Politique relative aux cookies",
-    "cookieSettings": "Paramètres des cookies"
+    "cookieSettings": "Paramètres des cookies",
+    "aiCourse": "Cours IA",
+    "fromZero": "À partir de zéro"
   },
   "paths": {
     "home": "Fabriquer chez soi",
@@ -170,7 +172,8 @@
     "error": "Une erreur s’est produite. Réessaie.",
     "honeypot": "Laisse ce champ vide",
     "consent": "Envoie-moi jusqu’à 1 e-mail par semaine avec des conseils pratiques + un accès anticipé et des remises de lancement sur l’atelier et les plans TallWoodMaker. Désinscription à tout moment.",
-    "listLanguage": "Envoie-moi la liste en :"
+    "listLanguage": "Envoie-moi la liste en :",
+    "englishNote": "Pour l’instant, les plans et les guides sont en anglais."
   },
   "home": {
     "hero": {

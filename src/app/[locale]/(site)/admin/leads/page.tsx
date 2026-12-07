@@ -23,8 +23,16 @@ type Lead = {
   starter_sent_at: string | null;
   unsubscribed_at: string | null;
   course_waitlist: boolean;
+  ai_waitlist: boolean;
+  zero_waitlist: boolean;
+  ai_toolkit_purchased_at: string | null;
   created_at: string;
 };
+
+/** Distinct people (emails) among the rows that match. */
+function people(leads: Lead[], match: (lead: Lead) => boolean): Set<string> {
+  return new Set(leads.filter(match).map((lead) => lead.email));
+}
 
 const percent = (part: number, whole: number) =>
   whole > 0 ? `${((part / whole) * 100).toFixed(1)}%` : "—";
@@ -69,7 +77,7 @@ export default async function AdminLeadsPage() {
   const { data, error } = await createAdminClient()
     .from("leads")
     .select(
-      "id, email, source, path, locale, ref, marketing_consent, starter_sent_at, unsubscribed_at, course_waitlist, created_at"
+      "id, email, source, path, locale, ref, marketing_consent, starter_sent_at, unsubscribed_at, course_waitlist, ai_waitlist, zero_waitlist, ai_toolkit_purchased_at, created_at"
     )
     .order("created_at", { ascending: false })
     .limit(5000);
@@ -82,6 +90,15 @@ export default async function AdminLeadsPage() {
     (l) => l.marketing_consent && !l.unsubscribed_at
   ).length;
   const overview = await getSourceOverview(leads);
+
+  // 2027 courses. The waitlist flags sit on every row of an email, so
+  // people are counted by email, not by row.
+  const aiWaitlist = people(leads, (l) => l.ai_waitlist);
+  const zeroWaitlist = people(leads, (l) => l.zero_waitlist);
+  const toolkitBuyers = people(leads, (l) => !!l.ai_toolkit_purchased_at);
+  const toolkitFromWaitlist = [...toolkitBuyers].filter((email) =>
+    aiWaitlist.has(email)
+  ).length;
 
   return (
     <section className="container-page section-px py-[clamp(24px,5vw,64px)]">
@@ -109,6 +126,34 @@ export default async function AdminLeadsPage() {
       {error && (
         <p className="mb-6 text-link">Couldn&apos;t load leads: {error.message}</p>
       )}
+
+      <div className="mb-10 rounded-xl border border-border bg-white p-5">
+        <h2 className="mb-1 font-semibold">2027 courses</h2>
+        <p className="mb-4 text-[13px] text-ink-muted">
+          People (emails), not rows. A waitlist counts everyone who joined
+          and hasn&apos;t unsubscribed since. Toolkit purchases = people with
+          a paid AI Toolkit order. The percentage is the share of the AI
+          waitlist that bought the toolkit.
+        </p>
+        <div className="grid gap-4 sm:grid-cols-4">
+          {[
+            { label: "AI waitlist", value: String(aiWaitlist.size) },
+            { label: "From Zero waitlist", value: String(zeroWaitlist.size) },
+            { label: "Toolkit purchases", value: String(toolkitBuyers.size) },
+            {
+              label: "AI waitlist → toolkit",
+              value: percent(toolkitFromWaitlist, aiWaitlist.size),
+            },
+          ].map((stat) => (
+            <div key={stat.label} className="flex flex-col gap-0.5">
+              <span className="text-[26px] font-bold leading-tight">
+                {stat.value}
+              </span>
+              <span className="text-[13px] text-ink-muted">{stat.label}</span>
+            </div>
+          ))}
+        </div>
+      </div>
 
       <div className="mb-10 rounded-xl border border-border bg-white p-5">
         <h2 className="mb-1 font-semibold">Ad test · by source</h2>

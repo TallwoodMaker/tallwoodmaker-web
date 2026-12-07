@@ -126,7 +126,9 @@
     "terms": "Condiciones del servicio",
     "privacy": "Política de privacidad",
     "cookiePolicy": "Política de cookies",
-    "cookieSettings": "Configuración de cookies"
+    "cookieSettings": "Configuración de cookies",
+    "aiCourse": "Curso de IA",
+    "fromZero": "Desde cero"
   },
   "paths": {
     "home": "Construir en casa",
@@ -170,7 +172,8 @@
     "error": "Algo ha fallado. Inténtalo de nuevo.",
     "honeypot": "Deja este campo vacío",
     "consent": "Envíame hasta 1 email a la semana con consejos prácticos + acceso anticipado y descuentos de lanzamiento para el taller y los planos de TallWoodMaker. Puedo darme de baja cuando quiera.",
-    "listLanguage": "Envíame la lista en:"
+    "listLanguage": "Envíame la lista en:",
+    "englishNote": "Por ahora, los planos y las guías están en inglés."
   },
   "home": {
     "hero": {

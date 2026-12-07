@@ -10,6 +10,13 @@ const ALL_NAV_LINKS = [
   { href: "/about", key: "about" },
 ] as const;
 
+/**
+ * The starter list form on the homepage (LeadForm with this id). The "Free
+ * download" banner and the "Get the free list" buttons go straight to it.
+ */
+export const STARTER_FORM_ID = "starter-list";
+export const STARTER_FORM_HREF = `/#${STARTER_FORM_ID}`;
+
 /** Main navigation, in order. `key` is the message key under `nav`. */
 export const NAV_LINKS = ALL_NAV_LINKS.filter(
   (link) => PREMIUM_ENABLED || link.href !== "/premium"

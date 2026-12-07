@@ -33,8 +33,23 @@ export default function Footer() {
               {label}
             </a>
           ))}
+          <Link href="/" className={LINK_CLASS}>
+            {tn("start")}
+          </Link>
           <Link href="/shop" className={LINK_CLASS}>
             {tn("plans")}
+          </Link>
+          <Link href="/videos" className={LINK_CLASS}>
+            {tn("videos")}
+          </Link>
+          <Link href="/about" className={LINK_CLASS}>
+            {tn("about")}
+          </Link>
+          <Link href="/ai" className={LINK_CLASS}>
+            {t("aiCourse")}
+          </Link>
+          <Link href="/from-zero" className={LINK_CLASS}>
+            {t("fromZero")}
           </Link>
           {PREMIUM_ENABLED && (
             <Link href="/premium" className={LINK_CLASS}>

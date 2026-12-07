@@ -7,6 +7,8 @@ import { formatPrice } from "@/lib/format";
 import { getShopProduct } from "@/lib/shopProducts";
 import { toolkitPriceId } from "@/lib/toolkitOrder";
 import ToolkitOfferForm from "@/components/site/ToolkitOfferForm";
+import WaitlistLeadPixel from "@/components/site/WaitlistLeadPixel";
+import { LAUNCH_WAITLISTS } from "@/config/launchWaitlists";
 
 export async function generateMetadata({
   params,
@@ -37,7 +39,7 @@ export default async function AiThanksPage({
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations("ai.thanks");
-  const { l } = await searchParams;
+  const { l, new: isNew } = await searchParams;
   const token = typeof l === "string" && TOKEN_RE.test(l) ? l : undefined;
 
   const product = getShopProduct(AI_TOOLKIT.productId);
@@ -48,6 +50,9 @@ export default async function AiThanksPage({
 
   return (
     <>
+      {isNew === "1" && (
+        <WaitlistLeadPixel source={LAUNCH_WAITLISTS.ai.source} />
+      )}
       <section className="container-page section-px flex max-w-[860px] flex-col gap-4 py-[clamp(32px,6vw,56px)]">
         <h1 className="text-[clamp(30px,4.4vw,46px)] font-bold leading-[1.08] tracking-[-0.03em]">
           {t("title")}

@@ -126,7 +126,9 @@
     "terms": "Terms of Service",
     "privacy": "Privacy Policy",
     "cookiePolicy": "Cookie Policy",
-    "cookieSettings": "Cookie settings"
+    "cookieSettings": "Cookie settings",
+    "aiCourse": "AI course",
+    "fromZero": "From Zero"
   },
   "paths": {
     "home": "Build at home",
@@ -170,7 +172,8 @@
     "error": "Something went wrong. Please try again.",
     "honeypot": "Leave this field empty",
     "consent": "Send me up to 1 email a week with practical tips + early access and launch discounts for the TallWoodMaker workshop and plans. Unsubscribe anytime.",
-    "listLanguage": "Send me the list in:"
+    "listLanguage": "Send me the list in:",
+    "englishNote": "Plans and guides are in English for now."
   },
   "home": {
     "hero": {

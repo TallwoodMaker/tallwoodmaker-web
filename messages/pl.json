@@ -126,7 +126,9 @@
     "terms": "Regulamin",
     "privacy": "Polityka prywatności",
     "cookiePolicy": "Polityka cookies",
-    "cookieSettings": "Ustawienia cookies"
+    "cookieSettings": "Ustawienia cookies",
+    "aiCourse": "Kurs AI",
+    "fromZero": "Od zera"
   },
   "paths": {
     "home": "Buduję w domu",
@@ -170,7 +172,8 @@
     "error": "Coś poszło nie tak. Spróbuj ponownie.",
     "honeypot": "Zostaw to pole puste",
     "consent": "Wysyłaj mi maksymalnie 1 e-mail tygodniowo z praktycznymi poradami + wcześniejszy dostęp i zniżki na start warsztatu i planów TallWoodMaker. Mogę zrezygnować w każdej chwili.",
-    "listLanguage": "Wyślij mi listę po:"
+    "listLanguage": "Wyślij mi listę po:",
+    "englishNote": "Plany i poradniki są na razie po angielsku."
   },
   "home": {
     "hero": {

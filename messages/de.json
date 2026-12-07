@@ -126,7 +126,9 @@
     "terms": "AGB",
     "privacy": "Datenschutzerklärung",
     "cookiePolicy": "Cookie-Richtlinie",
-    "cookieSettings": "Cookie-Einstellungen"
+    "cookieSettings": "Cookie-Einstellungen",
+    "aiCourse": "KI-Kurs",
+    "fromZero": "Von null"
   },
   "paths": {
     "home": "Zu Hause bauen",
@@ -170,7 +172,8 @@
     "error": "Da ist etwas schiefgelaufen. Bitte versuch es noch einmal.",
     "honeypot": "Dieses Feld leer lassen",
     "consent": "Schick mir bis zu 1 E-Mail pro Woche mit praktischen Tipps + frühen Zugang und Startrabatte für den TallWoodMaker-Workshop und die Pläne. Abmeldung jederzeit möglich.",
-    "listLanguage": "Schick mir die Liste auf:"
+    "listLanguage": "Schick mir die Liste auf:",
+    "englishNote": "Pläne und Anleitungen gibt es vorerst nur auf Englisch."
   },
   "home": {
     "hero": {

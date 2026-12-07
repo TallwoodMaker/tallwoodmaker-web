@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { useTranslations } from "next-intl";
 import { Link, usePathname } from "@/i18n/navigation";
-import { NAV_LINKS } from "@/lib/nav";
+import { NAV_LINKS, STARTER_FORM_HREF } from "@/lib/nav";
 import { SHOP_ENABLED } from "@/lib/config";
 import { useCart } from "@/lib/cart/CartContext";
 import Logo from "./Logo";
@@ -62,10 +62,13 @@ export default function Header() {
       <div className="container-page section-px flex items-center justify-between gap-4 py-4">
         <Logo label={t("homeLink")} />
 
+        {/* One row of controls for every width: the cart link exists once,
+            the nav links show from xl up, the menu button below xl. */}
+        <div className="flex items-center justify-end gap-2 text-[15px] xl:gap-4">
         {/* Desktop navigation */}
         <nav
           aria-label={t("mainLabel")}
-          className="hidden flex-wrap items-center justify-end gap-x-4 gap-y-2 text-[15px] xl:flex"
+          className="hidden flex-wrap items-center justify-end gap-x-4 gap-y-2 xl:flex"
         >
           {NAV_LINKS.map((link) => {
             const active = isActive(pathname, link.href);
@@ -85,28 +88,25 @@ export default function Header() {
             );
           })}
           <LanguageSwitcher />
+        </nav>
           {cartLink}
           {/* Only on wide screens: longer languages (de, pl…) would wrap the
               row, and the top bar already carries the same link. */}
           <Link
-            href="/#start"
+            href={STARTER_FORM_HREF}
             className="hidden min-h-11 items-center whitespace-nowrap rounded-lg bg-ink px-[18px] font-semibold text-cream hover:text-cream 2xl:inline-flex"
           >
             {t("getFreeList")}
           </Link>
-        </nav>
-
-        {/* Mobile controls — the links and the language list move into the
-            collapsible panel below. */}
-        <div className="flex items-center gap-2 xl:hidden">
-          {cartLink}
+          {/* Below xl the links and the language list move into the
+              collapsible panel below. */}
           <button
             type="button"
             aria-label={mobileOpen ? t("closeMenu") : t("openMenu")}
             aria-expanded={mobileOpen}
             aria-controls="mobile-menu"
             onClick={() => setMobileOpen((open) => !open)}
-            className="inline-flex h-11 w-11 cursor-pointer items-center justify-center rounded-lg border border-[#d6d0c0] text-ink"
+            className="inline-flex h-11 w-11 cursor-pointer items-center justify-center rounded-lg border border-[#d6d0c0] text-ink xl:hidden"
           >
             <svg
               width="20"
@@ -164,7 +164,7 @@ export default function Header() {
               onNavigate={() => setMobileOpen(false)}
             />
             <Link
-              href="/#start"
+              href={STARTER_FORM_HREF}
               onClick={() => setMobileOpen(false)}
               className="flex min-h-12 items-center justify-center rounded-lg bg-ink px-5 font-semibold text-cream hover:text-cream"
             >

@@ -14,6 +14,7 @@ import PathCards from "@/components/site/PathCards";
 import ComingCourses from "@/components/site/CourseTeaser";
 import { FeaturedProductCard } from "@/components/site/ProductCards";
 import LeadForm from "@/components/LeadForm";
+import { STARTER_FORM_ID } from "@/lib/nav";
 
 // Six shop photos from the About gallery for the "Real jobs" strip. The
 // section hides itself if fewer than 3 are listed here.
@@ -254,7 +255,12 @@ function LeadMagnet() {
         </h2>
         <p className="text-[18px] leading-[1.5]">{t("text")}</p>
         <div className="mt-1 max-w-[620px]">
-          <LeadForm source="starter-list" path="general" submitLabel={t("submit")} />
+          <LeadForm
+            id={STARTER_FORM_ID}
+            source="starter-list"
+            path="general"
+            submitLabel={t("submit")}
+          />
         </div>
       </div>
     </section>
