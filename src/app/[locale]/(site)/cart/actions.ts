@@ -8,6 +8,7 @@ import { stripe } from "@/lib/stripe";
 import { getShopProduct, type ShopProduct } from "@/lib/shopProducts";
 import { getPathname } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
+import { withdrawalConsentMetadata } from "@/lib/withdrawalConsent";
 
 async function getOrigin() {
   const h = await headers();
@@ -71,7 +72,12 @@ export async function createCartCheckoutSession(
     })),
     success_url: `${origin}${getPathname({ locale, href: "/shop/success" })}?session_id={CHECKOUT_SESSION_ID}`,
     cancel_url: `${origin}${getPathname({ locale, href: "/cart" })}`,
-    metadata: { product_ids: JSON.stringify(products.map((p) => p.id)) },
+    metadata: {
+      product_ids: JSON.stringify(products.map((p) => p.id)),
+      // Language of the order confirmation email.
+      locale,
+      ...(await withdrawalConsentMetadata(locale)),
+    },
     allow_promotion_codes: true,
     // Checkout UI in the visitor's language; every site locale is a
     // supported Stripe Checkout locale.

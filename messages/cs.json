@@ -142,7 +142,12 @@
     "bestStart": "Nejlepší start · Ušetříš {amount} €",
     "everything": "Všechno · Ušetříš {amount} €",
     "pdfInEnglish": "PDF v angličtině",
-    "regularPrice": "Běžná cena {price}"
+    "regularPrice": "Běžná cena {price}",
+    "inside": "Co je uvnitř",
+    "format": "PDF, anglicky",
+    "pages": "{count, plural, one {# strana} few {# strany} other {# stran}}",
+    "drawings": "{count, plural, one {# výkres} few {# výkresy} other {# výkresů}}",
+    "cutLists": "{count, plural, one {# nářezový plán} few {# nářezové plány} other {# nářezových plánů}}"
   },
   "pathCards": {
     "question": "Kde právě jsi?",
@@ -420,7 +425,16 @@
     "statsTitle": "V číslech",
     "contactTitle": "Pojďme to probrat",
     "contactText": "Napiš mi o svém produktu a o tom, co máš na mysli. Odpovím ti osobně.",
-    "emailCta": "Napiš mi e-mail"
+    "followers": "sledujících",
+    "pastTitle": "Dosavadní spolupráce",
+    "aiTitle": "AI v dílně",
+    "aiText": "Ukazuju taky, jak používám AI ve fungující dílně: cenové nabídky, nářezové plány a vizualizace pro zákazníky. Má to vlastní účet a vlastní kurz.",
+    "mediaKit": "Stáhnout media kit",
+    "form": {
+      "company": "Firma",
+      "sent": "Díky, zpráva je na cestě. Ozvu se osobně.",
+      "missing": "Vyplň jméno, e-mail a zprávu."
+    }
   },
   "about": {
     "title": "Ahoj, jsem Tom.",
@@ -551,12 +565,13 @@
     "back": "← Zpět do obchodu",
     "remove": "Odebrat",
     "subtotal": "Mezisoučet",
-    "consent": "Chci okamžitý přístup k tomuto digitálnímu obsahu a beru na vědomí, že zahájením dodání ztrácím právo na odstoupení od smlouvy. Souhlasím s <terms>obchodními podmínkami</terms>.",
     "checkout": "K pokladně",
     "redirecting": "Přesměrovávám…",
     "errorEmpty": "Tvůj košík je prázdný nebo už nic z něj není k dispozici.",
-    "errorConsent": "Pro pokračování prosím potvrď, že chceš okamžitý přístup ke svému digitálnímu nákupu.",
-    "errorNoUrl": "Stripe nevrátil odkaz na platbu. Zkus to prosím znovu."
+    "errorConsent": "Zaškrtni políčko, že souhlasíš s okamžitým zahájením stahování.",
+    "errorNoUrl": "Stripe nevrátil odkaz na platbu. Zkus to prosím znovu.",
+    "withdrawal": "Souhlasím s tím, že stahování začne ihned a ztrácím 14denní právo na odstoupení od smlouvy.",
+    "termsAgree": "Souhlasím s <terms>obchodními podmínkami</terms>."
   },
   "success": {
     "notConfirmedTitle": "Platba zatím není potvrzená",
@@ -896,7 +911,6 @@
       "subject": "Tvůj AI Toolkit for Woodworkers",
       "thanks": "Díky za nákup AI Toolkit for Woodworkers. Soubory ke stažení najdeš níže: 50 promptů (PDF) a šablonu cenové nabídky (Word).",
       "credit": "Až se v lednu otevře celý kurz, tvých 19 € se ti odečte z ceny. Při platbě zadej kód {code}. Platí do {date}.",
-      "consent": "Při platbě jsi požádal o okamžitý přístup k tomuto digitálnímu obsahu a vzal na vědomí, že zahájením dodání ztrácíš právo na odstoupení od smlouvy.",
       "buttonPrompts": "Stáhnout 50 promptů (PDF)",
       "linkTemplate": "Stáhnout šablonu cenové nabídky (Word)",
       "footer": "Tento e-mail dostáváš, protože sis na tallwoodmaker.com koupil AI Toolkit for Woodworkers."
@@ -905,6 +919,12 @@
       "subjectJoined": "Jsi na seznamu: Nábytek od nuly",
       "joined": "Díky za přihlášení na čekací listinu kurzu „Nábytek od nuly“.",
       "launch": "Kurz se otevírá v únoru 2027. Protože jsi na čekací listině, dostaneš zaváděcí cenu."
+    },
+    "order": {
+      "subject": "Tvoje objednávka na TallWoodMaker",
+      "thanks": "Díky za objednávku. Soubory ke stažení najdeš níže.",
+      "consent": "Při platbě jsi souhlasil s tím, že stahování začne ihned a že ztrácíš 14denní právo na odstoupení od smlouvy.",
+      "footer": "Tento e-mail dostáváš, protože jsi objednal na tallwoodmaker.com."
     }
   },
   "unsubscribe": {

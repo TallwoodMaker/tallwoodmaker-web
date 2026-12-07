@@ -52,7 +52,7 @@ export async function sendToolkitEmail({
   if (code) {
     paragraphs.push(tt("credit", { code, date: formatCreditUntil(locale) }));
   }
-  paragraphs.push(tt("consent"));
+  paragraphs.push(t("order.consent"));
 
   const content = {
     lang: locale,

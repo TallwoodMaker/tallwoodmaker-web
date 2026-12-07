@@ -1,7 +1,7 @@
 "use client";
 
 import { useActionState, useState } from "react";
-import { Link } from "@/i18n/navigation";
+import WithdrawalConsent from "@/components/WithdrawalConsent";
 import { formatPrice } from "@/lib/format";
 import { trackPixel } from "@/lib/metaPixel";
 import {
@@ -63,24 +63,7 @@ export default function OfferForm({
           </span>
         </label>
       )}
-      <label className="flex items-start gap-2 text-[12px] leading-[1.5] text-ink-muted">
-        <input
-          type="checkbox"
-          name="withdrawalConsent"
-          value="true"
-          required
-          className="mt-0.5"
-        />
-        <span>
-          I want immediate access to this digital content and I acknowledge
-          that I lose my right of withdrawal once delivery begins. I agree to
-          the{" "}
-          <Link href="/terms" target="_blank" className="underline">
-            Terms of Service
-          </Link>
-          .
-        </span>
-      </label>
+      <WithdrawalConsent />
       <button
         type="submit"
         disabled={pending}

@@ -142,7 +142,12 @@
     "bestStart": "Best start · Save €{amount}",
     "everything": "Everything · Save €{amount}",
     "pdfInEnglish": "PDF in English",
-    "regularPrice": "Regular price {price}"
+    "regularPrice": "Regular price {price}",
+    "inside": "What's inside",
+    "format": "PDF, English",
+    "pages": "{count, plural, one {# page} other {# pages}}",
+    "drawings": "{count, plural, one {# drawing} other {# drawings}}",
+    "cutLists": "{count, plural, one {# cut list} other {# cut lists}}"
   },
   "pathCards": {
     "question": "Where are you right now?",
@@ -420,7 +425,16 @@
     "statsTitle": "In numbers",
     "contactTitle": "Let's talk",
     "contactText": "Tell me about your product and what you have in mind. I'll get back to you personally.",
-    "emailCta": "Email me"
+    "followers": "followers",
+    "pastTitle": "Past collaborations",
+    "aiTitle": "AI in the shop",
+    "aiText": "I also show how I use AI in a working shop: quotes, cut lists and client visualizations. That has its own account and its own course.",
+    "mediaKit": "Download the media kit",
+    "form": {
+      "company": "Company",
+      "sent": "Thanks, your message is on its way. I'll get back to you personally.",
+      "missing": "Fill in your name, email and message."
+    }
   },
   "about": {
     "title": "Hi, I'm Tom.",
@@ -551,12 +565,13 @@
     "back": "← Back to shop",
     "remove": "Remove",
     "subtotal": "Subtotal",
-    "consent": "I want immediate access to this digital content and I acknowledge that I lose my right of withdrawal once delivery begins. I agree to the <terms>Terms of Service</terms>.",
     "checkout": "Checkout",
     "redirecting": "Redirecting…",
     "errorEmpty": "Your cart is empty, or everything in it is no longer available.",
-    "errorConsent": "Please confirm you want immediate access to your digital purchase to continue.",
-    "errorNoUrl": "Stripe did not return a checkout URL. Please try again."
+    "errorConsent": "Please tick the box to agree that the download starts immediately.",
+    "errorNoUrl": "Stripe did not return a checkout URL. Please try again.",
+    "withdrawal": "I agree that the download starts immediately and I lose my 14-day right of withdrawal.",
+    "termsAgree": "I agree to the <terms>Terms of Service</terms>."
   },
   "success": {
     "notConfirmedTitle": "Payment not confirmed yet",
@@ -896,7 +911,6 @@
       "subject": "Your AI Toolkit for Woodworkers",
       "thanks": "Thanks for buying the AI Toolkit for Woodworkers. Your downloads are below: the 50 prompts (PDF) and the quote template (Word).",
       "credit": "When the full course opens in January, your €19 comes off the price. Enter the code {code} at checkout. It is valid until {date}.",
-      "consent": "At checkout you asked for immediate access to this digital content and acknowledged that you lose your right of withdrawal once delivery begins.",
       "buttonPrompts": "Download the 50 prompts (PDF)",
       "linkTemplate": "Download the quote template (Word)",
       "footer": "You're getting this email because you bought the AI Toolkit for Woodworkers on tallwoodmaker.com."
@@ -905,6 +919,12 @@
       "subjectJoined": "You're on the list: Furniture From Zero",
       "joined": "Thanks for joining the waitlist for Furniture From Zero.",
       "launch": "The course opens in February 2027. As a waitlist member, you get the launch price."
+    },
+    "order": {
+      "subject": "Your order from TallWoodMaker",
+      "thanks": "Thanks for your order. Your downloads are below.",
+      "consent": "At checkout you agreed that the download starts immediately and that you lose your 14-day right of withdrawal.",
+      "footer": "You're getting this email because you placed an order on tallwoodmaker.com."
     }
   },
   "unsubscribe": {

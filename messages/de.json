@@ -142,7 +142,12 @@
     "bestStart": "Bester Einstieg · {amount} € sparen",
     "everything": "Alles · {amount} € sparen",
     "pdfInEnglish": "PDF auf Englisch",
-    "regularPrice": "Regulärer Preis {price}"
+    "regularPrice": "Regulärer Preis {price}",
+    "inside": "Das ist drin",
+    "format": "PDF, Englisch",
+    "pages": "{count, plural, one {# Seite} other {# Seiten}}",
+    "drawings": "{count, plural, one {# Zeichnung} other {# Zeichnungen}}",
+    "cutLists": "{count, plural, one {# Zuschnittliste} other {# Zuschnittlisten}}"
   },
   "pathCards": {
     "question": "Wo stehst du gerade?",
@@ -420,7 +425,16 @@
     "statsTitle": "In Zahlen",
     "contactTitle": "Lass uns reden",
     "contactText": "Erzähl mir von deinem Produkt und was du dir vorstellst. Ich melde mich persönlich bei dir.",
-    "emailCta": "Schreib mir eine E-Mail"
+    "followers": "Follower",
+    "pastTitle": "Bisherige Kooperationen",
+    "aiTitle": "KI in der Werkstatt",
+    "aiText": "Ich zeige auch, wie ich KI in einer echten Werkstatt nutze: Angebote, Zuschnittlisten und Visualisierungen für Kunden. Dafür gibt es einen eigenen Account und einen eigenen Kurs.",
+    "mediaKit": "Media Kit herunterladen",
+    "form": {
+      "company": "Firma",
+      "sent": "Danke, deine Nachricht ist unterwegs. Ich melde mich persönlich bei dir.",
+      "missing": "Bitte gib Name, E-Mail und Nachricht an."
+    }
   },
   "about": {
     "title": "Hallo, ich bin Tom.",
@@ -551,12 +565,13 @@
     "back": "← Zurück zum Shop",
     "remove": "Entfernen",
     "subtotal": "Zwischensumme",
-    "consent": "Ich möchte sofortigen Zugriff auf diese digitalen Inhalte und nehme zur Kenntnis, dass ich mit Beginn der Lieferung mein Widerrufsrecht verliere. Ich stimme den <terms>AGB</terms> zu.",
     "checkout": "Zur Kasse",
     "redirecting": "Weiterleitung…",
     "errorEmpty": "Dein Warenkorb ist leer, oder nichts darin ist mehr verfügbar.",
-    "errorConsent": "Bitte bestätige, dass du sofortigen Zugriff auf deinen digitalen Kauf möchtest, um fortzufahren.",
-    "errorNoUrl": "Stripe hat keine Checkout-URL zurückgegeben. Bitte versuch es noch einmal."
+    "errorConsent": "Setz bitte das Häkchen, dass der Download sofort beginnen darf.",
+    "errorNoUrl": "Stripe hat keine Checkout-URL zurückgegeben. Bitte versuch es noch einmal.",
+    "withdrawal": "Ich bin einverstanden, dass der Download sofort beginnt und ich mein 14-tägiges Widerrufsrecht verliere.",
+    "termsAgree": "Ich stimme den <terms>AGB</terms> zu."
   },
   "success": {
     "notConfirmedTitle": "Zahlung noch nicht bestätigt",
@@ -896,7 +911,6 @@
       "subject": "Dein AI Toolkit for Woodworkers",
       "thanks": "Danke für den Kauf des AI Toolkit for Woodworkers. Deine Downloads findest du unten: die 50 Prompts (PDF) und die Angebotsvorlage (Word).",
       "credit": "Wenn der ganze Kurs im Januar startet, werden dir deine 19 € auf den Preis angerechnet. Gib beim Bezahlen den Code {code} ein. Er ist bis {date} gültig.",
-      "consent": "Beim Bezahlen hast du den sofortigen Zugang zu diesem digitalen Inhalt verlangt und bestätigt, dass du mit Beginn der Lieferung dein Widerrufsrecht verlierst.",
       "buttonPrompts": "Die 50 Prompts herunterladen (PDF)",
       "linkTemplate": "Die Angebotsvorlage herunterladen (Word)",
       "footer": "Du bekommst diese E-Mail, weil du das AI Toolkit for Woodworkers auf tallwoodmaker.com gekauft hast."
@@ -905,6 +919,12 @@
       "subjectJoined": "Du stehst auf der Liste: Möbel von null",
       "joined": "Danke, dass du dich auf die Warteliste für „Möbel von null“ eingetragen hast.",
       "launch": "Der Kurs startet im Februar 2027. Weil du auf der Warteliste stehst, bekommst du den Einführungspreis."
+    },
+    "order": {
+      "subject": "Deine Bestellung bei TallWoodMaker",
+      "thanks": "Danke für deine Bestellung. Deine Downloads findest du unten.",
+      "consent": "Beim Bezahlen hast du zugestimmt, dass der Download sofort beginnt und du dein 14-tägiges Widerrufsrecht verlierst.",
+      "footer": "Du bekommst diese E-Mail, weil du auf tallwoodmaker.com bestellt hast."
     }
   },
   "unsubscribe": {

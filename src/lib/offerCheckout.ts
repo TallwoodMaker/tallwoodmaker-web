@@ -8,6 +8,7 @@ import { createAdminClient } from "@/lib/supabase/admin";
 import { getFreeMagnetByOffer } from "@/config/freeMagnets";
 import { FREE_OFFERS } from "@/config/freeOffers";
 import { offerStripePriceId } from "@/lib/offers";
+import { withdrawalConsentMetadata } from "@/lib/withdrawalConsent";
 
 // Same shape as the leads.offer_token default (64 hex chars).
 const TOKEN_RE = /^[a-f0-9]{32,128}$/;
@@ -99,6 +100,8 @@ export async function createOfferCheckoutSession(
       // magnet when the page was opened without a (valid) token.
       lead_source: lead?.source ?? magnet.source,
       offer: offerKey,
+      locale: "en",
+      ...(await withdrawalConsentMetadata("en")),
     },
     locale: "en",
   });

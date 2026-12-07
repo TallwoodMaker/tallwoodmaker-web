@@ -142,7 +142,12 @@
     "bestStart": "Meilleur départ · Économise {amount} €",
     "everything": "Tout inclus · Économise {amount} €",
     "pdfInEnglish": "PDF en anglais",
-    "regularPrice": "Prix normal {price}"
+    "regularPrice": "Prix normal {price}",
+    "inside": "Ce qu’il contient",
+    "format": "PDF, anglais",
+    "pages": "{count, plural, one {# page} other {# pages}}",
+    "drawings": "{count, plural, one {# plan coté} other {# plans cotés}}",
+    "cutLists": "{count, plural, one {# liste de débit} other {# listes de débit}}"
   },
   "pathCards": {
     "question": "Où en es-tu en ce moment ?",
@@ -420,7 +425,16 @@
     "statsTitle": "En chiffres",
     "contactTitle": "Parlons-en",
     "contactText": "Parle-moi de ton produit et de ce que tu as en tête. Je te répondrai personnellement.",
-    "emailCta": "M’écrire"
+    "followers": "abonnés",
+    "pastTitle": "Collaborations passées",
+    "aiTitle": "L’IA à l’atelier",
+    "aiText": "Je montre aussi comment j’utilise l’IA dans un vrai atelier : devis, listes de débit et visuels pour les clients. Elle a son propre compte et son propre cours.",
+    "mediaKit": "Télécharger le kit média",
+    "form": {
+      "company": "Entreprise",
+      "sent": "Merci, ton message est parti. Je te répondrai personnellement.",
+      "missing": "Indique ton nom, ton e-mail et ton message."
+    }
   },
   "about": {
     "title": "Salut, moi c’est Tom.",
@@ -551,12 +565,13 @@
     "back": "← Retour à la boutique",
     "remove": "Retirer",
     "subtotal": "Sous-total",
-    "consent": "Je souhaite accéder immédiatement à ce contenu numérique et je reconnais perdre mon droit de rétractation dès le début de la livraison. J’accepte les <terms>Conditions générales</terms>.",
     "checkout": "Payer",
     "redirecting": "Redirection…",
     "errorEmpty": "Ton panier est vide, ou plus rien de ce qu’il contient n’est disponible.",
-    "errorConsent": "Confirme que tu souhaites accéder immédiatement à ton achat numérique pour continuer.",
-    "errorNoUrl": "Stripe n’a pas renvoyé d’URL de paiement. Réessaie."
+    "errorConsent": "Coche la case pour accepter que le téléchargement commence immédiatement.",
+    "errorNoUrl": "Stripe n’a pas renvoyé d’URL de paiement. Réessaie.",
+    "withdrawal": "J’accepte que le téléchargement commence immédiatement et que je perde mon droit de rétractation de 14 jours.",
+    "termsAgree": "J’accepte les <terms>Conditions générales</terms>."
   },
   "success": {
     "notConfirmedTitle": "Paiement pas encore confirmé",
@@ -896,7 +911,6 @@
       "subject": "Ton AI Toolkit for Woodworkers",
       "thanks": "Merci pour ton achat de l’AI Toolkit for Woodworkers. Tes téléchargements sont ci-dessous : les 50 prompts (PDF) et le modèle de devis (Word).",
       "credit": "Quand le cours complet ouvrira en janvier, tes 19 € seront déduits du prix. Saisis le code {code} au moment du paiement. Il est valable jusqu’au {date}.",
-      "consent": "Au moment du paiement, tu as demandé l’accès immédiat à ce contenu numérique et reconnu que tu perds ton droit de rétractation dès le début de la livraison.",
       "buttonPrompts": "Télécharger les 50 prompts (PDF)",
       "linkTemplate": "Télécharger le modèle de devis (Word)",
       "footer": "Tu reçois cet e-mail parce que tu as acheté l’AI Toolkit for Woodworkers sur tallwoodmaker.com."
@@ -905,6 +919,12 @@
       "subjectJoined": "Tu es sur la liste : Des meubles à partir de zéro",
       "joined": "Merci pour ton inscription sur la liste d’attente de « Des meubles à partir de zéro ».",
       "launch": "Le cours ouvre en février 2027. Comme tu es sur la liste d’attente, tu as le prix de lancement."
+    },
+    "order": {
+      "subject": "Ta commande chez TallWoodMaker",
+      "thanks": "Merci pour ta commande. Tes téléchargements sont ci-dessous.",
+      "consent": "Au moment du paiement, tu as accepté que le téléchargement commence immédiatement et que tu perdes ton droit de rétractation de 14 jours.",
+      "footer": "Tu reçois cet e-mail parce que tu as passé une commande sur tallwoodmaker.com."
     }
   },
   "unsubscribe": {

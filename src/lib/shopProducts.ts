@@ -6,6 +6,12 @@ export type ShopProductCategory = "ebooks" | "plans" | "bundles";
 // Labels live in messages/<locale>.json under shop.categories.
 export const SHOP_CATEGORIES: ShopProductCategory[] = ["ebooks", "plans", "bundles"];
 
+export type ProductInside = {
+  pages: number | null;
+  drawings: number | null;
+  cutLists: number | null;
+};
+
 export type ShopProduct = {
   id: string;
   // The product name is a brand and stays English in every language.
@@ -19,6 +25,12 @@ export type ShopProduct = {
   stripePriceId: string;
   storagePath: string;
   fileName: string;
+  // "What's inside" on the /shop card: number of pages, dimensioned
+  // drawings and cut lists in the PDF. null = not counted yet, the line is
+  // then left out (and the whole block when all three are null). Never
+  // guess: count them in the real file. A bundle left at null shows the
+  // sum of the products it includes, once all of those are filled in.
+  inside?: ProductInside;
   // Real product photo/cover, e.g. "/shop/zero-to-first-client-cover.png"
   // (served from public/). Optional — falls back to the ImageSlot
   // placeholder when unset.
@@ -74,6 +86,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
     stripePriceId: "price_1UIS0OCa2aoiD18oHS8iwiTY",
     storagePath: "plans/kids-chair.pdf",
     fileName: "tallwoodmaker-kids-chair-plan.pdf",
+    inside: { pages: null, drawings: null, cutLists: null },
     // Stripe product/price are real and live; the PDF isn't uploaded to
     // shop-files yet. Hidden until it is — see chat history.
     available: false,
@@ -89,6 +102,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
     stripePriceId: "price_1UIRv7Ca2aoiD18osZlUAuYB",
     storagePath: "ebooks/zero-to-first-client-en.pdf",
     fileName: "zero-to-first-client.pdf",
+    inside: { pages: null, drawings: null, cutLists: null },
     imageUrl: "/shop/zero-to-first-client-cover.png",
     available: true,
   },
@@ -105,6 +119,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
     stripePriceId: "price_1UJxLVCa2aoiD18ooGWIzIcI",
     storagePath: "plans/kitchen-cabinet-library.pdf",
     fileName: "tallwoodmaker-kitchen-cabinet-library-plan.pdf",
+    inside: { pages: null, drawings: null, cutLists: null },
     imageUrl: "/shop/kitchen-cabinet-library-cover.png",
     samplePageUrl: "/shop/kitchen-cabinet-library-sample.png",
     whatYouLearn: [
@@ -129,6 +144,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
     stripePriceId: "price_1UJxLWCa2aoiD18obo3YKlof",
     storagePath: "ebooks/kitchen-from-scratch-en.pdf",
     fileName: "kitchen-from-scratch.pdf",
+    inside: { pages: null, drawings: null, cutLists: null },
     imageUrl: "/shop/kitchen-from-scratch-cover.png",
     samplePageUrl: "/shop/kitchen-from-scratch-sample.png",
     whatYouLearn: [
@@ -153,6 +169,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
     stripePriceId: "price_1UJxLWCa2aoiD18o2Eul7ki9",
     storagePath: "ebooks/wardrobes-closets-en.pdf",
     fileName: "wardrobes-closets.pdf",
+    inside: { pages: null, drawings: null, cutLists: null },
     imageUrl: "/shop/wardrobes-closets-cover.png",
     samplePageUrl: "/shop/wardrobes-closets-sample.png",
     whatYouLearn: [
@@ -177,6 +194,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
     stripePriceId: "price_1UK0EYCa2aoiD18oKn7q7G2M",
     storagePath: "plans/wardrobe-cabinet-library.pdf",
     fileName: "tallwoodmaker-wardrobe-cabinet-library-plan.pdf",
+    inside: { pages: null, drawings: null, cutLists: null },
     imageUrl: "/shop/wardrobe-cabinet-library-cover.png",
     whatYouLearn: [
       "Choose the right wardrobe system for your space — built-in sliding-door, freestanding hinged-door, or walk-in open, compared by the depth, height, and clearance each one actually needs.",
@@ -202,6 +220,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
     stripePriceId: "price_1UJxLXCa2aoiD18ofeFoMjLt",
     storagePath: "plans/kids-bunk-bed-en.pdf",
     fileName: "tallwoodmaker-kids-bunk-bed-plan.pdf",
+    inside: { pages: null, drawings: null, cutLists: null },
     imageUrl: "/shop/kids-bunk-bed-cover.png",
     samplePageUrl: "/shop/kids-bunk-bed-sample.png",
     whatYouLearn: [
@@ -226,6 +245,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
     stripePriceId: "price_1UJxXMCa2aoiD18oiINDUZAU",
     storagePath: "bundles/kitchen-starter-bundle.zip",
     fileName: "tallwoodmaker-kitchen-starter-bundle.zip",
+    inside: { pages: null, drawings: null, cutLists: null },
     imageUrl: "/shop/kitchen-starter-bundle-cover.png",
     includes: ["ebook-kitchen-from-scratch", "plan-kitchen-cabinet-library"],
     whatYouLearn: [
@@ -251,6 +271,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
     stripePriceId: "price_1UK0LhCa2aoiD18ooWt0PCgs",
     storagePath: "bundles/complete-builder-bundle.zip",
     fileName: "tallwoodmaker-complete-builder-bundle.zip",
+    inside: { pages: null, drawings: null, cutLists: null },
     imageUrl: "/shop/complete-builder-bundle-cover.png",
     includes: [
       "ebook-zero-to-first-client",
@@ -286,6 +307,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
     stripePriceIdTest: "price_1Ujw10Ca2aoiD18oQH2Q1YlV",
     storagePath: "toolkit/ai-toolkit-50-prompts.pdf",
     fileName: "tallwoodmaker-ai-toolkit-50-prompts.pdf",
+    inside: { pages: null, drawings: null, cutLists: null },
     extraFiles: [
       {
         storagePath: "toolkit/quote-template.docx",
@@ -305,6 +327,39 @@ export function getAvailableShopProducts(): ShopProduct[] {
   return SHOP_PRODUCTS.filter(
     (product) => product.available && !product.hidden
   );
+}
+
+/**
+ * What a bundle saves against buying its contents one by one, in euros.
+ * Null for non-bundles and when there is no saving. Every "Save €X" label
+ * on the site comes from here, so it follows the prices automatically.
+ */
+export function bundleSaving(product: ShopProduct): number | null {
+  const regular = bundleRegularPrice(product);
+  if (regular === null || regular <= product.priceEur) return null;
+  return Number((regular - product.priceEur).toFixed(2));
+}
+
+/**
+ * "What's inside" numbers of a product. A bundle without its own numbers
+ * gets the sum of its included products, per line, when all of them have
+ * that number.
+ */
+export function productInside(product: ShopProduct): ProductInside {
+  const own = product.inside ?? { pages: null, drawings: null, cutLists: null };
+  if (!product.includes?.length) return own;
+  const included = product.includes.map((id) => getShopProduct(id)?.inside);
+  const sum = (key: keyof ProductInside): number | null => {
+    if (own[key] !== null) return own[key];
+    let total = 0;
+    for (const inside of included) {
+      const value = inside?.[key];
+      if (value === null || value === undefined) return null;
+      total += value;
+    }
+    return total;
+  };
+  return { pages: sum("pages"), drawings: sum("drawings"), cutLists: sum("cutLists") };
 }
 
 /** Every file a product delivers, the main one first. */

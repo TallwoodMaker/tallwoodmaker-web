@@ -8,7 +8,7 @@ import type { Locale } from "@/i18n/routing";
 import { MEBCUT_URL, SHOP_PATH_PRODUCT_IDS, SHOP_STEPS } from "@/config/paths";
 import { formatPrice } from "@/lib/format";
 import {
-  bundleRegularPrice,
+  bundleSaving,
   getShopProduct,
   type ShopProduct,
 } from "@/lib/shopProducts";
@@ -170,7 +170,7 @@ function OwnShop() {
           </h2>
           <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {products.map((product) => {
-              const regular = bundleRegularPrice(product);
+              const saving = bundleSaving(product);
               const featured = product.type === "bundle";
               return (
                 <PathProductCard
@@ -178,8 +178,8 @@ function OwnShop() {
                   product={product}
                   featured={featured}
                   badge={
-                    featured && regular !== null
-                      ? tc("everything", { amount: regular - product.priceEur })
+                    featured && saving !== null
+                      ? tc("everything", { amount: saving })
                       : undefined
                   }
                 />

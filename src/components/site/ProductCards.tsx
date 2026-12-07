@@ -3,7 +3,11 @@ import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { productPath } from "@/config/paths";
 import { formatPrice } from "@/lib/format";
-import { bundleRegularPrice, type ShopProduct } from "@/lib/shopProducts";
+import {
+  bundleRegularPrice,
+  bundleSaving,
+  type ShopProduct,
+} from "@/lib/shopProducts";
 
 /** Small "PDF in English" note shown on product cards outside English. */
 export function PdfInEnglishNote({ className = "" }: { className?: string }) {
@@ -54,12 +58,8 @@ function Price({
 /** Homepage "Plans & guides" card: cover, path line, name, short copy, price. */
 export function FeaturedProductCard({ product }: { product: ShopProduct }) {
   const t = useTranslations();
-  const regular = bundleRegularPrice(product);
   const path = productPath(product.id);
-  const saving =
-    regular !== null && product.id === "bundle-kitchen-starter"
-      ? regular - product.priceEur
-      : null;
+  const saving = bundleSaving(product);
 
   return (
     <Link
@@ -76,7 +76,7 @@ export function FeaturedProductCard({ product }: { product: ShopProduct }) {
             className="object-contain p-4 transition-transform group-hover:scale-[1.03]"
           />
         )}
-        {saving !== null && saving > 0 && (
+        {saving !== null && (
           <span className="absolute left-3 top-3 rounded-md bg-brand px-2.5 py-1 text-[13px] font-semibold text-ink">
             {t("productCard.save", { amount: saving })}
           </span>

@@ -142,7 +142,12 @@
     "bestStart": "Melhor para começar · Poupa {amount} €",
     "everything": "Tudo · Poupa {amount} €",
     "pdfInEnglish": "PDF em inglês",
-    "regularPrice": "Preço normal {price}"
+    "regularPrice": "Preço normal {price}",
+    "inside": "O que inclui",
+    "format": "PDF, inglês",
+    "pages": "{count, plural, one {# página} other {# páginas}}",
+    "drawings": "{count, plural, one {# desenho} other {# desenhos}}",
+    "cutLists": "{count, plural, one {# lista de corte} other {# listas de corte}}"
   },
   "pathCards": {
     "question": "Em que ponto estás agora?",
@@ -420,7 +425,16 @@
     "statsTitle": "Em números",
     "contactTitle": "Vamos falar",
     "contactText": "Fala-me do teu produto e do que tens em mente. Respondo-te pessoalmente.",
-    "emailCta": "Envia-me um email"
+    "followers": "seguidores",
+    "pastTitle": "Colaborações anteriores",
+    "aiTitle": "IA na oficina",
+    "aiText": "Também mostro como uso a IA numa oficina a sério: orçamentos, listas de corte e visualizações para clientes. Tem a sua própria conta e o seu próprio curso.",
+    "mediaKit": "Descarregar o media kit",
+    "form": {
+      "company": "Empresa",
+      "sent": "Obrigado, a tua mensagem vai a caminho. Respondo-te pessoalmente.",
+      "missing": "Preenche o nome, o email e a mensagem."
+    }
   },
   "about": {
     "title": "Olá, sou o Tom.",
@@ -551,12 +565,13 @@
     "back": "← Voltar à loja",
     "remove": "Remover",
     "subtotal": "Subtotal",
-    "consent": "Quero acesso imediato a este conteúdo digital e reconheço que perco o meu direito de livre resolução assim que a entrega começa. Aceito os <terms>Termos de Serviço</terms>.",
     "checkout": "Finalizar compra",
     "redirecting": "A redirecionar…",
     "errorEmpty": "O teu carrinho está vazio, ou nada do que lá está continua disponível.",
-    "errorConsent": "Confirma que queres acesso imediato à tua compra digital para continuar.",
-    "errorNoUrl": "O Stripe não devolveu um URL de pagamento. Tenta outra vez."
+    "errorConsent": "Marca a caixa para aceitares que o download comece de imediato.",
+    "errorNoUrl": "O Stripe não devolveu um URL de pagamento. Tenta outra vez.",
+    "withdrawal": "Aceito que o download comece de imediato e que perco o meu direito de livre resolução de 14 dias.",
+    "termsAgree": "Aceito os <terms>Termos de Serviço</terms>."
   },
   "success": {
     "notConfirmedTitle": "Pagamento ainda não confirmado",
@@ -896,7 +911,6 @@
       "subject": "O teu AI Toolkit for Woodworkers",
       "thanks": "Obrigado por comprares o AI Toolkit for Woodworkers. Os teus downloads estão abaixo: os 50 prompts (PDF) e o modelo de orçamento (Word).",
       "credit": "Quando o curso completo abrir em janeiro, os teus 19 € são descontados do preço. Introduz o código {code} no pagamento. É válido até {date}.",
-      "consent": "No pagamento pediste acesso imediato a este conteúdo digital e aceitaste que perdes o direito de livre resolução assim que a entrega começa.",
       "buttonPrompts": "Descarregar os 50 prompts (PDF)",
       "linkTemplate": "Descarregar o modelo de orçamento (Word)",
       "footer": "Recebes este email porque compraste o AI Toolkit for Woodworkers em tallwoodmaker.com."
@@ -905,6 +919,12 @@
       "subjectJoined": "Estás na lista: Móveis do zero",
       "joined": "Obrigado por entrares na lista de espera de «Móveis do zero».",
       "launch": "O curso abre em fevereiro de 2027. Por estares na lista de espera, tens o preço de lançamento."
+    },
+    "order": {
+      "subject": "A tua encomenda na TallWoodMaker",
+      "thanks": "Obrigado pela tua encomenda. Os teus downloads estão abaixo.",
+      "consent": "No pagamento aceitaste que o download começa de imediato e que perdes o teu direito de livre resolução de 14 dias.",
+      "footer": "Recebes este email porque fizeste uma encomenda em tallwoodmaker.com."
     }
   },
   "unsubscribe": {

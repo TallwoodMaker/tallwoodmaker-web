@@ -3,6 +3,7 @@ import { NextResponse } from "next/server";
 import type Stripe from "stripe";
 import { stripe } from "@/lib/stripe";
 import { fulfillToolkitOrder } from "@/lib/toolkitOrder";
+import { sendOrderEmail } from "@/lib/email/orderEmail";
 import {
   upsertSubscriber,
   updateSubscriberByStripeCustomerId,
@@ -42,15 +43,19 @@ export async function POST(request: Request) {
     case "checkout.session.completed": {
       const session = event.data.object as Stripe.Checkout.Session;
 
-      // AI toolkit order: credit code + confirmation email. A failure
-      // answers 500, so Stripe delivers the event again later.
+      // One-time orders. AI toolkit: credit code + its own confirmation
+      // email. Any other shop order: the order confirmation email. A
+      // failure answers 500, so Stripe delivers the event again later.
       if (session.mode === "payment") {
         try {
-          await fulfillToolkitOrder(session);
+          const toolkit = await fulfillToolkitOrder(session);
+          if (!toolkit && !(await sendOrderEmail(session))) {
+            throw new Error(`Order email not sent for ${session.id}`);
+          }
         } catch (error) {
-          console.error("Toolkit order failed:", error);
+          console.error("Order handling failed:", error);
           return NextResponse.json(
-            { error: "Toolkit order failed" },
+            { error: "Order handling failed" },
             { status: 500 }
           );
         }

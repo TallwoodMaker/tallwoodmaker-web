@@ -142,7 +142,12 @@
     "bestStart": "Najlepszy start · Oszczędzasz {amount} €",
     "everything": "Wszystko · Oszczędzasz {amount} €",
     "pdfInEnglish": "PDF po angielsku",
-    "regularPrice": "Cena regularna {price}"
+    "regularPrice": "Cena regularna {price}",
+    "inside": "Co jest w środku",
+    "format": "PDF, angielski",
+    "pages": "{count, plural, one {# strona} few {# strony} other {# stron}}",
+    "drawings": "{count, plural, one {# rysunek} few {# rysunki} other {# rysunków}}",
+    "cutLists": "{count, plural, one {# lista rozkroju} few {# listy rozkroju} other {# list rozkroju}}"
   },
   "pathCards": {
     "question": "Gdzie jesteś teraz?",
@@ -420,7 +425,16 @@
     "statsTitle": "W liczbach",
     "contactTitle": "Porozmawiajmy",
     "contactText": "Opowiedz mi o swoim produkcie i o tym, co masz na myśli. Odpiszę osobiście.",
-    "emailCta": "Napisz do mnie"
+    "followers": "obserwujących",
+    "pastTitle": "Dotychczasowe współprace",
+    "aiTitle": "AI w warsztacie",
+    "aiText": "Pokazuję też, jak używam AI w działającym warsztacie: wyceny, listy rozkroju i wizualizacje dla klientów. Ma to własne konto i własny kurs.",
+    "mediaKit": "Pobierz media kit",
+    "form": {
+      "company": "Firma",
+      "sent": "Dzięki, Twoja wiadomość jest w drodze. Odpiszę osobiście.",
+      "missing": "Podaj imię, e-mail i wiadomość."
+    }
   },
   "about": {
     "title": "Cześć, jestem Tom.",
@@ -551,12 +565,13 @@
     "back": "← Wróć do sklepu",
     "remove": "Usuń",
     "subtotal": "Suma częściowa",
-    "consent": "Chcę uzyskać natychmiastowy dostęp do tych treści cyfrowych i przyjmuję do wiadomości, że z chwilą rozpoczęcia dostarczania tracę prawo do odstąpienia od umowy. Akceptuję <terms>Regulamin</terms>.",
     "checkout": "Przejdź do płatności",
     "redirecting": "Przekierowywanie…",
     "errorEmpty": "Twój koszyk jest pusty albo nic z jego zawartości nie jest już dostępne.",
-    "errorConsent": "Aby kontynuować, potwierdź, że chcesz uzyskać natychmiastowy dostęp do zakupionych treści cyfrowych.",
-    "errorNoUrl": "Stripe nie zwrócił adresu płatności. Spróbuj ponownie."
+    "errorConsent": "Zaznacz pole, aby zgodzić się na natychmiastowe rozpoczęcie pobierania.",
+    "errorNoUrl": "Stripe nie zwrócił adresu płatności. Spróbuj ponownie.",
+    "withdrawal": "Zgadzam się, że pobieranie rozpoczyna się natychmiast i tracę 14-dniowe prawo odstąpienia od umowy.",
+    "termsAgree": "Akceptuję <terms>Regulamin</terms>."
   },
   "success": {
     "notConfirmedTitle": "Płatność jeszcze niepotwierdzona",
@@ -896,7 +911,6 @@
       "subject": "Twój AI Toolkit for Woodworkers",
       "thanks": "Dzięki za zakup AI Toolkit for Woodworkers. Pliki do pobrania są poniżej: 50 promptów (PDF) i szablon wyceny (Word).",
       "credit": "Kiedy pełny kurs ruszy w styczniu, Twoje 19 € zostanie odliczone od ceny. Wpisz kod {code} przy płatności. Jest ważny do {date}.",
-      "consent": "Przy płatności poprosiłeś o natychmiastowy dostęp do tych treści cyfrowych i przyjąłeś do wiadomości, że z chwilą rozpoczęcia dostawy tracisz prawo odstąpienia od umowy.",
       "buttonPrompts": "Pobierz 50 promptów (PDF)",
       "linkTemplate": "Pobierz szablon wyceny (Word)",
       "footer": "Dostajesz tę wiadomość, bo kupiłeś AI Toolkit for Woodworkers na tallwoodmaker.com."
@@ -905,6 +919,12 @@
       "subjectJoined": "Jesteś na liście: Meble od zera",
       "joined": "Dzięki za zapis na listę oczekujących na kurs „Meble od zera”.",
       "launch": "Kurs startuje w lutym 2027. Jako osoba z listy oczekujących dostaniesz cenę premierową."
+    },
+    "order": {
+      "subject": "Twoje zamówienie w TallWoodMaker",
+      "thanks": "Dzięki za zamówienie. Pliki do pobrania są poniżej.",
+      "consent": "Przy płatności zgodziłeś się, że pobieranie rozpoczyna się natychmiast i że tracisz 14-dniowe prawo odstąpienia od umowy.",
+      "footer": "Dostajesz tę wiadomość, bo złożyłeś zamówienie na tallwoodmaker.com."
     }
   },
   "unsubscribe": {

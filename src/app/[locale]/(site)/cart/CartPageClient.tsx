@@ -7,6 +7,7 @@ import { useCart } from "@/lib/cart/CartContext";
 import { getShopProduct, type ShopProduct } from "@/lib/shopProducts";
 import { formatPrice } from "@/lib/format";
 import ProductThumbnail from "../shop/ProductThumbnail";
+import WithdrawalConsent from "@/components/WithdrawalConsent";
 import { createCartCheckoutSession, type CartCheckoutState } from "./actions";
 
 const initialState: CartCheckoutState = { status: "idle" };
@@ -92,24 +93,7 @@ export default function CartPageClient() {
                   value={product.id}
                 />
               ))}
-              <label className="mb-3 flex items-start gap-2 text-[12px] leading-[1.5] text-ink-muted">
-                <input
-                  type="checkbox"
-                  name="withdrawalConsent"
-                  value="true"
-                  required
-                  className="mt-0.5"
-                />
-                <span>
-                  {t.rich("consent", {
-                    terms: (chunks) => (
-                      <Link href="/terms" className="underline">
-                        {chunks}
-                      </Link>
-                    ),
-                  })}
-                </span>
-              </label>
+              <WithdrawalConsent className="mb-3" />
               <button
                 type="submit"
                 disabled={pending}

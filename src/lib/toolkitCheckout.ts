@@ -11,6 +11,7 @@ import { LAUNCH_WAITLISTS } from "@/config/launchWaitlists";
 import { stripe } from "@/lib/stripe";
 import { getShopProduct } from "@/lib/shopProducts";
 import { toolkitPriceId } from "@/lib/toolkitOrder";
+import { withdrawalConsentMetadata } from "@/lib/withdrawalConsent";
 import { createAdminClient } from "@/lib/supabase/admin";
 
 // Same shape as the leads.offer_token default (64 hex chars).
@@ -85,8 +86,7 @@ export async function createToolkitCheckoutSession(
       lead_source: lead?.source ?? LAUNCH_WAITLISTS.ai.source,
       // Language of the confirmation email.
       locale,
-      // The buyer ticked the immediate-delivery consent at this moment.
-      withdrawal_consent_at: new Date().toISOString(),
+      ...(await withdrawalConsentMetadata(locale)),
     },
     // Checkout UI in the visitor's language; every site locale is a
     // supported Stripe Checkout locale.

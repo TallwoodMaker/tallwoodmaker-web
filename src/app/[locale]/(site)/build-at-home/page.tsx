@@ -7,7 +7,7 @@ import type { Locale } from "@/i18n/routing";
 import { HOME_PATH_PRODUCT_IDS, HOME_STEPS } from "@/config/paths";
 import { formatPrice } from "@/lib/format";
 import {
-  bundleRegularPrice,
+  bundleSaving,
   getShopProduct,
   type ShopProduct,
 } from "@/lib/shopProducts";
@@ -153,7 +153,7 @@ function BuildAtHome() {
           </h2>
           <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
             {products.map((product, i) => {
-              const regular = bundleRegularPrice(product);
+              const saving = bundleSaving(product);
               const featured = i === 0 && product.type === "bundle";
               return (
                 <PathProductCard
@@ -161,8 +161,8 @@ function BuildAtHome() {
                   product={product}
                   featured={featured}
                   badge={
-                    featured && regular !== null
-                      ? tc("bestStart", { amount: regular - product.priceEur })
+                    featured && saving !== null
+                      ? tc("bestStart", { amount: saving })
                       : undefined
                   }
                 />

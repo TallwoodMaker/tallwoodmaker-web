@@ -22,6 +22,8 @@ export type EmailContent = {
   button?: { label: string; url: string };
   /** Small text link under the button (e.g. the English version). */
   secondaryLink?: { label: string; url: string };
+  /** Plain list of links, one per line (order downloads). */
+  links?: { label: string; url: string }[];
   /** Closing line above the sign-off; omitted when not set. */
   reply?: string;
   signoff: string;
@@ -50,6 +52,15 @@ export function renderEmailHtml(c: EmailContent): string {
     ? `<p style="margin:-12px 0 24px;font-size:14px;line-height:1.5;"><a href="${escapeHtml(c.secondaryLink.url)}" style="color:${MUTED};text-decoration:underline;">${escapeHtml(c.secondaryLink.label)}</a></p>`
     : "";
 
+  const links = c.links?.length
+    ? `<p style="margin:0 0 20px;font-size:16px;line-height:1.9;color:${INK};">${c.links
+        .map(
+          (link) =>
+            `<a href="${escapeHtml(link.url)}" style="color:${INK};font-weight:600;text-decoration:underline;">${escapeHtml(link.label)}</a>`
+        )
+        .join("<br>")}</p>`
+    : "";
+
   const unsubscribe =
     c.unsubscribeUrl && c.unsubscribeLabel
       ? `<br>
@@ -71,6 +82,7 @@ export function renderEmailHtml(c: EmailContent): string {
           ${c.paragraphs.map(p).join("\n          ")}
           ${button}
           ${secondary}
+          ${links}
           ${c.reply ? p(c.reply) : ""}
           <p style="margin:24px 0 0;font-size:16px;line-height:1.4;color:${INK};font-weight:600;">${escapeHtml(c.signoff)}</p>
           <p style="margin:2px 0 0;font-size:14px;line-height:1.4;color:${MUTED};">${escapeHtml(c.signoffRole)}</p>
@@ -94,6 +106,9 @@ export function renderEmailText(c: EmailContent): string {
     ...(c.button ? [`${c.button.label}: ${c.button.url}`, ""] : []),
     ...(c.secondaryLink
       ? [`${c.secondaryLink.label}: ${c.secondaryLink.url}`, ""]
+      : []),
+    ...(c.links?.length
+      ? [...c.links.map((link) => `${link.label}: ${link.url}`), ""]
       : []),
     ...(c.reply ? [c.reply, ""] : []),
     c.signoff,

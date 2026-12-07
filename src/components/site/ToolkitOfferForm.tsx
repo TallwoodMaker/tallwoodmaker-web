@@ -2,7 +2,7 @@
 
 import { useActionState } from "react";
 import { useLocale, useTranslations } from "next-intl";
-import { Link } from "@/i18n/navigation";
+import WithdrawalConsent from "@/components/WithdrawalConsent";
 import { trackPixel } from "@/lib/metaPixel";
 import {
   createToolkitCheckoutSession,
@@ -47,24 +47,7 @@ export default function ToolkitOfferForm({
     >
       <input type="hidden" name="locale" value={locale} />
       {token && <input type="hidden" name="token" value={token} />}
-      <label className="flex items-start gap-2 text-[12px] leading-[1.5] text-ink-muted">
-        <input
-          type="checkbox"
-          name="withdrawalConsent"
-          value="true"
-          required
-          className="mt-0.5"
-        />
-        <span>
-          {t.rich("consent", {
-            terms: (chunks) => (
-              <Link href="/terms" target="_blank" className="underline">
-                {chunks}
-              </Link>
-            ),
-          })}
-        </span>
-      </label>
+      <WithdrawalConsent />
       <button
         type="submit"
         disabled={pending}
