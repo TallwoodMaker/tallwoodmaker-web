@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { getAvailableShopProducts } from "@/lib/shopProducts";
 import { alternatesFor, localizedUrl, SITE_URL } from "@/i18n/metadata";
-import { COURSE_ENABLED } from "@/lib/config";
+import { COURSE_ENABLED, PREMIUM_ENABLED } from "@/lib/config";
 import { LOCALES } from "@/i18n/routing";
 
 // Static marketing pages, plus every available shop product (so new plans
@@ -32,7 +32,9 @@ const STATIC_ROUTES: {
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const routes = [
-    ...STATIC_ROUTES,
+    ...STATIC_ROUTES.filter(
+      ({ path }) => PREMIUM_ENABLED || !path.startsWith("/premium")
+    ),
     ...getAvailableShopProducts().map((product) => ({
       path: `/shop/${product.id}`,
       changeFrequency: "monthly" as const,

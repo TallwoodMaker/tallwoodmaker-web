@@ -4,6 +4,15 @@ export const SHOP_ENABLED = true;
 export const COURSE_ENABLED = true;
 export const HOME_PROJECTS_ENABLED = false;
 
+/**
+ * Premium membership. While false it is hidden everywhere: no menu, footer
+ * or sitemap entry, /premium and everything under it redirects (307) to the
+ * homepage, and its server actions refuse to run. The code, the Stripe
+ * product and the database stay as they are, so setting this back to true
+ * brings Premium back.
+ */
+export const PREMIUM_ENABLED = false;
+
 /** Premium launches — countdown/waitlist page shows until this date. */
 export const PREMIUM_LAUNCH_DATE = "2026-09-11T00:00:00Z";
 

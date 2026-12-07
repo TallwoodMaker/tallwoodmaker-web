@@ -2,6 +2,7 @@
 
 import { getTranslations } from "next-intl/server";
 import { addToWaitlist } from "@/lib/waitlist";
+import { PREMIUM_ENABLED } from "@/lib/config";
 
 export type WaitlistState = {
   status: "idle" | "joined" | "error";
@@ -13,6 +14,9 @@ export async function joinWaitlist(
   formData: FormData
 ): Promise<WaitlistState> {
   const t = await getTranslations();
+  if (!PREMIUM_ENABLED) {
+    return { status: "error", message: t("subscribe.waitlist.error") };
+  }
   const email = String(formData.get("email") ?? "").trim();
 
   if (!email || !email.includes("@")) {

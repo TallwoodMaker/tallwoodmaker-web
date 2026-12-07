@@ -3,6 +3,7 @@ import { redirect } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { pageMetadata } from "@/i18n/metadata";
 import type { Locale } from "@/i18n/routing";
+import { PREMIUM_ENABLED } from "@/lib/config";
 import { confirmSignIn } from "./actions";
 
 export async function generateMetadata({
@@ -38,7 +39,7 @@ export default async function ConfirmPage({
   const token_hash = pick(query.token_hash);
   const type = pick(query.type);
   const nextParam = pick(query.next);
-  const next = nextParam ?? "/premium/subscribe";
+  const next = nextParam ?? (PREMIUM_ENABLED ? "/premium/subscribe" : "/");
 
   // No token at all — malformed or already-stripped link. Nothing to
   // verify, so nothing is spent by redirecting here.

@@ -4,6 +4,7 @@ import createIntlMiddleware from "next-intl/middleware";
 import { routing } from "@/i18n/routing";
 import { BOT_UA } from "@/lib/bots";
 import { isAdmin } from "@/lib/admin";
+import { PREMIUM_ENABLED } from "@/lib/config";
 import { OWNER_COOKIE, OWNER_COOKIE_MAX_AGE } from "@/config/owner";
 
 const intlMiddleware = createIntlMiddleware(routing);
@@ -26,6 +27,12 @@ const PREFIXED_ENGLISH_ONLY = new RegExp(
   "^/(?:" + OTHER_LOCALES + ")(/(?:free|course)(?:/.*)?)$"
 );
 
+// While Premium is switched off, /premium and everything under it (in any
+// language) goes to the homepage of that language.
+const PREMIUM_PATH = new RegExp(
+  "^(?:/(" + routing.locales.join("|") + "))?/premium(?:/.*)?$"
+);
+
 /**
  * Two jobs on every page request:
  * 1. Refreshes the Supabase auth session cookie. Server Components can only
@@ -41,6 +48,18 @@ export async function proxy(request: NextRequest) {
     const url = request.nextUrl.clone();
     url.pathname = prefixed[1];
     return NextResponse.redirect(url, 307);
+  }
+
+  if (!PREMIUM_ENABLED) {
+    const premium = pathname.match(PREMIUM_PATH);
+    if (premium) {
+      const locale = premium[1];
+      const url = request.nextUrl.clone();
+      url.pathname =
+        locale && locale !== routing.defaultLocale ? `/${locale}` : "/";
+      url.search = "";
+      return NextResponse.redirect(url, 307);
+    }
   }
 
   let refreshedCookies: {

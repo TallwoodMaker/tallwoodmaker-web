@@ -3,6 +3,7 @@
 import { type EmailOtpType } from "@supabase/supabase-js";
 import { redirect } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
+import { PREMIUM_ENABLED } from "@/lib/config";
 
 /**
  * Only reachable via the confirm page's form submit (a real click), never on
@@ -14,7 +15,9 @@ import { createClient } from "@/lib/supabase/server";
 export async function confirmSignIn(formData: FormData) {
   const token_hash = String(formData.get("token_hash") ?? "");
   const type = String(formData.get("type") ?? "") as EmailOtpType;
-  const next = String(formData.get("next") ?? "/premium/subscribe");
+  const next = String(
+    formData.get("next") ?? (PREMIUM_ENABLED ? "/premium/subscribe" : "/")
+  );
 
   if (!token_hash || !type) {
     redirect(`${next}?error=link_expired`);

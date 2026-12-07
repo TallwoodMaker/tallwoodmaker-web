@@ -45,3 +45,6 @@ next-env.d.ts
 
 # local scratch (ebook PDF exports staged for manual Supabase Storage upload)
 /ebook-exports/
+
+# files staged for upload to Supabase Storage
+/to-upload/

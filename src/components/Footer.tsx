@@ -2,6 +2,7 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { LogoMark } from "@/components/Logo";
 import CookieSettingsLink from "@/components/cookies/CookieSettingsLink";
+import { PREMIUM_ENABLED } from "@/lib/config";
 
 const SOCIAL_LINKS = [
   { label: "Instagram", href: "https://www.instagram.com/tallwoodmaker" },
@@ -35,9 +36,11 @@ export default function Footer() {
           <Link href="/shop" className={LINK_CLASS}>
             {tn("plans")}
           </Link>
-          <Link href="/premium" className={LINK_CLASS}>
-            {tn("premium")}
-          </Link>
+          {PREMIUM_ENABLED && (
+            <Link href="/premium" className={LINK_CLASS}>
+              {tn("premium")}
+            </Link>
+          )}
           <Link href="/for-brands" className={LINK_CLASS}>
             {t("forBrands")}
           </Link>

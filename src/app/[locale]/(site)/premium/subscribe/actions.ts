@@ -6,6 +6,7 @@ import { getTranslations } from "next-intl/server";
 import { createClient } from "@/lib/supabase/server";
 import { stripe, PREMIUM_PRICE_ID } from "@/lib/stripe";
 import { getSubscriberByEmail } from "@/lib/subscribers";
+import { PREMIUM_ENABLED } from "@/lib/config";
 
 async function getOrigin() {
   const h = await headers();
@@ -24,6 +25,9 @@ export async function sendMagicLink(
   formData: FormData
 ): Promise<MagicLinkState> {
   const t = await getTranslations();
+  if (!PREMIUM_ENABLED) {
+    return { status: "error", message: t("subscribe.magicLink.error") };
+  }
   const email = String(formData.get("email") ?? "").trim();
 
   if (!email || !email.includes("@")) {
@@ -51,6 +55,10 @@ export async function sendMagicLink(
 }
 
 export async function createCheckoutSession(formData: FormData) {
+  if (!PREMIUM_ENABLED) {
+    redirect("/");
+  }
+
   const supabase = await createClient();
   const {
     data: { user },
