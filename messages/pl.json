@@ -83,6 +83,10 @@
     },
     "unsubscribe": {
       "title": "Wypisz się"
+    },
+    "ai": {
+      "title": "AI dla stolarzy: kurs online",
+      "description": "Wyceny, listy rozkroju i wizualizacje dla klientów w kilka minut. Praktyczny kurs od stolarza z 15-letnim stażem w zawodzie. Start w styczniu 2027."
     }
   },
   "topBar": {
@@ -871,7 +875,13 @@
     "signoff": "Tom",
     "signoffRole": "TallWoodMaker · 15 lat pracy dla klientów",
     "footer": "Dostajesz tego maila, bo zapisałeś się na tallwoodmaker.com.",
-    "unsubscribe": "Wypisz się"
+    "unsubscribe": "Wypisz się",
+    "ai": {
+      "subjectGift": "Twoje 10 promptów AI dla stolarzy",
+      "gift": "Dzięki za zapis na listę oczekujących na kurs „AI dla stolarzy”. Oto Twoje 10 promptów.",
+      "launch": "Kurs startuje w styczniu 2027. Jako osoba z listy oczekujących dostaniesz cenę premierową.",
+      "button": "Pobierz 10 promptów"
+    }
   },
   "unsubscribe": {
     "title": "Wypisz się",
@@ -881,5 +891,26 @@
     "doneText": "Nie dostaniesz już maili od TallWoodMaker. Dzięki, że byłeś na liście.",
     "invalid": "Ten link do wypisania się jest nieprawidłowy. Jeśli nadal dostajesz maile, odpowiedz na któregoś z nich, a usunę cię z listy.",
     "error": "Coś poszło nie tak. Spróbuj ponownie."
+  },
+  "ai": {
+    "name": "AI dla stolarzy",
+    "title": "Oszczędzaj godziny na każdym zleceniu dzięki AI",
+    "sub": "Wyceny, listy rozkroju i wizualizacje dla klientów w kilka minut. Praktyczny kurs od stolarza z 15-letnim stażem w zawodzie. Start w styczniu 2027.",
+    "brands": {
+      "title": "Dla marek",
+      "text": "Produkujesz narzędzia, maszyny, materiały albo oprogramowanie dla stolarzy? Porozmawiajmy o współpracy."
+    },
+    "thanks": {
+      "metaTitle": "Sprawdź skrzynkę",
+      "title": "Sprawdź skrzynkę. Twoje 10 promptów jest już w drodze."
+    }
+  },
+  "waitlistForm": {
+    "title": "Zapisz się na listę oczekujących",
+    "submit": "Zapisz się na listę",
+    "consent": "Zgadzam się na otrzymywanie e-maili o kursie „{course}”. Mogę zrezygnować w każdej chwili.",
+    "consentRequired": "Zaznacz pole, żebym mógł pisać do Ciebie o kursie.",
+    "privacy": "Jak przetwarzam Twoje dane: <link>Polityka prywatności</link>.",
+    "perk": "Osoby z listy oczekujących dostaną cenę premierową."
   }
 }

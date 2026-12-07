@@ -1,6 +1,7 @@
 import "server-only";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { syncResendContact } from "@/lib/email/leadEmails";
+import { LAUNCH_WAITLISTS } from "@/config/launchWaitlists";
 
 // Tokens are 64 hex chars (see the leads migration); anything else is
 // rejected before touching the database.
@@ -31,12 +32,18 @@ export async function unsubscribeByToken(
 
   const { error: updateError } = await supabase
     .from("leads")
-    // Also off the course waitlist: a flag set after this point means they
-    // joined again later (src/lib/courseWaitlist.ts).
+    // Also off the course waitlists: a flag set after this point means they
+    // joined again later (src/lib/courseWaitlist.ts, launchWaitlist.ts).
     .update({
       unsubscribed_at: new Date().toISOString(),
       course_waitlist: false,
       course_waitlist_at: null,
+      ...Object.fromEntries(
+        Object.keys(LAUNCH_WAITLISTS).flatMap((key) => [
+          [`${key}_waitlist`, false],
+          [`${key}_waitlist_at`, null],
+        ])
+      ),
     })
     .eq("email", lead.email)
     .is("unsubscribed_at", null);

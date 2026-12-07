@@ -1,0 +1,43 @@
+/**
+ * Waitlists for the courses opening in 2027. One entry per course page.
+ *
+ * Each one has its own columns in `leads`, named after `key`:
+ * <key>_waitlist, <key>_waitlist_at, <key>_waitlist_consent_text and
+ * <key>_email_sent_at (see supabase/migrations).
+ */
+export type LaunchWaitlist = {
+  key: "ai";
+  /** leads.source of a row created by this form. */
+  source: string;
+  /** leads.path of a row created by this form. */
+  path: string;
+  /** The course page, and the message namespace of its texts. */
+  page: string;
+  /**
+   * The thank-you gift: a file in the private `shop-files` bucket of
+   * Supabase Storage. null = nothing to send yet; the signup is then
+   * confirmed by an email without a download link.
+   */
+  giftStoragePath: string | null;
+  /** File name the gift is downloaded as. */
+  giftFileName: string | null;
+};
+
+export const LAUNCH_WAITLISTS: Record<LaunchWaitlist["key"], LaunchWaitlist> = {
+  ai: {
+    key: "ai",
+    source: "ai-waitlist",
+    path: "ai",
+    page: "/ai",
+    giftStoragePath: "waitlist/ai-prompts.pdf",
+    giftFileName: "TallWoodMaker-10-AI-prompts.pdf",
+  },
+};
+
+export const GIFT_BUCKET = "shop-files";
+
+export function getLaunchWaitlist(key: string): LaunchWaitlist | undefined {
+  return Object.hasOwn(LAUNCH_WAITLISTS, key)
+    ? LAUNCH_WAITLISTS[key as LaunchWaitlist["key"]]
+    : undefined;
+}

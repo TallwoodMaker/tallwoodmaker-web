@@ -83,6 +83,10 @@
     },
     "unsubscribe": {
       "title": "Odhlásiť sa"
+    },
+    "ai": {
+      "title": "AI pre stolárov: online kurz",
+      "description": "Cenové ponuky, nárezové plány a vizualizácie pre zákazníkov za pár minút. Praktický kurz od stolára s 15 rokmi v odbore. Otvára sa v januári 2027."
     }
   },
   "topBar": {
@@ -871,7 +875,13 @@
     "signoff": "Tom",
     "signoffRole": "TallWoodMaker · 15 rokov výroby pre zákazníkov",
     "footer": "Tento e-mail ti prišiel, pretože si sa zapísal na tallwoodmaker.com.",
-    "unsubscribe": "Odhlásiť sa"
+    "unsubscribe": "Odhlásiť sa",
+    "ai": {
+      "subjectGift": "Tvojich 10 AI promptov pre stolárov",
+      "gift": "Ďakujem za prihlásenie na čakaciu listinu kurzu „AI pre stolárov“. Tu je tvojich 10 promptov.",
+      "launch": "Kurz sa otvára v januári 2027. Keďže si na čakacej listine, dostaneš uvádzaciu cenu.",
+      "button": "Stiahnuť 10 promptov"
+    }
   },
   "unsubscribe": {
     "title": "Odhlásiť sa",
@@ -881,5 +891,26 @@
     "doneText": "Od TallWoodMaker ti už neprídu žiadne e-maily. Vďaka, že si bol na zozname.",
     "invalid": "Tento odkaz na odhlásenie nie je platný. Ak ti e-maily stále chodia, odpíš na ktorýkoľvek z nich a zo zoznamu ťa vyradím.",
     "error": "Niečo sa pokazilo. Skús to prosím znova."
+  },
+  "ai": {
+    "name": "AI pre stolárov",
+    "title": "Ušetri s AI hodiny na každej zákazke",
+    "sub": "Cenové ponuky, nárezové plány a vizualizácie pre zákazníkov za pár minút. Praktický kurz od stolára s 15 rokmi v odbore. Otvára sa v januári 2027.",
+    "brands": {
+      "title": "Pre značky",
+      "text": "Vyrábate náradie, stroje, materiály alebo softvér pre stolárov? Poďme sa dohodnúť na spolupráci."
+    },
+    "thanks": {
+      "metaTitle": "Pozri si e-mail",
+      "title": "Pozri si e-mail. Tvojich 10 promptov je na ceste."
+    }
+  },
+  "waitlistForm": {
+    "title": "Pridaj sa na čakaciu listinu",
+    "submit": "Pridať sa na čakaciu listinu",
+    "consent": "Súhlasím so zasielaním e-mailov o kurze „{course}“. Odhlásiť sa môžem kedykoľvek.",
+    "consentRequired": "Zaškrtni políčko, aby som ti mohol o kurze písať.",
+    "privacy": "Ako narábam s tvojimi údajmi: <link>Ochrana osobných údajov</link>.",
+    "perk": "Ľudia z čakacej listiny dostanú uvádzaciu cenu."
   }
 }

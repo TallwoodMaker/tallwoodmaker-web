@@ -83,6 +83,10 @@
     },
     "unsubscribe": {
       "title": "Odhlásit se"
+    },
+    "ai": {
+      "title": "AI pro truhláře: online kurz",
+      "description": "Cenové nabídky, nářezové plány a vizualizace pro zákazníky během pár minut. Praktický kurz od truhláře s 15 lety v oboru. Otevírá se v lednu 2027."
     }
   },
   "topBar": {
@@ -871,7 +875,13 @@
     "signoff": "Tom",
     "signoffRole": "TallWoodMaker · 15 let výroby pro zákazníky",
     "footer": "Tento e-mail ti přišel, protože ses zapsal na tallwoodmaker.com.",
-    "unsubscribe": "Odhlásit se"
+    "unsubscribe": "Odhlásit se",
+    "ai": {
+      "subjectGift": "Tvých 10 AI promptů pro truhláře",
+      "gift": "Díky za přihlášení na čekací listinu kurzu „AI pro truhláře“. Tady je tvých 10 promptů.",
+      "launch": "Kurz se otevírá v lednu 2027. Protože jsi na čekací listině, dostaneš zaváděcí cenu.",
+      "button": "Stáhnout 10 promptů"
+    }
   },
   "unsubscribe": {
     "title": "Odhlásit se",
@@ -881,5 +891,26 @@
     "doneText": "Od TallWoodMaker ti už nepřijdou žádné e-maily. Díky, že jsi byl na seznamu.",
     "invalid": "Tento odkaz na odhlášení není platný. Pokud ti e-maily dál chodí, odpověz na kterýkoli z nich a ze seznamu tě vyřadím.",
     "error": "Něco se pokazilo. Zkus to prosím znovu."
+  },
+  "ai": {
+    "name": "AI pro truhláře",
+    "title": "Ušetři s AI hodiny na každé zakázce",
+    "sub": "Cenové nabídky, nářezové plány a vizualizace pro zákazníky během pár minut. Praktický kurz od truhláře s 15 lety v oboru. Otevírá se v lednu 2027.",
+    "brands": {
+      "title": "Pro značky",
+      "text": "Vyrábíte nářadí, stroje, materiály nebo software pro truhláře? Pojďme se domluvit na spolupráci."
+    },
+    "thanks": {
+      "metaTitle": "Podívej se do e-mailu",
+      "title": "Podívej se do e-mailu. Tvých 10 promptů je na cestě."
+    }
+  },
+  "waitlistForm": {
+    "title": "Přidej se na čekací listinu",
+    "submit": "Přidat se na čekací listinu",
+    "consent": "Souhlasím se zasíláním e-mailů o kurzu „{course}“. Odhlásit se můžu kdykoli.",
+    "consentRequired": "Zaškrtni políčko, ať ti můžu o kurzu napsat.",
+    "privacy": "Jak zacházím s tvými údaji: <link>Zásady ochrany osobních údajů</link>.",
+    "perk": "Lidé z čekací listiny dostanou zaváděcí cenu."
   }
 }

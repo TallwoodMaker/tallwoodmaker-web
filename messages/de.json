@@ -83,6 +83,10 @@
     },
     "unsubscribe": {
       "title": "Abmelden"
+    },
+    "ai": {
+      "title": "KI für Holzwerker: der Online-Kurs",
+      "description": "Angebote, Zuschnittlisten und Visualisierungen für Kunden in Minuten. Ein praktischer Kurs von einem Schreiner mit 15 Jahren im Handwerk. Start im Januar 2027."
     }
   },
   "topBar": {
@@ -871,7 +875,13 @@
     "signoff": "Tom",
     "signoffRole": "TallWoodMaker · seit 15 Jahren im Kundenauftrag",
     "footer": "Du bekommst diese E-Mail, weil du dich auf tallwoodmaker.com eingetragen hast.",
-    "unsubscribe": "Abmelden"
+    "unsubscribe": "Abmelden",
+    "ai": {
+      "subjectGift": "Deine 10 KI-Prompts für Holzwerker",
+      "gift": "Danke, dass du dich auf die Warteliste für „KI für Holzwerker“ eingetragen hast. Hier sind deine 10 Prompts.",
+      "launch": "Der Kurs startet im Januar 2027. Weil du auf der Warteliste stehst, bekommst du den Einführungspreis.",
+      "button": "Die 10 Prompts herunterladen"
+    }
   },
   "unsubscribe": {
     "title": "Abmelden",
@@ -881,5 +891,26 @@
     "doneText": "Du bekommst keine E-Mails mehr von TallWoodMaker. Danke, dass du dabei warst.",
     "invalid": "Dieser Abmeldelink ist ungültig. Wenn du weiter E-Mails bekommst, antworte einfach auf eine davon und ich trage dich aus.",
     "error": "Etwas ist schiefgelaufen. Bitte versuch es noch einmal."
+  },
+  "ai": {
+    "name": "KI für Holzwerker",
+    "title": "Spar bei jedem Auftrag Stunden mit KI",
+    "sub": "Angebote, Zuschnittlisten und Visualisierungen für Kunden in Minuten. Ein praktischer Kurs von einem Schreiner mit 15 Jahren im Handwerk. Start im Januar 2027.",
+    "brands": {
+      "title": "Für Marken",
+      "text": "Du stellst Werkzeuge, Maschinen, Materialien oder Software für Holzwerker her? Lass uns über eine Zusammenarbeit sprechen."
+    },
+    "thanks": {
+      "metaTitle": "Schau in dein Postfach",
+      "title": "Schau in dein Postfach. Deine 10 Prompts sind unterwegs."
+    }
+  },
+  "waitlistForm": {
+    "title": "Auf die Warteliste",
+    "submit": "Auf die Warteliste",
+    "consent": "Ich bin einverstanden, E-Mails zum Kurs „{course}“ zu erhalten. Abmeldung jederzeit möglich.",
+    "consentRequired": "Setz bitte das Häkchen, damit ich dir zum Kurs schreiben darf.",
+    "privacy": "So gehe ich mit deinen Daten um: <link>Datenschutzerklärung</link>.",
+    "perk": "Wer auf der Warteliste steht, bekommt den Einführungspreis."
   }
 }

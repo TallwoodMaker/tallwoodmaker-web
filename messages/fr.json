@@ -83,6 +83,10 @@
     },
     "unsubscribe": {
       "title": "Se désinscrire"
+    },
+    "ai": {
+      "title": "L’IA pour les menuisiers : le cours en ligne",
+      "description": "Devis, listes de débit et visuels pour les clients en quelques minutes. Un cours pratique par un menuisier qui a 15 ans de métier. Ouverture en janvier 2027."
     }
   },
   "topBar": {
@@ -871,7 +875,13 @@
     "signoff": "Tom",
     "signoffRole": "TallWoodMaker · 15 ans de chantiers pour des clients",
     "footer": "Tu reçois cet e-mail parce que tu t’es inscrit sur tallwoodmaker.com.",
-    "unsubscribe": "Se désinscrire"
+    "unsubscribe": "Se désinscrire",
+    "ai": {
+      "subjectGift": "Tes 10 prompts d’IA pour menuisiers",
+      "gift": "Merci pour ton inscription sur la liste d’attente de « L’IA pour les menuisiers ». Voici tes 10 prompts.",
+      "launch": "Le cours ouvre en janvier 2027. Comme tu es sur la liste d’attente, tu as le prix de lancement.",
+      "button": "Télécharger les 10 prompts"
+    }
   },
   "unsubscribe": {
     "title": "Se désinscrire",
@@ -881,5 +891,26 @@
     "doneText": "Tu ne recevras plus d’e-mails de TallWoodMaker. Merci d’avoir été sur la liste.",
     "invalid": "Ce lien de désinscription n’est pas valide. Si tu reçois encore des e-mails, réponds à l’un d’eux et je te retire de la liste.",
     "error": "Une erreur s’est produite. Réessaie."
+  },
+  "ai": {
+    "name": "L’IA pour les menuisiers",
+    "title": "Gagne des heures sur chaque chantier grâce à l’IA",
+    "sub": "Devis, listes de débit et visuels pour les clients en quelques minutes. Un cours pratique par un menuisier qui a 15 ans de métier. Ouverture en janvier 2027.",
+    "brands": {
+      "title": "Pour les marques",
+      "text": "Tu fabriques des outils, des machines, des matériaux ou des logiciels pour les menuisiers ? Parlons d’une collaboration."
+    },
+    "thanks": {
+      "metaTitle": "Regarde ta boîte mail",
+      "title": "Regarde ta boîte mail. Tes 10 prompts arrivent."
+    }
+  },
+  "waitlistForm": {
+    "title": "Rejoins la liste d’attente",
+    "submit": "Rejoindre la liste d’attente",
+    "consent": "J’accepte de recevoir des e-mails sur le cours « {course} ». Désinscription à tout moment.",
+    "consentRequired": "Coche la case pour que je puisse t’écrire au sujet du cours.",
+    "privacy": "Comment je traite tes données : <link>Politique de confidentialité</link>.",
+    "perk": "Les inscrits à la liste d’attente ont le prix de lancement."
   }
 }

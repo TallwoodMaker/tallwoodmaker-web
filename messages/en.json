@@ -83,6 +83,10 @@
     },
     "unsubscribe": {
       "title": "Unsubscribe"
+    },
+    "ai": {
+      "title": "AI for Woodworkers: the online course",
+      "description": "Quotes, cut lists and client visualizations in minutes. A practical course from a woodworker with 15 years in the trade. Opens in January 2027."
     }
   },
   "topBar": {
@@ -871,7 +875,13 @@
     "signoff": "Tom",
     "signoffRole": "TallWoodMaker · 15 years building for clients",
     "footer": "You're getting this email because you signed up on tallwoodmaker.com.",
-    "unsubscribe": "Unsubscribe"
+    "unsubscribe": "Unsubscribe",
+    "ai": {
+      "subjectGift": "Your 10 AI prompts for woodworkers",
+      "gift": "Thanks for joining the waitlist for AI for Woodworkers. Here are your 10 prompts.",
+      "launch": "The course opens in January 2027. As a waitlist member, you get the launch price.",
+      "button": "Download the 10 prompts"
+    }
   },
   "unsubscribe": {
     "title": "Unsubscribe",
@@ -881,5 +891,26 @@
     "doneText": "You won't get any more emails from TallWoodMaker. Thanks for having been on the list.",
     "invalid": "This unsubscribe link isn't valid. If you keep getting emails, reply to one of them and I'll take you off the list.",
     "error": "Something went wrong. Please try again."
+  },
+  "ai": {
+    "name": "AI for Woodworkers",
+    "title": "Save hours on every job with AI",
+    "sub": "Quotes, cut lists and client visualizations in minutes. A practical course from a woodworker with 15 years in the trade. Opens in January 2027.",
+    "brands": {
+      "title": "For brands",
+      "text": "Do you make tools, machines, materials or software for woodworkers? Let's talk about working together."
+    },
+    "thanks": {
+      "metaTitle": "Check your inbox",
+      "title": "Check your inbox. Your 10 prompts are on the way."
+    }
+  },
+  "waitlistForm": {
+    "title": "Join the waitlist",
+    "submit": "Join the waitlist",
+    "consent": "I agree to receive emails about the {course} course. Unsubscribe anytime.",
+    "consentRequired": "Tick the box so I can email you about the course.",
+    "privacy": "How your data is handled: <link>Privacy Policy</link>.",
+    "perk": "Waitlist members get the launch price."
   }
 }

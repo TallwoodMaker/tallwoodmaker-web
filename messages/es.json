@@ -83,6 +83,10 @@
     },
     "unsubscribe": {
       "title": "Darse de baja"
+    },
+    "ai": {
+      "title": "IA para carpinteros: el curso online",
+      "description": "Presupuestos, listas de corte y visualizaciones para clientes en minutos. Un curso práctico de un carpintero con 15 años de oficio. Se abre en enero de 2027."
     }
   },
   "topBar": {
@@ -871,7 +875,13 @@
     "signoff": "Tom",
     "signoffRole": "TallWoodMaker · 15 años trabajando para clientes",
     "footer": "Recibes este email porque te apuntaste en tallwoodmaker.com.",
-    "unsubscribe": "Darme de baja"
+    "unsubscribe": "Darme de baja",
+    "ai": {
+      "subjectGift": "Tus 10 prompts de IA para carpinteros",
+      "gift": "Gracias por apuntarte a la lista de espera de «IA para carpinteros». Aquí tienes tus 10 prompts.",
+      "launch": "El curso se abre en enero de 2027. Por estar en la lista de espera, tendrás el precio de lanzamiento.",
+      "button": "Descargar los 10 prompts"
+    }
   },
   "unsubscribe": {
     "title": "Darse de baja",
@@ -881,5 +891,26 @@
     "doneText": "No recibirás más emails de TallWoodMaker. Gracias por haber estado en la lista.",
     "invalid": "Este enlace para darse de baja no es válido. Si sigues recibiendo emails, responde a cualquiera de ellos y te quito de la lista.",
     "error": "Algo ha fallado. Inténtalo de nuevo."
+  },
+  "ai": {
+    "name": "IA para carpinteros",
+    "title": "Ahorra horas en cada trabajo con IA",
+    "sub": "Presupuestos, listas de corte y visualizaciones para clientes en minutos. Un curso práctico de un carpintero con 15 años de oficio. Se abre en enero de 2027.",
+    "brands": {
+      "title": "Para marcas",
+      "text": "¿Fabricas herramientas, máquinas, materiales o software para carpinteros? Hablemos de trabajar juntos."
+    },
+    "thanks": {
+      "metaTitle": "Revisa tu correo",
+      "title": "Revisa tu correo. Tus 10 prompts van en camino."
+    }
+  },
+  "waitlistForm": {
+    "title": "Únete a la lista de espera",
+    "submit": "Unirme a la lista de espera",
+    "consent": "Acepto recibir emails sobre el curso «{course}». Puedo darme de baja cuando quiera.",
+    "consentRequired": "Marca la casilla para que pueda escribirte sobre el curso.",
+    "privacy": "Cómo trato tus datos: <link>Política de privacidad</link>.",
+    "perk": "Quienes estén en la lista de espera tendrán el precio de lanzamiento."
   }
 }
