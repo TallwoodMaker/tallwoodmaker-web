@@ -555,7 +555,8 @@
     "thanksTitle": "{count, plural, one {Díky, tady je tvůj soubor ke stažení} few {Díky, tady jsou tvoje soubory ke stažení} many {Díky, tady jsou tvoje soubory ke stažení} other {Díky, tady jsou tvoje soubory ke stažení}}",
     "download": "Stáhnout {file}",
     "failure": "Tvoje platba proběhla, ale při vytváření odkazu ke stažení pro {titles} se něco zadrhlo. Napiš na <email>tom@tallwoodmaker.com</email> s tímto číslem objednávky a pošleme ti ho:",
-    "expiry": "Tyto odkazy fungují 24 hodin. Ulož si tuto stránku do záložek, a pokud některý vyprší, otevři ji znovu. Při každém otevření se vytvoří nové odkazy."
+    "expiry": "Tyto odkazy fungují 24 hodin. Ulož si tuto stránku do záložek, a pokud některý vyprší, otevři ji znovu. Při každém otevření se vytvoří nové odkazy.",
+    "creditCode": "Tvůj kód na kurz: <b>{code}</b>. Až se kurz „AI pro truhláře“ otevře, odečte ti z ceny 19 €. Platí do {date}. Najdeš ho i v potvrzovacím e-mailu."
   },
   "premium": {
     "badge": "Premium",
@@ -881,6 +882,15 @@
       "gift": "Díky za přihlášení na čekací listinu kurzu „AI pro truhláře“. Tady je tvých 10 promptů.",
       "launch": "Kurz se otevírá v lednu 2027. Protože jsi na čekací listině, dostaneš zaváděcí cenu.",
       "button": "Stáhnout 10 promptů"
+    },
+    "toolkit": {
+      "subject": "Tvůj AI Toolkit for Woodworkers",
+      "thanks": "Díky za nákup AI Toolkit for Woodworkers. Soubory ke stažení najdeš níže: 50 promptů (PDF) a šablonu cenové nabídky (Word).",
+      "credit": "Až se v lednu otevře celý kurz, tvých 19 € se ti odečte z ceny. Při platbě zadej kód {code}. Platí do {date}.",
+      "consent": "Při platbě jsi požádal o okamžitý přístup k tomuto digitálnímu obsahu a vzal na vědomí, že zahájením dodání ztrácíš právo na odstoupení od smlouvy.",
+      "buttonPrompts": "Stáhnout 50 promptů (PDF)",
+      "linkTemplate": "Stáhnout šablonu cenové nabídky (Word)",
+      "footer": "Tento e-mail dostáváš, protože sis na tallwoodmaker.com koupil AI Toolkit for Woodworkers."
     }
   },
   "unsubscribe": {
@@ -902,7 +912,13 @@
     },
     "thanks": {
       "metaTitle": "Podívej se do e-mailu",
-      "title": "Podívej se do e-mailu. Tvých 10 promptů je na cestě."
+      "title": "Podívej se do e-mailu. Tvých 10 promptů je na cestě.",
+      "offerTitle": "Chceš všech 50 a k tomu šablonu cenové nabídky?",
+      "offerText": "AI Toolkit for Woodworkers: 50 promptů na celou zakázku (cenové nabídky, nářezové plány, vizualizace pro zákazníky, zprávy, obsah, administrativa) a hotová šablona cenové nabídky ve Wordu.",
+      "credit": "Až se v lednu otevře celý kurz, tvých {price} se ti odečte z ceny.",
+      "cta": "Chci toolkit za {price}",
+      "decline": "Ne, díky, 10 promptů mi stačí",
+      "smallPrint": "Digitální produkt ke stažení. 30denní záruka vrácení peněz."
     }
   },
   "waitlistForm": {

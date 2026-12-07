@@ -16,7 +16,7 @@ export async function generateMetadata({
 }: PageProps<"/[locale]/shop/[id]">): Promise<Metadata> {
   const { locale, id } = await params;
   const product = getShopProduct(id);
-  if (!product) {
+  if (!product || product.hidden) {
     const t = await getTranslations({ locale, namespace: "meta.shop" });
     return { title: t("title") };
   }
@@ -53,7 +53,7 @@ export default async function ShopProductPage({
   const { locale, id } = await params;
   setRequestLocale(locale);
   const product = getShopProduct(id);
-  if (!product || !product.available) {
+  if (!product || !product.available || product.hidden) {
     notFound();
   }
 

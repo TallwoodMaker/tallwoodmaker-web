@@ -18,7 +18,7 @@ export async function createShopCheckoutSession(formData: FormData) {
   if (!product) {
     throw new Error(`Unknown shop product: ${productId}`);
   }
-  if (!product.available) {
+  if (!product.available || product.hidden) {
     // Defense in depth: /shop only renders available products, but this
     // action is a reachable POST endpoint regardless of the UI — refuse a
     // direct request too, since there's no deliverable file for it yet.

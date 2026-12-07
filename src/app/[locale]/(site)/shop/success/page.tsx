@@ -3,7 +3,13 @@ import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { stripe } from "@/lib/stripe";
 import { createAdminClient } from "@/lib/supabase/admin";
-import { getShopProduct, type ShopProduct } from "@/lib/shopProducts";
+import {
+  getShopProduct,
+  productFiles,
+  type ShopProduct,
+} from "@/lib/shopProducts";
+import { fulfillToolkitOrder } from "@/lib/toolkitOrder";
+import { formatCreditUntil } from "@/lib/email/toolkitEmail";
 import { pageMetadata } from "@/i18n/metadata";
 import type { Locale } from "@/i18n/routing";
 import ClearCartOnSuccess from "./ClearCartOnSuccess";
@@ -100,19 +106,39 @@ export default async function ShopSuccessPage({
   }
 
   const admin = createAdminClient();
-  const downloads: { product: ShopProduct; signedUrl: string }[] = [];
+  const downloads: {
+    product: ShopProduct;
+    fileName: string;
+    signedUrl: string;
+  }[] = [];
   const failures: ShopProduct[] = [];
 
   for (const product of products) {
-    const { data, error } = await admin.storage
-      .from("shop-files")
-      .createSignedUrl(product.storagePath, SIGNED_URL_TTL_SECONDS);
+    for (const file of productFiles(product)) {
+      const { data, error } = await admin.storage
+        .from("shop-files")
+        .createSignedUrl(file.storagePath, SIGNED_URL_TTL_SECONDS);
 
-    if (error || !data?.signedUrl) {
-      failures.push(product);
-    } else {
-      downloads.push({ product, signedUrl: data.signedUrl });
+      if (error || !data?.signedUrl) {
+        if (!failures.includes(product)) failures.push(product);
+      } else {
+        downloads.push({
+          product,
+          fileName: file.fileName,
+          signedUrl: data.signedUrl,
+        });
+      }
     }
+  }
+
+  // AI toolkit: the credit code and the confirmation email. Normally the
+  // Stripe webhook got there first and this only reads the code; if the
+  // webhook is late, the order is handled here. Never blocks the downloads.
+  let creditCode: string | null = null;
+  try {
+    creditCode = (await fulfillToolkitOrder(session))?.code ?? null;
+  } catch (error) {
+    console.error("Toolkit order failed on the order page:", error);
   }
 
   return (
@@ -135,8 +161,8 @@ export default async function ShopSuccessPage({
 
         {downloads.length > 0 && (
           <div className="mb-8 grid max-w-[480px] gap-5">
-            {downloads.map(({ product, signedUrl }) => (
-              <div key={product.id}>
+            {downloads.map(({ product, fileName, signedUrl }) => (
+              <div key={fileName}>
                 <p className="mb-2 text-[17px] leading-[1.6] text-ink">
                   {product.title}
                 </p>
@@ -145,11 +171,23 @@ export default async function ShopSuccessPage({
                   download
                   className="inline-block rounded bg-brand px-7 py-3.5 text-[15px] font-bold text-ink"
                 >
-                  {t("download", { file: product.fileName })}
+                  {t("download", { file: fileName })}
                 </a>
               </div>
             ))}
           </div>
+        )}
+
+        {creditCode && (
+          <p className="mb-8 max-w-[560px] rounded-[10px] border border-border bg-white p-4 text-[16px] leading-[1.55] text-ink">
+            {t.rich("creditCode", {
+              code: creditCode,
+              date: formatCreditUntil(locale),
+              b: (chunks) => (
+                <strong className="font-mono font-bold">{chunks}</strong>
+              ),
+            })}
+          </p>
         )}
 
         {failures.length > 0 && (

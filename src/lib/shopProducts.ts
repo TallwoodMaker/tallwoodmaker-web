@@ -43,6 +43,15 @@ export type ShopProduct = {
   // product whose Stripe Price exists but whose file isn't uploaded to
   // shop-files yet. Flip to true once storagePath is actually in the bucket.
   available: boolean;
+  // True keeps the product out of /shop, the cart, the sitemap and its own
+  // /shop/{id} page: it is only sold through its own page and checkout
+  // (the AI toolkit on /ai/thanks). Downloads on /shop/success still work.
+  hidden?: boolean;
+  // The same Price in Stripe test mode, for products whose own checkout
+  // picks the Price by the mode of the secret key (src/lib/offers.ts).
+  stripePriceIdTest?: string;
+  // More files delivered with the product, next to storagePath/fileName.
+  extraFiles?: { storagePath: string; fileName: string }[];
 };
 
 // Copy is still placeholder wording — edit freely. Prices are real, live
@@ -262,6 +271,30 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
     // and flipped live.
     available: true,
   },
+  // Sold only on /ai/thanks, after the /ai waitlist signup
+  // (src/lib/toolkitCheckout.ts). Stripe product prod_VlSxQLG0tmwqcB (live)
+  // and prod_VlSwuHYSUWtaVZ (test). Both files are in shop-files/toolkit/.
+  {
+    id: "ai-toolkit",
+    title: "AI Toolkit for Woodworkers",
+    description:
+      "50 prompts for the whole job (quotes, cut lists, client visuals, messages, content, admin) and a ready-to-use quote template in Word.",
+    type: "ebook",
+    category: "ebooks",
+    priceEur: 19,
+    stripePriceId: "price_1Ujw19Ca2aoiD18o61evvTiy",
+    stripePriceIdTest: "price_1Ujw10Ca2aoiD18oQH2Q1YlV",
+    storagePath: "toolkit/ai-toolkit-50-prompts.pdf",
+    fileName: "tallwoodmaker-ai-toolkit-50-prompts.pdf",
+    extraFiles: [
+      {
+        storagePath: "toolkit/quote-template.docx",
+        fileName: "tallwoodmaker-quote-template.docx",
+      },
+    ],
+    available: true,
+    hidden: true,
+  },
 ];
 
 export function getShopProduct(id: string): ShopProduct | undefined {
@@ -269,7 +302,19 @@ export function getShopProduct(id: string): ShopProduct | undefined {
 }
 
 export function getAvailableShopProducts(): ShopProduct[] {
-  return SHOP_PRODUCTS.filter((product) => product.available);
+  return SHOP_PRODUCTS.filter(
+    (product) => product.available && !product.hidden
+  );
+}
+
+/** Every file a product delivers, the main one first. */
+export function productFiles(
+  product: ShopProduct
+): { storagePath: string; fileName: string }[] {
+  return [
+    { storagePath: product.storagePath, fileName: product.fileName },
+    ...(product.extraFiles ?? []),
+  ];
 }
 
 /**

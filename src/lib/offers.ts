@@ -2,7 +2,7 @@ import "server-only";
 import type { OfferPrice } from "@/config/freeOffers";
 
 /** Stripe mode of the configured secret key. */
-function stripeMode(): "test" | "live" {
+export function stripeMode(): "test" | "live" {
   return /^(sk|rk)_test_/.test(process.env.STRIPE_SECRET_KEY ?? "")
     ? "test"
     : "live";

@@ -27,8 +27,9 @@ export type EmailContent = {
   signoff: string;
   signoffRole: string;
   footer: string;
-  unsubscribeLabel: string;
-  unsubscribeUrl: string;
+  /** Left out of transactional emails (order confirmations). */
+  unsubscribeLabel?: string;
+  unsubscribeUrl?: string;
 };
 
 /**
@@ -48,6 +49,12 @@ export function renderEmailHtml(c: EmailContent): string {
   const secondary = c.secondaryLink
     ? `<p style="margin:-12px 0 24px;font-size:14px;line-height:1.5;"><a href="${escapeHtml(c.secondaryLink.url)}" style="color:${MUTED};text-decoration:underline;">${escapeHtml(c.secondaryLink.label)}</a></p>`
     : "";
+
+  const unsubscribe =
+    c.unsubscribeUrl && c.unsubscribeLabel
+      ? `<br>
+          <a href="${escapeHtml(c.unsubscribeUrl)}" style="color:${MUTED};text-decoration:underline;">${escapeHtml(c.unsubscribeLabel)}</a>`
+      : "";
 
   return `<!doctype html>
 <html lang="${c.lang}">
@@ -69,8 +76,7 @@ export function renderEmailHtml(c: EmailContent): string {
           <p style="margin:2px 0 0;font-size:14px;line-height:1.4;color:${MUTED};">${escapeHtml(c.signoffRole)}</p>
         </td></tr>
         <tr><td style="padding:20px 4px 0;font-size:13px;line-height:1.5;color:${MUTED};">
-          ${escapeHtml(c.footer)}<br>
-          <a href="${escapeHtml(c.unsubscribeUrl)}" style="color:${MUTED};text-decoration:underline;">${escapeHtml(c.unsubscribeLabel)}</a>
+          ${escapeHtml(c.footer)}${unsubscribe}
         </td></tr>
       </table>
     </td></tr>
@@ -95,6 +101,8 @@ export function renderEmailText(c: EmailContent): string {
     "",
     "—",
     c.footer,
-    `${c.unsubscribeLabel}: ${c.unsubscribeUrl}`,
+    ...(c.unsubscribeUrl && c.unsubscribeLabel
+      ? [`${c.unsubscribeLabel}: ${c.unsubscribeUrl}`]
+      : []),
   ].join("\n");
 }

@@ -39,7 +39,7 @@ export async function createCartCheckoutSession(
   const uniqueIds = Array.from(new Set(rawIds));
   const products = uniqueIds
     .map((id) => getShopProduct(id))
-    .filter((p): p is ShopProduct => !!p && p.available);
+    .filter((p): p is ShopProduct => !!p && p.available && !p.hidden);
 
   if (products.length === 0) {
     return {

@@ -555,7 +555,8 @@
     "thanksTitle": "{count, plural, one {Thanks, here's your download} other {Thanks, here are your downloads}}",
     "download": "Download {file}",
     "failure": "Your payment went through, but we hit a snag generating the download link for {titles}. Email <email>tom@tallwoodmaker.com</email> with this order ID and we'll send it over:",
-    "expiry": "These links work for 24 hours. If one expires, bookmark this page and revisit it. Reopening it generates fresh links."
+    "expiry": "These links work for 24 hours. If one expires, bookmark this page and revisit it. Reopening it generates fresh links.",
+    "creditCode": "Your code for the course: <b>{code}</b>. It takes €19 off AI for Woodworkers when the course opens and is valid until {date}. It is in your confirmation email too."
   },
   "premium": {
     "badge": "Premium",
@@ -881,6 +882,15 @@
       "gift": "Thanks for joining the waitlist for AI for Woodworkers. Here are your 10 prompts.",
       "launch": "The course opens in January 2027. As a waitlist member, you get the launch price.",
       "button": "Download the 10 prompts"
+    },
+    "toolkit": {
+      "subject": "Your AI Toolkit for Woodworkers",
+      "thanks": "Thanks for buying the AI Toolkit for Woodworkers. Your downloads are below: the 50 prompts (PDF) and the quote template (Word).",
+      "credit": "When the full course opens in January, your €19 comes off the price. Enter the code {code} at checkout. It is valid until {date}.",
+      "consent": "At checkout you asked for immediate access to this digital content and acknowledged that you lose your right of withdrawal once delivery begins.",
+      "buttonPrompts": "Download the 50 prompts (PDF)",
+      "linkTemplate": "Download the quote template (Word)",
+      "footer": "You're getting this email because you bought the AI Toolkit for Woodworkers on tallwoodmaker.com."
     }
   },
   "unsubscribe": {
@@ -902,7 +912,13 @@
     },
     "thanks": {
       "metaTitle": "Check your inbox",
-      "title": "Check your inbox. Your 10 prompts are on the way."
+      "title": "Check your inbox. Your 10 prompts are on the way.",
+      "offerTitle": "Want all 50, plus a quote template?",
+      "offerText": "The AI Toolkit for Woodworkers: 50 prompts for the whole job (quotes, cut lists, client visuals, messages, content, admin) and a ready-to-use quote template in Word.",
+      "credit": "When the full course opens in January, your {price} comes off the price.",
+      "cta": "Get the toolkit for {price}",
+      "decline": "No thanks, the 10 prompts are enough",
+      "smallPrint": "Digital download. 30-day money-back guarantee."
     }
   },
   "waitlistForm": {

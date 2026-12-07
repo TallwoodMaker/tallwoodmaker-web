@@ -555,7 +555,8 @@
     "thanksTitle": "{count, plural, one {Obrigado, aqui está o teu download} other {Obrigado, aqui estão os teus downloads}}",
     "download": "Descarregar {file}",
     "failure": "O teu pagamento foi aceite, mas tivemos um problema a gerar o link de download para {titles}. Envia um email para <email>tom@tallwoodmaker.com</email> com o ID desta encomenda e nós enviamos-to:",
-    "expiry": "Estes links funcionam durante 24 horas. Se algum expirar, guarda esta página nos favoritos e volta a abri-la. Ao reabri-la são gerados links novos."
+    "expiry": "Estes links funcionam durante 24 horas. Se algum expirar, guarda esta página nos favoritos e volta a abri-la. Ao reabri-la são gerados links novos.",
+    "creditCode": "O teu código para o curso: <b>{code}</b>. Desconta 19 € em «IA para marceneiros» quando o curso abrir e é válido até {date}. Também está no teu email de confirmação."
   },
   "premium": {
     "badge": "Premium",
@@ -881,6 +882,15 @@
       "gift": "Obrigado por entrares na lista de espera de «IA para marceneiros». Aqui estão os teus 10 prompts.",
       "launch": "O curso abre em janeiro de 2027. Por estares na lista de espera, tens o preço de lançamento.",
       "button": "Descarregar os 10 prompts"
+    },
+    "toolkit": {
+      "subject": "O teu AI Toolkit for Woodworkers",
+      "thanks": "Obrigado por comprares o AI Toolkit for Woodworkers. Os teus downloads estão abaixo: os 50 prompts (PDF) e o modelo de orçamento (Word).",
+      "credit": "Quando o curso completo abrir em janeiro, os teus 19 € são descontados do preço. Introduz o código {code} no pagamento. É válido até {date}.",
+      "consent": "No pagamento pediste acesso imediato a este conteúdo digital e aceitaste que perdes o direito de livre resolução assim que a entrega começa.",
+      "buttonPrompts": "Descarregar os 50 prompts (PDF)",
+      "linkTemplate": "Descarregar o modelo de orçamento (Word)",
+      "footer": "Recebes este email porque compraste o AI Toolkit for Woodworkers em tallwoodmaker.com."
     }
   },
   "unsubscribe": {
@@ -902,7 +912,13 @@
     },
     "thanks": {
       "metaTitle": "Vê a tua caixa de entrada",
-      "title": "Vê a tua caixa de entrada. Os teus 10 prompts vão a caminho."
+      "title": "Vê a tua caixa de entrada. Os teus 10 prompts vão a caminho.",
+      "offerTitle": "Queres os 50, mais um modelo de orçamento?",
+      "offerText": "O AI Toolkit for Woodworkers: 50 prompts para o trabalho todo (orçamentos, listas de corte, visualizações para clientes, mensagens, conteúdo, gestão) e um modelo de orçamento em Word pronto a usar.",
+      "credit": "Quando o curso completo abrir em janeiro, os teus {price} são descontados do preço.",
+      "cta": "Quero o toolkit por {price}",
+      "decline": "Não, obrigado, os 10 prompts chegam",
+      "smallPrint": "Download digital. Garantia de devolução de 30 dias."
     }
   },
   "waitlistForm": {

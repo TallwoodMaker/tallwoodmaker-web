@@ -2,6 +2,7 @@ import { headers } from "next/headers";
 import { NextResponse } from "next/server";
 import type Stripe from "stripe";
 import { stripe } from "@/lib/stripe";
+import { fulfillToolkitOrder } from "@/lib/toolkitOrder";
 import {
   upsertSubscriber,
   updateSubscriberByStripeCustomerId,
@@ -40,6 +41,22 @@ export async function POST(request: Request) {
   switch (event.type) {
     case "checkout.session.completed": {
       const session = event.data.object as Stripe.Checkout.Session;
+
+      // AI toolkit order: credit code + confirmation email. A failure
+      // answers 500, so Stripe delivers the event again later.
+      if (session.mode === "payment") {
+        try {
+          await fulfillToolkitOrder(session);
+        } catch (error) {
+          console.error("Toolkit order failed:", error);
+          return NextResponse.json(
+            { error: "Toolkit order failed" },
+            { status: 500 }
+          );
+        }
+        break;
+      }
+
       const email =
         session.customer_details?.email ?? session.metadata?.email ?? null;
       const customerId =

@@ -23,7 +23,7 @@ export default function CartPageClient() {
 
   const items = productIds
     .map((id) => getShopProduct(id))
-    .filter((p): p is ShopProduct => !!p);
+    .filter((p): p is ShopProduct => !!p && !p.hidden);
 
   const subtotal = items.reduce((sum, p) => sum + p.priceEur, 0);
 

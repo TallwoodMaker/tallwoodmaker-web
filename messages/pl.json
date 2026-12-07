@@ -555,7 +555,8 @@
     "thanksTitle": "{count, plural, one {Dzięki, oto twój plik do pobrania} few {Dzięki, oto twoje pliki do pobrania} many {Dzięki, oto twoje pliki do pobrania} other {Dzięki, oto twoje pliki do pobrania}}",
     "download": "Pobierz {file}",
     "failure": "Płatność przeszła, ale wystąpił problem z wygenerowaniem linku do pobrania dla: {titles}. Napisz na <email>tom@tallwoodmaker.com</email>, podaj ten numer zamówienia, a wyślemy ci pliki:",
-    "expiry": "Te linki działają przez 24 godziny. Jeśli któryś wygaśnie, zapisz tę stronę w zakładkach i wróć na nią. Ponowne otwarcie generuje nowe linki."
+    "expiry": "Te linki działają przez 24 godziny. Jeśli któryś wygaśnie, zapisz tę stronę w zakładkach i wróć na nią. Ponowne otwarcie generuje nowe linki.",
+    "creditCode": "Twój kod na kurs: <b>{code}</b>. Obniża cenę kursu „AI dla stolarzy” o 19 €, gdy kurs ruszy, i jest ważny do {date}. Znajdziesz go też w e-mailu z potwierdzeniem."
   },
   "premium": {
     "badge": "Premium",
@@ -881,6 +882,15 @@
       "gift": "Dzięki za zapis na listę oczekujących na kurs „AI dla stolarzy”. Oto Twoje 10 promptów.",
       "launch": "Kurs startuje w styczniu 2027. Jako osoba z listy oczekujących dostaniesz cenę premierową.",
       "button": "Pobierz 10 promptów"
+    },
+    "toolkit": {
+      "subject": "Twój AI Toolkit for Woodworkers",
+      "thanks": "Dzięki za zakup AI Toolkit for Woodworkers. Pliki do pobrania są poniżej: 50 promptów (PDF) i szablon wyceny (Word).",
+      "credit": "Kiedy pełny kurs ruszy w styczniu, Twoje 19 € zostanie odliczone od ceny. Wpisz kod {code} przy płatności. Jest ważny do {date}.",
+      "consent": "Przy płatności poprosiłeś o natychmiastowy dostęp do tych treści cyfrowych i przyjąłeś do wiadomości, że z chwilą rozpoczęcia dostawy tracisz prawo odstąpienia od umowy.",
+      "buttonPrompts": "Pobierz 50 promptów (PDF)",
+      "linkTemplate": "Pobierz szablon wyceny (Word)",
+      "footer": "Dostajesz tę wiadomość, bo kupiłeś AI Toolkit for Woodworkers na tallwoodmaker.com."
     }
   },
   "unsubscribe": {
@@ -902,7 +912,13 @@
     },
     "thanks": {
       "metaTitle": "Sprawdź skrzynkę",
-      "title": "Sprawdź skrzynkę. Twoje 10 promptów jest już w drodze."
+      "title": "Sprawdź skrzynkę. Twoje 10 promptów jest już w drodze.",
+      "offerTitle": "Chcesz wszystkie 50 i do tego szablon wyceny?",
+      "offerText": "AI Toolkit for Woodworkers: 50 promptów na całe zlecenie (wyceny, listy rozkroju, wizualizacje dla klientów, wiadomości, treści, papierologia) i gotowy szablon wyceny w Wordzie.",
+      "credit": "Kiedy pełny kurs ruszy w styczniu, Twoje {price} zostanie odliczone od ceny.",
+      "cta": "Kup toolkit za {price}",
+      "decline": "Nie, dziękuję, 10 promptów mi wystarczy",
+      "smallPrint": "Produkt cyfrowy do pobrania. 30-dniowa gwarancja zwrotu pieniędzy."
     }
   },
   "waitlistForm": {
