@@ -254,6 +254,9 @@
       "homeCta": "Ich baue zu Hause",
       "shopCta": "Ich baue meine Werkstatt auf",
       "portraitAlt": "Porträt von Tom in der Werkstatt mit einem Sägeblatt in der Hand"
+    },
+    "coming": {
+      "title": "Neu in 2027"
     }
   },
   "gallery": {
@@ -928,7 +931,9 @@
       "cta": "Toolkit für {price} holen",
       "decline": "Nein danke, die 10 Prompts reichen mir",
       "smallPrint": "Digitaler Download. 30 Tage Geld-zurück-Garantie."
-    }
+    },
+    "teaser": "Angebote, Zuschnittlisten und Visualisierungen für Kunden in Minuten.",
+    "opens": "Start im Januar 2027"
   },
   "waitlistForm": {
     "title": "Auf die Warteliste",
@@ -946,6 +951,8 @@
       "metaTitle": "Du stehst auf der Liste",
       "title": "Du stehst auf der Liste.",
       "text": "Ich habe dir gerade eine Bestätigung per E-Mail geschickt. Der Kurs startet im Februar 2027, und du bekommst den Einführungspreis."
-    }
+    },
+    "teaser": "Bau deine ersten Möbel ohne große Werkstatt",
+    "opens": "Start im Februar 2027"
   }
 }

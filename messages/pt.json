@@ -254,6 +254,9 @@
       "homeCta": "Construo em casa",
       "shopCta": "Estou a montar a minha oficina",
       "portraitAlt": "Retrato do Tom na oficina, a segurar uma lâmina de serra"
+    },
+    "coming": {
+      "title": "Chega em 2027"
     }
   },
   "gallery": {
@@ -928,7 +931,9 @@
       "cta": "Quero o toolkit por {price}",
       "decline": "Não, obrigado, os 10 prompts chegam",
       "smallPrint": "Download digital. Garantia de devolução de 30 dias."
-    }
+    },
+    "teaser": "Orçamentos, listas de corte e visualizações para clientes em minutos.",
+    "opens": "Abre em janeiro de 2027"
   },
   "waitlistForm": {
     "title": "Entra na lista de espera",
@@ -946,6 +951,8 @@
       "metaTitle": "Já estás na lista",
       "title": "Já estás na lista.",
       "text": "Acabei de te enviar um email de confirmação. O curso abre em fevereiro de 2027 e tens o preço de lançamento."
-    }
+    },
+    "teaser": "Constrói os teus primeiros móveis sem uma grande oficina",
+    "opens": "Abre em fevereiro de 2027"
   }
 }

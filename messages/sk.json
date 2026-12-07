@@ -254,6 +254,9 @@
       "homeCta": "Robím doma",
       "shopCta": "Zariaďujem si dielňu",
       "portraitAlt": "Portrét Toma v dielni s pílovým kotúčom v ruke"
+    },
+    "coming": {
+      "title": "Chystám na rok 2027"
     }
   },
   "gallery": {
@@ -928,7 +931,9 @@
       "cta": "Chcem toolkit za {price}",
       "decline": "Nie, ďakujem, 10 promptov mi stačí",
       "smallPrint": "Digitálny produkt na stiahnutie. 30-dňová záruka vrátenia peňazí."
-    }
+    },
+    "teaser": "Cenové ponuky, nárezové plány a vizualizácie pre zákazníkov za pár minút.",
+    "opens": "Otvára sa v januári 2027"
   },
   "waitlistForm": {
     "title": "Pridaj sa na čakaciu listinu",
@@ -946,6 +951,8 @@
       "metaTitle": "Si na zozname",
       "title": "Si na zozname.",
       "text": "Práve som ti poslal potvrdzovací e-mail. Kurz sa otvára vo februári 2027 a dostaneš uvádzaciu cenu."
-    }
+    },
+    "teaser": "Postav si prvý nábytok bez veľkej dielne",
+    "opens": "Otvára sa vo februári 2027"
   }
 }

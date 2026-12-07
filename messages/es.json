@@ -254,6 +254,9 @@
       "homeCta": "Construyo en casa",
       "shopCta": "Estoy montando mi taller",
       "portraitAlt": "Retrato de Tom en el taller, sujetando un disco de sierra"
+    },
+    "coming": {
+      "title": "Llega en 2027"
     }
   },
   "gallery": {
@@ -928,7 +931,9 @@
       "cta": "Consigue el toolkit por {price}",
       "decline": "No, gracias, me basta con los 10 prompts",
       "smallPrint": "Descarga digital. Garantía de devolución de 30 días."
-    }
+    },
+    "teaser": "Presupuestos, listas de corte y visualizaciones para clientes en minutos.",
+    "opens": "Se abre en enero de 2027"
   },
   "waitlistForm": {
     "title": "Únete a la lista de espera",
@@ -946,6 +951,8 @@
       "metaTitle": "Ya estás en la lista",
       "title": "Ya estás en la lista.",
       "text": "Acabo de enviarte un email de confirmación. El curso se abre en febrero de 2027 y tendrás el precio de lanzamiento."
-    }
+    },
+    "teaser": "Construye tus primeros muebles sin un gran taller",
+    "opens": "Se abre en febrero de 2027"
   }
 }

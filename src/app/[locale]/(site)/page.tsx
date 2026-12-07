@@ -11,6 +11,7 @@ import { HOME_FEATURED_PRODUCT_IDS } from "@/config/paths";
 import { PROOF, BRAND_LOGOS } from "@/config/proof";
 import { formatProofCount } from "@/lib/format";
 import PathCards from "@/components/site/PathCards";
+import ComingCourses from "@/components/site/CourseTeaser";
 import { FeaturedProductCard } from "@/components/site/ProductCards";
 import LeadForm from "@/components/LeadForm";
 
@@ -55,6 +56,7 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
       <ProofStrip />
       <WhySection />
       <TwoPaths />
+      <ComingCourses courses={["ai", "zero"]} />
       <LeadMagnet />
       {SHOP_ENABLED && featured.length > 0 && <Plans products={featured} />}
       {REAL_JOB_PHOTOS.length >= 3 && <RealJobs />}

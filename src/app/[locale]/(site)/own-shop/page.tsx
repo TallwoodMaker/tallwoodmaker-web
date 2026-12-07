@@ -13,6 +13,7 @@ import {
   type ShopProduct,
 } from "@/lib/shopProducts";
 import { PathProductCard } from "@/components/site/ProductCards";
+import ComingCourses from "@/components/site/CourseTeaser";
 
 export async function generateMetadata({
   params,
@@ -205,7 +206,11 @@ function OwnShop() {
         </div>
       </section>
 
-      <section id="waitlist" className="container-page section-px scroll-mt-4 py-[clamp(56px,8vw,88px)]">
+      <div className="pt-[clamp(56px,8vw,88px)]">
+        <ComingCourses courses={["ai"]} />
+      </div>
+
+      <section id="waitlist" className="container-page section-px scroll-mt-4 pb-[clamp(56px,8vw,88px)]">
         <div className="flex flex-wrap items-center gap-9 rounded-[20px] bg-ink p-[clamp(24px,5vw,48px)] text-cream">
           <div className="flex min-w-0 flex-[1_1_480px] flex-col gap-3.5">
             <div className="eyebrow text-brand">{tw("label")}</div>

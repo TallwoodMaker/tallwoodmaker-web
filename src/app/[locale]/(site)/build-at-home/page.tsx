@@ -13,6 +13,7 @@ import {
 } from "@/lib/shopProducts";
 import { PathProductCard } from "@/components/site/ProductCards";
 import LeadForm from "@/components/LeadForm";
+import ComingCourses from "@/components/site/CourseTeaser";
 
 export async function generateMetadata({
   params,
@@ -170,6 +171,8 @@ function BuildAtHome() {
           </div>
         </section>
       )}
+
+      <ComingCourses courses={["zero"]} />
 
       <section id="list" className="bg-brand">
         <div className="container-page section-px flex flex-wrap items-center justify-between gap-8 py-16">

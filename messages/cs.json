@@ -254,6 +254,9 @@
       "homeCta": "Stavím doma",
       "shopCta": "Zakládám dílnu",
       "portraitAlt": "Portrét Toma v dílně s pilovým kotoučem v ruce"
+    },
+    "coming": {
+      "title": "Chystám na rok 2027"
     }
   },
   "gallery": {
@@ -928,7 +931,9 @@
       "cta": "Chci toolkit za {price}",
       "decline": "Ne, díky, 10 promptů mi stačí",
       "smallPrint": "Digitální produkt ke stažení. 30denní záruka vrácení peněz."
-    }
+    },
+    "teaser": "Cenové nabídky, nářezové plány a vizualizace pro zákazníky během pár minut.",
+    "opens": "Otevírá se v lednu 2027"
   },
   "waitlistForm": {
     "title": "Přidej se na čekací listinu",
@@ -946,6 +951,8 @@
       "metaTitle": "Jsi na seznamu",
       "title": "Jsi na seznamu.",
       "text": "Právě jsem ti poslal potvrzovací e-mail. Kurz se otevírá v únoru 2027 a dostaneš zaváděcí cenu."
-    }
+    },
+    "teaser": "Postav si první nábytek bez velké dílny",
+    "opens": "Otevírá se v únoru 2027"
   }
 }

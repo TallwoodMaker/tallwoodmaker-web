@@ -254,6 +254,9 @@
       "homeCta": "Je fabrique chez moi",
       "shopCta": "Je monte mon atelier",
       "portraitAlt": "Portrait de Tom dans l’atelier, une lame de scie à la main"
+    },
+    "coming": {
+      "title": "À venir en 2027"
     }
   },
   "gallery": {
@@ -928,7 +931,9 @@
       "cta": "Obtenir le toolkit pour {price}",
       "decline": "Non merci, les 10 prompts me suffisent",
       "smallPrint": "Téléchargement numérique. Garantie satisfait ou remboursé de 30 jours."
-    }
+    },
+    "teaser": "Devis, listes de débit et visuels pour les clients en quelques minutes.",
+    "opens": "Ouverture en janvier 2027"
   },
   "waitlistForm": {
     "title": "Rejoins la liste d’attente",
@@ -946,6 +951,8 @@
       "metaTitle": "Tu es sur la liste",
       "title": "Tu es sur la liste.",
       "text": "Je viens de t’envoyer un e-mail de confirmation. Le cours ouvre en février 2027, et tu as le prix de lancement."
-    }
+    },
+    "teaser": "Fabrique tes premiers meubles sans grand atelier",
+    "opens": "Ouverture en février 2027"
   }
 }

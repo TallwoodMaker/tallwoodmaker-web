@@ -254,6 +254,9 @@
       "homeCta": "I build at home",
       "shopCta": "I'm setting up my shop",
       "portraitAlt": "Portrait of Tom in the workshop, holding a saw blade"
+    },
+    "coming": {
+      "title": "Coming in 2027"
     }
   },
   "gallery": {
@@ -928,7 +931,9 @@
       "cta": "Get the toolkit for {price}",
       "decline": "No thanks, the 10 prompts are enough",
       "smallPrint": "Digital download. 30-day money-back guarantee."
-    }
+    },
+    "teaser": "Quotes, cut lists and client visualizations in minutes.",
+    "opens": "Opens January 2027"
   },
   "waitlistForm": {
     "title": "Join the waitlist",
@@ -946,6 +951,8 @@
       "metaTitle": "You're on the list",
       "title": "You're on the list.",
       "text": "I've just sent you a confirmation email. The course opens in February 2027, and you get the launch price."
-    }
+    },
+    "teaser": "Build your first furniture without a big workshop",
+    "opens": "Opens February 2027"
   }
 }

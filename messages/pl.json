@@ -254,6 +254,9 @@
       "homeCta": "Buduję w domu",
       "shopCta": "Zakładam warsztat",
       "portraitAlt": "Portret Toma w warsztacie, z tarczą piły w rękach"
+    },
+    "coming": {
+      "title": "Już w 2027"
     }
   },
   "gallery": {
@@ -928,7 +931,9 @@
       "cta": "Kup toolkit za {price}",
       "decline": "Nie, dziękuję, 10 promptów mi wystarczy",
       "smallPrint": "Produkt cyfrowy do pobrania. 30-dniowa gwarancja zwrotu pieniędzy."
-    }
+    },
+    "teaser": "Wyceny, listy rozkroju i wizualizacje dla klientów w kilka minut.",
+    "opens": "Start w styczniu 2027"
   },
   "waitlistForm": {
     "title": "Zapisz się na listę oczekujących",
@@ -946,6 +951,8 @@
       "metaTitle": "Jesteś na liście",
       "title": "Jesteś na liście.",
       "text": "Właśnie wysłałem Ci e-mail z potwierdzeniem. Kurs startuje w lutym 2027, a Ty dostaniesz cenę premierową."
-    }
+    },
+    "teaser": "Zbuduj swoje pierwsze meble bez dużego warsztatu",
+    "opens": "Start w lutym 2027"
   }
 }
