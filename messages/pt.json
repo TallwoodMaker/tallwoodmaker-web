@@ -87,6 +87,10 @@
     "ai": {
       "title": "IA para marceneiros: o curso online",
       "description": "Orçamentos, listas de corte e visualizações para clientes em minutos. Um curso prático de um marceneiro com 15 anos de ofício. Abre em janeiro de 2027."
+    },
+    "zero": {
+      "title": "Móveis do zero: o curso online",
+      "description": "Desenha, manda cortar as placas e monta em casa. Um curso passo a passo que abre em fevereiro de 2027."
     }
   },
   "topBar": {
@@ -891,6 +895,11 @@
       "buttonPrompts": "Descarregar os 50 prompts (PDF)",
       "linkTemplate": "Descarregar o modelo de orçamento (Word)",
       "footer": "Recebes este email porque compraste o AI Toolkit for Woodworkers em tallwoodmaker.com."
+    },
+    "zero": {
+      "subjectJoined": "Estás na lista: Móveis do zero",
+      "joined": "Obrigado por entrares na lista de espera de «Móveis do zero».",
+      "launch": "O curso abre em fevereiro de 2027. Por estares na lista de espera, tens o preço de lançamento."
     }
   },
   "unsubscribe": {
@@ -928,5 +937,15 @@
     "consentRequired": "Marca a caixa para eu te poder escrever sobre o curso.",
     "privacy": "Como trato os teus dados: <link>Política de Privacidade</link>.",
     "perk": "Quem está na lista de espera tem o preço de lançamento."
+  },
+  "zero": {
+    "name": "Móveis do zero",
+    "title": "Constrói os teus primeiros móveis sem uma grande oficina",
+    "sub": "Desenha, manda cortar as placas e monta em casa. Um curso passo a passo que abre em fevereiro de 2027.",
+    "thanks": {
+      "metaTitle": "Já estás na lista",
+      "title": "Já estás na lista.",
+      "text": "Acabei de te enviar um email de confirmação. O curso abre em fevereiro de 2027 e tens o preço de lançamento."
+    }
   }
 }

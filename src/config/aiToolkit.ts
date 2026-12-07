@@ -9,6 +9,9 @@
  * Stripe products with metadata course=ai, redeemable until `creditUntil`.
  * While a coupon id is null, purchases in that mode are delivered without
  * a code.
+ *
+ * The course product the coupon is limited to: prod_VlTHObbXlkcdw7 (live),
+ * prod_VlSwklgEFpvjdY (test). The course price goes on that product.
  */
 export const AI_TOOLKIT = {
   productId: "ai-toolkit",

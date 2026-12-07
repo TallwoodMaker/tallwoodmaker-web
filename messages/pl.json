@@ -87,6 +87,10 @@
     "ai": {
       "title": "AI dla stolarzy: kurs online",
       "description": "Wyceny, listy rozkroju i wizualizacje dla klientów w kilka minut. Praktyczny kurs od stolarza z 15-letnim stażem w zawodzie. Start w styczniu 2027."
+    },
+    "zero": {
+      "title": "Meble od zera: kurs online",
+      "description": "Zaprojektuj, zleć pocięcie płyt, złóż w domu. Kurs krok po kroku, start w lutym 2027."
     }
   },
   "topBar": {
@@ -891,6 +895,11 @@
       "buttonPrompts": "Pobierz 50 promptów (PDF)",
       "linkTemplate": "Pobierz szablon wyceny (Word)",
       "footer": "Dostajesz tę wiadomość, bo kupiłeś AI Toolkit for Woodworkers na tallwoodmaker.com."
+    },
+    "zero": {
+      "subjectJoined": "Jesteś na liście: Meble od zera",
+      "joined": "Dzięki za zapis na listę oczekujących na kurs „Meble od zera”.",
+      "launch": "Kurs startuje w lutym 2027. Jako osoba z listy oczekujących dostaniesz cenę premierową."
     }
   },
   "unsubscribe": {
@@ -928,5 +937,15 @@
     "consentRequired": "Zaznacz pole, żebym mógł pisać do Ciebie o kursie.",
     "privacy": "Jak przetwarzam Twoje dane: <link>Polityka prywatności</link>.",
     "perk": "Osoby z listy oczekujących dostaną cenę premierową."
+  },
+  "zero": {
+    "name": "Meble od zera",
+    "title": "Zbuduj swoje pierwsze meble bez dużego warsztatu",
+    "sub": "Zaprojektuj, zleć pocięcie płyt, złóż w domu. Kurs krok po kroku, start w lutym 2027.",
+    "thanks": {
+      "metaTitle": "Jesteś na liście",
+      "title": "Jesteś na liście.",
+      "text": "Właśnie wysłałem Ci e-mail z potwierdzeniem. Kurs startuje w lutym 2027, a Ty dostaniesz cenę premierową."
+    }
   }
 }

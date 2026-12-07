@@ -87,6 +87,10 @@
     "ai": {
       "title": "L’IA pour les menuisiers : le cours en ligne",
       "description": "Devis, listes de débit et visuels pour les clients en quelques minutes. Un cours pratique par un menuisier qui a 15 ans de métier. Ouverture en janvier 2027."
+    },
+    "zero": {
+      "title": "Des meubles à partir de zéro : le cours en ligne",
+      "description": "Dessine, fais découper les panneaux, assemble chez toi. Un cours pas à pas qui ouvre en février 2027."
     }
   },
   "topBar": {
@@ -891,6 +895,11 @@
       "buttonPrompts": "Télécharger les 50 prompts (PDF)",
       "linkTemplate": "Télécharger le modèle de devis (Word)",
       "footer": "Tu reçois cet e-mail parce que tu as acheté l’AI Toolkit for Woodworkers sur tallwoodmaker.com."
+    },
+    "zero": {
+      "subjectJoined": "Tu es sur la liste : Des meubles à partir de zéro",
+      "joined": "Merci pour ton inscription sur la liste d’attente de « Des meubles à partir de zéro ».",
+      "launch": "Le cours ouvre en février 2027. Comme tu es sur la liste d’attente, tu as le prix de lancement."
     }
   },
   "unsubscribe": {
@@ -928,5 +937,15 @@
     "consentRequired": "Coche la case pour que je puisse t’écrire au sujet du cours.",
     "privacy": "Comment je traite tes données : <link>Politique de confidentialité</link>.",
     "perk": "Les inscrits à la liste d’attente ont le prix de lancement."
+  },
+  "zero": {
+    "name": "Des meubles à partir de zéro",
+    "title": "Fabrique tes premiers meubles sans grand atelier",
+    "sub": "Dessine, fais découper les panneaux, assemble chez toi. Un cours pas à pas qui ouvre en février 2027.",
+    "thanks": {
+      "metaTitle": "Tu es sur la liste",
+      "title": "Tu es sur la liste.",
+      "text": "Je viens de t’envoyer un e-mail de confirmation. Le cours ouvre en février 2027, et tu as le prix de lancement."
+    }
   }
 }

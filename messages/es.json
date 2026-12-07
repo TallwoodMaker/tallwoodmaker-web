@@ -87,6 +87,10 @@
     "ai": {
       "title": "IA para carpinteros: el curso online",
       "description": "Presupuestos, listas de corte y visualizaciones para clientes en minutos. Un curso práctico de un carpintero con 15 años de oficio. Se abre en enero de 2027."
+    },
+    "zero": {
+      "title": "Muebles desde cero: el curso online",
+      "description": "Diséñalo, encarga el corte de los tableros y móntalo en casa. Un curso paso a paso que se abre en febrero de 2027."
     }
   },
   "topBar": {
@@ -891,6 +895,11 @@
       "buttonPrompts": "Descargar los 50 prompts (PDF)",
       "linkTemplate": "Descargar la plantilla de presupuesto (Word)",
       "footer": "Recibes este email porque compraste el AI Toolkit for Woodworkers en tallwoodmaker.com."
+    },
+    "zero": {
+      "subjectJoined": "Estás en la lista: Muebles desde cero",
+      "joined": "Gracias por apuntarte a la lista de espera de «Muebles desde cero».",
+      "launch": "El curso se abre en febrero de 2027. Por estar en la lista de espera, tendrás el precio de lanzamiento."
     }
   },
   "unsubscribe": {
@@ -928,5 +937,15 @@
     "consentRequired": "Marca la casilla para que pueda escribirte sobre el curso.",
     "privacy": "Cómo trato tus datos: <link>Política de privacidad</link>.",
     "perk": "Quienes estén en la lista de espera tendrán el precio de lanzamiento."
+  },
+  "zero": {
+    "name": "Muebles desde cero",
+    "title": "Construye tus primeros muebles sin un gran taller",
+    "sub": "Diséñalo, encarga el corte de los tableros y móntalo en casa. Un curso paso a paso que se abre en febrero de 2027.",
+    "thanks": {
+      "metaTitle": "Ya estás en la lista",
+      "title": "Ya estás en la lista.",
+      "text": "Acabo de enviarte un email de confirmación. El curso se abre en febrero de 2027 y tendrás el precio de lanzamiento."
+    }
   }
 }

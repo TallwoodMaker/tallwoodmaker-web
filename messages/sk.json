@@ -87,6 +87,10 @@
     "ai": {
       "title": "AI pre stolárov: online kurz",
       "description": "Cenové ponuky, nárezové plány a vizualizácie pre zákazníkov za pár minút. Praktický kurz od stolára s 15 rokmi v odbore. Otvára sa v januári 2027."
+    },
+    "zero": {
+      "title": "Nábytok od nuly: online kurz",
+      "description": "Navrhni, daj si narezať dosky, zlož doma. Kurz krok za krokom, otvára sa vo februári 2027."
     }
   },
   "topBar": {
@@ -891,6 +895,11 @@
       "buttonPrompts": "Stiahnuť 50 promptov (PDF)",
       "linkTemplate": "Stiahnuť šablónu cenovej ponuky (Word)",
       "footer": "Tento e-mail dostávaš, pretože si si na tallwoodmaker.com kúpil AI Toolkit for Woodworkers."
+    },
+    "zero": {
+      "subjectJoined": "Si na zozname: Nábytok od nuly",
+      "joined": "Ďakujem za prihlásenie na čakaciu listinu kurzu „Nábytok od nuly“.",
+      "launch": "Kurz sa otvára vo februári 2027. Keďže si na čakacej listine, dostaneš uvádzaciu cenu."
     }
   },
   "unsubscribe": {
@@ -928,5 +937,15 @@
     "consentRequired": "Zaškrtni políčko, aby som ti mohol o kurze písať.",
     "privacy": "Ako narábam s tvojimi údajmi: <link>Ochrana osobných údajov</link>.",
     "perk": "Ľudia z čakacej listiny dostanú uvádzaciu cenu."
+  },
+  "zero": {
+    "name": "Nábytok od nuly",
+    "title": "Postav si prvý nábytok bez veľkej dielne",
+    "sub": "Navrhni, daj si narezať dosky, zlož doma. Kurz krok za krokom, otvára sa vo februári 2027.",
+    "thanks": {
+      "metaTitle": "Si na zozname",
+      "title": "Si na zozname.",
+      "text": "Práve som ti poslal potvrdzovací e-mail. Kurz sa otvára vo februári 2027 a dostaneš uvádzaciu cenu."
+    }
   }
 }

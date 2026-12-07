@@ -87,6 +87,10 @@
     "ai": {
       "title": "AI for Woodworkers: the online course",
       "description": "Quotes, cut lists and client visualizations in minutes. A practical course from a woodworker with 15 years in the trade. Opens in January 2027."
+    },
+    "zero": {
+      "title": "Furniture From Zero: the online course",
+      "description": "Design it, have the boards cut, assemble at home. A step-by-step course opening in February 2027."
     }
   },
   "topBar": {
@@ -891,6 +895,11 @@
       "buttonPrompts": "Download the 50 prompts (PDF)",
       "linkTemplate": "Download the quote template (Word)",
       "footer": "You're getting this email because you bought the AI Toolkit for Woodworkers on tallwoodmaker.com."
+    },
+    "zero": {
+      "subjectJoined": "You're on the list: Furniture From Zero",
+      "joined": "Thanks for joining the waitlist for Furniture From Zero.",
+      "launch": "The course opens in February 2027. As a waitlist member, you get the launch price."
     }
   },
   "unsubscribe": {
@@ -928,5 +937,15 @@
     "consentRequired": "Tick the box so I can email you about the course.",
     "privacy": "How your data is handled: <link>Privacy Policy</link>.",
     "perk": "Waitlist members get the launch price."
+  },
+  "zero": {
+    "name": "Furniture From Zero",
+    "title": "Build your first furniture without a big workshop",
+    "sub": "Design it, have the boards cut, assemble at home. A step-by-step course opening in February 2027.",
+    "thanks": {
+      "metaTitle": "You're on the list",
+      "title": "You're on the list.",
+      "text": "I've just sent you a confirmation email. The course opens in February 2027, and you get the launch price."
+    }
   }
 }

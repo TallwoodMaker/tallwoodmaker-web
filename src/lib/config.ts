@@ -1,7 +1,9 @@
 /** Feature flags for the site. */
 export const SHOP_ENABLED = true;
-// /course: waitlist for "Furniture Without a Big Shop" (opens in January).
-export const COURSE_ENABLED = true;
+// /course: the old waitlist for "Furniture Without a Big Shop". Replaced by
+// /from-zero ("Furniture From Zero"); /course redirects there
+// (next.config.ts), so the page is off and out of the sitemap.
+export const COURSE_ENABLED = false;
 export const HOME_PROJECTS_ENABLED = false;
 
 /**
