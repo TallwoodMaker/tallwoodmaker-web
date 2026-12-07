@@ -5,7 +5,7 @@ import { Link } from "@/i18n/navigation";
 import { pageMetadata } from "@/i18n/metadata";
 import type { Locale } from "@/i18n/routing";
 import PromoBanner from "@/components/PromoBanner";
-import { PROOF } from "@/config/proof";
+import { STATS, totalFollowers } from "@/config/stats";
 import { formatProofCount } from "@/lib/format";
 
 const WHAT_BRANDS_GET = ["audience", "footage", "voice"] as const;
@@ -39,18 +39,19 @@ export default async function CollaboratePage({
   setRequestLocale(locale);
   const t = await getTranslations("collaborate");
 
-  // Same source as the homepage proof strip (src/config/proof.ts); a null
+  // Same source as the homepage proof strip (src/config/stats.ts); a null
   // value hides that stat.
+  const followers = totalFollowers();
   const stats = [
-    PROOF.followers !== null && {
+    followers !== null && {
       key: "followers",
-      value: formatProofCount(PROOF.followers),
+      value: formatProofCount(followers),
     },
-    PROOF.monthlyReach !== null && {
+    STATS.monthlyViews !== null && {
       key: "reach",
-      value: formatProofCount(PROOF.monthlyReach),
+      value: formatProofCount(STATS.monthlyViews.value),
     },
-    PROOF.years !== null && { key: "years", value: String(PROOF.years) },
+    STATS.years !== null && { key: "years", value: String(STATS.years) },
   ].filter((s): s is { key: string; value: string } => !!s);
 
   return (

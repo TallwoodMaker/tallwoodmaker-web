@@ -185,7 +185,9 @@
       "years": "pracy dla płacących klientów",
       "workshopValue": "{count} m²",
       "workshop": "prawdziwego warsztatu",
-      "workedWith": "Współpracowałem z"
+      "workedWith": "Współpracowałem z",
+      "asOf": "Stan: {date}",
+      "monthlyViewsOn": "wyświetleń miesięcznie na {platform}"
     },
     "why": {
       "eyebrow": "Dlaczego warto uczyć się ode mnie",

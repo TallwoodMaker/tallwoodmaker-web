@@ -185,7 +185,9 @@
       "years": "stavím pro platící klienty",
       "workshopValue": "{count} m²",
       "workshop": "skutečná dílna",
-      "workedWith": "Spolupracoval jsem s"
+      "workedWith": "Spolupracoval jsem s",
+      "asOf": "Stav: {date}",
+      "monthlyViewsOn": "zhlédnutí měsíčně na {platform}"
     },
     "why": {
       "eyebrow": "Proč se učit ode mě",

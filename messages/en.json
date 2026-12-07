@@ -185,7 +185,9 @@
       "years": "building for paying clients",
       "workshopValue": "{count} m²",
       "workshop": "real workshop",
-      "workedWith": "Worked with"
+      "workedWith": "Worked with",
+      "asOf": "as of {date}",
+      "monthlyViewsOn": "monthly views on {platform}"
     },
     "why": {
       "eyebrow": "Why learn from me",

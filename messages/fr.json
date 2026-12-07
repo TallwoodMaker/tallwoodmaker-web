@@ -185,7 +185,9 @@
       "years": "à fabriquer pour des clients",
       "workshopValue": "{count} m²",
       "workshop": "de vrai atelier",
-      "workedWith": "Ils m’ont fait confiance"
+      "workedWith": "Ils m’ont fait confiance",
+      "asOf": "Mise à jour : {date}",
+      "monthlyViewsOn": "vues par mois sur {platform}"
     },
     "why": {
       "eyebrow": "Pourquoi apprendre avec moi",

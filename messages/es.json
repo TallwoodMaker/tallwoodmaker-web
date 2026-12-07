@@ -185,7 +185,9 @@
       "years": "trabajando para clientes",
       "workshopValue": "{count} m²",
       "workshop": "de taller real",
-      "workedWith": "He trabajado con"
+      "workedWith": "He trabajado con",
+      "asOf": "Datos de {date}",
+      "monthlyViewsOn": "visualizaciones al mes en {platform}"
     },
     "why": {
       "eyebrow": "Por qué aprender conmigo",

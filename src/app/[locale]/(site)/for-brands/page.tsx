@@ -3,8 +3,7 @@ import { useTranslations } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { pageMetadata } from "@/i18n/metadata";
 import type { Locale } from "@/i18n/routing";
-import { PROOF } from "@/config/proof";
-import { formatProofCount } from "@/lib/format";
+import ProofStats, { useProofStats } from "@/components/site/ProofStats";
 
 const CONTACT_EMAIL = "tom@tallwoodmaker.com";
 
@@ -31,27 +30,8 @@ export default async function ForBrandsPage({
 
 function ForBrands() {
   const t = useTranslations("forBrands");
-  const tp = useTranslations("home.proof");
-
-  // Same source as the homepage proof strip; unset (null) stats are skipped.
-  const stats = [
-    PROOF.followers !== null && {
-      value: formatProofCount(PROOF.followers),
-      label: tp("followers"),
-    },
-    PROOF.monthlyReach !== null && {
-      value: formatProofCount(PROOF.monthlyReach),
-      label: tp("monthlyReach"),
-    },
-    PROOF.years !== null && {
-      value: tp("yearsValue", { count: PROOF.years }),
-      label: tp("years"),
-    },
-    PROOF.workshopM2 !== null && {
-      value: tp("workshopValue", { count: PROOF.workshopM2 }),
-      label: tp("workshop"),
-    },
-  ].filter((s): s is { value: string; label: string } => !!s);
+  // Same source as the homepage proof strip (src/config/stats.ts).
+  const stats = useProofStats();
 
   return (
     <>
@@ -69,16 +49,7 @@ function ForBrands() {
 
       {stats.length > 0 && (
         <section aria-label={t("statsTitle")} className="border-y border-border bg-white">
-          <div className="container-page section-px grid grid-cols-[repeat(auto-fit,minmax(200px,1fr))] gap-6 py-8">
-            {stats.map((stat) => (
-              <div key={stat.label} className="flex flex-col gap-1">
-                <span className="font-display text-[36px] font-bold leading-tight">
-                  {stat.value}
-                </span>
-                <span className="text-[14px] text-ink-muted">{stat.label}</span>
-              </div>
-            ))}
-          </div>
+          <ProofStats />
         </section>
       )}
 

@@ -185,7 +185,9 @@
       "years": "Arbeit für zahlende Kunden",
       "workshopValue": "{count} m²",
       "workshop": "echte Werkstatt",
-      "workedWith": "Zusammengearbeitet mit"
+      "workedWith": "Zusammengearbeitet mit",
+      "asOf": "Stand: {date}",
+      "monthlyViewsOn": "Aufrufe pro Monat auf {platform}"
     },
     "why": {
       "eyebrow": "Warum von mir lernen",

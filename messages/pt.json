@@ -185,7 +185,9 @@
       "years": "a construir para clientes",
       "workshopValue": "{count} m²",
       "workshop": "de oficina real",
-      "workedWith": "Trabalhei com"
+      "workedWith": "Trabalhei com",
+      "asOf": "Dados de {date}",
+      "monthlyViewsOn": "visualizações por mês no {platform}"
     },
     "why": {
       "eyebrow": "Porquê aprender comigo",

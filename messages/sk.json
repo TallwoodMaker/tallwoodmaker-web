@@ -185,7 +185,9 @@
       "years": "výroby pre platiacich zákazníkov",
       "workshopValue": "{count} m²",
       "workshop": "skutočná dielňa",
-      "workedWith": "Spolupracoval som s"
+      "workedWith": "Spolupracoval som s",
+      "asOf": "Stav: {date}",
+      "monthlyViewsOn": "zhliadnutí mesačne na {platform}"
     },
     "why": {
       "eyebrow": "Prečo sa učiť odo mňa",

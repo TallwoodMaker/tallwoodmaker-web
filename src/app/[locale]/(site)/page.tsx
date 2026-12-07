@@ -8,8 +8,8 @@ import type { Locale } from "@/i18n/routing";
 import { SHOP_ENABLED } from "@/lib/config";
 import { getShopProduct, type ShopProduct } from "@/lib/shopProducts";
 import { HOME_FEATURED_PRODUCT_IDS } from "@/config/paths";
-import { PROOF, BRAND_LOGOS } from "@/config/proof";
-import { formatProofCount } from "@/lib/format";
+import { BRAND_LOGOS } from "@/config/proof";
+import ProofStats, { useProofStats } from "@/components/site/ProofStats";
 import PathCards from "@/components/site/PathCards";
 import ComingCourses from "@/components/site/CourseTeaser";
 import { FeaturedProductCard } from "@/components/site/ProductCards";
@@ -119,29 +119,7 @@ function Hero() {
 
 function ProofStrip() {
   const t = useTranslations("home.proof");
-
-  const stats = [
-    PROOF.followers !== null && {
-      key: "followers",
-      value: formatProofCount(PROOF.followers),
-      label: t("followers"),
-    },
-    PROOF.monthlyReach !== null && {
-      key: "monthlyReach",
-      value: formatProofCount(PROOF.monthlyReach),
-      label: t("monthlyReach"),
-    },
-    PROOF.years !== null && {
-      key: "years",
-      value: t("yearsValue", { count: PROOF.years }),
-      label: t("years"),
-    },
-    PROOF.workshopM2 !== null && {
-      key: "workshop",
-      value: t("workshopValue", { count: PROOF.workshopM2 }),
-      label: t("workshop"),
-    },
-  ].filter((s): s is { key: string; value: string; label: string } => !!s);
+  const stats = useProofStats();
 
   if (stats.length === 0 && BRAND_LOGOS.length === 0) return null;
 
@@ -150,18 +128,7 @@ function ProofStrip() {
       aria-label={t("label")}
       className="border-y border-border bg-white"
     >
-      {stats.length > 0 && (
-        <div className="container-page section-px grid grid-cols-[repeat(auto-fit,minmax(200px,1fr))] gap-6 py-8">
-          {stats.map((stat) => (
-            <div key={stat.key} className="flex flex-col gap-1">
-              <span className="font-display text-[36px] font-bold leading-tight">
-                {stat.value}
-              </span>
-              <span className="text-[14px] text-ink-muted">{stat.label}</span>
-            </div>
-          ))}
-        </div>
-      )}
+      <ProofStats />
       {BRAND_LOGOS.length > 0 && (
         <div className="container-page section-px flex flex-wrap items-center gap-7 pb-7">
           <span className="eyebrow text-[12px] text-ink-muted">

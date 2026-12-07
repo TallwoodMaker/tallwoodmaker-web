@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { setRequestLocale } from "next-intl/server";
 import { SITE_URL } from "@/i18n/metadata";
-import { PROOF } from "@/config/proof";
+import { STATS, totalFollowers } from "@/config/stats";
 import { FREE_MAGNETS, getFreeMagnetBySlug } from "@/config/freeMagnets";
 import FreeShell from "@/components/free/FreeShell";
 import FreeLeadForm from "@/components/free/FreeLeadForm";
@@ -42,9 +42,10 @@ export default async function FreeMagnetPage({
   const magnet = getFreeMagnetBySlug(slug);
   if (!magnet) notFound();
 
+  const followerCount = totalFollowers();
   const followers =
-    PROOF.followers !== null
-      ? `${Math.floor(PROOF.followers / 1000)}K+ followers`
+    followerCount !== null
+      ? `${Math.floor(followerCount / 1000)}K+ followers`
       : null;
 
   return (
@@ -73,7 +74,7 @@ export default async function FreeMagnetPage({
             <p className="text-[15px] font-semibold">{magnet.formNote}</p>
           )}
           <p className="text-[15px]">
-            Tom · {PROOF.years ?? 15} years as a pro woodworker
+            Tom · {STATS.years ?? 15} years as a pro woodworker
             {followers ? ` · ${followers}` : ""}
           </p>
         </div>
