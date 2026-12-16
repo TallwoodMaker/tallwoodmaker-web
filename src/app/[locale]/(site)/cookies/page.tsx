@@ -89,7 +89,7 @@ export default async function CookiesPage({
   return (
     <>
 
-      <section className="container-page section-px pb-10 pt-[clamp(24px,5vw,64px)]">
+      <section className="container-page section-px pb-10 pt-[clamp(40px,7vw,72px)]">
         <h1 className="mb-4 hyphens-auto break-words text-[clamp(34px,4.6vw,56px)] font-bold leading-[1.08] tracking-[-0.02em]">
           {t("meta.cookies.title")}
         </h1>

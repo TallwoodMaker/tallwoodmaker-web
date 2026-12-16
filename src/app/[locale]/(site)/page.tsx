@@ -67,7 +67,7 @@ function Hero() {
   const t = useTranslations("home.hero");
 
   return (
-    <section className="container-page section-px flex flex-wrap items-center gap-x-14 gap-y-10 pb-[clamp(40px,6vw,72px)] pt-[clamp(40px,7vw,72px)]">
+    <section className="container-page section-px flex flex-wrap items-start gap-x-14 gap-y-10 pb-[clamp(40px,6vw,72px)] pt-[clamp(40px,7vw,72px)]">
       <div className="flex min-w-0 flex-[1_1_520px] flex-col gap-6">
         <h1 className="text-[clamp(34px,4.6vw,56px)] font-bold leading-[1.05] tracking-[-0.02em]">
           {t.rich("title", {

@@ -154,7 +154,7 @@ function Videos() {
         </div>
       </section>
 
-      <section className="container-page section-px flex flex-col gap-6 py-14">
+      <section className="container-page section-px section-py flex flex-col gap-6 border-t border-border">
         <h2 className="text-[clamp(24px,3vw,32px)] font-bold">{t("tiktokTitle")}</h2>
         <TikTokCreatorEmbed />
       </section>
