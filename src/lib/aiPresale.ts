@@ -80,3 +80,105 @@ export async function getAiPresale(now: Date = new Date()): Promise<AiPresale> {
     left: AI_PRESALE.seats - sold,
   };
 }
+
+/** What /admin/leads shows about the pre-sale. */
+export type AiPresaleAdminStats = {
+  /** Paid founding orders (distinct checkout sessions). */
+  orders: number;
+  /** Places left, never below 0. */
+  left: number;
+  /** People (emails) who bought. */
+  buyers: number;
+  /** Buyers who were on the AI waitlist before they paid. */
+  buyersFromWaitlist: number;
+  /**
+   * What was actually paid, in cents per currency: after discount codes,
+   * minus refunds. Null when Stripe couldn't be asked (e.g. the orders were
+   * paid in the other Stripe mode than the configured key).
+   */
+  revenue: Record<string, number> | null;
+};
+
+type AdminLead = {
+  email: string;
+  source: string;
+  created_at: string;
+  ai_waitlist: boolean;
+  ai_waitlist_at: string | null;
+  ai_presale: boolean;
+  ai_presale_at: string | null;
+  ai_presale_session: string | null;
+};
+
+/**
+ * Pre-sale numbers for /admin/leads, from the `leads` rows the page already
+ * has, plus the paid amounts from Stripe (one request per order, at most
+ * `seats` of them).
+ *
+ * "From the waitlist" = the person joined the AI waitlist before paying:
+ * the waitlist flag with a date before the order, or a row created by the
+ * waitlist form before the order. Unsubscribing clears the flag, so a buyer
+ * who was already in `leads`, joined, and unsubscribed isn't counted.
+ */
+export async function getAiPresaleAdminStats(
+  leads: AdminLead[]
+): Promise<AiPresaleAdminStats> {
+  const paid = leads.filter((l) => l.ai_presale && l.ai_presale_session);
+  const sessions = [...new Set(paid.map((l) => l.ai_presale_session!))];
+  const paidAt = new Map<string, number>();
+  for (const lead of paid) {
+    const at = lead.ai_presale_at ? Date.parse(lead.ai_presale_at) : Infinity;
+    paidAt.set(lead.email, Math.min(paidAt.get(lead.email) ?? Infinity, at));
+  }
+
+  const fromWaitlist = new Set<string>();
+  for (const lead of leads) {
+    const bought = paidAt.get(lead.email);
+    if (bought === undefined) continue;
+    const joined =
+      lead.ai_waitlist && lead.ai_waitlist_at
+        ? Date.parse(lead.ai_waitlist_at)
+        : lead.source === "ai-waitlist"
+          ? Date.parse(lead.created_at)
+          : NaN;
+    if (joined < bought) fromWaitlist.add(lead.email);
+  }
+
+  let revenue: Record<string, number> | null = {};
+  try {
+    // Imported here so the public /ai page doesn't load the Stripe client.
+    const { stripe } = await import("@/lib/stripe");
+    for (let i = 0; i < sessions.length; i += 10) {
+      const batch = await Promise.all(
+        sessions.slice(i, i + 10).map((id) =>
+          stripe.checkout.sessions.retrieve(id, {
+            expand: ["payment_intent.latest_charge"],
+          })
+        )
+      );
+      for (const session of batch) {
+        if (session.payment_status !== "paid" || !session.currency) continue;
+        const intent = session.payment_intent;
+        const charge =
+          intent && typeof intent !== "string" ? intent.latest_charge : null;
+        const refunded =
+          charge && typeof charge !== "string" ? charge.amount_refunded : 0;
+        revenue[session.currency] =
+          (revenue[session.currency] ?? 0) +
+          (session.amount_total ?? 0) -
+          refunded;
+      }
+    }
+  } catch (error) {
+    console.error("AI pre-sale: loading revenue from Stripe failed", error);
+    revenue = null;
+  }
+
+  return {
+    orders: sessions.length,
+    left: Math.max(0, AI_PRESALE.seats - sessions.length),
+    buyers: paidAt.size,
+    buyersFromWaitlist: fromWaitlist.size,
+    revenue,
+  };
+}

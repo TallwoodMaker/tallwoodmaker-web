@@ -5,6 +5,8 @@ import { isAdmin } from "@/lib/admin";
 import { Link } from "@/i18n/navigation";
 import { LEAD_MAGNET } from "@/config/leadMagnet";
 import { getSourceOverview } from "@/lib/adTest";
+import { AI_PRESALE } from "@/config/aiPresale";
+import { getAiPresaleAdminStats } from "@/lib/aiPresale";
 import SendPendingButton from "./SendPendingButton";
 
 export const metadata: Metadata = {
@@ -24,6 +26,10 @@ type Lead = {
   unsubscribed_at: string | null;
   course_waitlist: boolean;
   ai_waitlist: boolean;
+  ai_waitlist_at: string | null;
+  ai_presale: boolean;
+  ai_presale_at: string | null;
+  ai_presale_session: string | null;
   zero_waitlist: boolean;
   ai_toolkit_purchased_at: string | null;
   created_at: string;
@@ -77,7 +83,7 @@ export default async function AdminLeadsPage() {
   const { data, error } = await createAdminClient()
     .from("leads")
     .select(
-      "id, email, source, path, locale, ref, marketing_consent, starter_sent_at, unsubscribed_at, course_waitlist, ai_waitlist, zero_waitlist, ai_toolkit_purchased_at, created_at"
+      "id, email, source, path, locale, ref, marketing_consent, starter_sent_at, unsubscribed_at, course_waitlist, ai_waitlist, ai_waitlist_at, ai_presale, ai_presale_at, ai_presale_session, zero_waitlist, ai_toolkit_purchased_at, created_at"
     )
     .order("created_at", { ascending: false })
     .limit(5000);
@@ -99,6 +105,7 @@ export default async function AdminLeadsPage() {
   const toolkitFromWaitlist = [...toolkitBuyers].filter((email) =>
     aiWaitlist.has(email)
   ).length;
+  const presale = await getAiPresaleAdminStats(leads);
 
   return (
     <section className="container-page section-px py-[clamp(24px,5vw,64px)]">
@@ -143,6 +150,48 @@ export default async function AdminLeadsPage() {
             {
               label: "AI waitlist → toolkit",
               value: percent(toolkitFromWaitlist, aiWaitlist.size),
+            },
+          ].map((stat) => (
+            <div key={stat.label} className="flex flex-col gap-0.5">
+              <span className="text-[26px] font-bold leading-tight">
+                {stat.value}
+              </span>
+              <span className="text-[13px] text-ink-muted">{stat.label}</span>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <div className="mb-10 rounded-xl border border-border bg-white p-5">
+        <h2 className="mb-1 font-semibold">
+          AI course pre-sale (founding members)
+        </h2>
+        <p className="mb-4 text-[13px] text-ink-muted">
+          Pre-sales = paid founding orders. Revenue is what was paid in
+          Stripe, after discount codes and minus refunds. Places left = {AI_PRESALE.seats}{" "}
+          minus pre-sales (a refunded order still holds its place until
+          ai_presale is cleared in the database). From the AI waitlist =
+          share of buyers who joined the waitlist before paying.
+        </p>
+        {presale.revenue === null && (
+          <p className="mb-4 text-[14px] text-link">
+            Couldn&apos;t load the paid amounts from Stripe; revenue shows —.
+          </p>
+        )}
+        <div className="grid gap-4 sm:grid-cols-4">
+          {[
+            { label: "Pre-sales", value: String(presale.orders) },
+            {
+              label: "Revenue",
+              value: presale.revenue ? money(presale.revenue) : "—",
+            },
+            {
+              label: `Places left (of ${AI_PRESALE.seats})`,
+              value: String(presale.left),
+            },
+            {
+              label: "Buyers from the AI waitlist",
+              value: percent(presale.buyersFromWaitlist, presale.buyers),
             },
           ].map((stat) => (
             <div key={stat.label} className="flex flex-col gap-0.5">
