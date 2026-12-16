@@ -46,12 +46,12 @@ export default function PresaleCheckoutForm({
       <button
         type="submit"
         disabled={pending}
-        className="min-h-[56px] cursor-pointer self-start rounded-[10px] bg-ink px-7 text-[17px] font-semibold text-cream disabled:cursor-default disabled:opacity-70"
+        className="min-h-[56px] cursor-pointer self-start bg-ink px-7 text-[17px] font-semibold text-cream disabled:cursor-default disabled:opacity-70"
       >
         {pending ? t("redirecting") : label}
       </button>
       {state.status === "error" && (
-        <p role="alert" className="text-[15px] font-semibold text-link">
+        <p role="alert" className="text-[15px] font-semibold text-ink">
           {state.message}
         </p>
       )}

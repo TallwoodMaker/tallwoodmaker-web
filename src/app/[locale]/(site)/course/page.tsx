@@ -35,10 +35,10 @@ export default async function CoursePage({
   return (
     <>
       <section className="container-page section-px flex max-w-[860px] flex-col gap-6 py-[clamp(40px,7vw,72px)]">
-        <p className="self-start rounded-full bg-ink px-4 py-1.5 text-[13px] font-bold tracking-[0.03em] text-brand">
+        <p className="self-start bg-ink px-4 py-1.5 text-[13px] font-bold tracking-[0.03em] text-brand">
           Online course · coming in 2027
         </p>
-        <h1 className="text-[clamp(38px,5.6vw,64px)] font-bold leading-[1.03] tracking-[-0.03em]">
+        <h1 className="text-[clamp(34px,4.6vw,56px)] font-bold leading-[1.03] tracking-[-0.02em]">
           {COURSE_NAME}
         </h1>
         <p className="text-[18px] leading-[1.55] text-ink-soft">{SUB}</p>

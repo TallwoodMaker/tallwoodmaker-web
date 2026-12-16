@@ -51,9 +51,9 @@ export default function PathCards() {
       <div className="flex flex-wrap gap-3.5">
         <Link
           href="/build-at-home"
-          className="flex min-w-0 flex-[1_1_240px] items-center gap-3.5 rounded-xl border-[1.5px] border-ink bg-white p-[18px] text-ink hover:text-ink"
+          className="flex min-w-0 flex-[1_1_240px] items-center gap-3.5 border-[1.5px] border-ink bg-white p-[18px] text-ink hover:text-ink"
         >
-          <span className="flex h-11 w-11 flex-none items-center justify-center rounded-[10px] bg-brand text-ink">
+          <span className="flex h-11 w-11 flex-none items-center justify-center bg-brand text-ink">
             <HomeIcon />
           </span>
           <span className="flex flex-col gap-0.5">
@@ -66,9 +66,9 @@ export default function PathCards() {
         </Link>
         <Link
           href="/own-shop"
-          className="flex min-w-0 flex-[1_1_240px] items-center gap-3.5 rounded-xl border-[1.5px] border-ink bg-ink p-[18px] text-cream hover:text-cream"
+          className="flex min-w-0 flex-[1_1_240px] items-center gap-3.5 border-[1.5px] border-ink bg-ink p-[18px] text-cream hover:text-cream"
         >
-          <span className="flex h-11 w-11 flex-none items-center justify-center rounded-[10px] bg-cream text-ink">
+          <span className="flex h-11 w-11 flex-none items-center justify-center bg-cream text-ink">
             <ShopIcon />
           </span>
           <span className="flex flex-col gap-0.5">

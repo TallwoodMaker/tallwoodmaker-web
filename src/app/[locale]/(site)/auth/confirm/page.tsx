@@ -60,7 +60,7 @@ export default async function ConfirmPage({
           <input type="hidden" name="next" value={next} />
           <button
             type="submit"
-            className="cursor-pointer rounded bg-brand px-6 py-3 text-[15px] font-bold text-ink"
+            className="cursor-pointer bg-brand px-6 py-3 text-[15px] font-bold text-ink"
           >
             {t("button")}
           </button>

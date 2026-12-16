@@ -75,12 +75,12 @@ export default function LanguageSwitcher({
           setOpen(false);
           onNavigate?.();
         }}
-        className={`flex min-h-11 items-center justify-between gap-3 rounded-md px-3 text-[14px] text-ink hover:bg-sand hover:text-ink ${
+        className={`flex min-h-11 items-center justify-between gap-3 px-3 text-[14px] text-ink hover:bg-sand hover:text-ink ${
           current ? "bg-[#f4efdf] font-semibold" : ""
         }`}
       >
         <span>{LOCALE_NAMES[code]}</span>
-        <span className="font-mono text-[12px] uppercase text-ink-muted">
+        <span className="text-[12px] uppercase text-ink-muted">
           {code}
         </span>
       </Link>
@@ -90,7 +90,7 @@ export default function LanguageSwitcher({
   if (variant === "list") {
     return (
       <div>
-        <div className="eyebrow mb-2 flex items-center gap-2 text-ink-muted">
+        <div className="text-[15px] font-bold mb-2 flex items-center gap-2 text-ink-muted">
           <GlobeIcon />
           {t("language")}
         </div>
@@ -107,7 +107,7 @@ export default function LanguageSwitcher({
         aria-expanded={open}
         aria-haspopup="true"
         onClick={() => setOpen((o) => !o)}
-        className="flex h-11 cursor-pointer items-center gap-1.5 rounded-lg border border-[#d6d0c0] px-3 text-[14px] font-semibold uppercase text-ink"
+        className="flex h-11 cursor-pointer items-center gap-1.5 border border-[#d6d0c0] px-3 text-[14px] font-semibold uppercase text-ink"
       >
         <GlobeIcon />
         {locale}
@@ -116,7 +116,7 @@ export default function LanguageSwitcher({
         </span>
       </button>
       {open && (
-        <div className="absolute right-0 top-[50px] z-30 flex w-[200px] flex-col rounded-[10px] border border-border bg-white p-1.5 shadow-lg">
+        <div className="absolute right-0 top-[50px] z-30 flex w-[200px] flex-col border border-border bg-white p-1.5">
           {options}
         </div>
       )}

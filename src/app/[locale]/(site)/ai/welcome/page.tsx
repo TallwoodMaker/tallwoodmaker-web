@@ -52,13 +52,13 @@ export default async function AiWelcomePage({
     const t = await getTranslations("success");
     return (
       <section className="container-page section-px py-[clamp(24px,5vw,64px)]">
-        <h1 className="mb-4 text-[clamp(32px,5vw,44px)] font-bold leading-[1.1] tracking-[-0.03em]">
+        <h1 className="mb-4 text-[clamp(32px,5vw,44px)] font-bold leading-[1.1] tracking-[-0.02em]">
           {t("notConfirmedTitle")}
         </h1>
         <p className="max-w-[560px] text-[17px] leading-[1.6] text-ink-muted">
           {t.rich("notConfirmedText", {
             email: (chunks) => (
-              <a href={`mailto:${SUPPORT_EMAIL}`} className="text-link">
+              <a href={`mailto:${SUPPORT_EMAIL}`} className="underline">
                 {chunks}
               </a>
             ),
@@ -94,7 +94,7 @@ export default async function AiWelcomePage({
         />
       )}
       <section className="container-page section-px flex max-w-[860px] flex-col gap-5 py-[clamp(40px,7vw,72px)]">
-        <h1 className="text-[clamp(30px,4.4vw,46px)] font-bold leading-[1.08] tracking-[-0.03em]">
+        <h1 className="text-[clamp(30px,4.4vw,46px)] font-bold leading-[1.08] tracking-[-0.02em]">
           {confirmation.subject}
         </h1>
         {confirmation.paragraphs.map((paragraph) => (

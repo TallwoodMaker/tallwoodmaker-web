@@ -21,7 +21,7 @@ export default function CookieBanner() {
   return (
     <div className="fixed inset-x-0 bottom-0 z-50 pb-4 sm:pb-6">
       <div className="container-page section-px">
-        <div className="flex flex-col gap-4 rounded-2xl bg-ink px-6 py-6 text-cream shadow-xl sm:flex-row sm:items-center sm:justify-between">
+        <div className="flex flex-col gap-4 bg-ink px-6 py-6 text-cream sm:flex-row sm:items-center sm:justify-between">
           <p className="text-[14px] leading-[1.6] text-cream/85">
             {t.rich("bannerText", {
               link: (chunks) => (
@@ -45,14 +45,14 @@ export default function CookieBanner() {
             <button
               type="button"
               onClick={rejectNonEssential}
-              className="cursor-pointer min-h-11 rounded-full border border-cream/30 px-5 py-2.5 text-[14px] font-semibold text-cream hover:border-cream"
+              className="cursor-pointer min-h-11 border border-cream/30 px-5 py-2.5 text-[14px] font-semibold text-cream hover:border-cream"
             >
               {t("reject")}
             </button>
             <button
               type="button"
               onClick={acceptAll}
-              className="cursor-pointer min-h-11 rounded-full bg-brand px-5 py-2.5 text-[14px] font-bold text-ink"
+              className="cursor-pointer min-h-11 bg-brand px-5 py-2.5 text-[14px] font-bold text-ink"
             >
               {t("accept")}
             </button>

@@ -16,7 +16,7 @@ export function PdfInEnglishNote({ className = "" }: { className?: string }) {
   if (locale === "en") return null;
   return (
     <span
-      className={`inline-flex items-center gap-1.5 font-mono text-[12px] text-ink-muted ${className}`}
+      className={`inline-flex items-center gap-1.5 text-[12px] text-ink-muted ${className}`}
     >
       <span aria-hidden="true">EN</span>
       {t("pdfInEnglish")}
@@ -66,18 +66,18 @@ export function FeaturedProductCard({ product }: { product: ShopProduct }) {
       href={`/shop/${product.id}`}
       className="group flex flex-col gap-3.5 text-ink hover:text-ink"
     >
-      <div className="relative aspect-[4/3] overflow-hidden rounded-xl bg-sand">
+      <div className="relative aspect-[4/3] overflow-hidden bg-sand">
         {product.imageUrl && (
           <Image
             src={product.imageUrl}
             alt=""
             fill
             sizes="(max-width: 768px) 100vw, 400px"
-            className="object-contain p-4 transition-transform group-hover:scale-[1.03]"
+            className="object-contain p-4"
           />
         )}
         {saving !== null && (
-          <span className="absolute left-3 top-3 rounded-md bg-brand px-2.5 py-1 text-[13px] font-semibold text-ink">
+          <span className="absolute left-3 top-3 bg-brand px-2.5 py-1 text-[13px] font-semibold text-ink">
             {t("productCard.save", { amount: saving })}
           </span>
         )}
@@ -117,14 +117,14 @@ export function PathProductCard({
   return (
     <Link
       href={`/shop/${product.id}`}
-      className={`group flex flex-col gap-2.5 rounded-[14px] p-6 ${
+      className={`group flex flex-col gap-2.5 p-6 ${
         featured
           ? "border-[1.5px] border-ink bg-ink text-cream hover:text-cream"
           : "border border-border bg-white text-ink hover:text-ink"
       }`}
     >
       {badge && (
-        <span className="self-start rounded-md bg-brand px-2.5 py-1 text-[12px] font-semibold text-ink">
+        <span className="self-start bg-brand px-2.5 py-1 text-[12px] font-semibold text-ink">
           {badge}
         </span>
       )}

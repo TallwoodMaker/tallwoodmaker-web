@@ -133,11 +133,11 @@ export default async function TermsPage({
     <>
 
       <section className="container-page section-px pb-10 pt-[clamp(24px,5vw,64px)]">
-        <h1 className="mb-4 text-[clamp(36px,5vw,56px)] font-bold leading-[1.05] tracking-[-0.03em]">
+        <h1 className="mb-4 text-[clamp(36px,5vw,56px)] font-bold leading-[1.05] tracking-[-0.02em]">
           {t("meta.terms.title")}
         </h1>
         {locale !== "en" && (
-          <p lang={locale} className="mb-4 inline-block rounded-md bg-sand px-3 py-1.5 text-[14px] font-medium">
+          <p lang={locale} className="mb-4 inline-block bg-sand px-3 py-1.5 text-[14px] font-medium">
             {t("legal.englishOnly")}
           </p>
         )}

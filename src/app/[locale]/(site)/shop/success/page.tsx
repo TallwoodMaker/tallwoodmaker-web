@@ -79,13 +79,13 @@ export default async function ShopSuccessPage({
     return (
       <>
         <section className="container-page section-px py-[clamp(24px,5vw,64px)]">
-          <h1 className="mb-4 text-[clamp(32px,5vw,44px)] font-bold leading-[1.1] tracking-[-0.03em]">
+          <h1 className="mb-4 text-[clamp(32px,5vw,44px)] font-bold leading-[1.1] tracking-[-0.02em]">
             {t("notConfirmedTitle")}
           </h1>
           <p className="max-w-[560px] text-[17px] leading-[1.6] text-ink-muted">
             {t.rich("notConfirmedText", {
               email: (chunks) => (
-                <a href={`mailto:${SUPPORT_EMAIL}`} className="text-link">
+                <a href={`mailto:${SUPPORT_EMAIL}`} className="underline">
                   {chunks}
                 </a>
               ),
@@ -155,7 +155,7 @@ export default async function ShopSuccessPage({
         />
       )}
       <section className="container-page section-px py-[clamp(24px,5vw,64px)]">
-        <h1 className="mb-4 text-[clamp(32px,5vw,44px)] font-bold leading-[1.1] tracking-[-0.03em]">
+        <h1 className="mb-4 text-[clamp(32px,5vw,44px)] font-bold leading-[1.1] tracking-[-0.02em]">
           {t("thanksTitle", { count: Math.max(1, downloads.length) })}
         </h1>
 
@@ -169,7 +169,7 @@ export default async function ShopSuccessPage({
                 <a
                   href={signedUrl}
                   download
-                  className="inline-block rounded bg-brand px-7 py-3.5 text-[15px] font-bold text-ink"
+                  className="inline-block bg-brand px-7 py-3.5 text-[15px] font-bold text-ink"
                 >
                   {t("download", { file: fileName })}
                 </a>
@@ -179,12 +179,12 @@ export default async function ShopSuccessPage({
         )}
 
         {creditCode && (
-          <p className="mb-8 max-w-[560px] rounded-[10px] border border-border bg-white p-4 text-[16px] leading-[1.55] text-ink">
+          <p className="mb-8 max-w-[560px] border border-border bg-white p-4 text-[16px] leading-[1.55] text-ink">
             {t.rich("creditCode", {
               code: creditCode,
               date: formatCreditUntil(locale),
               b: (chunks) => (
-                <strong className="font-mono font-bold">{chunks}</strong>
+                <strong className="font-bold">{chunks}</strong>
               ),
             })}
           </p>
@@ -199,13 +199,13 @@ export default async function ShopSuccessPage({
                   href={`mailto:${SUPPORT_EMAIL}?subject=${encodeURIComponent(
                     `Download link — order ${session_id}`
                   )}`}
-                  className="text-link"
+                  className="underline"
                 >
                   {chunks}
                 </a>
               ),
             })}{" "}
-            <span className="font-mono text-[15px]">{session_id}</span>
+            <span className="text-[15px]">{session_id}</span>
           </p>
         )}
 

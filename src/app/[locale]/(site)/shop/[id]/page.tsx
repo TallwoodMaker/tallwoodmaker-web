@@ -96,7 +96,7 @@ export default async function ShopProductPage({
         </Link>
 
         <div className="grid gap-10 sm:grid-cols-[minmax(0,420px)_1fr]">
-          <div className="relative aspect-[2/3] overflow-hidden rounded-xl">
+          <div className="relative aspect-[2/3] overflow-hidden">
             <ProductThumbnail
               product={product}
               sizes="(min-width: 640px) 420px, 100vw"
@@ -104,12 +104,12 @@ export default async function ShopProductPage({
           </div>
 
           <div>
-            <h1 className="mb-3 text-[clamp(28px,4vw,44px)] font-bold leading-[1.1] tracking-[-0.03em]">
+            <h1 className="mb-3 text-[clamp(28px,4vw,44px)] font-bold leading-[1.1] tracking-[-0.02em]">
               {product.title}
             </h1>
             {locale !== "en" && (
-              <p className="mb-4 inline-flex items-center gap-2 rounded-md bg-sand px-3 py-1.5 text-[13px] font-medium text-ink">
-                <span aria-hidden="true" className="font-mono text-[12px]">
+              <p className="mb-4 inline-flex items-center gap-2 bg-sand px-3 py-1.5 text-[13px] font-medium text-ink">
+                <span aria-hidden="true" className="text-[12px]">
                   EN
                 </span>
                 {t("pdfNote")}
@@ -121,7 +121,7 @@ export default async function ShopProductPage({
 
             {whatYouLearn.length > 0 && (
               <div className="mb-7 max-w-[560px]">
-                <h2 className="eyebrow mb-3 font-mono text-ink-muted">
+                <h2 className="text-[15px] font-bold mb-3 text-ink-muted">
                   {t("whatYouLearn")}
                 </h2>
                 <ul className="grid gap-2.5">
@@ -132,7 +132,7 @@ export default async function ShopProductPage({
                         key={line}
                         className="flex gap-2.5 text-[15px] leading-[1.6] text-ink-soft"
                       >
-                        <span className="mt-2 h-1.5 w-1.5 flex-none rounded-full bg-brand" />
+                        <span className="mt-2 h-1.5 w-1.5 flex-none bg-brand" />
                         <span>
                           <strong className="font-semibold text-ink">{lead}</strong>
                           {rest.length > 0 ? ` — ${rest.join(" — ")}` : ""}
@@ -155,7 +155,7 @@ export default async function ShopProductPage({
 
         {product.includes && product.includes.length > 0 && (
           <div className="mt-12 border-t border-border pt-10">
-            <h2 className="eyebrow mb-4 font-mono text-ink-muted">
+            <h2 className="text-[15px] font-bold mb-4 text-ink-muted">
               {t("whatsIncluded")}
             </h2>
             <div className="grid max-w-[560px] gap-4">
@@ -166,9 +166,9 @@ export default async function ShopProductPage({
                   <Link
                     key={includedId}
                     href={`/shop/${includedId}`}
-                    className="group flex items-center gap-4 rounded-xl border border-border bg-white p-4 text-ink hover:border-ink hover:text-ink"
+                    className="group flex items-center gap-4 border border-border bg-white p-4 text-ink hover:border-ink hover:text-ink"
                   >
-                    <div className="relative aspect-[2/3] w-16 flex-none overflow-hidden rounded">
+                    <div className="relative aspect-[2/3] w-16 flex-none overflow-hidden">
                       <ProductThumbnail product={includedProduct} sizes="64px" />
                     </div>
                     <div className="flex-1">
@@ -191,10 +191,10 @@ export default async function ShopProductPage({
 
         {product.samplePageUrl && (
           <div className="mt-12 border-t border-border pt-10">
-            <h2 className="eyebrow mb-4 font-mono text-ink-muted">
+            <h2 className="text-[15px] font-bold mb-4 text-ink-muted">
               {product.type === "ebook" ? t("sampleEbook") : t("samplePlan")}
             </h2>
-            <div className="relative aspect-[210/297] w-full max-w-[420px] overflow-hidden rounded-xl border border-border">
+            <div className="relative aspect-[210/297] w-full max-w-[420px] overflow-hidden border border-border">
               <Image
                 src={product.samplePageUrl}
                 alt={t("sampleAlt", { title: product.title })}

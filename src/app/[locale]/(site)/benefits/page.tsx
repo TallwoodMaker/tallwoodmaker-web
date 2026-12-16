@@ -42,7 +42,7 @@ export default async function BenefitsPage({
   return (
     <>
       <section className="container-page section-px pb-10 pt-[clamp(40px,7vw,72px)]">
-        <h1 className="mb-4 text-[clamp(36px,5vw,56px)] font-bold leading-[1.05] tracking-[-0.03em]">
+        <h1 className="mb-4 text-[clamp(36px,5vw,56px)] font-bold leading-[1.05] tracking-[-0.02em]">
           {t("title")}
         </h1>
         <p className="mb-4 max-w-[560px] text-[17px] leading-[1.6] text-ink-muted">
@@ -58,7 +58,7 @@ export default async function BenefitsPage({
           {DEALS.map((deal) => (
             <div
               key={deal.key}
-              className="flex flex-col gap-4 rounded-xl border border-border bg-white p-6"
+              className="flex flex-col gap-4 border border-border bg-white p-6"
             >
               <div>
                 <div className="mb-1 text-base font-bold">{deal.brand}</div>
@@ -70,7 +70,7 @@ export default async function BenefitsPage({
                 </div>
               </div>
               <div className="flex flex-wrap items-center justify-between gap-3">
-                <div className="rounded bg-brand px-3.5 py-2 text-sm font-bold text-ink">
+                <div className="bg-brand px-3.5 py-2 text-sm font-bold text-ink">
                   {deal.code ?? t(`deals.${deal.key}.discount`)}
                 </div>
                 <a
@@ -88,7 +88,7 @@ export default async function BenefitsPage({
             </div>
           ))}
 
-          <div className="flex flex-col justify-center gap-2 rounded-xl border border-dashed border-ink/30 p-6 text-center">
+          <div className="flex flex-col justify-center gap-2 border border-dashed border-ink/30 p-6 text-center">
             <p className="text-[15px] font-semibold text-ink">{t("moreTitle")}</p>
             <p className="text-[13px] text-ink-muted">{t("moreText")}</p>
           </div>

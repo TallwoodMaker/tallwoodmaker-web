@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { Schibsted_Grotesk, JetBrains_Mono } from "next/font/google";
+import { Schibsted_Grotesk } from "next/font/google";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import {
   getMessages,
@@ -24,12 +24,6 @@ const schibsted = Schibsted_Grotesk({
   variable: "--font-schibsted",
   subsets: ["latin", "latin-ext"],
   weight: ["400", "500", "700", "800", "900"],
-});
-
-const jetbrains = JetBrains_Mono({
-  variable: "--font-jetbrains",
-  subsets: ["latin", "latin-ext"],
-  weight: ["500"],
 });
 
 export function generateStaticParams() {
@@ -90,10 +84,7 @@ export default async function LocaleLayout({
   }
 
   return (
-    <html
-      lang={locale}
-      className={`${schibsted.variable} ${jetbrains.variable}`}
-    >
+    <html lang={locale} className={schibsted.variable}>
       <body className="flex min-h-screen flex-col bg-cream font-sans text-ink antialiased">
         <NextIntlClientProvider messages={messages}>
           <ConsentProvider>

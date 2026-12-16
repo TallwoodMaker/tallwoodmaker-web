@@ -51,7 +51,7 @@ export default async function FreeMagnetPage({
   return (
     <FreeShell>
       <section className="container-page section-px flex max-w-[860px] flex-col gap-6 py-[clamp(32px,6vw,64px)]">
-        <h1 className="text-[clamp(34px,5.2vw,58px)] font-bold leading-[1.05] tracking-[-0.03em]">
+        <h1 className="text-[clamp(34px,4.6vw,56px)] font-bold leading-[1.05] tracking-[-0.02em]">
           {magnet.h1}
         </h1>
         <p className="text-[18px] leading-[1.55] text-ink-soft">{magnet.sub}</p>

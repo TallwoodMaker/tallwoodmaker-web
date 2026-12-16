@@ -30,7 +30,7 @@ export default function CartPageClient() {
 
   return (
     <section className="container-page section-px py-[clamp(40px,7vw,72px)]">
-      <h1 className="mb-8 text-[clamp(30px,4vw,44px)] font-bold leading-[1.1] tracking-[-0.03em]">
+      <h1 className="mb-8 text-[clamp(30px,4vw,44px)] font-bold leading-[1.1] tracking-[-0.02em]">
         {t("title")}
       </h1>
 
@@ -52,7 +52,7 @@ export default function CartPageClient() {
                 key={product.id}
                 className="flex items-center gap-4 border-b border-border pb-6"
               >
-                <div className="relative h-24 w-16 flex-none overflow-hidden rounded">
+                <div className="relative h-24 w-16 flex-none overflow-hidden">
                   <ProductThumbnail product={product} sizes="64px" />
                 </div>
                 <div className="flex-1">
@@ -78,7 +78,7 @@ export default function CartPageClient() {
             ))}
           </div>
 
-          <div className="h-fit rounded-xl border border-border bg-white p-6">
+          <div className="h-fit border border-border bg-white p-6">
             <div className="mb-4 flex justify-between text-[15px] font-bold">
               <span>{t("subtotal")}</span>
               <span>{formatPrice(locale, Number(subtotal.toFixed(2)))}</span>
@@ -97,13 +97,13 @@ export default function CartPageClient() {
               <button
                 type="submit"
                 disabled={pending}
-                className="min-h-11 w-full cursor-pointer rounded-[10px] bg-brand px-6 py-3.5 text-[15px] font-bold text-ink disabled:cursor-default disabled:opacity-60"
+                className="min-h-11 w-full cursor-pointer bg-brand px-6 py-3.5 text-[15px] font-bold text-ink disabled:cursor-default disabled:opacity-60"
               >
                 {pending ? t("redirecting") : t("checkout")}
               </button>
             </form>
             {state.status === "error" && (
-              <p role="alert" className="mt-3 text-[13px] text-link">
+              <p role="alert" className="mt-3 text-[13px] text-ink">
                 {state.message}
               </p>
             )}

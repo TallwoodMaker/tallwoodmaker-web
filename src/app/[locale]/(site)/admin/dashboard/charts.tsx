@@ -178,7 +178,7 @@ function FollowersSvg({ rows, W }: { rows: FollowerRow[]; W: number }) {
         {series.map(({ platform }) => (
           <span key={platform} className="inline-flex items-center gap-1.5">
             <span
-              className="inline-block h-2.5 w-2.5 rounded-full"
+              className="inline-block h-2.5 w-2.5"
               style={{ background: SERIES_COLORS[platform] }}
             />
             {PLATFORM_LABELS[platform]}

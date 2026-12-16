@@ -12,7 +12,7 @@ import { renderMarkdown } from "@/lib/markdown";
 const initialState: ContentFormState = { status: "idle" };
 
 const inputClass =
-  "w-full rounded border border-border bg-cream px-3 py-2 text-[15px] text-ink";
+  "w-full border border-border bg-cream px-3 py-2 text-[15px] text-ink";
 const labelClass = "mb-1.5 block text-[13px] font-semibold text-ink-soft";
 
 export default function ContentForm({
@@ -154,7 +154,7 @@ export default function ContentForm({
             >
               Article body (Markdown)
             </label>
-            <label className="cursor-pointer text-[13px] font-semibold text-link">
+            <label className="cursor-pointer text-[13px] font-semibold underline">
               {imageUploading ? "Uploading…" : "+ Insert image"}
               <input
                 type="file"
@@ -166,7 +166,7 @@ export default function ContentForm({
             </label>
           </div>
           {imageError && (
-            <p className="mb-1.5 text-[13px] text-link">{imageError}</p>
+            <p className="mb-1.5 text-[13px] text-ink">{imageError}</p>
           )}
           <textarea
             ref={bodyTextareaRef}
@@ -175,13 +175,13 @@ export default function ContentForm({
             rows={12}
             value={bodyMarkdown}
             onChange={(e) => setBodyMarkdown(e.target.value)}
-            className={`${inputClass} font-mono text-[14px]`}
+            className={`${inputClass} text-[14px]`}
           />
           {bodyMarkdown.trim() && (
             <div className="mt-3">
               <div className={labelClass}>Preview</div>
               <div
-                className="rounded border border-border bg-cream px-4 py-3 text-[15px] leading-[1.6] text-ink [&_a]:text-link [&_h1]:mt-4 [&_h1]:text-xl [&_h1]:font-bold [&_h2]:mt-4 [&_h2]:text-lg [&_h2]:font-bold [&_h3]:mt-3 [&_h3]:font-semibold [&_img]:my-3 [&_img]:max-w-full [&_img]:rounded [&_li]:ml-5 [&_ol]:list-decimal [&_p]:mb-3 [&_ul]:list-disc [&_ul]:mb-3 first:[&>*]:mt-0"
+                className="border border-border bg-cream px-4 py-3 text-[15px] leading-[1.6] text-ink [&_a]:underline [&_h1]:mt-4 [&_h1]:text-xl [&_h1]:font-bold [&_h2]:mt-4 [&_h2]:text-lg [&_h2]:font-bold [&_h3]:mt-3 [&_h3]:font-semibold [&_img]:my-3 [&_img]:max-w-full [&_li]:ml-5 [&_ol]:list-decimal [&_p]:mb-3 [&_ul]:list-disc [&_ul]:mb-3 first:[&>*]:mt-0"
                 // Safe: renderMarkdown uses markdown-it with html:false, so
                 // raw HTML in the source is escaped, not executed — this
                 // only ever contains markdown-it's own generated markup.
@@ -210,7 +210,7 @@ export default function ContentForm({
               href={editing.file_url}
               target="_blank"
               rel="noopener noreferrer"
-              className="mt-1.5 inline-block text-[13px] text-link"
+              className="mt-1.5 inline-block text-[13px] underline"
             >
               Current file →
             </a>
@@ -237,7 +237,7 @@ export default function ContentForm({
           <img
             src={editing.thumbnail_url}
             alt=""
-            className="mt-2 h-16 w-28 rounded border border-border object-cover"
+            className="mt-2 h-16 w-28 border border-border object-cover"
           />
         )}
       </div>
@@ -252,14 +252,14 @@ export default function ContentForm({
       </label>
 
       {state.status === "error" && (
-        <p className="text-[15px] text-link">{state.message}</p>
+        <p className="text-[15px] text-ink">{state.message}</p>
       )}
 
       <div>
         <button
           type="submit"
           disabled={pending}
-          className="cursor-pointer rounded bg-brand px-6 py-2.5 text-[15px] font-bold text-ink disabled:cursor-default disabled:opacity-60"
+          className="cursor-pointer bg-brand px-6 py-2.5 text-[15px] font-bold text-ink disabled:cursor-default disabled:opacity-60"
         >
           {pending ? "Saving…" : editing ? "Save changes" : "Add entry"}
         </button>

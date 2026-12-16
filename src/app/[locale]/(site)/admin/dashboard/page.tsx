@@ -79,7 +79,7 @@ function Section({ title, note, children }: { title: string; note?: ReactNode; c
 
 function Card({ children, className = "" }: { children: ReactNode; className?: string }) {
   return (
-    <div className={`min-w-0 rounded-[14px] border border-border bg-white p-4 sm:p-5 ${className}`}>
+    <div className={`min-w-0 border border-border bg-white p-4 sm:p-5 ${className}`}>
       {children}
     </div>
   );
@@ -88,7 +88,7 @@ function Card({ children, className = "" }: { children: ReactNode; className?: s
 function Stat({ label, value, sub }: { label: string; value: ReactNode; sub?: ReactNode }) {
   return (
     <Card>
-      <div className="eyebrow text-[11px] text-ink-muted">{label}</div>
+      <div className="font-bold text-[11px] text-ink-muted">{label}</div>
       <div className="mt-1 font-display text-[26px] leading-[1.1] tracking-[-0.02em]">{value}</div>
       {sub && <div className="mt-1 text-[13px] text-ink-muted">{sub}</div>}
     </Card>
@@ -141,7 +141,7 @@ export default async function AdminDashboardPage() {
     return (
       <section className="container-page section-px flex min-h-[60vh] flex-col items-center justify-center gap-3 text-center">
         <h1 className="text-2xl font-bold">Not authorized</h1>
-        <Link href="/admin/premium-content" className="text-link">
+        <Link href="/admin/premium-content" className="underline">
           Sign in on the admin page →
         </Link>
       </section>
@@ -172,14 +172,14 @@ export default async function AdminDashboardPage() {
     <div className="container-page section-px flex flex-col gap-10 py-[clamp(24px,5vw,56px)]">
       <header className="flex flex-wrap items-end justify-between gap-3">
         <div>
-          <h1 className="text-[clamp(28px,4vw,40px)] font-bold tracking-[-0.03em]">Dashboard</h1>
+          <h1 className="text-[clamp(28px,4vw,40px)] font-bold tracking-[-0.02em]">Dashboard</h1>
           <p className="text-[13px] text-ink-muted">
             Live data · {p.now.toLocaleString("en-GB", { timeZone: "Europe/Bratislava", dateStyle: "medium", timeStyle: "short" })} (Bratislava time)
           </p>
         </div>
         <nav className="flex gap-4 text-[14px]">
-          <Link href="/admin/leads" className="text-link">Leads →</Link>
-          <Link href="/admin/premium-content" className="text-link">Premium content →</Link>
+          <Link href="/admin/leads" className="text-ink">Leads →</Link>
+          <Link href="/admin/premium-content" className="text-ink">Premium content →</Link>
         </nav>
       </header>
 
@@ -193,7 +193,7 @@ export default async function AdminDashboardPage() {
             return (
               <li key={step.label}>
                 <Card className="h-full">
-                  <div className="eyebrow text-[11px] text-ink-muted">
+                  <div className="font-bold text-[11px] text-ink-muted">
                     {String(i + 1).padStart(2, "0")} · {step.label}
                   </div>
                   <div className="mt-1 font-display text-[30px] leading-[1.1]">{fmt(step.thisMonth)}</div>
@@ -374,7 +374,7 @@ export default async function AdminDashboardPage() {
                         ))}
                         <td className="py-1.5 pr-3">
                           {r.best_post_url ? (
-                            <a href={r.best_post_url} target="_blank" rel="noopener noreferrer" className="text-link underline">
+                            <a href={r.best_post_url} target="_blank" rel="noopener noreferrer" className="underline">
                               link
                             </a>
                           ) : (

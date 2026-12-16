@@ -51,10 +51,10 @@ function BuildAtHome() {
           (per the brief: hide the photo column rather than show a stand-in). */}
       <section className="container-page section-px pb-16 pt-[clamp(40px,7vw,72px)]">
         <div className="flex max-w-[860px] flex-col gap-[22px]">
-          <span className="self-start rounded-full bg-brand px-3.5 py-1.5 text-[13px] font-semibold">
+          <span className="self-start bg-brand px-3.5 py-1.5 text-[13px] font-semibold">
             {t("badge")}
           </span>
-          <h1 className="text-[clamp(38px,5vw,68px)] font-bold leading-[1.03] tracking-[-0.03em]">
+          <h1 className="text-[clamp(34px,4.6vw,56px)] font-bold leading-[1.03] tracking-[-0.02em]">
             {t("title")}
           </h1>
           <p className="max-w-[600px] text-[19px] leading-[1.55] text-ink-soft">
@@ -63,13 +63,13 @@ function BuildAtHome() {
           <div className="mt-1.5 flex flex-wrap gap-3">
             <a
               href="#roadmap"
-              className="inline-flex min-h-11 items-center rounded-[10px] bg-ink px-[22px] py-3 font-semibold text-cream hover:text-cream"
+              className="inline-flex min-h-11 items-center bg-ink px-[22px] py-3 font-semibold text-cream hover:text-cream"
             >
               {t("ctaSteps")}
             </a>
             <a
               href="#products"
-              className="inline-flex min-h-11 items-center rounded-[10px] border-[1.5px] border-ink px-[22px] py-3 font-semibold"
+              className="inline-flex min-h-11 items-center border-[1.5px] border-ink px-[22px] py-3 font-semibold"
             >
               {t("ctaPlans")}
             </a>
@@ -83,8 +83,8 @@ function BuildAtHome() {
       >
         <div className="container-page section-px flex flex-col gap-9 py-[clamp(56px,8vw,88px)]">
           <div className="flex flex-col gap-2.5">
-            <div className="eyebrow text-ink-muted">{t("roadmapEyebrow")}</div>
-            <h2 className="text-[clamp(30px,3.4vw,46px)] font-bold tracking-[-0.03em]">
+            <div className="text-[15px] font-bold text-ink-muted">{t("roadmapEyebrow")}</div>
+            <h2 className="text-[clamp(24px,3vw,32px)] font-bold tracking-[-0.02em]">
               {t("roadmapTitle")}
             </h2>
           </div>
@@ -97,11 +97,11 @@ function BuildAtHome() {
               return (
                 <li
                   key={step.key}
-                  className="flex flex-wrap items-center gap-5 rounded-[14px] border border-border bg-cream p-6"
+                  className="flex flex-wrap items-center gap-5 border border-border bg-cream p-6"
                 >
                   <span
                     aria-hidden="true"
-                    className="flex h-[52px] w-[52px] flex-none items-center justify-center rounded-xl bg-brand font-display text-[22px] font-bold"
+                    className="flex h-[52px] w-[52px] flex-none items-center justify-center bg-brand font-display text-[22px] font-bold"
                   >
                     {i + 1}
                   </span>
@@ -121,7 +121,7 @@ function BuildAtHome() {
                           href={step.videoUrl}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="inline-flex min-h-11 items-center rounded-lg border border-ink px-3.5 text-[14px]"
+                          className="inline-flex min-h-11 items-center border border-ink px-3.5 text-[14px]"
                         >
                           {t("freeVideo")}
                         </a>
@@ -129,7 +129,7 @@ function BuildAtHome() {
                       {showProduct && product && (
                         <Link
                           href={`/shop/${product.id}`}
-                          className="inline-flex min-h-11 items-center rounded-lg bg-ink px-3.5 text-[14px] font-semibold text-cream hover:text-cream"
+                          className="inline-flex min-h-11 items-center bg-ink px-3.5 text-[14px] font-semibold text-cream hover:text-cream"
                         >
                           {product.title} · {formatPrice(locale, product.priceEur)}
                         </Link>
@@ -148,7 +148,7 @@ function BuildAtHome() {
           id="products"
           className="container-page section-px flex scroll-mt-4 flex-col gap-8 py-[clamp(56px,8vw,88px)]"
         >
-          <h2 className="text-[clamp(30px,3.4vw,46px)] font-bold tracking-[-0.03em]">
+          <h2 className="text-[clamp(24px,3vw,32px)] font-bold tracking-[-0.02em]">
             {t("productsTitle")}
           </h2>
           <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -177,7 +177,7 @@ function BuildAtHome() {
       <section id="list" className="bg-brand">
         <div className="container-page section-px flex flex-wrap items-center justify-between gap-8 py-16">
           <div className="flex min-w-0 flex-[1_1_460px] flex-col gap-2.5">
-            <h2 className="text-[clamp(28px,3vw,40px)] font-bold tracking-[-0.03em]">
+            <h2 className="text-[clamp(24px,3vw,32px)] font-bold tracking-[-0.02em]">
               {t("listTitle")}
             </h2>
             <p className="text-[18px]">{t("listText")}</p>

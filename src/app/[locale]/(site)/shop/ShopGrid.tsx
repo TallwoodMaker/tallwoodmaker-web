@@ -49,7 +49,7 @@ export default function ShopGrid({
               type="button"
               aria-pressed={activeCategory === value}
               onClick={() => setActiveCategory(value)}
-              className={`min-h-11 cursor-pointer rounded-full px-4 text-[14px] font-semibold ${
+              className={`min-h-11 cursor-pointer px-4 text-[14px] font-semibold ${
                 activeCategory === value
                   ? "bg-ink text-brand"
                   : "border border-border text-ink hover:border-ink"
@@ -81,10 +81,10 @@ export default function ShopGrid({
               className="mx-auto flex w-full max-w-[280px] flex-col gap-2"
             >
               <Link href={`/shop/${product.id}`} className="group block">
-                <div className="relative mb-2 aspect-[2/3] overflow-hidden rounded-[10px]">
+                <div className="relative mb-2 aspect-[2/3] overflow-hidden">
                   <ProductThumbnail product={product} sizes="280px" />
                   {saving !== null && (
-                    <span className="absolute left-2.5 top-2.5 rounded-md bg-brand px-2.5 py-1 text-[13px] font-semibold text-ink">
+                    <span className="absolute left-2.5 top-2.5 bg-brand px-2.5 py-1 text-[13px] font-semibold text-ink">
                       {tc("save", { amount: saving })}
                     </span>
                   )}
@@ -106,7 +106,7 @@ export default function ShopGrid({
                   </ul>
                 </div>
               )}
-              <div className="font-mono text-[12px] text-ink-muted">
+              <div className="text-[12px] text-ink-muted">
                 {tc("format")}
               </div>
               <div className="mt-auto flex flex-wrap items-baseline gap-x-2 pt-1 text-[15px] font-semibold text-ink">

@@ -90,11 +90,11 @@ export default async function CookiesPage({
     <>
 
       <section className="container-page section-px pb-10 pt-[clamp(24px,5vw,64px)]">
-        <h1 className="mb-4 text-[clamp(36px,5vw,56px)] font-bold leading-[1.05] tracking-[-0.03em]">
+        <h1 className="mb-4 text-[clamp(36px,5vw,56px)] font-bold leading-[1.05] tracking-[-0.02em]">
           {t("meta.cookies.title")}
         </h1>
         {locale !== "en" && (
-          <p lang={locale} className="mb-4 inline-block rounded-md bg-sand px-3 py-1.5 text-[14px] font-medium">
+          <p lang={locale} className="mb-4 inline-block bg-sand px-3 py-1.5 text-[14px] font-medium">
             {t("legal.englishOnly")}
           </p>
         )}
@@ -121,7 +121,7 @@ export default async function CookiesPage({
                 <tbody>
                   {category.cookies.map((cookie) => (
                     <tr key={cookie.name} className="border-b border-border">
-                      <td className="py-3 pr-4 font-mono text-[13px]">
+                      <td className="py-3 pr-4 text-[13px]">
                         {cookie.name}
                       </td>
                       <td className="py-3 pr-4 text-ink-muted">
@@ -139,7 +139,7 @@ export default async function CookiesPage({
         ))}
 
         <div>
-          <CookieSettingsLink className="cursor-pointer rounded-full border border-ink px-5 py-2.5 text-[14px] font-semibold text-ink" />
+          <CookieSettingsLink className="cursor-pointer border border-ink px-5 py-2.5 text-[14px] font-semibold text-ink" />
         </div>
       </section>
     </>

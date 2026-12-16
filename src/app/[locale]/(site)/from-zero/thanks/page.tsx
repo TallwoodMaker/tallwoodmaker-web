@@ -36,7 +36,7 @@ export default async function FromZeroThanksPage({
       {isNew === "1" && (
         <WaitlistLeadPixel source={LAUNCH_WAITLISTS.zero.source} />
       )}
-      <h1 className="text-[clamp(30px,4.4vw,46px)] font-bold leading-[1.08] tracking-[-0.03em]">
+      <h1 className="text-[clamp(30px,4.4vw,46px)] font-bold leading-[1.08] tracking-[-0.02em]">
         {t("title")}
       </h1>
       <p className="text-[18px] leading-[1.55] text-ink-soft">{t("text")}</p>

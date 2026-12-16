@@ -72,10 +72,10 @@ function Hero() {
   return (
     <section className="container-page section-px flex flex-wrap items-center gap-14 pb-14 pt-[clamp(40px,7vw,72px)]">
       <div className="flex min-w-0 flex-[1_1_520px] flex-col gap-6">
-        <div className="eyebrow text-ink-muted">{t("eyebrow")}</div>
-        <h1 className="text-[clamp(40px,5.6vw,76px)] font-bold leading-[1.02] tracking-[-0.03em]">
+        <div className="text-[15px] font-bold text-ink-muted">{t("eyebrow")}</div>
+        <h1 className="text-[clamp(34px,4.6vw,56px)] font-bold leading-[1.02] tracking-[-0.02em]">
           {t.rich("title", {
-            mark: (chunks) => <span className="highlight">{chunks}</span>,
+            mark: (chunks) => <span>{chunks}</span>,
           })}
         </h1>
         <p className="max-w-[560px] text-[19px] leading-[1.55] text-ink-soft">
@@ -86,7 +86,7 @@ function Hero() {
         </div>
       </div>
       <div className="relative min-w-0 flex-[1_1_420px]">
-        <div className="relative aspect-[4/5] overflow-hidden rounded-2xl bg-sand">
+        <div className="relative aspect-[4/5] overflow-hidden bg-sand">
           <Image
             src="/images/workshop/hero-panelsaw-centered.jpg"
             alt={t("photoAlt")}
@@ -106,11 +106,11 @@ function Hero() {
           <circle cx="17" cy="17" r="9" fill="none" stroke="#141413" strokeWidth="1.5" />
           <path d="M17 0v34M0 17h34" stroke="#141413" strokeWidth="1.5" />
         </svg>
-        <div className="absolute bottom-4 left-4 flex flex-col gap-0.5 rounded-[10px] bg-white px-3.5 py-3">
+        <div className="absolute bottom-4 left-4 flex flex-col gap-0.5 bg-white px-3.5 py-3">
           <span className="text-[15px] font-semibold">{t("nameTag")}</span>
           <span className="text-[13px] text-ink-muted">{t("nameTagRole")}</span>
         </div>
-        <div className="absolute right-4 top-4 rounded-full bg-ink px-3.5 py-2 text-[13px] font-medium text-cream sm:bottom-4 sm:top-auto">
+        <div className="absolute right-4 top-4 bg-ink px-3.5 py-2 text-[13px] font-medium text-cream sm:bottom-4 sm:top-auto">
           {t("badge")}
         </div>
       </div>
@@ -132,7 +132,7 @@ function ProofStrip() {
       <ProofStats />
       {BRAND_LOGOS.length > 0 && (
         <div className="container-page section-px flex flex-wrap items-center gap-7 pb-7">
-          <span className="eyebrow text-[12px] text-ink-muted">
+          <span className="font-bold text-[12px] text-ink-muted">
             {t("workedWith")}
           </span>
           {BRAND_LOGOS.map((logo) => (
@@ -158,8 +158,8 @@ function WhySection() {
     <section className="bg-ink text-cream">
       <div className="container-page section-px section-py flex flex-col gap-12">
         <div className="flex max-w-[820px] flex-col gap-[18px]">
-          <div className="eyebrow text-brand">{t("eyebrow")}</div>
-          <h2 className="text-[clamp(32px,4vw,56px)] font-bold leading-[1.05] tracking-[-0.03em]">
+          <div className="text-[15px] font-bold text-brand">{t("eyebrow")}</div>
+          <h2 className="text-[clamp(24px,3vw,32px)] font-bold leading-[1.05] tracking-[-0.02em]">
             {t("title")}
           </h2>
           <p className="text-[18px] leading-[1.6] text-on-dark">{t("text")}</p>
@@ -168,9 +168,9 @@ function WhySection() {
           {WHY_ITEMS.map((key, i) => (
             <div
               key={key}
-              className="flex flex-col gap-2.5 rounded-xl border border-line-dark p-6"
+              className="flex flex-col gap-2.5 border border-line-dark p-6"
             >
-              <span className="font-mono text-[13px] text-brand">
+              <span className="text-[13px] text-brand">
                 {String(i + 1).padStart(2, "0")}
               </span>
               <h3 className="text-[21px] font-bold">{t(`items.${key}.title`)}</h3>
@@ -204,12 +204,12 @@ function TwoPaths() {
 
   return (
     <section className="container-page section-px section-py flex flex-col gap-10">
-      <h2 className="text-[clamp(30px,3.6vw,48px)] font-bold tracking-[-0.03em]">
+      <h2 className="text-[clamp(24px,3vw,32px)] font-bold tracking-[-0.02em]">
         {t("title")}
       </h2>
       <div className="flex flex-wrap gap-6">
-        <div className="flex min-w-0 flex-[1_1_420px] flex-col gap-5 rounded-2xl border-[1.5px] border-ink bg-white p-[clamp(24px,4vw,36px)]">
-          <span className="self-start rounded-full bg-brand px-3.5 py-1.5 text-[13px] font-semibold">
+        <div className="flex min-w-0 flex-[1_1_420px] flex-col gap-5 border-[1.5px] border-ink bg-white p-[clamp(24px,4vw,36px)]">
+          <span className="self-start bg-brand px-3.5 py-1.5 text-[13px] font-semibold">
             {tp("home")}
           </span>
           <h3 className="text-[clamp(24px,3vw,30px)] font-bold leading-[1.1]">
@@ -223,8 +223,8 @@ function TwoPaths() {
             {t("home.cta")}
           </Link>
         </div>
-        <div className="flex min-w-0 flex-[1_1_420px] flex-col gap-5 rounded-2xl border-[1.5px] border-ink bg-ink p-[clamp(24px,4vw,36px)] text-cream">
-          <span className="self-start rounded-full bg-cream px-3.5 py-1.5 text-[13px] font-semibold text-ink">
+        <div className="flex min-w-0 flex-[1_1_420px] flex-col gap-5 border-[1.5px] border-ink bg-ink p-[clamp(24px,4vw,36px)] text-cream">
+          <span className="self-start bg-cream px-3.5 py-1.5 text-[13px] font-semibold text-ink">
             {tp("shop")}
           </span>
           <h3 className="text-[clamp(24px,3vw,30px)] font-bold leading-[1.1]">
@@ -249,8 +249,8 @@ function LeadMagnet() {
   return (
     <section id="start" className="scroll-mt-4 bg-brand">
       <div className="container-page section-px flex flex-col gap-4 py-[clamp(48px,7vw,72px)]">
-        <div className="eyebrow">{t("eyebrow")}</div>
-        <h2 className="max-w-[820px] text-[clamp(30px,3.4vw,46px)] font-bold leading-[1.05] tracking-[-0.03em]">
+        <div className="text-[15px] font-bold">{t("eyebrow")}</div>
+        <h2 className="max-w-[820px] text-[clamp(24px,3vw,32px)] font-bold leading-[1.05] tracking-[-0.02em]">
           {t("title")}
         </h2>
         <p className="text-[18px] leading-[1.5]">{t("text")}</p>
@@ -274,8 +274,8 @@ function Plans({ products }: { products: ShopProduct[] }) {
     <section id="plans" className="container-page section-px section-py flex flex-col gap-9">
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div className="flex flex-col gap-2.5">
-          <div className="eyebrow text-ink-muted">{t("eyebrow")}</div>
-          <h2 className="text-[clamp(30px,3.4vw,46px)] font-bold tracking-[-0.03em]">
+          <div className="text-[15px] font-bold text-ink-muted">{t("eyebrow")}</div>
+          <h2 className="text-[clamp(24px,3vw,32px)] font-bold tracking-[-0.02em]">
             {t("title")}
           </h2>
         </div>
@@ -304,8 +304,8 @@ function RealJobs() {
     <section className="border-t border-border bg-white">
       <div className="container-page section-px section-py flex flex-col gap-9">
         <div className="flex flex-col gap-2.5">
-          <div className="eyebrow text-ink-muted">{t("eyebrow")}</div>
-          <h2 className="text-[clamp(30px,3.4vw,46px)] font-bold tracking-[-0.03em]">
+          <div className="text-[15px] font-bold text-ink-muted">{t("eyebrow")}</div>
+          <h2 className="text-[clamp(24px,3vw,32px)] font-bold tracking-[-0.02em]">
             {t("title")}
           </h2>
         </div>
@@ -313,7 +313,7 @@ function RealJobs() {
           {REAL_JOB_PHOTOS.map((photo) => (
             <div
               key={photo.src}
-              className="relative aspect-[4/3] overflow-hidden rounded-xl bg-sand"
+              className="relative aspect-[4/3] overflow-hidden bg-sand"
             >
               <Image
                 src={photo.src}
@@ -338,7 +338,7 @@ function AboutTeaser() {
       id="about"
       className="container-page section-px section-py flex flex-wrap items-center gap-12"
     >
-      <div className="relative aspect-square w-full max-w-[360px] flex-[0_1_360px] overflow-hidden rounded-2xl bg-sand">
+      <div className="relative aspect-square w-full max-w-[360px] flex-[0_1_360px] overflow-hidden bg-sand">
         <Image
           src="/images/workshop/hero-centered.jpg"
           alt={t("portraitAlt")}
@@ -348,7 +348,7 @@ function AboutTeaser() {
         />
       </div>
       <div className="flex min-w-0 flex-[1_1_480px] flex-col gap-[18px]">
-        <h2 className="text-[clamp(30px,3.4vw,46px)] font-bold tracking-[-0.03em]">
+        <h2 className="text-[clamp(24px,3vw,32px)] font-bold tracking-[-0.02em]">
           {t("title")}
         </h2>
         <p className="text-[18px] leading-[1.6] text-ink-soft">{t("p1")}</p>
@@ -356,13 +356,13 @@ function AboutTeaser() {
         <div className="mt-1.5 flex flex-wrap gap-3">
           <Link
             href="/build-at-home"
-            className="inline-flex min-h-11 items-center rounded-[10px] bg-brand px-[22px] py-3 font-semibold text-ink hover:text-ink"
+            className="inline-flex min-h-11 items-center bg-brand px-[22px] py-3 font-semibold text-ink hover:text-ink"
           >
             {t("homeCta")}
           </Link>
           <Link
             href="/own-shop"
-            className="inline-flex min-h-11 items-center rounded-[10px] bg-ink px-[22px] py-3 font-semibold text-cream hover:text-cream"
+            className="inline-flex min-h-11 items-center bg-ink px-[22px] py-3 font-semibold text-cream hover:text-cream"
           >
             {t("shopCta")}
           </Link>

@@ -46,7 +46,7 @@ export default function Header() {
     <Link
       href="/cart"
       aria-label={t("cartAria", { count: cartCount })}
-      className="relative inline-flex h-11 w-11 items-center justify-center rounded-lg border border-[#d6d0c0] text-ink hover:text-ink"
+      className="relative inline-flex h-11 w-11 items-center justify-center border border-[#d6d0c0] text-ink hover:text-ink"
     >
       <CartIcon />
       {cartCount > 0 && (
@@ -94,7 +94,7 @@ export default function Header() {
               row, and the top bar already carries the same link. */}
           <Link
             href={STARTER_FORM_HREF}
-            className="hidden min-h-11 items-center whitespace-nowrap rounded-lg bg-ink px-[18px] font-semibold text-cream hover:text-cream 2xl:inline-flex"
+            className="hidden min-h-11 items-center whitespace-nowrap bg-ink px-[18px] font-semibold text-cream hover:text-cream 2xl:inline-flex"
           >
             {t("getFreeList")}
           </Link>
@@ -106,7 +106,7 @@ export default function Header() {
             aria-expanded={mobileOpen}
             aria-controls="mobile-menu"
             onClick={() => setMobileOpen((open) => !open)}
-            className="inline-flex h-11 w-11 cursor-pointer items-center justify-center rounded-lg border border-[#d6d0c0] text-ink xl:hidden"
+            className="inline-flex h-11 w-11 cursor-pointer items-center justify-center border border-[#d6d0c0] text-ink xl:hidden"
           >
             <svg
               width="20"
@@ -166,7 +166,7 @@ export default function Header() {
             <Link
               href={STARTER_FORM_HREF}
               onClick={() => setMobileOpen(false)}
-              className="flex min-h-12 items-center justify-center rounded-lg bg-ink px-5 font-semibold text-cream hover:text-cream"
+              className="flex min-h-12 items-center justify-center bg-ink px-5 font-semibold text-cream hover:text-cream"
             >
               {t("getFreeList")}
             </Link>

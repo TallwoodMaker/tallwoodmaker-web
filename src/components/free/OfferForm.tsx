@@ -49,7 +49,7 @@ export default function OfferForm({
       <input type="hidden" name="offer" value={offer} />
       {token && <input type="hidden" name="token" value={token} />}
       {addon && (
-        <label className="flex min-h-11 cursor-pointer items-start gap-2.5 rounded-[10px] border-[1.5px] border-ink bg-cream p-3.5 text-[15px] leading-[1.45]">
+        <label className="flex min-h-11 cursor-pointer items-start gap-2.5 border-[1.5px] border-ink bg-cream p-3.5 text-[15px] leading-[1.45]">
           <input
             type="checkbox"
             name="addon"
@@ -67,12 +67,12 @@ export default function OfferForm({
       <button
         type="submit"
         disabled={pending}
-        className="min-h-[52px] cursor-pointer self-start rounded-[10px] bg-ink px-7 text-[16px] font-semibold text-cream disabled:cursor-default disabled:opacity-70"
+        className="min-h-[52px] cursor-pointer self-start bg-ink px-7 text-[16px] font-semibold text-cream disabled:cursor-default disabled:opacity-70"
       >
         {pending ? "Redirecting…" : `Get it for ${formatPrice("en", total)}`}
       </button>
       {state.status === "error" && (
-        <p role="alert" className="text-[14px] font-medium text-link">
+        <p role="alert" className="text-[14px] font-medium text-ink">
           {state.message}
         </p>
       )}

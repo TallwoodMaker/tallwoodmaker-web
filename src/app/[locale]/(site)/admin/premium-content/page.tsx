@@ -28,7 +28,7 @@ export default async function AdminPremiumContentPage({
       <section className="container-page section-px flex min-h-[60vh] flex-col items-center justify-center gap-6 text-center">
         <h1 className="text-2xl font-bold">Admin sign-in</h1>
         {error === "link_expired" && (
-          <p className="max-w-[380px] text-[15px] text-link">
+          <p className="max-w-[380px] text-[15px] text-ink">
             That link expired or was already used. Request a new one below.
           </p>
         )}
@@ -58,16 +58,16 @@ export default async function AdminPremiumContentPage({
       <div className="mb-8 flex items-center justify-between">
         <h1 className="text-2xl font-bold">Premium Content</h1>
         <div className="flex gap-5">
-          <Link href="/admin/leads" className="text-sm text-link">
+          <Link href="/admin/leads" className="text-sm underline">
             Leads →
           </Link>
-          <Link href="/premium" className="text-sm text-link">
+          <Link href="/premium" className="text-sm underline">
             View member page →
           </Link>
         </div>
       </div>
 
-      <div className="mb-10 rounded-md border border-border p-6">
+      <div className="mb-10 border border-border p-6">
         <h2 className="mb-4 text-lg font-semibold">
           {editingEntry ? `Edit "${editingEntry.title}"` : "Add new entry"}
         </h2>

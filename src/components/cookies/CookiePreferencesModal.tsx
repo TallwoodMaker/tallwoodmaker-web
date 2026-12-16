@@ -23,12 +23,12 @@ function ToggleSwitch({
       aria-label={label}
       disabled={disabled}
       onClick={() => onChange?.(!checked)}
-      className={`relative h-6 w-11 flex-none rounded-full transition-colors ${
+      className={`relative h-6 w-11 flex-none ${
         checked ? "bg-brand" : "bg-ink/20"
       } ${disabled ? "cursor-not-allowed opacity-60" : "cursor-pointer"}`}
     >
       <span
-        className={`absolute top-0.5 h-5 w-5 rounded-full bg-cream transition-transform ${
+        className={`absolute top-0.5 h-5 w-5 bg-cream ${
           checked ? "translate-x-[22px]" : "translate-x-0.5"
         }`}
       />
@@ -91,7 +91,7 @@ export default function CookiePreferencesModal() {
         role="dialog"
         aria-modal="true"
         aria-labelledby="cookie-preferences-title"
-        className="w-full max-w-[480px] rounded-md bg-cream p-6 shadow-xl"
+        className="w-full max-w-[480px] bg-cream p-6"
       >
         <h2 id="cookie-preferences-title" className="mb-1 text-xl font-bold">
           {t("modalTitle")}
@@ -142,21 +142,21 @@ export default function CookiePreferencesModal() {
           <button
             type="button"
             onClick={rejectNonEssential}
-            className="cursor-pointer rounded-full border border-border px-5 py-2.5 text-[14px] font-semibold text-ink"
+            className="cursor-pointer border border-border px-5 py-2.5 text-[14px] font-semibold text-ink"
           >
             {t("reject")}
           </button>
           <button
             type="button"
             onClick={() => savePreferences({ analytics, marketing })}
-            className="cursor-pointer rounded-full border border-ink px-5 py-2.5 text-[14px] font-semibold text-ink"
+            className="cursor-pointer border border-ink px-5 py-2.5 text-[14px] font-semibold text-ink"
           >
             {t("save")}
           </button>
           <button
             type="button"
             onClick={acceptAll}
-            className="cursor-pointer rounded-full bg-brand px-5 py-2.5 text-[14px] font-bold text-ink"
+            className="cursor-pointer bg-brand px-5 py-2.5 text-[14px] font-bold text-ink"
           >
             {t("accept")}
           </button>

@@ -17,8 +17,8 @@ export function CourseTeaserCard({ course }: { course: LaunchWaitlist["key"] }) 
   const deliveryBy = formatLongDate(useLocale(), AI_PRESALE.deliveryBy);
 
   return (
-    <div className="flex min-w-0 flex-col gap-3 rounded-2xl border-[1.5px] border-ink bg-white p-[clamp(24px,4vw,32px)]">
-      <span className="self-start rounded-full bg-ink px-3.5 py-1.5 text-[13px] font-semibold text-brand">
+    <div className="flex min-w-0 flex-col gap-3 border-[1.5px] border-ink bg-white p-[clamp(24px,4vw,32px)]">
+      <span className="self-start bg-ink px-3.5 py-1.5 text-[13px] font-semibold text-brand">
         {t("opens", { deliveryBy })}
       </span>
       <h3 className="text-[clamp(22px,2.6vw,28px)] font-bold leading-[1.1]">
@@ -45,7 +45,7 @@ export default function ComingCourses({
 
   return (
     <section className="container-page section-px flex flex-col gap-8 pb-[clamp(56px,8vw,88px)]">
-      <h2 className="text-[clamp(26px,3vw,38px)] font-bold tracking-[-0.03em]">
+      <h2 className="text-[clamp(24px,3vw,32px)] font-bold tracking-[-0.02em]">
         {t("title")}
       </h2>
       <div className="grid grid-cols-1 gap-6 md:grid-cols-2">

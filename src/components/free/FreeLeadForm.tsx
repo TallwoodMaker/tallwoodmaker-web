@@ -98,12 +98,12 @@ export default function FreeLeadForm({ source }: { source: FreeSource }) {
             placeholder={t("placeholder")}
             aria-invalid={hasError || undefined}
             aria-describedby={hasError ? errorId : undefined}
-            className="h-[52px] min-w-0 flex-[1_1_240px] rounded-[10px] border-[1.5px] border-ink bg-white px-4 text-[16px] text-ink placeholder:text-ink-muted"
+            className="h-[52px] min-w-0 flex-[1_1_240px] border-[1.5px] border-ink bg-white px-4 text-[16px] text-ink placeholder:text-ink-muted"
           />
           <button
             type="submit"
             disabled={pending}
-            className="h-[52px] cursor-pointer rounded-[10px] bg-ink px-6 text-[16px] font-semibold text-cream disabled:cursor-default disabled:opacity-70"
+            className="h-[52px] cursor-pointer bg-ink px-6 text-[16px] font-semibold text-cream disabled:cursor-default disabled:opacity-70"
           >
             {pending ? t("sending") : "Send me the PDF"}
           </button>

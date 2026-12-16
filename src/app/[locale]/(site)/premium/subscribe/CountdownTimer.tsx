@@ -47,7 +47,7 @@ export default function CountdownTimer({ target }: { target: string }) {
       {UNITS.map((unit) => (
         <div
           key={unit}
-          className="w-[70px] rounded-md border border-border bg-cream px-2 py-4 text-center sm:w-[92px]"
+          className="w-[70px] border border-border bg-cream px-2 py-4 text-center sm:w-[92px]"
         >
           <div className="text-[clamp(26px,5vw,40px)] font-extrabold leading-none tabular-nums">
             {String(display[unit]).padStart(2, "0")}

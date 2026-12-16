@@ -51,10 +51,10 @@ function OwnShop() {
       <section className="bg-ink text-cream">
         <div className="container-page section-px flex flex-wrap items-center gap-14 pb-[clamp(56px,8vw,88px)] pt-[clamp(48px,7vw,80px)]">
           <div className="flex min-w-0 flex-[1_1_560px] flex-col gap-[22px]">
-            <span className="self-start rounded-full bg-cream px-3.5 py-1.5 text-[13px] font-semibold text-ink">
+            <span className="self-start bg-cream px-3.5 py-1.5 text-[13px] font-semibold text-ink">
               {t("badge")}
             </span>
-            <h1 className="text-[clamp(38px,5vw,68px)] font-bold leading-[1.03] tracking-[-0.03em]">
+            <h1 className="text-[clamp(34px,4.6vw,56px)] font-bold leading-[1.03] tracking-[-0.02em]">
               {t.rich("title", {
                 mark: (chunks) => <span className="text-brand">{chunks}</span>,
               })}
@@ -65,19 +65,19 @@ function OwnShop() {
             <div className="mt-1.5 flex flex-wrap gap-3">
               <a
                 href="#roadmap"
-                className="inline-flex min-h-11 items-center rounded-[10px] bg-brand px-[22px] py-3 font-semibold text-ink hover:text-ink"
+                className="inline-flex min-h-11 items-center bg-brand px-[22px] py-3 font-semibold text-ink hover:text-ink"
               >
                 {t("ctaSteps")}
               </a>
               <a
                 href="#products"
-                className="inline-flex min-h-11 items-center rounded-[10px] border-[1.5px] border-cream px-[22px] py-3 font-semibold text-cream hover:text-cream"
+                className="inline-flex min-h-11 items-center border-[1.5px] border-cream px-[22px] py-3 font-semibold text-cream hover:text-cream"
               >
                 {t("ctaTools")}
               </a>
             </div>
           </div>
-          <div className="relative aspect-[4/3] min-w-0 flex-[1_1_380px] overflow-hidden rounded-2xl">
+          <div className="relative aspect-[4/3] min-w-0 flex-[1_1_380px] overflow-hidden">
             <Image
               src="/images/workshop/workshop-9.jpg"
               alt={t("photoAlt")}
@@ -95,8 +95,8 @@ function OwnShop() {
         className="container-page section-px flex scroll-mt-4 flex-col gap-9 py-[clamp(56px,8vw,88px)]"
       >
         <div className="flex flex-col gap-2.5">
-          <div className="eyebrow text-ink-muted">{t("roadmapEyebrow")}</div>
-          <h2 className="text-[clamp(30px,3.4vw,46px)] font-bold tracking-[-0.03em]">
+          <div className="text-[15px] font-bold text-ink-muted">{t("roadmapEyebrow")}</div>
+          <h2 className="text-[clamp(24px,3vw,32px)] font-bold tracking-[-0.02em]">
             {t("roadmapTitle")}
           </h2>
         </div>
@@ -110,14 +110,14 @@ function OwnShop() {
             return (
               <li
                 key={step.key}
-                className={`flex flex-col gap-2.5 rounded-[14px] p-[26px] ${
+                className={`flex flex-col gap-2.5 p-[26px] ${
                   ownTool
                     ? "border-[1.5px] border-ink bg-brand"
                     : "border border-border bg-white"
                 }`}
               >
                 <span
-                  className={`font-mono text-[13px] uppercase ${ownTool ? "" : "text-ink-muted"}`}
+                  className={`text-[13px] uppercase ${ownTool ? "" : "text-ink-muted"}`}
                 >
                   {ownTool
                     ? t("ownToolLabel", { number })
@@ -165,7 +165,7 @@ function OwnShop() {
 
       <section id="products" className="scroll-mt-4 border-y border-border bg-white">
         <div className="container-page section-px flex flex-col gap-8 py-[clamp(56px,8vw,88px)]">
-          <h2 className="text-[clamp(30px,3.4vw,46px)] font-bold tracking-[-0.03em]">
+          <h2 className="text-[clamp(24px,3vw,32px)] font-bold tracking-[-0.02em]">
             {t("productsTitle")}
           </h2>
           <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
@@ -189,9 +189,9 @@ function OwnShop() {
               href={MEBCUT_URL}
               target="_blank"
               rel="noopener"
-              className="group flex flex-col gap-2.5 rounded-[14px] border border-border bg-cream p-6 text-ink hover:text-ink"
+              className="group flex flex-col gap-2.5 border border-border bg-cream p-6 text-ink hover:text-ink"
             >
-              <span className="font-mono text-[12px] uppercase text-ink-muted">
+              <span className="text-[12px] uppercase text-ink-muted">
                 {t("mebcut.label")}
               </span>
               <span className="font-display text-[22px] font-bold group-hover:underline">
@@ -211,10 +211,10 @@ function OwnShop() {
       </div>
 
       <section id="waitlist" className="container-page section-px scroll-mt-4 pb-[clamp(56px,8vw,88px)]">
-        <div className="flex flex-wrap items-center gap-9 rounded-[20px] bg-ink p-[clamp(24px,5vw,48px)] text-cream">
+        <div className="flex flex-wrap items-center gap-9 bg-ink p-[clamp(24px,5vw,48px)] text-cream">
           <div className="flex min-w-0 flex-[1_1_480px] flex-col gap-3.5">
-            <div className="eyebrow text-brand">{tw("label")}</div>
-            <h2 className="text-[clamp(28px,3.2vw,42px)] font-bold leading-[1.08] tracking-[-0.03em]">
+            <div className="text-[15px] font-bold text-brand">{tw("label")}</div>
+            <h2 className="text-[clamp(24px,3vw,32px)] font-bold leading-[1.08] tracking-[-0.02em]">
               {tw("title")}
             </h2>
             <p className="text-[17px] leading-[1.55] text-on-dark">
@@ -224,7 +224,7 @@ function OwnShop() {
           <div className="min-w-0 flex-[1_1_380px]">
             <Link
               href="/workshop"
-              className="inline-flex min-h-[52px] w-full items-center justify-center rounded-[10px] bg-brand px-6 text-[17px] font-bold text-ink hover:text-ink"
+              className="inline-flex min-h-[52px] w-full items-center justify-center bg-brand px-6 text-[17px] font-bold text-ink hover:text-ink"
             >
               {tw("form.submit")} →
             </Link>

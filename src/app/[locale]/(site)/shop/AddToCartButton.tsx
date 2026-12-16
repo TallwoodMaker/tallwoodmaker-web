@@ -18,7 +18,7 @@ export default function AddToCartButton({
     <button
       type="button"
       onClick={() => toggle(productId)}
-      className={`min-h-11 w-full cursor-pointer rounded-[10px] font-bold transition-colors ${
+      className={`min-h-11 w-full cursor-pointer font-bold ${
         compact ? "px-3 py-2 text-[13px]" : "px-7 py-3.5 text-[15px]"
       } ${
         inCart

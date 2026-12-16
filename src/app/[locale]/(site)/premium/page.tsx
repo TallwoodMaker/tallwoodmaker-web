@@ -70,10 +70,10 @@ export default async function PremiumPage({ params }: PageProps<"/[locale]/premi
   return (
     <>
       <section className="container-page section-px pb-10 pt-[clamp(24px,5vw,64px)]">
-        <span className="mb-5 inline-block rounded-full bg-ink px-4 py-1.5 text-[13px] font-bold uppercase tracking-[0.03em] text-brand">
+        <span className="mb-5 inline-block bg-ink px-4 py-1.5 text-[13px] font-bold uppercase tracking-[0.03em] text-brand">
           {t("badge")}
         </span>
-        <h1 className="mb-4 text-[clamp(36px,5vw,56px)] font-bold leading-[1.05] tracking-[-0.03em]">
+        <h1 className="mb-4 text-[clamp(36px,5vw,56px)] font-bold leading-[1.05] tracking-[-0.02em]">
           {t("title")}
         </h1>
         <p className="max-w-[560px] text-[17px] leading-[1.6] text-ink-muted">
@@ -92,7 +92,7 @@ export default async function PremiumPage({ params }: PageProps<"/[locale]/premi
           {announcements.length > 0 && (
             <section className="container-page section-px mb-12">
               <h2 className="mb-4 text-xl font-bold">{t("announcements")}</h2>
-              <div className="grid gap-3 rounded-md bg-ink p-5 text-brand">
+              <div className="grid gap-3 bg-ink p-5 text-brand">
                 {announcements.map((entry) => (
                   <div key={entry.id}>
                     <div className="font-semibold">{entry.title}</div>

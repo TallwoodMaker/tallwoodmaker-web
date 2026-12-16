@@ -27,13 +27,13 @@ export default function ContentList({
       {entries.map((entry, index) => (
         <div
           key={entry.id}
-          className="flex flex-wrap items-center justify-between gap-3 rounded-md border border-border p-4"
+          className="flex flex-wrap items-center justify-between gap-3 border border-border p-4"
         >
           <div className="min-w-[200px]">
             <div className="flex items-center gap-2">
               <span className="font-semibold">{entry.title}</span>
               <span
-                className={`rounded-full px-2 py-0.5 text-[11px] font-bold uppercase tracking-[0.04em] ${
+                className={`px-2 py-0.5 text-[11px] font-bold uppercase tracking-[0.04em] ${
                   entry.published
                     ? "bg-brand text-ink"
                     : "bg-ink/10 text-ink-muted"
@@ -55,7 +55,7 @@ export default function ContentList({
                 type="submit"
                 disabled={index === 0}
                 aria-label="Move up"
-                className="rounded border border-border px-2.5 py-1.5 text-[13px] disabled:cursor-default disabled:opacity-30"
+                className="border border-border px-2.5 py-1.5 text-[13px] disabled:cursor-default disabled:opacity-30"
               >
                 ↑
               </button>
@@ -67,7 +67,7 @@ export default function ContentList({
                 type="submit"
                 disabled={index === entries.length - 1}
                 aria-label="Move down"
-                className="rounded border border-border px-2.5 py-1.5 text-[13px] disabled:cursor-default disabled:opacity-30"
+                className="border border-border px-2.5 py-1.5 text-[13px] disabled:cursor-default disabled:opacity-30"
               >
                 ↓
               </button>
@@ -75,7 +75,7 @@ export default function ContentList({
 
             <Link
               href={`/admin/premium-content?edit=${entry.id}`}
-              className="rounded border border-border px-3 py-1.5 text-[13px] font-semibold text-ink"
+              className="border border-border px-3 py-1.5 text-[13px] font-semibold text-ink"
             >
               Edit
             </Link>
@@ -91,7 +91,7 @@ export default function ContentList({
               <input type="hidden" name="id" value={entry.id} />
               <button
                 type="submit"
-                className="rounded border border-border px-3 py-1.5 text-[13px] font-semibold text-link"
+                className="border border-border px-3 py-1.5 text-[13px] font-semibold text-ink"
               >
                 Delete
               </button>

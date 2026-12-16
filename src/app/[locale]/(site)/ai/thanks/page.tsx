@@ -60,7 +60,7 @@ export default async function AiThanksPage({
         <WaitlistLeadPixel source={LAUNCH_WAITLISTS.ai.source} />
       )}
       <section className="container-page section-px flex max-w-[860px] flex-col gap-4 py-[clamp(32px,6vw,56px)]">
-        <h1 className="text-[clamp(30px,4.4vw,46px)] font-bold leading-[1.08] tracking-[-0.03em]">
+        <h1 className="text-[clamp(30px,4.4vw,46px)] font-bold leading-[1.08] tracking-[-0.02em]">
           {t("title")}
         </h1>
       </section>
@@ -68,7 +68,7 @@ export default async function AiThanksPage({
       {showOffer && product && (
         <section className="bg-brand">
           <div className="container-page section-px max-w-[860px] py-[clamp(32px,5vw,56px)]">
-            <div className="flex flex-col gap-4 rounded-[14px] bg-white p-[clamp(20px,4vw,32px)]">
+            <div className="flex flex-col gap-4 bg-white p-[clamp(20px,4vw,32px)]">
               <h2 className="text-[clamp(24px,3vw,32px)] font-bold leading-[1.1] tracking-[-0.02em]">
                 {t("offerTitle")}
               </h2>

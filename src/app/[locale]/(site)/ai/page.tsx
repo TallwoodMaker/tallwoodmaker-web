@@ -66,10 +66,10 @@ async function AiPresalePage({
   return (
     <>
       <section className="container-page section-px flex max-w-[860px] flex-col gap-6 pb-8 pt-[clamp(40px,7vw,72px)]">
-        <p className="self-start rounded-full bg-ink px-4 py-1.5 text-[13px] font-bold tracking-[0.03em] text-brand">
+        <p className="self-start bg-ink px-4 py-1.5 text-[13px] font-bold tracking-[0.03em] text-brand">
           {t("name")}
         </p>
-        <h1 className="text-[clamp(38px,5.6vw,64px)] font-bold leading-[1.03] tracking-[-0.03em]">
+        <h1 className="text-[clamp(34px,4.6vw,56px)] font-bold leading-[1.03] tracking-[-0.02em]">
           {t("presale.title")}
         </h1>
         <p className="text-[18px] leading-[1.55] text-ink-soft">
@@ -90,8 +90,8 @@ async function AiPresalePage({
         id="offer"
         className="container-page section-px max-w-[860px] scroll-mt-24 pb-[clamp(40px,6vw,64px)]"
       >
-        <div className="flex flex-col gap-5 rounded-[14px] border border-border bg-white p-[clamp(20px,4vw,36px)]">
-          <h2 className="text-[clamp(26px,3.4vw,36px)] font-bold leading-[1.1] tracking-[-0.02em]">
+        <div className="flex flex-col gap-5 border border-border bg-white p-[clamp(20px,4vw,36px)]">
+          <h2 className="text-[clamp(24px,3vw,32px)] font-bold leading-[1.1] tracking-[-0.02em]">
             {t("presale.offerTitle")}
           </h2>
           <p className="text-[17px] leading-[1.55] text-ink-soft">
@@ -133,7 +133,7 @@ async function AiPresalePage({
               })}
             </p>
           </div>
-          <p className="rounded-[10px] bg-sand px-4 py-3 text-[15px] leading-[1.55]">
+          <p className="bg-sand px-4 py-3 text-[15px] leading-[1.55]">
             {t("presale.guarantee", { deliveryBy })}
           </p>
           <PresaleCheckoutForm
@@ -179,7 +179,7 @@ function BrandsCard() {
   const tb = useTranslations("forBrands");
   return (
     <section className="container-page section-px max-w-[860px] py-[clamp(40px,6vw,64px)]">
-      <div className="flex flex-col gap-3 rounded-[14px] border border-border bg-white p-[clamp(20px,4vw,32px)]">
+      <div className="flex flex-col gap-3 border border-border bg-white p-[clamp(20px,4vw,32px)]">
         <h2 className="text-[clamp(22px,2.6vw,28px)] font-bold leading-[1.1] tracking-[-0.02em]">
           {t("brands.title")}
         </h2>
@@ -205,10 +205,10 @@ function Ai() {
   return (
     <>
       <section className="container-page section-px flex max-w-[860px] flex-col gap-6 py-[clamp(40px,7vw,72px)]">
-        <p className="self-start rounded-full bg-ink px-4 py-1.5 text-[13px] font-bold tracking-[0.03em] text-brand">
+        <p className="self-start bg-ink px-4 py-1.5 text-[13px] font-bold tracking-[0.03em] text-brand">
           {t("name")}
         </p>
-        <h1 className="text-[clamp(38px,5.6vw,64px)] font-bold leading-[1.03] tracking-[-0.03em]">
+        <h1 className="text-[clamp(34px,4.6vw,56px)] font-bold leading-[1.03] tracking-[-0.02em]">
           {t("title")}
         </h1>
         <p className="text-[18px] leading-[1.55] text-ink-soft">

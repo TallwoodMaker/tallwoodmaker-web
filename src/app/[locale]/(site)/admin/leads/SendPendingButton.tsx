@@ -37,7 +37,7 @@ export default function SendPendingButton({
       <button
         type="submit"
         disabled={pending || pendingCount === 0 || !!disabledReason}
-        className="min-h-11 cursor-pointer rounded-[10px] bg-ink px-5 font-semibold text-cream disabled:cursor-default disabled:opacity-50"
+        className="min-h-11 cursor-pointer bg-ink px-5 font-semibold text-cream disabled:cursor-default disabled:opacity-50"
       >
         {pending ? "Sending…" : `Send starter list to pending (${pendingCount})`}
       </button>
@@ -47,7 +47,7 @@ export default function SendPendingButton({
       {state.message && (
         <span
           role="status"
-          className={`text-[14px] ${state.status === "error" ? "text-link" : "text-ink"}`}
+          className={`text-[14px] ${state.status === "error" ? "text-ink" : "text-ink"}`}
         >
           {state.message}
         </span>

@@ -51,7 +51,7 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
     <>
       <section className="container-page section-px section-py grid grid-cols-[repeat(auto-fit,minmax(min(340px,100%),1fr))] items-center gap-14">
         <div className="flex flex-col gap-5">
-          <h1 className="text-[clamp(36px,5vw,64px)] font-bold leading-[1.05] tracking-[-0.03em]">
+          <h1 className="text-[clamp(34px,4.6vw,56px)] font-bold leading-[1.05] tracking-[-0.02em]">
             {t("title")}
           </h1>
           <p className="max-w-[560px] text-[18px] leading-[1.6] text-ink-soft">
@@ -63,19 +63,19 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
           <div className="mt-1.5 flex flex-wrap gap-3">
             <Link
               href="/build-at-home"
-              className="inline-flex min-h-11 items-center rounded-[10px] bg-brand px-[22px] py-3 font-semibold text-ink hover:text-ink"
+              className="inline-flex min-h-11 items-center bg-brand px-[22px] py-3 font-semibold text-ink hover:text-ink"
             >
               {th("homeCta")}
             </Link>
             <Link
               href="/own-shop"
-              className="inline-flex min-h-11 items-center rounded-[10px] bg-ink px-[22px] py-3 font-semibold text-cream hover:text-cream"
+              className="inline-flex min-h-11 items-center bg-ink px-[22px] py-3 font-semibold text-cream hover:text-cream"
             >
               {th("shopCta")}
             </Link>
           </div>
         </div>
-        <div className="relative aspect-[4/5] w-full overflow-hidden rounded-2xl bg-sand">
+        <div className="relative aspect-[4/5] w-full overflow-hidden bg-sand">
           <Image
             src="/images/workshop/hero-centered.jpg"
             alt={t("photoAlt")}
@@ -102,7 +102,7 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
       </section>
 
       <section className="container-page section-px section-py border-t border-border">
-        <div className="relative aspect-[16/7] w-full overflow-hidden rounded-2xl">
+        <div className="relative aspect-[16/7] w-full overflow-hidden">
           <Image
             src="/images/workshop/workshop-9.jpg"
             alt={t("wideAlt")}
@@ -114,7 +114,7 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
       </section>
 
       <section className="container-page section-px section-py border-t border-border">
-        <h2 className="mb-4 text-[clamp(28px,4vw,40px)] font-bold leading-[1.1] tracking-[-0.03em]">
+        <h2 className="mb-4 text-[clamp(24px,3vw,32px)] font-bold leading-[1.1] tracking-[-0.02em]">
           {t("galleryTitle")}
         </h2>
         <p className="mb-10 max-w-[560px] text-[17px] leading-[1.6] text-ink-muted">
@@ -123,7 +123,7 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
         <div className="grid grid-cols-[repeat(auto-fit,minmax(min(280px,100%),1fr))] gap-x-6 gap-y-8">
           {GALLERY_ITEMS.map((item) => (
             <div key={item.src}>
-              <div className="relative mb-3.5 aspect-[4/3] overflow-hidden rounded-xl">
+              <div className="relative mb-3.5 aspect-[4/3] overflow-hidden">
                 <Image
                   src={item.src}
                   alt={t(`galleryItems.${item.key}.alt`)}
@@ -144,7 +144,7 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
       </section>
 
       <section id="video" className="container-page section-px section-py border-t border-border">
-        <h2 className="mb-4 text-[clamp(28px,4vw,40px)] font-bold leading-[1.1] tracking-[-0.03em]">
+        <h2 className="mb-4 text-[clamp(24px,3vw,32px)] font-bold leading-[1.1] tracking-[-0.02em]">
           {t("videoTitle")}
         </h2>
         <p className="mb-10 max-w-[560px] text-[17px] leading-[1.6] text-ink-muted">
@@ -166,12 +166,12 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
                   rel="noopener noreferrer"
                   className="group text-ink hover:text-ink"
                 >
-                  <div className="mb-3 aspect-video overflow-hidden rounded-xl">
+                  <div className="mb-3 aspect-video overflow-hidden">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
                       src={video.thumbnail}
                       alt={video.title}
-                      className="h-full w-full object-cover transition-transform group-hover:scale-105"
+                      className="h-full w-full object-cover"
                     />
                   </div>
                   <div className="text-[15px] font-semibold">{video.title}</div>
@@ -183,7 +183,7 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
               href="https://youtube.com/@tallwoodmaker"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex flex-wrap items-center justify-between gap-4 rounded-xl border border-border p-7 text-ink hover:text-ink"
+              className="flex flex-wrap items-center justify-between gap-4 border border-border p-7 text-ink hover:text-ink"
             >
               <div className="flex items-center gap-4">
                 <YouTubeIcon className="shrink-0 text-ink" />
@@ -206,7 +206,7 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
             href="https://instagram.com/tallwoodmaker"
             target="_blank"
             rel="noopener noreferrer"
-            className="flex flex-wrap items-center justify-between gap-4 rounded-xl border border-border p-7 text-ink hover:text-ink"
+            className="flex flex-wrap items-center justify-between gap-4 border border-border p-7 text-ink hover:text-ink"
           >
             <div className="flex items-center gap-4">
               <InstagramIcon className="shrink-0 text-ink" />
@@ -227,7 +227,7 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
           </div>
           <Link
             href="/videos"
-            className="flex flex-wrap items-center justify-between gap-4 rounded-xl border border-border p-7 text-ink hover:text-ink"
+            className="flex flex-wrap items-center justify-between gap-4 border border-border p-7 text-ink hover:text-ink"
           >
             <div className="flex items-center gap-4">
               <TikTokIcon className="shrink-0 text-ink" />
@@ -240,7 +240,7 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
           </Link>
         </div>
 
-        <div className="flex flex-wrap items-center justify-between gap-4 rounded-xl border border-border p-7">
+        <div className="flex flex-wrap items-center justify-between gap-4 border border-border p-7">
           <div>
             <h3 className="mb-1.5 text-xl font-bold">Facebook</h3>
             <p className="text-[15px] text-ink-muted">{t("facebookText")}</p>
@@ -252,7 +252,7 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
       <section className="container-page section-px pb-[clamp(48px,7vw,80px)] text-center">
         <Link
           href="/videos"
-          className="inline-flex min-h-11 items-center rounded-[10px] bg-brand px-7 py-3.5 text-[15px] font-bold text-ink hover:text-ink"
+          className="inline-flex min-h-11 items-center bg-brand px-7 py-3.5 text-[15px] font-bold text-ink hover:text-ink"
         >
           {t("followBuild")}
         </Link>

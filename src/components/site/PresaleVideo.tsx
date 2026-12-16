@@ -25,7 +25,7 @@ export default function PresaleVideo({
 
   return (
     <div className="flex flex-col gap-2.5">
-      <div className="relative aspect-video w-full overflow-hidden rounded-[14px] bg-ink">
+      <div className="relative aspect-video w-full overflow-hidden bg-ink">
         {playing ? (
           <iframe
             src={`https://www.youtube-nocookie.com/embed/${encodeURIComponent(youtubeId)}?autoplay=1&rel=0`}
@@ -41,7 +41,7 @@ export default function PresaleVideo({
             onClick={() => setPlaying(true)}
             className="group absolute inset-0 flex cursor-pointer flex-col items-center justify-center gap-4 text-cream"
           >
-            <span className="flex h-[76px] w-[76px] items-center justify-center rounded-full bg-brand text-ink transition-transform group-hover:scale-105">
+            <span className="flex h-[76px] w-[76px] items-center justify-center bg-brand text-ink">
               <svg
                 aria-hidden="true"
                 viewBox="0 0 24 24"

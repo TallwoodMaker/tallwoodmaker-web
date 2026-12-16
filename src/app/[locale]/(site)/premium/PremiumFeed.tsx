@@ -16,7 +16,7 @@ const KNOWN_TYPES = ["article", "video", "plan_download", "announcement"];
 function TypeBadge({ type }: { type: string }) {
   const t = useTranslations("premium.types");
   return (
-    <span className="inline-block rounded-full bg-ink/10 px-2 py-0.5 text-[11px] font-bold uppercase tracking-[0.04em] text-ink-muted">
+    <span className="inline-block bg-ink/10 px-2 py-0.5 text-[11px] font-bold uppercase tracking-[0.04em] text-ink-muted">
       {KNOWN_TYPES.includes(type) ? t(type) : type}
     </span>
   );
@@ -41,7 +41,7 @@ export default function PremiumFeed({ entries }: { entries: FeedEntry[] }) {
               key={tab}
               type="button"
               onClick={() => setActiveTab(tab)}
-              className={`rounded-full px-4 py-2 text-[14px] font-semibold ${
+              className={`px-4 py-2 text-[14px] font-semibold ${
                 active
                   ? "bg-ink text-brand"
                   : "border border-border text-ink hover:border-ink"
@@ -58,7 +58,7 @@ export default function PremiumFeed({ entries }: { entries: FeedEntry[] }) {
       ) : (
         <div className="grid gap-8">
           {filtered.map((entry) => (
-            <div key={entry.id} className="rounded-md border border-border p-6">
+            <div key={entry.id} className="border border-border p-6">
               <div className="mb-2">
                 <TypeBadge type={entry.content_type} />
               </div>
@@ -70,7 +70,7 @@ export default function PremiumFeed({ entries }: { entries: FeedEntry[] }) {
               )}
 
               {entry.content_type === "video" && (
-                <div className="aspect-video overflow-hidden rounded-md">
+                <div className="aspect-video overflow-hidden">
                   {entry.video_embed_url ? (
                     <iframe
                       src={entry.video_embed_url}
@@ -95,11 +95,11 @@ export default function PremiumFeed({ entries }: { entries: FeedEntry[] }) {
                     <img
                       src={entry.thumbnail_url}
                       alt=""
-                      className="mb-4 max-h-[420px] w-full rounded-md object-cover"
+                      className="mb-4 max-h-[420px] w-full object-cover"
                     />
                   )}
                   <div
-                    className="text-[15px] leading-[1.6] text-ink [&_a]:text-link [&_h1]:mt-5 [&_h1]:text-xl [&_h1]:font-bold [&_h2]:mt-5 [&_h2]:text-lg [&_h2]:font-bold [&_h3]:mt-4 [&_h3]:font-semibold [&_img]:my-4 [&_img]:max-w-full [&_img]:rounded [&_li]:ml-5 [&_ol]:list-decimal [&_p]:mb-3 [&_ul]:list-disc [&_ul]:mb-3 first:[&>*]:mt-0"
+                    className="text-[15px] leading-[1.6] text-ink [&_a]:underline [&_h1]:mt-5 [&_h1]:text-xl [&_h1]:font-bold [&_h2]:mt-5 [&_h2]:text-lg [&_h2]:font-bold [&_h3]:mt-4 [&_h3]:font-semibold [&_img]:my-4 [&_img]:max-w-full [&_li]:ml-5 [&_ol]:list-decimal [&_p]:mb-3 [&_ul]:list-disc [&_ul]:mb-3 first:[&>*]:mt-0"
                     // Safe: bodyHtml is precomputed server-side with
                     // renderMarkdown (markdown-it, html:false) — raw
                     // author-supplied HTML is escaped, never executed.
@@ -111,7 +111,7 @@ export default function PremiumFeed({ entries }: { entries: FeedEntry[] }) {
               {entry.content_type === "plan_download" && (
                 <div>
                   {entry.thumbnail_url && (
-                    <div className="mb-3.5 aspect-video overflow-hidden rounded-md">
+                    <div className="mb-3.5 aspect-video overflow-hidden">
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img
                         src={entry.thumbnail_url}
@@ -125,7 +125,7 @@ export default function PremiumFeed({ entries }: { entries: FeedEntry[] }) {
                       href={entry.file_url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-block rounded bg-brand px-4 py-2 text-[14px] font-bold text-ink"
+                      className="inline-block bg-brand px-4 py-2 text-[14px] font-bold text-ink"
                     >
                       {t("download")}
                     </a>

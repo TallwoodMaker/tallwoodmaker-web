@@ -73,7 +73,7 @@ export default async function AdminLeadsPage() {
     return (
       <section className="container-page section-px flex min-h-[60vh] flex-col items-center justify-center gap-3 text-center">
         <h1 className="text-2xl font-bold">Not authorized</h1>
-        <Link href="/admin/premium-content" className="text-link">
+        <Link href="/admin/premium-content" className="underline">
           Sign in on the admin page →
         </Link>
       </section>
@@ -111,12 +111,12 @@ export default async function AdminLeadsPage() {
     <section className="container-page section-px py-[clamp(24px,5vw,64px)]">
       <div className="mb-8 flex items-center justify-between">
         <h1 className="text-2xl font-bold">Leads ({leads.length})</h1>
-        <Link href="/admin/premium-content" className="text-sm text-link">
+        <Link href="/admin/premium-content" className="text-sm underline">
           Premium content →
         </Link>
       </div>
 
-      <div className="mb-8 flex flex-col gap-2 rounded-xl border border-border bg-white p-5">
+      <div className="mb-8 flex flex-col gap-2 border border-border bg-white p-5">
         <p className="text-[14px] text-ink-muted">
           Newsletter consent (not unsubscribed): <strong className="text-ink">{consenting}</strong>
         </p>
@@ -131,10 +131,10 @@ export default async function AdminLeadsPage() {
       </div>
 
       {error && (
-        <p className="mb-6 text-link">Couldn&apos;t load leads: {error.message}</p>
+        <p className="mb-6 text-ink">Couldn&apos;t load leads: {error.message}</p>
       )}
 
-      <div className="mb-10 rounded-xl border border-border bg-white p-5">
+      <div className="mb-10 border border-border bg-white p-5">
         <h2 className="mb-1 font-semibold">2027 courses</h2>
         <p className="mb-4 text-[13px] text-ink-muted">
           People (emails), not rows. A waitlist counts everyone who joined
@@ -162,7 +162,7 @@ export default async function AdminLeadsPage() {
         </div>
       </div>
 
-      <div className="mb-10 rounded-xl border border-border bg-white p-5">
+      <div className="mb-10 border border-border bg-white p-5">
         <h2 className="mb-1 font-semibold">
           AI course pre-sale (founding members)
         </h2>
@@ -174,7 +174,7 @@ export default async function AdminLeadsPage() {
           share of buyers who joined the waitlist before paying.
         </p>
         {presale.revenue === null && (
-          <p className="mb-4 text-[14px] text-link">
+          <p className="mb-4 text-[14px] text-ink">
             Couldn&apos;t load the paid amounts from Stripe; revenue shows —.
           </p>
         )}
@@ -204,7 +204,7 @@ export default async function AdminLeadsPage() {
         </div>
       </div>
 
-      <div className="mb-10 rounded-xl border border-border bg-white p-5">
+      <div className="mb-10 border border-border bg-white p-5">
         <h2 className="mb-1 font-semibold">Ad test · by source</h2>
         <p className="mb-4 text-[13px] text-ink-muted">
           Counts everyone, with or without cookie consent. Page views come
@@ -214,7 +214,7 @@ export default async function AdminLeadsPage() {
           /course.
         </p>
         {(overview.viewsError || overview.purchasesError) && (
-          <p className="mb-4 text-[14px] text-link">
+          <p className="mb-4 text-[14px] text-ink">
             Couldn&apos;t load{" "}
             {[
               overview.viewsError && "page views",
@@ -272,7 +272,7 @@ export default async function AdminLeadsPage() {
 
       <div className="mb-10 grid gap-6 sm:grid-cols-3">
         {(["source", "locale", "ref"] as const).map((key) => (
-          <div key={key} className="rounded-xl border border-border bg-white p-5">
+          <div key={key} className="border border-border bg-white p-5">
             <h2 className="mb-3 font-semibold">By {key}</h2>
             <table className="w-full text-[14px]">
               <tbody>
@@ -288,7 +288,7 @@ export default async function AdminLeadsPage() {
         ))}
       </div>
 
-      <div className="overflow-x-auto rounded-xl border border-border bg-white">
+      <div className="overflow-x-auto border border-border bg-white">
         <table className="w-full text-left text-[14px]">
           <thead className="bg-sand">
             <tr>

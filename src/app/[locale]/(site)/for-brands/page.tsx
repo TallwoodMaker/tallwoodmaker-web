@@ -55,7 +55,7 @@ function ForBrands() {
   return (
     <>
       <section className="container-page section-px flex flex-col gap-5 pb-12 pt-[clamp(40px,7vw,72px)]">
-        <h1 className="max-w-[860px] text-[clamp(38px,5vw,64px)] font-bold leading-[1.03] tracking-[-0.03em]">
+        <h1 className="max-w-[860px] text-[clamp(34px,4.6vw,56px)] font-bold leading-[1.03] tracking-[-0.02em]">
           {t("title")}
         </h1>
         <p className="max-w-[680px] text-[19px] leading-[1.55] text-ink-soft">
@@ -69,7 +69,7 @@ function ForBrands() {
             href={MEDIA_KIT_URL}
             target="_blank"
             rel="noopener"
-            className="inline-flex min-h-11 items-center self-start rounded-[10px] bg-ink px-[22px] py-3 font-semibold text-cream hover:text-cream"
+            className="inline-flex min-h-11 items-center self-start bg-ink px-[22px] py-3 font-semibold text-cream hover:text-cream"
           >
             {t("mediaKit")}
           </a>
@@ -107,14 +107,14 @@ function ForBrands() {
 
       {PAST_COLLABORATIONS.length > 0 && (
         <section className="container-page section-px flex flex-col gap-6 pt-[clamp(48px,7vw,80px)]">
-          <h2 className="text-[clamp(28px,3.2vw,42px)] font-bold tracking-[-0.03em]">
+          <h2 className="text-[clamp(24px,3vw,32px)] font-bold tracking-[-0.02em]">
             {t("pastTitle")}
           </h2>
           <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {PAST_COLLABORATIONS.map((item) => (
               <li
                 key={item.brand}
-                className="flex flex-col gap-1.5 rounded-[14px] border border-border bg-white p-6"
+                className="flex flex-col gap-1.5 border border-border bg-white p-6"
               >
                 {item.url ? (
                   <a
@@ -140,8 +140,8 @@ function ForBrands() {
       )}
 
       <section className="container-page section-px pt-[clamp(48px,7vw,80px)]">
-        <div className="flex flex-col gap-4 rounded-[20px] border-[1.5px] border-ink bg-white p-[clamp(24px,5vw,48px)]">
-          <h2 className="text-[clamp(28px,3.2vw,42px)] font-bold tracking-[-0.03em]">
+        <div className="flex flex-col gap-4 border-[1.5px] border-ink bg-white p-[clamp(24px,5vw,48px)]">
+          <h2 className="text-[clamp(24px,3vw,32px)] font-bold tracking-[-0.02em]">
             {t("aiTitle")}
           </h2>
           <p className="max-w-[680px] text-[17px] leading-[1.55] text-ink-soft">
@@ -170,9 +170,9 @@ function ForBrands() {
         id="contact"
         className="container-page section-px scroll-mt-4 py-[clamp(48px,7vw,80px)]"
       >
-        <div className="flex flex-col gap-6 rounded-[20px] bg-ink p-[clamp(24px,5vw,48px)] text-cream">
+        <div className="flex flex-col gap-6 bg-ink p-[clamp(24px,5vw,48px)] text-cream">
           <div className="flex flex-col gap-4">
-            <h2 className="text-[clamp(28px,3.2vw,42px)] font-bold tracking-[-0.03em]">
+            <h2 className="text-[clamp(24px,3vw,32px)] font-bold tracking-[-0.02em]">
               {t("contactTitle")}
             </h2>
             <p className="max-w-[560px] text-[17px] leading-[1.55] text-on-dark">

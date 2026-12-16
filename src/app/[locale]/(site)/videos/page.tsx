@@ -90,7 +90,7 @@ function Videos() {
   return (
     <>
       <section className="container-page section-px flex flex-col gap-5 pb-10 pt-[clamp(40px,7vw,72px)]">
-        <h1 className="text-[clamp(38px,5vw,64px)] font-bold leading-[1.03] tracking-[-0.03em]">
+        <h1 className="text-[clamp(34px,4.6vw,56px)] font-bold leading-[1.03] tracking-[-0.02em]">
           {t("title")}
         </h1>
         <p className="max-w-[620px] text-[19px] leading-[1.55] text-ink-soft">
@@ -107,13 +107,13 @@ function Videos() {
               href={href}
               target="_blank"
               rel="noopener noreferrer"
-              className="group flex flex-col gap-2 rounded-[14px] border border-border bg-white p-5 text-ink hover:text-ink"
+              className="group flex flex-col gap-2 border border-border bg-white p-5 text-ink hover:text-ink"
             >
               <Icon className="text-ink" />
               <span className="font-display text-[20px] font-bold group-hover:underline">
                 {label}
               </span>
-              <span className="font-mono text-[12px] text-ink-muted">{handle}</span>
+              <span className="text-[12px] text-ink-muted">{handle}</span>
               <span className="text-[15px] text-ink-soft">{t(key)}</span>
             </a>
           ))}
@@ -132,15 +132,15 @@ function Videos() {
                 rel="noopener noreferrer"
                 className="group text-ink hover:text-ink"
               >
-                <div className="relative mb-3 aspect-video overflow-hidden rounded-xl bg-sand">
+                <div className="relative mb-3 aspect-video overflow-hidden bg-sand">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={`https://i.ytimg.com/vi/${video.id}/hqdefault.jpg`}
                     alt=""
                     loading="lazy"
-                    className="h-full w-full object-cover transition-transform group-hover:scale-105"
+                    className="h-full w-full object-cover"
                   />
-                  <span className="absolute bottom-2 right-2 rounded bg-ink/80 px-1.5 py-0.5 text-[11px] font-semibold text-cream">
+                  <span className="absolute bottom-2 right-2 bg-ink/80 px-1.5 py-0.5 text-[11px] font-semibold text-cream">
                     {video.duration}
                   </span>
                 </div>

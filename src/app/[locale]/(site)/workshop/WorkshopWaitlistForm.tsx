@@ -105,7 +105,7 @@ export default function WorkshopWaitlistForm() {
   const emailError = state.status === "invalid";
   const consentError = state.status === "consent";
   const inputClass =
-    "h-[52px] w-full rounded-[10px] border-[1.5px] border-ink bg-white px-4 text-[16px] text-ink placeholder:text-ink-muted";
+    "h-[52px] w-full border-[1.5px] border-ink bg-white px-4 text-[16px] text-ink placeholder:text-ink-muted";
 
   return (
     <div className="flex flex-col gap-5">
@@ -114,7 +114,7 @@ export default function WorkshopWaitlistForm() {
           {t("form.title")}
         </h2>
         <p className="text-[16px] leading-[1.5]">
-          <span className="highlight font-semibold">{t("perk")}</span>
+          <span className="font-semibold">{t("perk")}</span>
         </p>
       </div>
       {/* Submitted via onSubmit, not action={...}: React resets a form after
@@ -218,7 +218,7 @@ export default function WorkshopWaitlistForm() {
         <button
           type="submit"
           disabled={pending}
-          className="h-[56px] w-full cursor-pointer rounded-[10px] bg-brand px-6 text-[17px] font-bold text-ink disabled:cursor-default disabled:opacity-70"
+          className="h-[56px] w-full cursor-pointer bg-brand px-6 text-[17px] font-bold text-ink disabled:cursor-default disabled:opacity-70"
         >
           {pending ? t("form.sending") : t("form.submit")}
         </button>
@@ -227,7 +227,7 @@ export default function WorkshopWaitlistForm() {
           <p
             id={errorId}
             role="alert"
-            className="text-[15px] font-semibold text-link"
+            className="text-[15px] font-semibold text-ink"
           >
             {emailError
               ? t("form.invalidEmail")

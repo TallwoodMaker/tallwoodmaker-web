@@ -53,12 +53,12 @@ export default function MagicLinkForm() {
           aria-label={t("leadForm.emailLabel")}
           value={email}
           onChange={(e) => setEmail(e.target.value)}
-          className="min-h-11 w-[280px] max-w-full rounded border border-border bg-cream px-4 py-3 text-[15px] text-ink"
+          className="min-h-11 w-[280px] max-w-full border border-border bg-cream px-4 py-3 text-[15px] text-ink"
         />
         <button
           type="submit"
           disabled={pending}
-          className="cursor-pointer rounded bg-brand px-6 py-3 text-[15px] font-bold text-ink disabled:cursor-default disabled:opacity-60"
+          className="cursor-pointer bg-brand px-6 py-3 text-[15px] font-bold text-ink disabled:cursor-default disabled:opacity-60"
         >
           {pending ? t("subscribe.magicLink.sending") : t("subscribe.magicLink.send")}
         </button>
@@ -66,7 +66,7 @@ export default function MagicLinkForm() {
       {state.status !== "idle" && (
         <p
           className={`mt-4 text-[15px] ${
-            state.status === "error" ? "text-link" : "text-ink-muted"
+            state.status === "error" ? "text-ink" : "text-ink-muted"
           }`}
         >
           {state.message}

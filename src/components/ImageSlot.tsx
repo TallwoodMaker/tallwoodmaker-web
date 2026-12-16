@@ -11,7 +11,7 @@ type ImageSlotProps = {
 export default function ImageSlot({ placeholder, className = "" }: ImageSlotProps) {
   return (
     <div
-      className={`flex flex-col items-center justify-center gap-1.5 rounded-md border border-dashed border-ink/30 bg-ink/[0.05] px-3 text-center ${className}`}
+      className={`flex flex-col items-center justify-center gap-1.5 border border-dashed border-ink/30 bg-ink/[0.05] px-3 text-center ${className}`}
     >
       <svg
         width="28"

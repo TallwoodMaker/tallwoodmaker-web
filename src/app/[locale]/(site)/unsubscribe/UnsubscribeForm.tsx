@@ -26,12 +26,12 @@ export default function UnsubscribeForm({ token }: { token: string }) {
       <button
         type="submit"
         disabled={pending}
-        className="min-h-11 cursor-pointer rounded-[10px] bg-ink px-6 font-semibold text-cream disabled:opacity-70"
+        className="min-h-11 cursor-pointer bg-ink px-6 font-semibold text-cream disabled:opacity-70"
       >
         {t("button")}
       </button>
       {state.status !== "idle" && (
-        <p role="alert" className="text-[15px] text-link">
+        <p role="alert" className="text-[15px] text-ink">
           {state.status === "invalid" ? t("invalid") : t("error")}
         </p>
       )}

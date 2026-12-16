@@ -57,7 +57,7 @@ export default async function CollaboratePage({
   return (
     <>
       <section className="container-page section-px pb-10 pt-[clamp(40px,7vw,72px)]">
-        <h1 className="mb-4 text-[clamp(36px,5vw,56px)] font-bold leading-[1.05] tracking-[-0.03em]">
+        <h1 className="mb-4 text-[clamp(36px,5vw,56px)] font-bold leading-[1.05] tracking-[-0.02em]">
           {t("title")}
         </h1>
         <p className="max-w-[560px] text-[17px] leading-[1.6] text-ink-muted">
@@ -66,7 +66,7 @@ export default async function CollaboratePage({
       </section>
 
       <section className="container-page section-px pb-[clamp(24px,5vw,64px)]">
-        <div className="relative aspect-[16/7] w-full overflow-hidden rounded-2xl">
+        <div className="relative aspect-[16/7] w-full overflow-hidden">
           <Image
             src="/images/workshop/workshop-1.jpg"
             alt={t("heroAlt")}
@@ -92,7 +92,7 @@ export default async function CollaboratePage({
               {stats.map((stat) => (
                 <div
                   key={stat.key}
-                  className="rounded-xl border border-border p-6 text-center"
+                  className="border border-border p-6 text-center"
                 >
                   <div className="mb-1 font-display text-[clamp(28px,4vw,36px)] font-bold leading-none">
                     {stat.value}
@@ -113,7 +113,7 @@ export default async function CollaboratePage({
           {PHOTOS.map((photo) => (
             <div
               key={photo.src}
-              className="relative aspect-[4/3] overflow-hidden rounded-xl"
+              className="relative aspect-[4/3] overflow-hidden"
             >
               <Image
                 src={photo.src}
@@ -127,7 +127,7 @@ export default async function CollaboratePage({
         </div>
         <div className="grid grid-cols-[repeat(auto-fit,minmax(min(280px,100%),1fr))] gap-8">
           {WHAT_BRANDS_GET.map((key) => (
-            <div key={key} className="rounded-xl border border-border p-8">
+            <div key={key} className="border border-border p-8">
               <h3 className="mb-3 text-[19px] font-bold">
                 {t(`benefits.${key}.title`)}
               </h3>
@@ -145,7 +145,7 @@ export default async function CollaboratePage({
           {PARTNERSHIP_OPTIONS.map((key) => (
             <div
               key={key}
-              className="flex flex-col gap-3 rounded-xl border border-border p-6"
+              className="flex flex-col gap-3 border border-border p-6"
             >
               <h3 className="text-[17px] font-bold">{t(`options.${key}.title`)}</h3>
               <p className="flex-1 text-[14px] leading-[1.6] text-ink-muted">
@@ -162,7 +162,7 @@ export default async function CollaboratePage({
         <div className="flex flex-wrap items-center justify-center gap-4">
           <Link
             href="/contact"
-            className="inline-flex min-h-11 items-center rounded-[10px] bg-brand px-7 py-3.5 text-[15px] font-bold text-ink hover:text-ink"
+            className="inline-flex min-h-11 items-center bg-brand px-7 py-3.5 text-[15px] font-bold text-ink hover:text-ink"
           >
             {t("talkCta")}
           </Link>

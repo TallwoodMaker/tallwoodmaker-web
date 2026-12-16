@@ -61,7 +61,7 @@ export default async function FreeThanksPage({
   return (
     <FreeShell>
       <section className="container-page section-px flex max-w-[860px] flex-col gap-4 py-[clamp(32px,6vw,56px)]">
-        <h1 className="text-[clamp(30px,4.4vw,46px)] font-bold leading-[1.08] tracking-[-0.03em]">
+        <h1 className="text-[clamp(30px,4.4vw,46px)] font-bold leading-[1.08] tracking-[-0.02em]">
           Check your inbox. The PDF is on its way.
         </h1>
         <p className="text-[17px] leading-[1.55] text-ink-soft">
@@ -80,9 +80,9 @@ export default async function FreeThanksPage({
       {showOffer && product && (
         <section className="bg-brand">
           <div className="container-page section-px max-w-[860px] py-[clamp(32px,5vw,56px)]">
-            <div className="flex flex-col gap-6 rounded-[14px] bg-white p-[clamp(20px,4vw,32px)] sm:flex-row">
+            <div className="flex flex-col gap-6 bg-white p-[clamp(20px,4vw,32px)] sm:flex-row">
               {product.imageUrl && (
-                <div className="relative aspect-[2/3] w-[132px] flex-none self-start overflow-hidden rounded sm:w-[168px]">
+                <div className="relative aspect-[2/3] w-[132px] flex-none self-start overflow-hidden sm:w-[168px]">
                   <Image
                     src={product.imageUrl}
                     alt={`${offer.title} ebook cover`}
@@ -93,7 +93,7 @@ export default async function FreeThanksPage({
                 </div>
               )}
               <div className="flex flex-col gap-4">
-                <p className="self-start rounded-full bg-ink px-3.5 py-1.5 text-[13px] font-bold tracking-[0.02em] text-brand">
+                <p className="self-start bg-ink px-3.5 py-1.5 text-[13px] font-bold tracking-[0.02em] text-brand">
                   New subscriber price
                 </p>
                 <h2 className="text-[clamp(24px,3vw,32px)] font-bold leading-[1.1] tracking-[-0.02em]">

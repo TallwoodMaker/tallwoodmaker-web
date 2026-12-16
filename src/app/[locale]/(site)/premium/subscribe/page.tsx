@@ -47,10 +47,10 @@ export default async function SubscribePage({
     return (
       <>
           <section className="container-page section-px pb-10 pt-[clamp(24px,5vw,64px)] text-center">
-          <span className="mb-5 inline-block rounded-full bg-ink px-4 py-1.5 text-[13px] font-bold uppercase tracking-[0.03em] text-brand">
+          <span className="mb-5 inline-block bg-ink px-4 py-1.5 text-[13px] font-bold uppercase tracking-[0.03em] text-brand">
             {t("badge")}
           </span>
-          <h1 className="mb-4 text-[clamp(36px,5vw,56px)] font-bold leading-[1.05] tracking-[-0.03em]">
+          <h1 className="mb-4 text-[clamp(36px,5vw,56px)] font-bold leading-[1.05] tracking-[-0.02em]">
             {t("title")}
           </h1>
           <p className="mx-auto max-w-[520px] text-[17px] leading-[1.6] text-ink-muted">
@@ -63,8 +63,8 @@ export default async function SubscribePage({
         </section>
 
         <section className="container-page section-px flex justify-center pb-[clamp(24px,5vw,64px)]">
-          <div className="w-full max-w-[480px] rounded-md border border-border p-8 text-center">
-            <span className="mb-4 inline-block rounded-full bg-brand px-4 py-1.5 text-[13px] font-bold uppercase tracking-[0.03em] text-ink">
+          <div className="w-full max-w-[480px] border border-border p-8 text-center">
+            <span className="mb-4 inline-block bg-brand px-4 py-1.5 text-[13px] font-bold uppercase tracking-[0.03em] text-ink">
               {t("launchOffer")}
             </span>
             <h2 className="mb-2 text-xl font-bold">
@@ -109,10 +109,10 @@ export default async function SubscribePage({
     <>
       {/* Hero */}
       <section className="container-page section-px pb-10 pt-[clamp(24px,5vw,64px)] text-center">
-        <span className="mb-5 inline-block rounded-full bg-ink px-4 py-1.5 text-[13px] font-bold uppercase tracking-[0.03em] text-brand">
+        <span className="mb-5 inline-block bg-ink px-4 py-1.5 text-[13px] font-bold uppercase tracking-[0.03em] text-brand">
           {t("badge")}
         </span>
-        <h1 className="mb-4 text-[clamp(36px,5vw,56px)] font-bold leading-[1.05] tracking-[-0.03em]">
+        <h1 className="mb-4 text-[clamp(36px,5vw,56px)] font-bold leading-[1.05] tracking-[-0.02em]">
           {t("title")}
         </h1>
         <p className="mx-auto max-w-[520px] text-[17px] leading-[1.6] text-ink-muted">
@@ -135,7 +135,7 @@ export default async function SubscribePage({
               {published.map((entry) => (
                 <div
                   key={entry.id}
-                  className="overflow-hidden rounded-md border border-border"
+                  className="overflow-hidden border border-border"
                 >
                   <div className="relative aspect-video overflow-hidden bg-ink/[0.05]">
                     {entry.thumbnail_url ? (
@@ -151,12 +151,12 @@ export default async function SubscribePage({
                         className="h-full w-full"
                       />
                     )}
-                    <span className="absolute right-2 top-2 rounded-full bg-ink/80 px-2.5 py-1 text-[11px] font-bold uppercase tracking-[0.04em] text-brand">
+                    <span className="absolute right-2 top-2 bg-ink/80 px-2.5 py-1 text-[11px] font-bold uppercase tracking-[0.04em] text-brand">
                       {t("membersOnly")}
                     </span>
                   </div>
                   <div className="p-4">
-                    <span className="mb-2 inline-block rounded-full bg-ink/10 px-2 py-0.5 text-[11px] font-bold uppercase tracking-[0.04em] text-ink-muted">
+                    <span className="mb-2 inline-block bg-ink/10 px-2 py-0.5 text-[11px] font-bold uppercase tracking-[0.04em] text-ink-muted">
                       {typeLabel(entry.content_type)}
                     </span>
                     <h3 className="mb-1 text-[15px] font-bold leading-[1.4] text-ink">
@@ -176,7 +176,7 @@ export default async function SubscribePage({
           <ul className="mx-auto grid max-w-[640px] gap-3.5">
             {(t.raw("fallbackBenefits") as string[]).map((label, i) => (
               <li key={i} className="flex items-start gap-3">
-                <span className="mt-1 h-5 w-5 flex-none rounded-full bg-brand text-center text-[13px] font-bold leading-5 text-ink">
+                <span className="mt-1 h-5 w-5 flex-none bg-brand text-center text-[13px] font-bold leading-5 text-ink">
                   ✓
                 </span>
                 <span className="text-[15px] leading-[1.6] text-ink">
@@ -190,8 +190,8 @@ export default async function SubscribePage({
 
       {/* Pricing + CTA */}
       <section className="container-page section-px flex justify-center border-t border-border py-[clamp(24px,5vw,64px)]">
-        <div className="w-full max-w-[480px] rounded-md border border-border p-8 text-center">
-          <span className="mb-4 inline-block rounded-full bg-brand px-4 py-1.5 text-[13px] font-bold uppercase tracking-[0.03em] text-ink">
+        <div className="w-full max-w-[480px] border border-border p-8 text-center">
+          <span className="mb-4 inline-block bg-brand px-4 py-1.5 text-[13px] font-bold uppercase tracking-[0.03em] text-ink">
             {t("offerBadge")}
           </span>
           <div className="mb-1 text-[clamp(36px,6vw,48px)] font-extrabold leading-none">
@@ -222,13 +222,13 @@ export default async function SubscribePage({
                 </span>
               </label>
               {error === "consent" && (
-                <p className="mb-3 text-[13px] text-link">
+                <p className="mb-3 text-[13px] text-ink">
                   {t("consentError")}
                 </p>
               )}
               <button
                 type="submit"
-                className="w-full cursor-pointer rounded bg-brand px-6 py-3.5 text-[16px] font-bold text-ink"
+                className="w-full cursor-pointer bg-brand px-6 py-3.5 text-[16px] font-bold text-ink"
               >
                 {t("subscribeCta")}
               </button>

@@ -25,7 +25,7 @@ export default async function ContactPage({
   return (
     <>
       <section className="container-page section-px pb-10 pt-[clamp(24px,5vw,64px)]">
-        <h1 className="mb-4 text-[clamp(36px,5vw,56px)] font-bold leading-[1.05] tracking-[-0.03em]">
+        <h1 className="mb-4 text-[clamp(36px,5vw,56px)] font-bold leading-[1.05] tracking-[-0.02em]">
           {t("title")}
         </h1>
         <p className="max-w-[560px] text-[17px] leading-[1.6] text-ink-muted">
@@ -40,7 +40,7 @@ export default async function ContactPage({
             <input
               type="text"
               placeholder={t("namePlaceholder")}
-              className="rounded border border-border bg-cream px-3 py-3 text-[15px] text-ink"
+              className="border border-border bg-cream px-3 py-3 text-[15px] text-ink"
             />
           </div>
           <div className="flex flex-col gap-1.5">
@@ -48,7 +48,7 @@ export default async function ContactPage({
             <input
               type="email"
               placeholder={t("emailPlaceholder")}
-              className="rounded border border-border bg-cream px-3 py-3 text-[15px] text-ink"
+              className="border border-border bg-cream px-3 py-3 text-[15px] text-ink"
             />
           </div>
           <div className="flex flex-col gap-1.5">
@@ -56,12 +56,12 @@ export default async function ContactPage({
             <textarea
               rows={5}
               placeholder={t("messagePlaceholder")}
-              className="resize-y rounded border border-border bg-cream px-3 py-3 text-[15px] text-ink"
+              className="resize-y border border-border bg-cream px-3 py-3 text-[15px] text-ink"
             />
           </div>
           <button
             type="button"
-            className="w-fit cursor-pointer rounded bg-brand px-7 py-3.5 text-[15px] font-bold text-ink"
+            className="w-fit cursor-pointer bg-brand px-7 py-3.5 text-[15px] font-bold text-ink"
           >
             {t("send")}
           </button>

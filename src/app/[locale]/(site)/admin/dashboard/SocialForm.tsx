@@ -17,7 +17,7 @@ const NUMBER_FIELDS = [
 ] as const;
 
 const inputClass =
-  "h-11 w-full min-w-0 rounded-[10px] border-[1.5px] border-ink bg-white px-3 text-[16px] text-ink";
+  "h-11 w-full min-w-0 border-[1.5px] border-ink bg-white px-3 text-[16px] text-ink";
 
 /** Weekly social numbers, one platform per save. */
 export default function SocialForm({ weekStart }: { weekStart: string }) {
@@ -69,7 +69,7 @@ export default function SocialForm({ weekStart }: { weekStart: string }) {
         <button
           type="submit"
           disabled={pending}
-          className="h-11 cursor-pointer rounded-[10px] bg-ink px-5 text-[15px] font-semibold text-cream disabled:opacity-60"
+          className="h-11 cursor-pointer bg-ink px-5 text-[15px] font-semibold text-cream disabled:opacity-60"
         >
           {pending ? "Saving…" : "Save week"}
         </button>
