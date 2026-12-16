@@ -62,7 +62,7 @@ export default async function BenefitsPage({
             >
               <div>
                 <div className="mb-1 text-base font-bold">{deal.brand}</div>
-                <div className="mb-2 text-[13px] font-semibold uppercase tracking-[0.03em] text-ink-muted">
+                <div className="mb-2 text-[15px] font-bold">
                   {t(`deals.${deal.key}.category`)}
                 </div>
                 <div className="text-sm text-ink-muted">
