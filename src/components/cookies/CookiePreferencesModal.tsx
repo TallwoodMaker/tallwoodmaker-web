@@ -24,7 +24,7 @@ function ToggleSwitch({
       disabled={disabled}
       onClick={() => onChange?.(!checked)}
       className={`relative h-6 w-11 flex-none ${
-        checked ? "bg-brand" : "bg-ink/20"
+        checked ? "bg-ink" : "bg-ink-muted"
       } ${disabled ? "cursor-not-allowed opacity-60" : "cursor-pointer"}`}
     >
       <span
@@ -156,7 +156,7 @@ export default function CookiePreferencesModal() {
           <button
             type="button"
             onClick={acceptAll}
-            className="cursor-pointer bg-brand px-5 py-2.5 text-[14px] font-bold text-ink"
+            className="cursor-pointer bg-ink px-5 py-2.5 text-[14px] font-bold text-cream"
           >
             {t("accept")}
           </button>

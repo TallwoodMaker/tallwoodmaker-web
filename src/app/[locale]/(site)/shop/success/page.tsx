@@ -169,7 +169,7 @@ export default async function ShopSuccessPage({
                 <a
                   href={signedUrl}
                   download
-                  className="inline-block bg-brand px-7 py-3.5 text-[15px] font-bold text-ink"
+                  className="inline-block bg-ink px-7 py-3.5 text-[15px] font-bold text-cream hover:text-cream"
                 >
                   {t("download", { file: fileName })}
                 </a>

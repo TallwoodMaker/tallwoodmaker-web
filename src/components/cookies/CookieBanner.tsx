@@ -21,13 +21,13 @@ export default function CookieBanner() {
   return (
     <div className="fixed inset-x-0 bottom-0 z-50 pb-4 sm:pb-6">
       <div className="container-page section-px">
-        <div className="flex flex-col gap-4 bg-ink px-6 py-6 text-cream sm:flex-row sm:items-center sm:justify-between">
-          <p className="text-[14px] leading-[1.6] text-cream/85">
+        <div className="flex flex-col gap-4 border border-ink bg-white px-6 py-6 text-ink sm:flex-row sm:items-center sm:justify-between">
+          <p className="text-[14px] leading-[1.6]">
             {t.rich("bannerText", {
               link: (chunks) => (
                 <Link
                   href="/cookies"
-                  className="text-cream underline underline-offset-2 hover:text-brand"
+                  className="underline underline-offset-2 hover:decoration-2"
                 >
                   {chunks}
                 </Link>
@@ -38,21 +38,21 @@ export default function CookieBanner() {
             <button
               type="button"
               onClick={openPreferences}
-              className="min-h-11 cursor-pointer text-[14px] font-semibold text-cream underline underline-offset-2 hover:text-brand"
+              className="min-h-11 cursor-pointer text-[14px] font-bold text-ink underline underline-offset-2 hover:decoration-2"
             >
               {t("manage")}
             </button>
             <button
               type="button"
               onClick={rejectNonEssential}
-              className="cursor-pointer min-h-11 border border-cream/30 px-5 py-2.5 text-[14px] font-semibold text-cream hover:border-cream"
+              className="min-h-11 cursor-pointer border border-ink bg-white px-5 py-2.5 text-[14px] font-bold text-ink"
             >
               {t("reject")}
             </button>
             <button
               type="button"
               onClick={acceptAll}
-              className="cursor-pointer min-h-11 bg-brand px-5 py-2.5 text-[14px] font-bold text-ink"
+              className="min-h-11 cursor-pointer bg-ink px-5 py-2.5 text-[14px] font-bold text-cream"
             >
               {t("accept")}
             </button>

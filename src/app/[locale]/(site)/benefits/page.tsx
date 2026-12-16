@@ -70,14 +70,14 @@ export default async function BenefitsPage({
                 </div>
               </div>
               <div className="flex flex-wrap items-center justify-between gap-3">
-                <div className="bg-brand px-3.5 py-2 text-sm font-bold text-ink">
+                <div className="border border-ink bg-white px-3.5 py-2 text-sm font-bold text-ink">
                   {deal.code ?? t(`deals.${deal.key}.discount`)}
                 </div>
                 <a
                   href={deal.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex min-h-11 items-center text-[15px] font-semibold"
+                  className="inline-flex min-h-11 items-center text-[15px] font-bold underline underline-offset-4 hover:decoration-2"
                 >
                   {t("visit")}
                 </a>

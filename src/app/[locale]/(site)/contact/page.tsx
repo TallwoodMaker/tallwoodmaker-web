@@ -61,7 +61,7 @@ export default async function ContactPage({
           </div>
           <button
             type="button"
-            className="w-fit cursor-pointer bg-brand px-7 py-3.5 text-[15px] font-bold text-ink"
+            className="min-h-[52px] w-fit cursor-pointer bg-ink px-7 text-[16px] font-bold text-cream"
           >
             {t("send")}
           </button>
