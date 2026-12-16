@@ -19,7 +19,7 @@ export async function generateMetadata({
 }
 
 /**
- * Waitlist page for the course "Furniture From Zero" (opens February 2027).
+ * Waitlist page for the course "Furniture From Zero" (coming in 2027).
  * The form confirms the signup by email and forwards to /from-zero/thanks.
  * The old /course waitlist redirects here (next.config.ts).
  */

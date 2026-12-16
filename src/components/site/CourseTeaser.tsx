@@ -1,4 +1,6 @@
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
+import { AI_PRESALE } from "@/config/aiPresale";
+import { formatLongDate } from "@/lib/format";
 import { Link } from "@/i18n/navigation";
 import { LAUNCH_WAITLISTS, type LaunchWaitlist } from "@/config/launchWaitlists";
 
@@ -11,11 +13,13 @@ import { LAUNCH_WAITLISTS, type LaunchWaitlist } from "@/config/launchWaitlists"
 export function CourseTeaserCard({ course }: { course: LaunchWaitlist["key"] }) {
   const t = useTranslations(course);
   const tf = useTranslations("waitlistForm");
+  // Only the AI course's label names a date; the other one ignores it.
+  const deliveryBy = formatLongDate(useLocale(), AI_PRESALE.deliveryBy);
 
   return (
     <div className="flex min-w-0 flex-col gap-3 rounded-2xl border-[1.5px] border-ink bg-white p-[clamp(24px,4vw,32px)]">
       <span className="self-start rounded-full bg-ink px-3.5 py-1.5 text-[13px] font-semibold text-brand">
-        {t("opens")}
+        {t("opens", { deliveryBy })}
       </span>
       <h3 className="text-[clamp(22px,2.6vw,28px)] font-bold leading-[1.1]">
         {t("name")}

@@ -86,11 +86,11 @@
     },
     "ai": {
       "title": "IA para carpinteros: el curso online",
-      "description": "Presupuestos, listas de corte y visualizaciones para clientes en minutos. Un curso práctico de un carpintero con 15 años de oficio. Se abre en enero de 2027."
+      "description": "Presupuestos, listas de corte y visualizaciones para clientes en minutos. Un curso práctico de un carpintero con 15 años de oficio. Acceso al curso a más tardar el {deliveryBy}."
     },
     "zero": {
       "title": "Muebles desde cero: el curso online",
-      "description": "Diséñalo, encarga el corte de los tableros y móntalo en casa. Un curso paso a paso que se abre en febrero de 2027."
+      "description": "Diséñalo, encarga el corte de los tableros y móntalo en casa. Un curso paso a paso que llega en 2027."
     }
   },
   "topBar": {
@@ -907,13 +907,13 @@
     "ai": {
       "subjectGift": "Tus 10 prompts de IA para carpinteros",
       "gift": "Gracias por apuntarte a la lista de espera de «IA para carpinteros». Aquí tienes tus 10 prompts.",
-      "launch": "El curso se abre en enero de 2027. Por estar en la lista de espera, tendrás el precio de lanzamiento.",
+      "launch": "Acceso al curso a más tardar el {deliveryBy}. Por estar en la lista de espera, tendrás el precio de lanzamiento.",
       "button": "Descargar los 10 prompts"
     },
     "toolkit": {
       "subject": "Tu AI Toolkit for Woodworkers",
       "thanks": "Gracias por comprar el AI Toolkit for Woodworkers. Tus descargas están abajo: los 50 prompts (PDF) y la plantilla de presupuesto (Word).",
-      "credit": "Cuando se abra el curso completo en enero, tus 19 € se descuentan del precio. Introduce el código {code} al pagar. Es válido hasta el {date}.",
+      "credit": "Tus 19 € se descuentan del precio del curso completo. Introduce el código {code} al pagar. Es válido hasta el {date}.",
       "buttonPrompts": "Descargar los 50 prompts (PDF)",
       "linkTemplate": "Descargar la plantilla de presupuesto (Word)",
       "footer": "Recibes este email porque compraste el AI Toolkit for Woodworkers en tallwoodmaker.com."
@@ -921,7 +921,7 @@
     "zero": {
       "subjectJoined": "Estás en la lista: Muebles desde cero",
       "joined": "Gracias por apuntarte a la lista de espera de «Muebles desde cero».",
-      "launch": "El curso se abre en febrero de 2027. Por estar en la lista de espera, tendrás el precio de lanzamiento."
+      "launch": "El curso llega en 2027. Por estar en la lista de espera, tendrás el precio de lanzamiento."
     },
     "order": {
       "subject": "Tu pedido en TallWoodMaker",
@@ -948,7 +948,7 @@
   "ai": {
     "name": "IA para carpinteros",
     "title": "Ahorra horas en cada trabajo con IA",
-    "sub": "Presupuestos, listas de corte y visualizaciones para clientes en minutos. Un curso práctico de un carpintero con 15 años de oficio. Se abre en enero de 2027.",
+    "sub": "Presupuestos, listas de corte y visualizaciones para clientes en minutos. Un curso práctico de un carpintero con 15 años de oficio. Acceso al curso a más tardar el {deliveryBy}.",
     "brands": {
       "title": "Para marcas",
       "text": "¿Fabricas herramientas, máquinas, materiales o software para carpinteros? Hablemos de trabajar juntos."
@@ -958,13 +958,14 @@
       "title": "Revisa tu correo. Tus 10 prompts van en camino.",
       "offerTitle": "¿Quieres los 50, más una plantilla de presupuesto?",
       "offerText": "El AI Toolkit for Woodworkers: 50 prompts para todo el trabajo (presupuestos, listas de corte, visualizaciones para clientes, mensajes, contenido, gestión) y una plantilla de presupuesto en Word lista para usar.",
-      "credit": "Cuando se abra el curso completo en enero, tus {price} se descuentan del precio.",
+      "credit": "Tus {price} se descuentan del precio del curso completo.",
       "cta": "Consigue el toolkit por {price}",
       "decline": "No, gracias, me basta con los 10 prompts",
-      "smallPrint": "Descarga digital. Garantía de devolución de 30 días."
+      "smallPrint": "Descarga digital. Garantía de devolución de 30 días.",
+      "presaleLink": "Ver la oferta para miembros fundadores"
     },
     "teaser": "Presupuestos, listas de corte y visualizaciones para clientes en minutos.",
-    "opens": "Se abre en enero de 2027",
+    "opens": "Acceso al curso a más tardar el {deliveryBy}",
     "presale": {
       "title": "La IA hizo los cálculos. Yo construí la escalera.",
       "sub": "Mira cómo usé la IA en un trabajo real y consigue después el curso completo al precio de miembro fundador.",
@@ -1003,13 +1004,13 @@
   "zero": {
     "name": "Muebles desde cero",
     "title": "Construye tus primeros muebles sin un gran taller",
-    "sub": "Diséñalo, encarga el corte de los tableros y móntalo en casa. Un curso paso a paso que se abre en febrero de 2027.",
+    "sub": "Diséñalo, encarga el corte de los tableros y móntalo en casa. Un curso paso a paso que llega en 2027.",
     "thanks": {
       "metaTitle": "Ya estás en la lista",
       "title": "Ya estás en la lista.",
-      "text": "Acabo de enviarte un email de confirmación. El curso se abre en febrero de 2027 y tendrás el precio de lanzamiento."
+      "text": "Acabo de enviarte un email de confirmación. El curso llega en 2027 y tendrás el precio de lanzamiento."
     },
     "teaser": "Construye tus primeros muebles sin un gran taller",
-    "opens": "Se abre en febrero de 2027"
+    "opens": "Llega en 2027"
   }
 }

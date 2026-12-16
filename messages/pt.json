@@ -86,11 +86,11 @@
     },
     "ai": {
       "title": "IA para marceneiros: o curso online",
-      "description": "Orçamentos, listas de corte e visualizações para clientes em minutos. Um curso prático de um marceneiro com 15 anos de ofício. Abre em janeiro de 2027."
+      "description": "Orçamentos, listas de corte e visualizações para clientes em minutos. Um curso prático de um marceneiro com 15 anos de ofício. Acesso ao curso até {deliveryBy}."
     },
     "zero": {
       "title": "Móveis do zero: o curso online",
-      "description": "Desenha, manda cortar as placas e monta em casa. Um curso passo a passo que abre em fevereiro de 2027."
+      "description": "Desenha, manda cortar as placas e monta em casa. Um curso passo a passo que chega em 2027."
     }
   },
   "topBar": {
@@ -907,13 +907,13 @@
     "ai": {
       "subjectGift": "Os teus 10 prompts de IA para marceneiros",
       "gift": "Obrigado por entrares na lista de espera de «IA para marceneiros». Aqui estão os teus 10 prompts.",
-      "launch": "O curso abre em janeiro de 2027. Por estares na lista de espera, tens o preço de lançamento.",
+      "launch": "Acesso ao curso até {deliveryBy}. Por estares na lista de espera, tens o preço de lançamento.",
       "button": "Descarregar os 10 prompts"
     },
     "toolkit": {
       "subject": "O teu AI Toolkit for Woodworkers",
       "thanks": "Obrigado por comprares o AI Toolkit for Woodworkers. Os teus downloads estão abaixo: os 50 prompts (PDF) e o modelo de orçamento (Word).",
-      "credit": "Quando o curso completo abrir em janeiro, os teus 19 € são descontados do preço. Introduz o código {code} no pagamento. É válido até {date}.",
+      "credit": "Os teus 19 € são descontados do preço do curso completo. Introduz o código {code} no pagamento. É válido até {date}.",
       "buttonPrompts": "Descarregar os 50 prompts (PDF)",
       "linkTemplate": "Descarregar o modelo de orçamento (Word)",
       "footer": "Recebes este email porque compraste o AI Toolkit for Woodworkers em tallwoodmaker.com."
@@ -921,7 +921,7 @@
     "zero": {
       "subjectJoined": "Estás na lista: Móveis do zero",
       "joined": "Obrigado por entrares na lista de espera de «Móveis do zero».",
-      "launch": "O curso abre em fevereiro de 2027. Por estares na lista de espera, tens o preço de lançamento."
+      "launch": "O curso chega em 2027. Por estares na lista de espera, tens o preço de lançamento."
     },
     "order": {
       "subject": "A tua encomenda na TallWoodMaker",
@@ -948,7 +948,7 @@
   "ai": {
     "name": "IA para marceneiros",
     "title": "Poupa horas em cada trabalho com IA",
-    "sub": "Orçamentos, listas de corte e visualizações para clientes em minutos. Um curso prático de um marceneiro com 15 anos de ofício. Abre em janeiro de 2027.",
+    "sub": "Orçamentos, listas de corte e visualizações para clientes em minutos. Um curso prático de um marceneiro com 15 anos de ofício. Acesso ao curso até {deliveryBy}.",
     "brands": {
       "title": "Para marcas",
       "text": "Fazes ferramentas, máquinas, materiais ou software para marceneiros? Vamos falar sobre trabalhar juntos."
@@ -958,13 +958,14 @@
       "title": "Vê a tua caixa de entrada. Os teus 10 prompts vão a caminho.",
       "offerTitle": "Queres os 50, mais um modelo de orçamento?",
       "offerText": "O AI Toolkit for Woodworkers: 50 prompts para o trabalho todo (orçamentos, listas de corte, visualizações para clientes, mensagens, conteúdo, gestão) e um modelo de orçamento em Word pronto a usar.",
-      "credit": "Quando o curso completo abrir em janeiro, os teus {price} são descontados do preço.",
+      "credit": "Os teus {price} são descontados do preço do curso completo.",
       "cta": "Quero o toolkit por {price}",
       "decline": "Não, obrigado, os 10 prompts chegam",
-      "smallPrint": "Download digital. Garantia de devolução de 30 dias."
+      "smallPrint": "Download digital. Garantia de devolução de 30 dias.",
+      "presaleLink": "Ver a oferta para membros fundadores"
     },
     "teaser": "Orçamentos, listas de corte e visualizações para clientes em minutos.",
-    "opens": "Abre em janeiro de 2027",
+    "opens": "Acesso ao curso até {deliveryBy}",
     "presale": {
       "title": "A IA fez as contas. Eu construí a escada.",
       "sub": "Vê como usei a IA num trabalho real e depois fica com o curso completo ao preço de membro fundador.",
@@ -1003,13 +1004,13 @@
   "zero": {
     "name": "Móveis do zero",
     "title": "Constrói os teus primeiros móveis sem uma grande oficina",
-    "sub": "Desenha, manda cortar as placas e monta em casa. Um curso passo a passo que abre em fevereiro de 2027.",
+    "sub": "Desenha, manda cortar as placas e monta em casa. Um curso passo a passo que chega em 2027.",
     "thanks": {
       "metaTitle": "Já estás na lista",
       "title": "Já estás na lista.",
-      "text": "Acabei de te enviar um email de confirmação. O curso abre em fevereiro de 2027 e tens o preço de lançamento."
+      "text": "Acabei de te enviar um email de confirmação. O curso chega em 2027 e tens o preço de lançamento."
     },
     "teaser": "Constrói os teus primeiros móveis sem uma grande oficina",
-    "opens": "Abre em fevereiro de 2027"
+    "opens": "Chega em 2027"
   }
 }

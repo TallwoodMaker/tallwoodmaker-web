@@ -3,7 +3,9 @@ import { Resend } from "resend";
 import { getTranslations } from "next-intl/server";
 import { localizedUrl, SITE_URL } from "@/i18n/metadata";
 import type { Locale } from "@/i18n/routing";
+import { AI_PRESALE } from "@/config/aiPresale";
 import type { LaunchWaitlist } from "@/config/launchWaitlists";
+import { formatLongDate } from "@/lib/format";
 import { FROM } from "./leadEmails";
 import { renderEmailHtml, renderEmailText } from "./template";
 
@@ -45,7 +47,13 @@ export async function sendWaitlistEmail(
   const content = {
     lang: locale,
     greeting: t("greeting"),
-    paragraphs: [tw(hasGift ? "gift" : "joined"), tw("launch")],
+    paragraphs: [
+      tw(hasGift ? "gift" : "joined"),
+      // Only the AI course's line names a date; the other one ignores it.
+      tw("launch", {
+        deliveryBy: formatLongDate(locale, AI_PRESALE.deliveryBy),
+      }),
+    ],
     button: hasGift
       ? {
           label: tw("button"),

@@ -86,11 +86,11 @@
     },
     "ai": {
       "title": "AI pre stolárov: online kurz",
-      "description": "Cenové ponuky, nárezové plány a vizualizácie pre zákazníkov za pár minút. Praktický kurz od stolára s 15 rokmi v odbore. Otvára sa v januári 2027."
+      "description": "Cenové ponuky, nárezové plány a vizualizácie pre zákazníkov za pár minút. Praktický kurz od stolára s 15 rokmi v odbore. Prístup ku kurzu najneskôr {deliveryBy}."
     },
     "zero": {
       "title": "Nábytok od nuly: online kurz",
-      "description": "Navrhni, daj si narezať dosky, zlož doma. Kurz krok za krokom, otvára sa vo februári 2027."
+      "description": "Navrhni, daj si narezať dosky, zlož doma. Kurz krok za krokom, chystám ho na rok 2027."
     }
   },
   "topBar": {
@@ -907,13 +907,13 @@
     "ai": {
       "subjectGift": "Tvojich 10 AI promptov pre stolárov",
       "gift": "Ďakujem za prihlásenie na čakaciu listinu kurzu „AI pre stolárov“. Tu je tvojich 10 promptov.",
-      "launch": "Kurz sa otvára v januári 2027. Keďže si na čakacej listine, dostaneš uvádzaciu cenu.",
+      "launch": "Prístup ku kurzu najneskôr {deliveryBy}. Keďže si na čakacej listine, dostaneš uvádzaciu cenu.",
       "button": "Stiahnuť 10 promptov"
     },
     "toolkit": {
       "subject": "Tvoj AI Toolkit for Woodworkers",
       "thanks": "Ďakujem za nákup AI Toolkit for Woodworkers. Súbory na stiahnutie nájdeš nižšie: 50 promptov (PDF) a šablónu cenovej ponuky (Word).",
-      "credit": "Keď sa v januári otvorí celý kurz, tvojich 19 € sa ti odpočíta z ceny. Pri platbe zadaj kód {code}. Platí do {date}.",
+      "credit": "Tvojich 19 € sa ti odpočíta z ceny celého kurzu. Pri platbe zadaj kód {code}. Platí do {date}.",
       "buttonPrompts": "Stiahnuť 50 promptov (PDF)",
       "linkTemplate": "Stiahnuť šablónu cenovej ponuky (Word)",
       "footer": "Tento e-mail dostávaš, pretože si si na tallwoodmaker.com kúpil AI Toolkit for Woodworkers."
@@ -921,7 +921,7 @@
     "zero": {
       "subjectJoined": "Si na zozname: Nábytok od nuly",
       "joined": "Ďakujem za prihlásenie na čakaciu listinu kurzu „Nábytok od nuly“.",
-      "launch": "Kurz sa otvára vo februári 2027. Keďže si na čakacej listine, dostaneš uvádzaciu cenu."
+      "launch": "Kurz chystám na rok 2027. Keďže si na čakacej listine, dostaneš uvádzaciu cenu."
     },
     "order": {
       "subject": "Tvoja objednávka na TallWoodMaker",
@@ -948,7 +948,7 @@
   "ai": {
     "name": "AI pre stolárov",
     "title": "Ušetri s AI hodiny na každej zákazke",
-    "sub": "Cenové ponuky, nárezové plány a vizualizácie pre zákazníkov za pár minút. Praktický kurz od stolára s 15 rokmi v odbore. Otvára sa v januári 2027.",
+    "sub": "Cenové ponuky, nárezové plány a vizualizácie pre zákazníkov za pár minút. Praktický kurz od stolára s 15 rokmi v odbore. Prístup ku kurzu najneskôr {deliveryBy}.",
     "brands": {
       "title": "Pre značky",
       "text": "Vyrábate náradie, stroje, materiály alebo softvér pre stolárov? Poďme sa dohodnúť na spolupráci."
@@ -958,13 +958,14 @@
       "title": "Pozri si e-mail. Tvojich 10 promptov je na ceste.",
       "offerTitle": "Chceš všetkých 50 a k tomu šablónu cenovej ponuky?",
       "offerText": "AI Toolkit for Woodworkers: 50 promptov na celú zákazku (cenové ponuky, nárezové plány, vizualizácie pre zákazníkov, správy, obsah, administratíva) a hotová šablóna cenovej ponuky vo Worde.",
-      "credit": "Keď sa v januári otvorí celý kurz, tvojich {price} sa ti odpočíta z ceny.",
+      "credit": "Tvojich {price} sa ti odpočíta z ceny celého kurzu.",
       "cta": "Chcem toolkit za {price}",
       "decline": "Nie, ďakujem, 10 promptov mi stačí",
-      "smallPrint": "Digitálny produkt na stiahnutie. 30-dňová záruka vrátenia peňazí."
+      "smallPrint": "Digitálny produkt na stiahnutie. 30-dňová záruka vrátenia peňazí.",
+      "presaleLink": "Pozri ponuku pre zakladajúcich členov"
     },
     "teaser": "Cenové ponuky, nárezové plány a vizualizácie pre zákazníkov za pár minút.",
-    "opens": "Otvára sa v januári 2027",
+    "opens": "Prístup ku kurzu najneskôr {deliveryBy}",
     "presale": {
       "title": "AI spravila výpočty. Ja som postavil rebrík.",
       "sub": "Pozri si, ako som AI použil na skutočnej zákazke, a potom získaj celý kurz za cenu pre zakladajúcich členov.",
@@ -1003,13 +1004,13 @@
   "zero": {
     "name": "Nábytok od nuly",
     "title": "Postav si prvý nábytok bez veľkej dielne",
-    "sub": "Navrhni, daj si narezať dosky, zlož doma. Kurz krok za krokom, otvára sa vo februári 2027.",
+    "sub": "Navrhni, daj si narezať dosky, zlož doma. Kurz krok za krokom, chystám ho na rok 2027.",
     "thanks": {
       "metaTitle": "Si na zozname",
       "title": "Si na zozname.",
-      "text": "Práve som ti poslal potvrdzovací e-mail. Kurz sa otvára vo februári 2027 a dostaneš uvádzaciu cenu."
+      "text": "Práve som ti poslal potvrdzovací e-mail. Kurz chystám na rok 2027 a dostaneš uvádzaciu cenu."
     },
     "teaser": "Postav si prvý nábytok bez veľkej dielne",
-    "opens": "Otvára sa vo februári 2027"
+    "opens": "Chystám na rok 2027"
   }
 }

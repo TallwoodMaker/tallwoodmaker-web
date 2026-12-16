@@ -86,11 +86,11 @@
     },
     "ai": {
       "title": "KI für Holzwerker: der Online-Kurs",
-      "description": "Angebote, Zuschnittlisten und Visualisierungen für Kunden in Minuten. Ein praktischer Kurs von einem Schreiner mit 15 Jahren im Handwerk. Start im Januar 2027."
+      "description": "Angebote, Zuschnittlisten und Visualisierungen für Kunden in Minuten. Ein praktischer Kurs von einem Schreiner mit 15 Jahren im Handwerk. Kurszugang bis {deliveryBy}."
     },
     "zero": {
       "title": "Möbel von null: der Online-Kurs",
-      "description": "Entwerfen, Platten zuschneiden lassen, zu Hause zusammenbauen. Ein Schritt-für-Schritt-Kurs, Start im Februar 2027."
+      "description": "Entwerfen, Platten zuschneiden lassen, zu Hause zusammenbauen. Ein Schritt-für-Schritt-Kurs, kommt 2027."
     }
   },
   "topBar": {
@@ -907,13 +907,13 @@
     "ai": {
       "subjectGift": "Deine 10 KI-Prompts für Holzwerker",
       "gift": "Danke, dass du dich auf die Warteliste für „KI für Holzwerker“ eingetragen hast. Hier sind deine 10 Prompts.",
-      "launch": "Der Kurs startet im Januar 2027. Weil du auf der Warteliste stehst, bekommst du den Einführungspreis.",
+      "launch": "Kurszugang bis {deliveryBy}. Weil du auf der Warteliste stehst, bekommst du den Einführungspreis.",
       "button": "Die 10 Prompts herunterladen"
     },
     "toolkit": {
       "subject": "Dein AI Toolkit for Woodworkers",
       "thanks": "Danke für den Kauf des AI Toolkit for Woodworkers. Deine Downloads findest du unten: die 50 Prompts (PDF) und die Angebotsvorlage (Word).",
-      "credit": "Wenn der ganze Kurs im Januar startet, werden dir deine 19 € auf den Preis angerechnet. Gib beim Bezahlen den Code {code} ein. Er ist bis {date} gültig.",
+      "credit": "Deine 19 € werden dir auf den Preis des ganzen Kurses angerechnet. Gib beim Bezahlen den Code {code} ein. Er ist bis {date} gültig.",
       "buttonPrompts": "Die 50 Prompts herunterladen (PDF)",
       "linkTemplate": "Die Angebotsvorlage herunterladen (Word)",
       "footer": "Du bekommst diese E-Mail, weil du das AI Toolkit for Woodworkers auf tallwoodmaker.com gekauft hast."
@@ -921,7 +921,7 @@
     "zero": {
       "subjectJoined": "Du stehst auf der Liste: Möbel von null",
       "joined": "Danke, dass du dich auf die Warteliste für „Möbel von null“ eingetragen hast.",
-      "launch": "Der Kurs startet im Februar 2027. Weil du auf der Warteliste stehst, bekommst du den Einführungspreis."
+      "launch": "Der Kurs kommt 2027. Weil du auf der Warteliste stehst, bekommst du den Einführungspreis."
     },
     "order": {
       "subject": "Deine Bestellung bei TallWoodMaker",
@@ -948,7 +948,7 @@
   "ai": {
     "name": "KI für Holzwerker",
     "title": "Spar bei jedem Auftrag Stunden mit KI",
-    "sub": "Angebote, Zuschnittlisten und Visualisierungen für Kunden in Minuten. Ein praktischer Kurs von einem Schreiner mit 15 Jahren im Handwerk. Start im Januar 2027.",
+    "sub": "Angebote, Zuschnittlisten und Visualisierungen für Kunden in Minuten. Ein praktischer Kurs von einem Schreiner mit 15 Jahren im Handwerk. Kurszugang bis {deliveryBy}.",
     "brands": {
       "title": "Für Marken",
       "text": "Du stellst Werkzeuge, Maschinen, Materialien oder Software für Holzwerker her? Lass uns über eine Zusammenarbeit sprechen."
@@ -958,13 +958,14 @@
       "title": "Schau in dein Postfach. Deine 10 Prompts sind unterwegs.",
       "offerTitle": "Willst du alle 50, plus eine Angebotsvorlage?",
       "offerText": "Das AI Toolkit for Woodworkers: 50 Prompts für den ganzen Auftrag (Angebote, Zuschnittlisten, Visualisierungen für Kunden, Nachrichten, Content, Büroarbeit) und eine fertige Angebotsvorlage in Word.",
-      "credit": "Wenn der ganze Kurs im Januar startet, werden dir deine {price} auf den Preis angerechnet.",
+      "credit": "Deine {price} werden dir auf den Preis des ganzen Kurses angerechnet.",
       "cta": "Toolkit für {price} holen",
       "decline": "Nein danke, die 10 Prompts reichen mir",
-      "smallPrint": "Digitaler Download. 30 Tage Geld-zurück-Garantie."
+      "smallPrint": "Digitaler Download. 30 Tage Geld-zurück-Garantie.",
+      "presaleLink": "Zum Angebot für Gründungsmitglieder"
     },
     "teaser": "Angebote, Zuschnittlisten und Visualisierungen für Kunden in Minuten.",
-    "opens": "Start im Januar 2027",
+    "opens": "Kurszugang bis {deliveryBy}",
     "presale": {
       "title": "Die KI hat gerechnet. Ich habe die Leiter gebaut.",
       "sub": "Sieh dir an, wie ich KI bei einem echten Auftrag eingesetzt habe, und hol dir dann den ganzen Kurs zum Preis für Gründungsmitglieder.",
@@ -1003,13 +1004,13 @@
   "zero": {
     "name": "Möbel von null",
     "title": "Bau deine ersten Möbel ohne große Werkstatt",
-    "sub": "Entwerfen, Platten zuschneiden lassen, zu Hause zusammenbauen. Ein Schritt-für-Schritt-Kurs, Start im Februar 2027.",
+    "sub": "Entwerfen, Platten zuschneiden lassen, zu Hause zusammenbauen. Ein Schritt-für-Schritt-Kurs, kommt 2027.",
     "thanks": {
       "metaTitle": "Du stehst auf der Liste",
       "title": "Du stehst auf der Liste.",
-      "text": "Ich habe dir gerade eine Bestätigung per E-Mail geschickt. Der Kurs startet im Februar 2027, und du bekommst den Einführungspreis."
+      "text": "Ich habe dir gerade eine Bestätigung per E-Mail geschickt. Der Kurs kommt 2027, und du bekommst den Einführungspreis."
     },
     "teaser": "Bau deine ersten Möbel ohne große Werkstatt",
-    "opens": "Start im Februar 2027"
+    "opens": "Kommt 2027"
   }
 }

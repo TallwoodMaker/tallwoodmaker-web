@@ -86,11 +86,11 @@
     },
     "ai": {
       "title": "AI for Woodworkers: the online course",
-      "description": "Quotes, cut lists and client visualizations in minutes. A practical course from a woodworker with 15 years in the trade. Opens in January 2027."
+      "description": "Quotes, cut lists and client visualizations in minutes. A practical course from a woodworker with 15 years in the trade. Course access by {deliveryBy}."
     },
     "zero": {
       "title": "Furniture From Zero: the online course",
-      "description": "Design it, have the boards cut, assemble at home. A step-by-step course opening in February 2027."
+      "description": "Design it, have the boards cut, assemble at home. A step-by-step course coming in 2027."
     }
   },
   "topBar": {
@@ -907,13 +907,13 @@
     "ai": {
       "subjectGift": "Your 10 AI prompts for woodworkers",
       "gift": "Thanks for joining the waitlist for AI for Woodworkers. Here are your 10 prompts.",
-      "launch": "The course opens in January 2027. As a waitlist member, you get the launch price.",
+      "launch": "Course access by {deliveryBy}. As a waitlist member, you get the launch price.",
       "button": "Download the 10 prompts"
     },
     "toolkit": {
       "subject": "Your AI Toolkit for Woodworkers",
       "thanks": "Thanks for buying the AI Toolkit for Woodworkers. Your downloads are below: the 50 prompts (PDF) and the quote template (Word).",
-      "credit": "When the full course opens in January, your €19 comes off the price. Enter the code {code} at checkout. It is valid until {date}.",
+      "credit": "Your €19 comes off the price of the full course. Enter the code {code} at checkout. It is valid until {date}.",
       "buttonPrompts": "Download the 50 prompts (PDF)",
       "linkTemplate": "Download the quote template (Word)",
       "footer": "You're getting this email because you bought the AI Toolkit for Woodworkers on tallwoodmaker.com."
@@ -921,7 +921,7 @@
     "zero": {
       "subjectJoined": "You're on the list: Furniture From Zero",
       "joined": "Thanks for joining the waitlist for Furniture From Zero.",
-      "launch": "The course opens in February 2027. As a waitlist member, you get the launch price."
+      "launch": "The course is coming in 2027. As a waitlist member, you get the launch price."
     },
     "order": {
       "subject": "Your order from TallWoodMaker",
@@ -948,7 +948,7 @@
   "ai": {
     "name": "AI for Woodworkers",
     "title": "Save hours on every job with AI",
-    "sub": "Quotes, cut lists and client visualizations in minutes. A practical course from a woodworker with 15 years in the trade. Opens in January 2027.",
+    "sub": "Quotes, cut lists and client visualizations in minutes. A practical course from a woodworker with 15 years in the trade. Course access by {deliveryBy}.",
     "brands": {
       "title": "For brands",
       "text": "Do you make tools, machines, materials or software for woodworkers? Let's talk about working together."
@@ -958,13 +958,14 @@
       "title": "Check your inbox. Your 10 prompts are on the way.",
       "offerTitle": "Want all 50, plus a quote template?",
       "offerText": "The AI Toolkit for Woodworkers: 50 prompts for the whole job (quotes, cut lists, client visuals, messages, content, admin) and a ready-to-use quote template in Word.",
-      "credit": "When the full course opens in January, your {price} comes off the price.",
+      "credit": "Your {price} comes off the price of the full course.",
       "cta": "Get the toolkit for {price}",
       "decline": "No thanks, the 10 prompts are enough",
-      "smallPrint": "Digital download. 30-day money-back guarantee."
+      "smallPrint": "Digital download. 30-day money-back guarantee.",
+      "presaleLink": "See the founding member offer"
     },
     "teaser": "Quotes, cut lists and client visualizations in minutes.",
-    "opens": "Opens January 2027",
+    "opens": "Course access by {deliveryBy}",
     "presale": {
       "title": "AI did the math. I built the ladder.",
       "sub": "Watch how I used AI on a real job, then get the full course at the founding member price.",
@@ -1003,13 +1004,13 @@
   "zero": {
     "name": "Furniture From Zero",
     "title": "Build your first furniture without a big workshop",
-    "sub": "Design it, have the boards cut, assemble at home. A step-by-step course opening in February 2027.",
+    "sub": "Design it, have the boards cut, assemble at home. A step-by-step course coming in 2027.",
     "thanks": {
       "metaTitle": "You're on the list",
       "title": "You're on the list.",
-      "text": "I've just sent you a confirmation email. The course opens in February 2027, and you get the launch price."
+      "text": "I've just sent you a confirmation email. The course is coming in 2027, and you get the launch price."
     },
     "teaser": "Build your first furniture without a big workshop",
-    "opens": "Opens February 2027"
+    "opens": "Coming in 2027"
   }
 }

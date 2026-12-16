@@ -2,7 +2,10 @@ import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { pageMetadata } from "@/i18n/metadata";
 import type { Locale } from "@/i18n/routing";
+import { AI_PRESALE } from "@/config/aiPresale";
 import { AI_TOOLKIT } from "@/config/aiToolkit";
+import { Link } from "@/i18n/navigation";
+import { getAiPresale } from "@/lib/aiPresale";
 import { formatPrice } from "@/lib/format";
 import { getShopProduct } from "@/lib/shopProducts";
 import { toolkitPriceId } from "@/lib/toolkitOrder";
@@ -47,6 +50,9 @@ export default async function AiThanksPage({
   // current Stripe mode.
   const showOffer = !!product?.available && !!toolkitPriceId(product);
   const price = product ? formatPrice(locale, product.priceEur) : "";
+  // The link to the founding member offer is there only while it can be
+  // bought; with the pre-sale switched off the database isn't asked.
+  const presaleActive = AI_PRESALE.enabled && (await getAiPresale()).active;
 
   return (
     <>
@@ -91,6 +97,17 @@ export default async function AiThanksPage({
               </p>
             </div>
           </div>
+        </section>
+      )}
+
+      {presaleActive && (
+        <section className="container-page section-px max-w-[860px] py-[clamp(24px,4vw,40px)]">
+          <Link
+            href="/ai"
+            className="inline-flex min-h-11 items-center text-[16px] font-semibold underline underline-offset-4"
+          >
+            {t("presaleLink")} →
+          </Link>
         </section>
       )}
     </>

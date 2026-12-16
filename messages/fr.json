@@ -86,11 +86,11 @@
     },
     "ai": {
       "title": "L’IA pour les menuisiers : le cours en ligne",
-      "description": "Devis, listes de débit et visuels pour les clients en quelques minutes. Un cours pratique par un menuisier qui a 15 ans de métier. Ouverture en janvier 2027."
+      "description": "Devis, listes de débit et visuels pour les clients en quelques minutes. Un cours pratique par un menuisier qui a 15 ans de métier. Accès au cours au plus tard le {deliveryBy}."
     },
     "zero": {
       "title": "Des meubles à partir de zéro : le cours en ligne",
-      "description": "Dessine, fais découper les panneaux, assemble chez toi. Un cours pas à pas qui ouvre en février 2027."
+      "description": "Dessine, fais découper les panneaux, assemble chez toi. Un cours pas à pas qui arrive en 2027."
     }
   },
   "topBar": {
@@ -907,13 +907,13 @@
     "ai": {
       "subjectGift": "Tes 10 prompts d’IA pour menuisiers",
       "gift": "Merci pour ton inscription sur la liste d’attente de « L’IA pour les menuisiers ». Voici tes 10 prompts.",
-      "launch": "Le cours ouvre en janvier 2027. Comme tu es sur la liste d’attente, tu as le prix de lancement.",
+      "launch": "Accès au cours au plus tard le {deliveryBy}. Comme tu es sur la liste d’attente, tu as le prix de lancement.",
       "button": "Télécharger les 10 prompts"
     },
     "toolkit": {
       "subject": "Ton AI Toolkit for Woodworkers",
       "thanks": "Merci pour ton achat de l’AI Toolkit for Woodworkers. Tes téléchargements sont ci-dessous : les 50 prompts (PDF) et le modèle de devis (Word).",
-      "credit": "Quand le cours complet ouvrira en janvier, tes 19 € seront déduits du prix. Saisis le code {code} au moment du paiement. Il est valable jusqu’au {date}.",
+      "credit": "Tes 19 € seront déduits du prix du cours complet. Saisis le code {code} au moment du paiement. Il est valable jusqu’au {date}.",
       "buttonPrompts": "Télécharger les 50 prompts (PDF)",
       "linkTemplate": "Télécharger le modèle de devis (Word)",
       "footer": "Tu reçois cet e-mail parce que tu as acheté l’AI Toolkit for Woodworkers sur tallwoodmaker.com."
@@ -921,7 +921,7 @@
     "zero": {
       "subjectJoined": "Tu es sur la liste : Des meubles à partir de zéro",
       "joined": "Merci pour ton inscription sur la liste d’attente de « Des meubles à partir de zéro ».",
-      "launch": "Le cours ouvre en février 2027. Comme tu es sur la liste d’attente, tu as le prix de lancement."
+      "launch": "Le cours arrive en 2027. Comme tu es sur la liste d’attente, tu as le prix de lancement."
     },
     "order": {
       "subject": "Ta commande chez TallWoodMaker",
@@ -948,7 +948,7 @@
   "ai": {
     "name": "L’IA pour les menuisiers",
     "title": "Gagne des heures sur chaque chantier grâce à l’IA",
-    "sub": "Devis, listes de débit et visuels pour les clients en quelques minutes. Un cours pratique par un menuisier qui a 15 ans de métier. Ouverture en janvier 2027.",
+    "sub": "Devis, listes de débit et visuels pour les clients en quelques minutes. Un cours pratique par un menuisier qui a 15 ans de métier. Accès au cours au plus tard le {deliveryBy}.",
     "brands": {
       "title": "Pour les marques",
       "text": "Tu fabriques des outils, des machines, des matériaux ou des logiciels pour les menuisiers ? Parlons d’une collaboration."
@@ -958,13 +958,14 @@
       "title": "Regarde ta boîte mail. Tes 10 prompts arrivent.",
       "offerTitle": "Tu veux les 50, plus un modèle de devis ?",
       "offerText": "L’AI Toolkit for Woodworkers : 50 prompts pour tout le chantier (devis, listes de débit, visuels pour les clients, messages, contenu, administratif) et un modèle de devis Word prêt à l’emploi.",
-      "credit": "Quand le cours complet ouvrira en janvier, tes {price} seront déduits du prix.",
+      "credit": "Tes {price} seront déduits du prix du cours complet.",
       "cta": "Obtenir le toolkit pour {price}",
       "decline": "Non merci, les 10 prompts me suffisent",
-      "smallPrint": "Téléchargement numérique. Garantie satisfait ou remboursé de 30 jours."
+      "smallPrint": "Téléchargement numérique. Garantie satisfait ou remboursé de 30 jours.",
+      "presaleLink": "Voir l’offre pour les membres fondateurs"
     },
     "teaser": "Devis, listes de débit et visuels pour les clients en quelques minutes.",
-    "opens": "Ouverture en janvier 2027",
+    "opens": "Accès au cours au plus tard le {deliveryBy}",
     "presale": {
       "title": "L’IA a fait les calculs. J’ai construit l’échelle.",
       "sub": "Regarde comment j’ai utilisé l’IA sur un vrai chantier, puis obtiens le cours complet au prix membre fondateur.",
@@ -1003,13 +1004,13 @@
   "zero": {
     "name": "Des meubles à partir de zéro",
     "title": "Fabrique tes premiers meubles sans grand atelier",
-    "sub": "Dessine, fais découper les panneaux, assemble chez toi. Un cours pas à pas qui ouvre en février 2027.",
+    "sub": "Dessine, fais découper les panneaux, assemble chez toi. Un cours pas à pas qui arrive en 2027.",
     "thanks": {
       "metaTitle": "Tu es sur la liste",
       "title": "Tu es sur la liste.",
-      "text": "Je viens de t’envoyer un e-mail de confirmation. Le cours ouvre en février 2027, et tu as le prix de lancement."
+      "text": "Je viens de t’envoyer un e-mail de confirmation. Le cours arrive en 2027, et tu as le prix de lancement."
     },
     "teaser": "Fabrique tes premiers meubles sans grand atelier",
-    "opens": "Ouverture en février 2027"
+    "opens": "À venir en 2027"
   }
 }

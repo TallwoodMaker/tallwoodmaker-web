@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { useTranslations } from "next-intl";
+import { useLocale, useTranslations } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { pageMetadata } from "@/i18n/metadata";
 import type { Locale } from "@/i18n/routing";
@@ -23,7 +23,9 @@ export async function generateMetadata({
     locale: locale as Locale,
     path: "/ai",
     title: t("title"),
-    description: t("description"),
+    description: t("description", {
+      deliveryBy: formatLongDate(locale, AI_PRESALE.deliveryBy),
+    }),
   });
 }
 
@@ -201,6 +203,7 @@ function BrandsCard() {
 function Ai() {
   const t = useTranslations("ai");
   const tf = useTranslations("waitlistForm");
+  const deliveryBy = formatLongDate(useLocale(), AI_PRESALE.deliveryBy);
 
   return (
     <>
@@ -211,7 +214,9 @@ function Ai() {
         <h1 className="text-[clamp(38px,5.6vw,64px)] font-bold leading-[1.03] tracking-[-0.03em]">
           {t("title")}
         </h1>
-        <p className="text-[18px] leading-[1.55] text-ink-soft">{t("sub")}</p>
+        <p className="text-[18px] leading-[1.55] text-ink-soft">
+          {t("sub", { deliveryBy })}
+        </p>
       </section>
 
       <section id="waitlist" className="bg-brand">

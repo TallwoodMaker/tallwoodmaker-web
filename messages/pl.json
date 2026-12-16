@@ -86,11 +86,11 @@
     },
     "ai": {
       "title": "AI dla stolarzy: kurs online",
-      "description": "Wyceny, listy rozkroju i wizualizacje dla klientów w kilka minut. Praktyczny kurs od stolarza z 15-letnim stażem w zawodzie. Start w styczniu 2027."
+      "description": "Wyceny, listy rozkroju i wizualizacje dla klientów w kilka minut. Praktyczny kurs od stolarza z 15-letnim stażem w zawodzie. Dostęp do kursu najpóźniej {deliveryBy}."
     },
     "zero": {
       "title": "Meble od zera: kurs online",
-      "description": "Zaprojektuj, zleć pocięcie płyt, złóż w domu. Kurs krok po kroku, start w lutym 2027."
+      "description": "Zaprojektuj, zleć pocięcie płyt, złóż w domu. Kurs krok po kroku, start w 2027 roku."
     }
   },
   "topBar": {
@@ -907,13 +907,13 @@
     "ai": {
       "subjectGift": "Twoje 10 promptów AI dla stolarzy",
       "gift": "Dzięki za zapis na listę oczekujących na kurs „AI dla stolarzy”. Oto Twoje 10 promptów.",
-      "launch": "Kurs startuje w styczniu 2027. Jako osoba z listy oczekujących dostaniesz cenę premierową.",
+      "launch": "Dostęp do kursu najpóźniej {deliveryBy}. Jako osoba z listy oczekujących dostaniesz cenę premierową.",
       "button": "Pobierz 10 promptów"
     },
     "toolkit": {
       "subject": "Twój AI Toolkit for Woodworkers",
       "thanks": "Dzięki za zakup AI Toolkit for Woodworkers. Pliki do pobrania są poniżej: 50 promptów (PDF) i szablon wyceny (Word).",
-      "credit": "Kiedy pełny kurs ruszy w styczniu, Twoje 19 € zostanie odliczone od ceny. Wpisz kod {code} przy płatności. Jest ważny do {date}.",
+      "credit": "Twoje 19 € zostanie odliczone od ceny pełnego kursu. Wpisz kod {code} przy płatności. Jest ważny do {date}.",
       "buttonPrompts": "Pobierz 50 promptów (PDF)",
       "linkTemplate": "Pobierz szablon wyceny (Word)",
       "footer": "Dostajesz tę wiadomość, bo kupiłeś AI Toolkit for Woodworkers na tallwoodmaker.com."
@@ -921,7 +921,7 @@
     "zero": {
       "subjectJoined": "Jesteś na liście: Meble od zera",
       "joined": "Dzięki za zapis na listę oczekujących na kurs „Meble od zera”.",
-      "launch": "Kurs startuje w lutym 2027. Jako osoba z listy oczekujących dostaniesz cenę premierową."
+      "launch": "Kurs ruszy w 2027 roku. Jako osoba z listy oczekujących dostaniesz cenę premierową."
     },
     "order": {
       "subject": "Twoje zamówienie w TallWoodMaker",
@@ -948,7 +948,7 @@
   "ai": {
     "name": "AI dla stolarzy",
     "title": "Oszczędzaj godziny na każdym zleceniu dzięki AI",
-    "sub": "Wyceny, listy rozkroju i wizualizacje dla klientów w kilka minut. Praktyczny kurs od stolarza z 15-letnim stażem w zawodzie. Start w styczniu 2027.",
+    "sub": "Wyceny, listy rozkroju i wizualizacje dla klientów w kilka minut. Praktyczny kurs od stolarza z 15-letnim stażem w zawodzie. Dostęp do kursu najpóźniej {deliveryBy}.",
     "brands": {
       "title": "Dla marek",
       "text": "Produkujesz narzędzia, maszyny, materiały albo oprogramowanie dla stolarzy? Porozmawiajmy o współpracy."
@@ -958,13 +958,14 @@
       "title": "Sprawdź skrzynkę. Twoje 10 promptów jest już w drodze.",
       "offerTitle": "Chcesz wszystkie 50 i do tego szablon wyceny?",
       "offerText": "AI Toolkit for Woodworkers: 50 promptów na całe zlecenie (wyceny, listy rozkroju, wizualizacje dla klientów, wiadomości, treści, papierologia) i gotowy szablon wyceny w Wordzie.",
-      "credit": "Kiedy pełny kurs ruszy w styczniu, Twoje {price} zostanie odliczone od ceny.",
+      "credit": "Twoje {price} zostanie odliczone od ceny pełnego kursu.",
       "cta": "Kup toolkit za {price}",
       "decline": "Nie, dziękuję, 10 promptów mi wystarczy",
-      "smallPrint": "Produkt cyfrowy do pobrania. 30-dniowa gwarancja zwrotu pieniędzy."
+      "smallPrint": "Produkt cyfrowy do pobrania. 30-dniowa gwarancja zwrotu pieniędzy.",
+      "presaleLink": "Zobacz ofertę dla członków założycieli"
     },
     "teaser": "Wyceny, listy rozkroju i wizualizacje dla klientów w kilka minut.",
-    "opens": "Start w styczniu 2027",
+    "opens": "Dostęp do kursu najpóźniej {deliveryBy}",
     "presale": {
       "title": "AI zrobiła obliczenia. Ja zbudowałem drabinę.",
       "sub": "Zobacz, jak użyłem AI przy prawdziwym zleceniu, a potem kup pełny kurs w cenie dla członków założycieli.",
@@ -1003,13 +1004,13 @@
   "zero": {
     "name": "Meble od zera",
     "title": "Zbuduj swoje pierwsze meble bez dużego warsztatu",
-    "sub": "Zaprojektuj, zleć pocięcie płyt, złóż w domu. Kurs krok po kroku, start w lutym 2027.",
+    "sub": "Zaprojektuj, zleć pocięcie płyt, złóż w domu. Kurs krok po kroku, start w 2027 roku.",
     "thanks": {
       "metaTitle": "Jesteś na liście",
       "title": "Jesteś na liście.",
-      "text": "Właśnie wysłałem Ci e-mail z potwierdzeniem. Kurs startuje w lutym 2027, a Ty dostaniesz cenę premierową."
+      "text": "Właśnie wysłałem Ci e-mail z potwierdzeniem. Kurs ruszy w 2027 roku, a Ty dostaniesz cenę premierową."
     },
     "teaser": "Zbuduj swoje pierwsze meble bez dużego warsztatu",
-    "opens": "Start w lutym 2027"
+    "opens": "Już w 2027"
   }
 }
