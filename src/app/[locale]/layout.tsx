@@ -2,7 +2,11 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Schibsted_Grotesk, JetBrains_Mono } from "next/font/google";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
-import { getTranslations, setRequestLocale } from "next-intl/server";
+import {
+  getMessages,
+  getTranslations,
+  setRequestLocale,
+} from "next-intl/server";
 import "../globals.css";
 import Analytics from "@/components/Analytics";
 import MetaPixel from "@/components/MetaPixel";
@@ -74,13 +78,24 @@ export default async function LocaleLayout({
   }
   setRequestLocale(locale);
 
+  // What the browser gets is readable in every page's source, so texts
+  // only the server renders stay out of it: all emails (email.*) and the
+  // pre-sale offer (ai.presale.*). A Client Component can't use those keys.
+  const { email: _email, ...messages } = await getMessages();
+  void _email;
+  if (messages.ai) {
+    const { presale: _presale, ...ai } = messages.ai;
+    void _presale;
+    messages.ai = ai;
+  }
+
   return (
     <html
       lang={locale}
       className={`${schibsted.variable} ${jetbrains.variable}`}
     >
       <body className="flex min-h-screen flex-col bg-cream font-sans text-ink antialiased">
-        <NextIntlClientProvider>
+        <NextIntlClientProvider messages={messages}>
           <ConsentProvider>
             <CartProvider>
               <Analytics />
