@@ -5,26 +5,8 @@ import { useLocale, useTranslations } from "next-intl";
 import { Link, usePathname } from "@/i18n/navigation";
 import { LOCALES, LOCALE_NAMES } from "@/i18n/routing";
 
-function GlobeIcon() {
-  return (
-    <svg
-      aria-hidden="true"
-      width="16"
-      height="16"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="2"
-      strokeLinecap="round"
-    >
-      <circle cx="12" cy="12" r="9" />
-      <path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18" />
-    </svg>
-  );
-}
-
 /**
- * Globe + language code button with a dropdown of languages named in their
+ * Language code with an arrow, no frame, opening a dropdown of languages named in their
  * own language. Each option is a real link to the same page in that
  * language; next-intl's Link also stores the choice in the locale cookie,
  * which then wins over the browser language on later visits.
@@ -76,13 +58,11 @@ export default function LanguageSwitcher({
           onNavigate?.();
         }}
         className={`flex min-h-11 items-center justify-between gap-3 px-3 text-[14px] text-ink hover:bg-sand hover:text-ink ${
-          current ? "bg-[#f4efdf] font-semibold" : ""
+          current ? "bg-sand font-bold" : ""
         }`}
       >
         <span>{LOCALE_NAMES[code]}</span>
-        <span className="text-[12px] uppercase text-ink-muted">
-          {code}
-        </span>
+        <span className="text-[12px] uppercase text-ink-muted">{code}</span>
       </Link>
     );
   });
@@ -90,10 +70,7 @@ export default function LanguageSwitcher({
   if (variant === "list") {
     return (
       <div>
-        <div className="text-[15px] font-bold mb-2 flex items-center gap-2 text-ink-muted">
-          <GlobeIcon />
-          {t("language")}
-        </div>
+        <div className="mb-2 text-[15px] font-bold">{t("language")}</div>
         <div className="grid grid-cols-2 gap-1">{options}</div>
       </div>
     );
@@ -107,16 +84,15 @@ export default function LanguageSwitcher({
         aria-expanded={open}
         aria-haspopup="true"
         onClick={() => setOpen((o) => !o)}
-        className="flex h-11 cursor-pointer items-center gap-1.5 border border-[#d6d0c0] px-3 text-[14px] font-semibold uppercase text-ink"
+        className="flex h-11 cursor-pointer items-center gap-1.5 px-1.5 text-[13px] font-bold uppercase tracking-[0.06em] text-ink"
       >
-        <GlobeIcon />
         {locale}
         <span aria-hidden="true" className="text-[10px]">
           ▾
         </span>
       </button>
       {open && (
-        <div className="absolute right-0 top-[50px] z-30 flex w-[200px] flex-col border border-border bg-white p-1.5">
+        <div className="absolute right-0 top-[48px] z-30 flex w-[200px] flex-col border border-ink bg-white">
           {options}
         </div>
       )}
