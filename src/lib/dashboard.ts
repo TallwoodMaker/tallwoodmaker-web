@@ -4,6 +4,7 @@ import type { Platform } from "@/config/social";
 import { PREMIUM_PRICE_ID, stripe } from "@/lib/stripe";
 import { SHOP_PRODUCTS, getShopProduct } from "@/lib/shopProducts";
 import { offerPriceIds } from "@/config/freeOffers";
+import { aiPresalePriceIds } from "@/config/aiPresale";
 import { createAdminClient } from "@/lib/supabase/admin";
 
 /**
@@ -347,6 +348,10 @@ const SHOP_PRICES = new Map(
 for (const [priceId, productId] of offerPriceIds()) {
   const title = getShopProduct(productId)?.title;
   if (title) SHOP_PRICES.set(priceId, title);
+}
+// The founding member pre-sale of the AI course (src/config/aiPresale.ts).
+for (const priceId of aiPresalePriceIds()) {
+  SHOP_PRICES.set(priceId, "AI for Woodworkers (founding member)");
 }
 
 function isPremium(subscription: Stripe.Subscription) {
