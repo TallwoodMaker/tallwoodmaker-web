@@ -3,6 +3,7 @@ import { NextResponse } from "next/server";
 import type Stripe from "stripe";
 import { stripe } from "@/lib/stripe";
 import { fulfillToolkitOrder } from "@/lib/toolkitOrder";
+import { fulfillPresaleOrder } from "@/lib/presaleOrder";
 import { sendOrderEmail } from "@/lib/email/orderEmail";
 import {
   upsertSubscriber,
@@ -43,13 +44,17 @@ export async function POST(request: Request) {
     case "checkout.session.completed": {
       const session = event.data.object as Stripe.Checkout.Session;
 
-      // One-time orders. AI toolkit: credit code + its own confirmation
-      // email. Any other shop order: the order confirmation email. A
-      // failure answers 500, so Stripe delivers the event again later.
+      // One-time orders. AI course pre-sale: the buyer is marked as a
+      // founding member and gets its own confirmation email. AI toolkit:
+      // credit code + its own confirmation email. Any other shop order:
+      // the order confirmation email. A failure answers 500, so Stripe
+      // delivers the event again later.
       if (session.mode === "payment") {
         try {
-          const toolkit = await fulfillToolkitOrder(session);
-          if (!toolkit && !(await sendOrderEmail(session))) {
+          const handled =
+            (await fulfillPresaleOrder(session)) ||
+            !!(await fulfillToolkitOrder(session));
+          if (!handled && !(await sendOrderEmail(session))) {
             throw new Error(`Order email not sent for ${session.id}`);
           }
         } catch (error) {

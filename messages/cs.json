@@ -928,6 +928,12 @@
       "thanks": "Díky za objednávku. Soubory ke stažení najdeš níže.",
       "consent": "Při platbě jsi souhlasil s tím, že stahování začne ihned a že ztrácíš 14denní právo na odstoupení od smlouvy.",
       "footer": "Tento e-mail dostáváš, protože jsi objednal na tallwoodmaker.com."
+    },
+    "presale": {
+      "subject": "Jsi zakládajícím členem kurzu {course}",
+      "thanks": "Děkuji. Přístup k celému kurzu dostaneš do {deliveryBy}. Napíšu ti vždy, když budou hotové další lekce.",
+      "refund": "Pokud kurz do té doby nedodám, vrátím ti celou částku. O vrácení peněz můžeš požádat také do 14 dnů poté, co dostaneš přístup. Stačí odpovědět na tento e-mail.",
+      "footer": "Tento e-mail dostáváš, protože sis na tallwoodmaker.com koupil kurz {course}."
     }
   },
   "unsubscribe": {

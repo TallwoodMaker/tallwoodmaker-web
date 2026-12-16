@@ -928,6 +928,12 @@
       "thanks": "Dzięki za zamówienie. Pliki do pobrania są poniżej.",
       "consent": "Przy płatności zgodziłeś się, że pobieranie rozpoczyna się natychmiast i że tracisz 14-dniowe prawo odstąpienia od umowy.",
       "footer": "Dostajesz tę wiadomość, bo złożyłeś zamówienie na tallwoodmaker.com."
+    },
+    "presale": {
+      "subject": "Jesteś członkiem założycielem kursu {course}",
+      "thanks": "Dziękuję. Dostęp do pełnego kursu dostaniesz do {deliveryBy}. Będę pisać, gdy kolejne lekcje będą gotowe.",
+      "refund": "Jeśli kurs nie zostanie dostarczony do tego dnia, dostaniesz pełny zwrot pieniędzy. Masz też 14 dni od uzyskania dostępu, żeby poprosić o zwrot. Wystarczy odpowiedzieć na tego maila.",
+      "footer": "Dostajesz tego maila, bo kupiłeś kurs {course} na tallwoodmaker.com."
     }
   },
   "unsubscribe": {

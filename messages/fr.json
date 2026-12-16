@@ -928,6 +928,12 @@
       "thanks": "Merci pour ta commande. Tes téléchargements sont ci-dessous.",
       "consent": "Au moment du paiement, tu as accepté que le téléchargement commence immédiatement et que tu perdes ton droit de rétractation de 14 jours.",
       "footer": "Tu reçois cet e-mail parce que tu as passé une commande sur tallwoodmaker.com."
+    },
+    "presale": {
+      "subject": "Tu es membre fondateur de {course}",
+      "thanks": "Merci. Tu auras accès au cours complet au plus tard le {deliveryBy}. Je t’écrirai au fur et à mesure que les leçons seront prêtes.",
+      "refund": "Si le cours n’est pas livré d’ici là, tu es remboursé intégralement. Tu as aussi 14 jours après ton accès pour demander un remboursement. Il suffit de répondre à cet e-mail.",
+      "footer": "Tu reçois cet e-mail parce que tu as acheté le cours {course} sur tallwoodmaker.com."
     }
   },
   "unsubscribe": {

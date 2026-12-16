@@ -928,6 +928,12 @@
       "thanks": "Danke für deine Bestellung. Deine Downloads findest du unten.",
       "consent": "Beim Bezahlen hast du zugestimmt, dass der Download sofort beginnt und du dein 14-tägiges Widerrufsrecht verlierst.",
       "footer": "Du bekommst diese E-Mail, weil du auf tallwoodmaker.com bestellt hast."
+    },
+    "presale": {
+      "subject": "Du bist Gründungsmitglied von {course}",
+      "thanks": "Danke. Du bekommst den Zugang zum ganzen Kurs bis {deliveryBy}. Ich schreibe dir, sobald neue Lektionen fertig sind.",
+      "refund": "Wird der Kurs bis dahin nicht geliefert, bekommst du den vollen Betrag zurück. Außerdem kannst du 14 Tage nachdem du den Zugang bekommen hast dein Geld zurückverlangen. Antworte einfach auf diese E-Mail.",
+      "footer": "Du bekommst diese E-Mail, weil du auf tallwoodmaker.com den Kurs {course} gekauft hast."
     }
   },
   "unsubscribe": {
