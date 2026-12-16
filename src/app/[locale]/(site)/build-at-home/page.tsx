@@ -49,27 +49,27 @@ function BuildAtHome() {
     <>
       {/* No suitable "assembled at home" photo yet, so the hero is text-only
           (per the brief: hide the photo column rather than show a stand-in). */}
-      <section className="container-page section-px pb-16 pt-[clamp(40px,7vw,72px)]">
+      <section className="container-page section-px pb-[clamp(40px,6vw,72px)] pt-[clamp(40px,7vw,72px)]">
         <div className="flex max-w-[860px] flex-col gap-[22px]">
-          <span className="self-start bg-brand px-3.5 py-1.5 text-[13px] font-semibold">
+          <span className="text-[15px] font-bold">
             {t("badge")}
           </span>
           <h1 className="text-[clamp(34px,4.6vw,56px)] font-bold leading-[1.03] tracking-[-0.02em]">
             {t("title")}
           </h1>
-          <p className="max-w-[600px] text-[19px] leading-[1.55] text-ink-soft">
+          <p className="max-w-[600px] text-[19px] leading-[1.55]">
             {t("text")}
           </p>
-          <div className="mt-1.5 flex flex-wrap gap-3">
+          <div className="mt-1.5 flex flex-wrap items-center gap-x-8 gap-y-2">
             <a
               href="#roadmap"
-              className="inline-flex min-h-11 items-center bg-ink px-[22px] py-3 font-semibold text-cream hover:text-cream"
+              className="inline-flex min-h-11 items-center bg-ink px-[22px] py-3 font-bold text-cream hover:text-cream"
             >
               {t("ctaSteps")}
             </a>
             <a
               href="#products"
-              className="inline-flex min-h-11 items-center border-[1.5px] border-ink px-[22px] py-3 font-semibold"
+              className="inline-flex min-h-11 items-center font-bold underline underline-offset-4 hover:decoration-2"
             >
               {t("ctaPlans")}
             </a>
@@ -79,16 +79,16 @@ function BuildAtHome() {
 
       <section
         id="roadmap"
-        className="scroll-mt-4 border-y border-border bg-white"
+        className="scroll-mt-4 border-y border-border"
       >
-        <div className="container-page section-px flex flex-col gap-9 py-[clamp(56px,8vw,88px)]">
+        <div className="container-page section-px section-py flex flex-col gap-9">
           <div className="flex flex-col gap-2.5">
-            <div className="text-[15px] font-bold text-ink-muted">{t("roadmapEyebrow")}</div>
+            <div className="text-[15px] font-bold">{t("roadmapEyebrow")}</div>
             <h2 className="text-[clamp(24px,3vw,32px)] font-bold tracking-[-0.02em]">
               {t("roadmapTitle")}
             </h2>
           </div>
-          <ol className="flex flex-col gap-3.5">
+          <ol className="flex flex-col border-b border-border">
             {HOME_STEPS.map((step, i) => {
               const product = step.productId
                 ? getShopProduct(step.productId)
@@ -97,11 +97,11 @@ function BuildAtHome() {
               return (
                 <li
                   key={step.key}
-                  className="flex flex-wrap items-center gap-5 border border-border bg-cream p-6"
+                  className="flex flex-wrap items-center gap-x-6 gap-y-3 border-t border-border py-6"
                 >
                   <span
                     aria-hidden="true"
-                    className="flex h-[52px] w-[52px] flex-none items-center justify-center bg-brand font-display text-[22px] font-bold"
+                    className="w-10 flex-none font-display text-[32px] font-bold leading-none"
                   >
                     {i + 1}
                   </span>
@@ -110,18 +110,18 @@ function BuildAtHome() {
                       <span className="sr-only">{i + 1}. </span>
                       {t(`steps.${step.key}.title`)}
                     </h3>
-                    <p className="text-[15px] text-ink-soft">
+                    <p className="text-[15px] text-ink-muted">
                       {t(`steps.${step.key}.text`)}
                     </p>
                   </div>
                   {(step.videoUrl || showProduct) && (
-                    <div className="flex flex-wrap gap-2.5">
+                    <div className="flex flex-wrap gap-x-6 gap-y-1">
                       {step.videoUrl && (
                         <a
                           href={step.videoUrl}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="inline-flex min-h-11 items-center border border-ink px-3.5 text-[14px]"
+                          className="inline-flex min-h-11 items-center text-[15px] underline underline-offset-4 hover:decoration-2"
                         >
                           {t("freeVideo")}
                         </a>
@@ -129,7 +129,7 @@ function BuildAtHome() {
                       {showProduct && product && (
                         <Link
                           href={`/shop/${product.id}`}
-                          className="inline-flex min-h-11 items-center bg-ink px-3.5 text-[14px] font-semibold text-cream hover:text-cream"
+                          className="inline-flex min-h-11 items-center text-[15px] font-bold underline underline-offset-4 hover:decoration-2"
                         >
                           {product.title} · {formatPrice(locale, product.priceEur)}
                         </Link>
@@ -146,7 +146,7 @@ function BuildAtHome() {
       {products.length > 0 && (
         <section
           id="products"
-          className="container-page section-px flex scroll-mt-4 flex-col gap-8 py-[clamp(56px,8vw,88px)]"
+          className="container-page section-px section-py flex scroll-mt-4 flex-col gap-8"
         >
           <h2 className="text-[clamp(24px,3vw,32px)] font-bold tracking-[-0.02em]">
             {t("productsTitle")}
@@ -175,7 +175,7 @@ function BuildAtHome() {
       <ComingCourses courses={["zero"]} />
 
       <section id="list" className="bg-brand">
-        <div className="container-page section-px flex flex-wrap items-center justify-between gap-8 py-16">
+        <div className="container-page section-px section-py flex flex-wrap items-center justify-between gap-8">
           <div className="flex min-w-0 flex-[1_1_460px] flex-col gap-2.5">
             <h2 className="text-[clamp(24px,3vw,32px)] font-bold tracking-[-0.02em]">
               {t("listTitle")}
@@ -191,7 +191,7 @@ function BuildAtHome() {
       <div className="container-page section-px py-8">
         <Link
           href="/own-shop"
-          className="inline-flex min-h-11 items-center text-[16px] font-semibold underline-offset-4 hover:underline"
+          className="inline-flex min-h-11 items-center text-[16px] font-bold underline underline-offset-4 hover:decoration-2"
         >
           {t("switchPath")}
         </Link>

@@ -54,14 +54,14 @@ function ForBrands() {
 
   return (
     <>
-      <section className="container-page section-px flex flex-col gap-5 pb-12 pt-[clamp(40px,7vw,72px)]">
+      <section className="container-page section-px flex flex-col gap-5 pb-[clamp(40px,6vw,72px)] pt-[clamp(40px,7vw,72px)]">
         <h1 className="max-w-[860px] text-[clamp(34px,4.6vw,56px)] font-bold leading-[1.03] tracking-[-0.02em]">
           {t("title")}
         </h1>
-        <p className="max-w-[680px] text-[19px] leading-[1.55] text-ink-soft">
+        <p className="max-w-[680px] text-[19px] leading-[1.55]">
           {t("p1")}
         </p>
-        <p className="max-w-[680px] text-[19px] leading-[1.55] text-ink-soft">
+        <p className="max-w-[680px] text-[19px] leading-[1.55]">
           {t("p2")}
         </p>
         {MEDIA_KIT_URL && (
@@ -69,7 +69,7 @@ function ForBrands() {
             href={MEDIA_KIT_URL}
             target="_blank"
             rel="noopener"
-            className="inline-flex min-h-11 items-center self-start bg-ink px-[22px] py-3 font-semibold text-cream hover:text-cream"
+            className="inline-flex min-h-11 items-center self-start font-bold underline underline-offset-4 hover:decoration-2"
           >
             {t("mediaKit")}
           </a>
@@ -77,7 +77,7 @@ function ForBrands() {
       </section>
 
       {(stats.length > 0 || platforms.length > 0) && (
-        <section aria-label={t("statsTitle")} className="border-y border-border bg-white">
+        <section aria-label={t("statsTitle")} className="border-y border-border">
           {platforms.length > 0 && (
             <div className="container-page section-px grid grid-cols-[repeat(auto-fit,minmax(200px,1fr))] gap-6 pt-8">
               {platforms.map(({ platform, followers: count }) => (
@@ -88,7 +88,7 @@ function ForBrands() {
                   rel="noopener noreferrer"
                   className="group flex flex-col gap-1 text-ink hover:text-ink"
                 >
-                  <span className="text-[14px] font-semibold group-hover:underline">
+                  <span className="text-[15px] font-bold underline underline-offset-4 group-hover:decoration-2">
                     {PLATFORM_LABELS[platform]}
                   </span>
                   <span className="font-display text-[36px] font-bold leading-tight">
@@ -106,7 +106,7 @@ function ForBrands() {
       )}
 
       {PAST_COLLABORATIONS.length > 0 && (
-        <section className="container-page section-px flex flex-col gap-6 pt-[clamp(48px,7vw,80px)]">
+        <section className="container-page section-px section-py flex flex-col gap-6">
           <h2 className="text-[clamp(24px,3vw,32px)] font-bold tracking-[-0.02em]">
             {t("pastTitle")}
           </h2>
@@ -121,7 +121,7 @@ function ForBrands() {
                     href={item.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="font-display text-[22px] font-bold text-ink underline-offset-4 hover:text-ink hover:underline"
+                    className="font-display text-[22px] font-bold text-ink underline underline-offset-4 hover:decoration-2 hover:text-ink"
                   >
                     {item.brand}
                   </a>
@@ -131,7 +131,7 @@ function ForBrands() {
                   </span>
                 )}
                 {item.note && (
-                  <span className="text-[15px] text-ink-soft">{item.note}</span>
+                  <span className="text-[15px]">{item.note}</span>
                 )}
               </li>
             ))}
@@ -139,12 +139,12 @@ function ForBrands() {
         </section>
       )}
 
-      <section className="container-page section-px pt-[clamp(48px,7vw,80px)]">
-        <div className="flex flex-col gap-4 border-[1.5px] border-ink bg-white p-[clamp(24px,5vw,48px)]">
+      <section className="container-page section-px section-py border-t border-border">
+        <div className="flex flex-col gap-4 border border-border bg-white p-[clamp(24px,4vw,32px)]">
           <h2 className="text-[clamp(24px,3vw,32px)] font-bold tracking-[-0.02em]">
             {t("aiTitle")}
           </h2>
-          <p className="max-w-[680px] text-[17px] leading-[1.55] text-ink-soft">
+          <p className="max-w-[680px] text-[17px] leading-[1.55]">
             {t("aiText")}
           </p>
           <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
@@ -152,15 +152,15 @@ function ForBrands() {
               href={AI_INSTAGRAM.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex min-h-11 items-center font-semibold text-ink underline underline-offset-4 hover:text-ink"
+              className="inline-flex min-h-11 items-center font-bold text-ink underline underline-offset-4 hover:decoration-2 hover:text-ink"
             >
               Instagram · {AI_INSTAGRAM.handle}
             </a>
             <Link
               href="/ai"
-              className="inline-flex min-h-11 items-center font-semibold text-ink underline underline-offset-4 hover:text-ink"
+              className="inline-flex min-h-11 items-center font-bold text-ink underline underline-offset-4 hover:decoration-2 hover:text-ink"
             >
-              {ta("name")} →
+              {ta("name")}
             </Link>
           </div>
         </div>
@@ -168,14 +168,14 @@ function ForBrands() {
 
       <section
         id="contact"
-        className="container-page section-px scroll-mt-4 py-[clamp(48px,7vw,80px)]"
+        className="container-page section-px section-py scroll-mt-4 border-t border-border"
       >
-        <div className="flex flex-col gap-6 bg-ink p-[clamp(24px,5vw,48px)] text-cream">
+        <div className="flex flex-col gap-6">
           <div className="flex flex-col gap-4">
             <h2 className="text-[clamp(24px,3vw,32px)] font-bold tracking-[-0.02em]">
               {t("contactTitle")}
             </h2>
-            <p className="max-w-[560px] text-[17px] leading-[1.55] text-on-dark">
+            <p className="max-w-[560px] text-[17px] leading-[1.55]">
               {t("contactText")}
             </p>
           </div>
@@ -184,7 +184,7 @@ function ForBrands() {
           </div>
           <a
             href={`mailto:${BRAND_INQUIRY_EMAIL}`}
-            className="inline-flex min-h-11 items-center self-start text-[16px] font-medium text-cream underline-offset-4 hover:text-cream hover:underline"
+            className="inline-flex min-h-11 items-center self-start text-[16px] font-bold underline underline-offset-4 hover:decoration-2"
           >
             {BRAND_INQUIRY_EMAIL}
           </a>

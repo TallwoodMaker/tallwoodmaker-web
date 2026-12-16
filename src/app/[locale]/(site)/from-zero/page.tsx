@@ -38,7 +38,7 @@ function FromZero() {
   return (
     <>
       <section className="container-page section-px flex max-w-[860px] flex-col gap-6 py-[clamp(40px,7vw,72px)]">
-        <p className="self-start bg-ink px-4 py-1.5 text-[13px] font-bold tracking-[0.03em] text-brand">
+        <p className="text-[15px] font-bold">
           {t("name")}
         </p>
         <h1 className="text-[clamp(34px,4.6vw,56px)] font-bold leading-[1.03] tracking-[-0.02em]">

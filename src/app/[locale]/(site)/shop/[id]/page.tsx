@@ -108,20 +108,20 @@ export default async function ShopProductPage({
               {product.title}
             </h1>
             {locale !== "en" && (
-              <p className="mb-4 inline-flex items-center gap-2 bg-sand px-3 py-1.5 text-[13px] font-medium text-ink">
+              <p className="mb-4 inline-flex items-center gap-2 bg-sand px-3 py-1.5 text-[14px] text-ink">
                 <span aria-hidden="true" className="text-[12px]">
                   EN
                 </span>
                 {t("pdfNote")}
               </p>
             )}
-            <p className="mb-6 max-w-[560px] text-[17px] leading-[1.6] text-ink-soft">
+            <p className="mb-6 max-w-[560px] text-[17px] leading-[1.6]">
               {description}
             </p>
 
             {whatYouLearn.length > 0 && (
               <div className="mb-7 max-w-[560px]">
-                <h2 className="text-[15px] font-bold mb-3 text-ink-muted">
+                <h2 className="mb-3 text-[15px] font-bold leading-[1.4] tracking-normal">
                   {t("whatYouLearn")}
                 </h2>
                 <ul className="grid gap-2.5">
@@ -130,9 +130,9 @@ export default async function ShopProductPage({
                     return (
                       <li
                         key={line}
-                        className="flex gap-2.5 text-[15px] leading-[1.6] text-ink-soft"
+                        className="flex gap-2.5 text-[15px] leading-[1.6]"
                       >
-                        <span className="mt-2 h-1.5 w-1.5 flex-none bg-brand" />
+                        <span className="mt-[9px] h-1.5 w-1.5 flex-none bg-ink" />
                         <span>
                           <strong className="font-semibold text-ink">{lead}</strong>
                           {rest.length > 0 ? ` — ${rest.join(" — ")}` : ""}
@@ -155,7 +155,7 @@ export default async function ShopProductPage({
 
         {product.includes && product.includes.length > 0 && (
           <div className="mt-12 border-t border-border pt-10">
-            <h2 className="text-[15px] font-bold mb-4 text-ink-muted">
+            <h2 className="mb-4 text-[15px] font-bold leading-[1.4] tracking-normal">
               {t("whatsIncluded")}
             </h2>
             <div className="grid max-w-[560px] gap-4">
@@ -172,7 +172,7 @@ export default async function ShopProductPage({
                       <ProductThumbnail product={includedProduct} sizes="64px" />
                     </div>
                     <div className="flex-1">
-                      <div className="mb-0.5 font-semibold group-hover:underline">
+                      <div className="mb-0.5 font-bold underline underline-offset-4 group-hover:decoration-2">
                         {includedProduct.title}
                       </div>
                       <div className="text-sm text-ink-muted">
@@ -191,7 +191,7 @@ export default async function ShopProductPage({
 
         {product.samplePageUrl && (
           <div className="mt-12 border-t border-border pt-10">
-            <h2 className="text-[15px] font-bold mb-4 text-ink-muted">
+            <h2 className="mb-4 text-[15px] font-bold leading-[1.4] tracking-normal">
               {product.type === "ebook" ? t("sampleEbook") : t("samplePlan")}
             </h2>
             <div className="relative aspect-[210/297] w-full max-w-[420px] overflow-hidden border border-border">

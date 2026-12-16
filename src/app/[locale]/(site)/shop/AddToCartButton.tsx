@@ -21,9 +21,11 @@ export default function AddToCartButton({
       className={`min-h-11 w-full cursor-pointer font-bold ${
         compact ? "px-3 py-2 text-[13px]" : "px-7 py-3.5 text-[15px]"
       } ${
-        inCart
-          ? "border border-ink text-ink hover:bg-ink hover:text-brand"
-          : "bg-brand text-ink"
+        // Black only as the one main button of a product page; in the grid
+        // (many per screen) and once in the cart it is outlined.
+        inCart || compact
+          ? "border border-ink bg-white text-ink hover:bg-ink hover:text-cream"
+          : "bg-ink text-cream"
       }`}
     >
       {inCart ? t("inCartRemove") : t("addToCart")}

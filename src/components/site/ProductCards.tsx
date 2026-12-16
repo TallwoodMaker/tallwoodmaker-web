@@ -24,13 +24,7 @@ export function PdfInEnglishNote({ className = "" }: { className?: string }) {
   );
 }
 
-function Price({
-  product,
-  dark = false,
-}: {
-  product: ShopProduct;
-  dark?: boolean;
-}) {
+function Price({ product }: { product: ShopProduct }) {
   const locale = useLocale();
   const t = useTranslations("productCard");
   const regular = bundleRegularPrice(product);
@@ -42,7 +36,7 @@ function Price({
         <>
           {" "}
           <s
-            className={`font-normal ${dark ? "text-on-dark" : "text-ink-muted"}`}
+            className="font-normal text-ink-muted"
             aria-label={t("regularPrice", {
               price: formatPrice(locale, regular),
             })}
@@ -90,7 +84,7 @@ export function FeaturedProductCard({ product }: { product: ShopProduct }) {
       <span className="font-display text-[22px] font-bold group-hover:underline">
         {product.title}
       </span>
-      <span className="text-[15px] text-ink-soft">
+      <span className="text-[15px]">
         {t(`products.${product.id}.short`)}
       </span>
       <Price product={product} />
@@ -100,8 +94,8 @@ export function FeaturedProductCard({ product }: { product: ShopProduct }) {
 }
 
 /**
- * Text card used on the path pages. `featured` renders the black variant
- * with a yellow badge.
+ * Text card used on the path pages. `featured` gets a black frame and a
+ * yellow badge.
  */
 export function PathProductCard({
   product,
@@ -117,10 +111,10 @@ export function PathProductCard({
   return (
     <Link
       href={`/shop/${product.id}`}
-      className={`group flex flex-col gap-2.5 p-6 ${
+      className={`group flex flex-col gap-2.5 border bg-white p-6 text-ink ${
         featured
-          ? "border-[1.5px] border-ink bg-ink text-cream hover:text-cream"
-          : "border border-border bg-white text-ink hover:text-ink"
+          ? "border-ink hover:text-ink"
+          : "border-border hover:border-ink hover:text-ink"
       }`}
     >
       {badge && (
@@ -128,17 +122,15 @@ export function PathProductCard({
           {badge}
         </span>
       )}
-      <span className="font-display text-[22px] font-bold group-hover:underline">
+      <span className="font-display text-[22px] font-bold underline underline-offset-4 group-hover:decoration-2">
         {product.title}
       </span>
-      <span
-        className={`text-[15px] ${featured ? "text-on-dark" : "text-ink-soft"}`}
-      >
+      <span className="text-[15px]">
         {t(`${product.id}.short`)}
       </span>
       <span className="mt-auto flex flex-wrap items-center justify-between gap-2 pt-2">
-        <Price product={product} dark={featured} />
-        <PdfInEnglishNote className={featured ? "text-on-dark" : ""} />
+        <Price product={product} />
+        <PdfInEnglishNote />
       </span>
     </Link>
   );

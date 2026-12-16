@@ -48,42 +48,42 @@ function OwnShop() {
 
   return (
     <>
-      <section className="bg-ink text-cream">
-        <div className="container-page section-px flex flex-wrap items-center gap-14 pb-[clamp(56px,8vw,88px)] pt-[clamp(48px,7vw,80px)]">
+      <section>
+        <div className="container-page section-px flex flex-wrap items-center gap-x-14 gap-y-10 pb-[clamp(40px,6vw,72px)] pt-[clamp(40px,7vw,72px)]">
           <div className="flex min-w-0 flex-[1_1_560px] flex-col gap-[22px]">
-            <span className="self-start bg-cream px-3.5 py-1.5 text-[13px] font-semibold text-ink">
+            <span className="text-[15px] font-bold">
               {t("badge")}
             </span>
             <h1 className="text-[clamp(34px,4.6vw,56px)] font-bold leading-[1.03] tracking-[-0.02em]">
               {t.rich("title", {
-                mark: (chunks) => <span className="text-brand">{chunks}</span>,
+                mark: (chunks) => <span>{chunks}</span>,
               })}
             </h1>
-            <p className="max-w-[620px] text-[19px] leading-[1.55] text-on-dark">
+            <p className="max-w-[620px] text-[19px] leading-[1.55]">
               {t("text")}
             </p>
-            <div className="mt-1.5 flex flex-wrap gap-3">
+            <div className="mt-1.5 flex flex-wrap items-center gap-x-8 gap-y-2">
               <a
                 href="#roadmap"
-                className="inline-flex min-h-11 items-center bg-brand px-[22px] py-3 font-semibold text-ink hover:text-ink"
+                className="inline-flex min-h-11 items-center bg-ink px-[22px] py-3 font-bold text-cream hover:text-cream"
               >
                 {t("ctaSteps")}
               </a>
               <a
                 href="#products"
-                className="inline-flex min-h-11 items-center border-[1.5px] border-cream px-[22px] py-3 font-semibold text-cream hover:text-cream"
+                className="inline-flex min-h-11 items-center font-bold underline underline-offset-4 hover:decoration-2"
               >
                 {t("ctaTools")}
               </a>
             </div>
           </div>
-          <div className="relative aspect-[4/3] min-w-0 flex-[1_1_380px] overflow-hidden">
+          <div className="relative aspect-[4/3] min-w-0 flex-[1_1_460px] overflow-hidden bg-sand">
             <Image
               src="/images/workshop/workshop-9.jpg"
               alt={t("photoAlt")}
               fill
               priority
-              sizes="(max-width: 960px) 100vw, 520px"
+              sizes="(max-width: 960px) 100vw, 600px"
               className="object-cover"
             />
           </div>
@@ -92,10 +92,10 @@ function OwnShop() {
 
       <section
         id="roadmap"
-        className="container-page section-px flex scroll-mt-4 flex-col gap-9 py-[clamp(56px,8vw,88px)]"
+        className="container-page section-px section-py flex scroll-mt-4 flex-col gap-9 border-t border-border"
       >
         <div className="flex flex-col gap-2.5">
-          <div className="text-[15px] font-bold text-ink-muted">{t("roadmapEyebrow")}</div>
+          <div className="text-[15px] font-bold">{t("roadmapEyebrow")}</div>
           <h2 className="text-[clamp(24px,3vw,32px)] font-bold tracking-[-0.02em]">
             {t("roadmapTitle")}
           </h2>
@@ -110,14 +110,12 @@ function OwnShop() {
             return (
               <li
                 key={step.key}
-                className={`flex flex-col gap-2.5 p-[26px] ${
-                  ownTool
-                    ? "border-[1.5px] border-ink bg-brand"
-                    : "border border-border bg-white"
+                className={`flex flex-col gap-2.5 border bg-white p-6 ${
+                  ownTool ? "border-ink" : "border-border"
                 }`}
               >
                 <span
-                  className={`text-[13px] uppercase ${ownTool ? "" : "text-ink-muted"}`}
+                  className={`text-[14px] ${ownTool ? "font-bold" : "text-ink-muted"}`}
                 >
                   {ownTool
                     ? t("ownToolLabel", { number })
@@ -126,7 +124,7 @@ function OwnShop() {
                 <h3 className="text-[22px] font-bold">
                   {t(`steps.${step.key}.title`)}
                 </h3>
-                <p className={`text-[15px] leading-[1.5] ${ownTool ? "" : "text-ink-soft"}`}>
+                <p className="text-[15px] leading-[1.5]">
                   {t(`steps.${step.key}.text`)}
                 </p>
                 {ownTool && (
@@ -134,7 +132,7 @@ function OwnShop() {
                     href={MEBCUT_URL}
                     target="_blank"
                     rel="noopener"
-                    className="mt-auto inline-flex min-h-11 items-center self-start text-[15px] font-semibold underline-offset-4 hover:underline"
+                    className="mt-auto inline-flex min-h-11 items-center self-start text-[15px] font-bold underline underline-offset-4 hover:decoration-2"
                   >
                     {t("steps.cutting.cta")}
                   </a>
@@ -142,9 +140,9 @@ function OwnShop() {
                 {product?.available && (
                   <Link
                     href={`/shop/${product.id}`}
-                    className="mt-auto inline-flex min-h-11 items-center self-start text-[15px] font-semibold underline-offset-4 hover:underline"
+                    className="mt-auto inline-flex min-h-11 items-center self-start text-[15px] font-bold underline underline-offset-4 hover:decoration-2"
                   >
-                    {product.title} · {formatPrice(locale, product.priceEur)} →
+                    {product.title} · {formatPrice(locale, product.priceEur)}
                   </Link>
                 )}
                 {step.videoUrl && (
@@ -152,7 +150,7 @@ function OwnShop() {
                     href={step.videoUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex min-h-11 items-center self-start text-[15px] underline-offset-4 hover:underline"
+                    className="inline-flex min-h-11 items-center self-start text-[15px] underline underline-offset-4 hover:decoration-2"
                   >
                     {t("freeVideo")}
                   </a>
@@ -163,8 +161,8 @@ function OwnShop() {
         </ol>
       </section>
 
-      <section id="products" className="scroll-mt-4 border-y border-border bg-white">
-        <div className="container-page section-px flex flex-col gap-8 py-[clamp(56px,8vw,88px)]">
+      <section id="products" className="scroll-mt-4 border-t border-border">
+        <div className="container-page section-px section-py flex flex-col gap-8">
           <h2 className="text-[clamp(24px,3vw,32px)] font-bold tracking-[-0.02em]">
             {t("productsTitle")}
           </h2>
@@ -189,15 +187,15 @@ function OwnShop() {
               href={MEBCUT_URL}
               target="_blank"
               rel="noopener"
-              className="group flex flex-col gap-2.5 border border-border bg-cream p-6 text-ink hover:text-ink"
+              className="group flex flex-col gap-2.5 border border-border bg-white p-6 text-ink hover:border-ink hover:text-ink"
             >
-              <span className="text-[12px] uppercase text-ink-muted">
+              <span className="text-[14px] text-ink-muted">
                 {t("mebcut.label")}
               </span>
-              <span className="font-display text-[22px] font-bold group-hover:underline">
+              <span className="font-display text-[22px] font-bold underline underline-offset-4 group-hover:decoration-2">
                 MebCut
               </span>
-              <span className="text-[15px] text-ink-soft">{t("mebcut.text")}</span>
+              <span className="text-[15px]">{t("mebcut.text")}</span>
               <span className="mt-auto pt-2 text-[17px] font-semibold">
                 {t("mebcut.price")}
               </span>
@@ -206,27 +204,28 @@ function OwnShop() {
         </div>
       </section>
 
-      <div className="pt-[clamp(56px,8vw,88px)]">
-        <ComingCourses courses={["ai"]} />
-      </div>
+      <ComingCourses courses={["ai"]} />
 
-      <section id="waitlist" className="container-page section-px scroll-mt-4 pb-[clamp(56px,8vw,88px)]">
-        <div className="flex flex-wrap items-center gap-9 bg-ink p-[clamp(24px,5vw,48px)] text-cream">
+      <section
+        id="waitlist"
+        className="container-page section-px section-py scroll-mt-4 border-t border-border"
+      >
+        <div className="flex flex-wrap items-center gap-9 border border-border bg-white p-[clamp(24px,4vw,32px)]">
           <div className="flex min-w-0 flex-[1_1_480px] flex-col gap-3.5">
-            <div className="text-[15px] font-bold text-brand">{tw("label")}</div>
+            <div className="text-[15px] font-bold">{tw("label")}</div>
             <h2 className="text-[clamp(24px,3vw,32px)] font-bold leading-[1.08] tracking-[-0.02em]">
               {tw("title")}
             </h2>
-            <p className="text-[17px] leading-[1.55] text-on-dark">
+            <p className="text-[17px] leading-[1.55]">
               {tw("perk")}
             </p>
           </div>
           <div className="min-w-0 flex-[1_1_380px]">
             <Link
               href="/workshop"
-              className="inline-flex min-h-[52px] w-full items-center justify-center bg-brand px-6 text-[17px] font-bold text-ink hover:text-ink"
+              className="inline-flex min-h-[52px] w-full items-center justify-center bg-ink px-6 text-center text-[17px] font-bold text-cream hover:text-cream"
             >
-              {tw("form.submit")} →
+              {tw("form.submit")}
             </Link>
           </div>
         </div>
@@ -235,7 +234,7 @@ function OwnShop() {
       <div className="container-page section-px pb-8">
         <Link
           href="/build-at-home"
-          className="inline-flex min-h-11 items-center text-[16px] font-semibold underline-offset-4 hover:underline"
+          className="inline-flex min-h-11 items-center text-[16px] font-bold underline underline-offset-4 hover:decoration-2"
         >
           {t("switchPath")}
         </Link>

@@ -90,7 +90,7 @@ export default async function CookiesPage({
     <>
 
       <section className="container-page section-px pb-10 pt-[clamp(24px,5vw,64px)]">
-        <h1 className="mb-4 text-[clamp(36px,5vw,56px)] font-bold leading-[1.05] tracking-[-0.02em]">
+        <h1 className="mb-4 hyphens-auto break-words text-[clamp(34px,4.6vw,56px)] font-bold leading-[1.08] tracking-[-0.02em]">
           {t("meta.cookies.title")}
         </h1>
         {locale !== "en" && (
@@ -106,7 +106,7 @@ export default async function CookiesPage({
 
       <section className="container-page section-px grid gap-10 border-t border-border pb-[clamp(24px,5vw,64px)] pt-12">
         {CATEGORIES.map((category) => (
-          <div key={category.name}>
+          <div key={category.name} className="min-w-0">
             <h2 className="mb-1 text-xl font-bold">{category.name}</h2>
             <p className="mb-4 text-sm text-ink-muted">{category.blurb}</p>
             <div className="overflow-x-auto">

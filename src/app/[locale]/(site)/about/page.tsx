@@ -54,22 +54,22 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
           <h1 className="text-[clamp(34px,4.6vw,56px)] font-bold leading-[1.05] tracking-[-0.02em]">
             {t("title")}
           </h1>
-          <p className="max-w-[560px] text-[18px] leading-[1.6] text-ink-soft">
+          <p className="max-w-[560px] text-[18px] leading-[1.6]">
             {th("p1")}
           </p>
-          <p className="max-w-[560px] text-[18px] leading-[1.6] text-ink-soft">
+          <p className="max-w-[560px] text-[18px] leading-[1.6]">
             {th("p2")}
           </p>
-          <div className="mt-1.5 flex flex-wrap gap-3">
+          <div className="mt-1.5 flex flex-wrap gap-x-8 gap-y-1">
             <Link
               href="/build-at-home"
-              className="inline-flex min-h-11 items-center bg-brand px-[22px] py-3 font-semibold text-ink hover:text-ink"
+              className="inline-flex min-h-11 items-center font-bold underline underline-offset-4 hover:decoration-2"
             >
               {th("homeCta")}
             </Link>
             <Link
               href="/own-shop"
-              className="inline-flex min-h-11 items-center bg-ink px-[22px] py-3 font-semibold text-cream hover:text-cream"
+              className="inline-flex min-h-11 items-center font-bold underline underline-offset-4 hover:decoration-2"
             >
               {th("shopCta")}
             </Link>
@@ -192,7 +192,9 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
                   <p className="text-[15px] text-ink-muted">{t("youtubeCardText")}</p>
                 </div>
               </div>
-              <span className="text-[15px] font-semibold">TallWoodMaker →</span>
+              <span className="text-[15px] font-bold underline underline-offset-4">
+                TallWoodMaker
+              </span>
             </a>
           )}
         </div>
@@ -215,7 +217,9 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
                 <p className="text-[15px] text-ink-muted">{t("instagramCardText")}</p>
               </div>
             </div>
-            <span className="text-[15px] font-semibold">@tallwoodmaker →</span>
+            <span className="text-[15px] font-bold underline underline-offset-4">
+              @tallwoodmaker
+            </span>
           </a>
         </div>
 
@@ -236,7 +240,9 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
                 <p className="text-[15px] text-ink-muted">{t("tiktokCardText")}</p>
               </div>
             </div>
-            <span className="text-[15px] font-semibold">{t("tiktokCardCta")}</span>
+            <span className="text-[15px] font-bold underline underline-offset-4">
+              {t("tiktokCardCta")}
+            </span>
           </Link>
         </div>
 
@@ -245,14 +251,14 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
             <h3 className="mb-1.5 text-xl font-bold">Facebook</h3>
             <p className="text-[15px] text-ink-muted">{t("facebookText")}</p>
           </div>
-          <span className="text-[15px] font-semibold">TallWoodMaker →</span>
+          <span className="text-[15px] font-bold">TallWoodMaker</span>
         </div>
       </section>
 
-      <section className="container-page section-px pb-[clamp(48px,7vw,80px)] text-center">
+      <section className="container-page section-px pb-[clamp(56px,8vw,96px)]">
         <Link
           href="/videos"
-          className="inline-flex min-h-11 items-center bg-brand px-7 py-3.5 text-[15px] font-bold text-ink hover:text-ink"
+          className="inline-flex min-h-11 items-center bg-ink px-[22px] py-3 font-bold text-cream hover:text-cream"
         >
           {t("followBuild")}
         </Link>

@@ -93,12 +93,12 @@ function Videos() {
         <h1 className="text-[clamp(34px,4.6vw,56px)] font-bold leading-[1.03] tracking-[-0.02em]">
           {t("title")}
         </h1>
-        <p className="max-w-[620px] text-[19px] leading-[1.55] text-ink-soft">
+        <p className="max-w-[620px] text-[19px] leading-[1.55]">
           {t("text")}
         </p>
       </section>
 
-      <section className="container-page section-px flex flex-col gap-6 pb-14">
+      <section className="container-page section-px flex flex-col gap-6 pb-[clamp(56px,8vw,96px)]">
         <h2 className="text-[clamp(24px,3vw,32px)] font-bold">{t("channelsTitle")}</h2>
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {CHANNELS.map(({ key, label, handle, href, Icon }) => (
@@ -107,21 +107,21 @@ function Videos() {
               href={href}
               target="_blank"
               rel="noopener noreferrer"
-              className="group flex flex-col gap-2 border border-border bg-white p-5 text-ink hover:text-ink"
+              className="group flex flex-col gap-2 border border-border bg-white p-6 text-ink hover:border-ink hover:text-ink"
             >
               <Icon className="text-ink" />
-              <span className="font-display text-[20px] font-bold group-hover:underline">
+              <span className="font-display text-[20px] font-bold underline underline-offset-4 group-hover:decoration-2">
                 {label}
               </span>
-              <span className="text-[12px] text-ink-muted">{handle}</span>
-              <span className="text-[15px] text-ink-soft">{t(key)}</span>
+              <span className="text-[14px] text-ink-muted">{handle}</span>
+              <span className="text-[15px]">{t(key)}</span>
             </a>
           ))}
         </div>
       </section>
 
-      <section className="border-t border-border bg-white">
-        <div className="container-page section-px flex flex-col gap-6 py-14">
+      <section className="border-t border-border">
+        <div className="container-page section-px section-py flex flex-col gap-6">
           <h2 className="text-[clamp(24px,3vw,32px)] font-bold">{t("longFormTitle")}</h2>
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {LONG_FORM_VIDEOS.map((video) => (
@@ -140,11 +140,11 @@ function Videos() {
                     loading="lazy"
                     className="h-full w-full object-cover"
                   />
-                  <span className="absolute bottom-2 right-2 bg-ink/80 px-1.5 py-0.5 text-[11px] font-semibold text-cream">
+                  <span className="absolute bottom-0 right-0 bg-ink px-2 py-1 text-[12px] font-bold text-cream">
                     {video.duration}
                   </span>
                 </div>
-                <div className="mb-1 text-[15px] font-semibold group-hover:underline">
+                <div className="mb-1 text-[16px] font-bold group-hover:underline">
                   {video.title}
                 </div>
                 <div className="text-sm text-ink-muted">{video.tag}</div>

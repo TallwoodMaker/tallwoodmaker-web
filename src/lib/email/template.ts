@@ -1,11 +1,11 @@
 import "server-only";
 
 /** Brand colors, same as the site tokens in globals.css. */
-const CREAM = "#FAF9F5";
-const INK = "#141413";
+const PAGE = "#FFFFFF";
+const INK = "#000000";
 const BRAND = "#F2B705";
-const MUTED = "#66635C";
-const LINE = "#E4DFD0";
+const MUTED = "#5C5C5C";
+const LINE = "#D9D9D9";
 
 function escapeHtml(text: string): string {
   return text
@@ -38,16 +38,16 @@ export type EmailContent = {
 };
 
 /**
- * Simple, personal-looking email: cream background, white card, black text,
- * one yellow button. Table layout + inline styles for email clients.
+ * Simple, personal-looking email: white page, card with a 1px line, black
+ * text, one square black button. Yellow only in the logo. Table layout + inline styles for email clients.
  */
 export function renderEmailHtml(c: EmailContent): string {
   const p = (text: string) =>
     `<p style="margin:0 0 16px;font-size:16px;line-height:1.6;color:${INK};">${escapeHtml(text)}</p>`;
 
   const button = c.button
-    ? `<table role="presentation" cellpadding="0" cellspacing="0" style="margin:8px 0 24px;"><tr><td style="background:${BRAND};border-radius:10px;">
-        <a href="${escapeHtml(c.button.url)}" style="display:inline-block;padding:14px 22px;font-size:16px;font-weight:600;color:${INK};text-decoration:none;">${escapeHtml(c.button.label)}</a>
+    ? `<table role="presentation" cellpadding="0" cellspacing="0" style="margin:8px 0 24px;"><tr><td style="background:${INK};">
+        <a href="${escapeHtml(c.button.url)}" style="display:inline-block;padding:15px 24px;font-size:16px;font-weight:700;color:#FFFFFF;text-decoration:none;">${escapeHtml(c.button.label)}</a>
       </td></tr></table>`
     : "";
 
@@ -59,7 +59,7 @@ export function renderEmailHtml(c: EmailContent): string {
     ? `<p style="margin:0 0 20px;font-size:16px;line-height:1.9;color:${INK};">${c.links
         .map(
           (link) =>
-            `<a href="${escapeHtml(link.url)}" style="color:${INK};font-weight:600;text-decoration:underline;">${escapeHtml(link.label)}</a>`
+            `<a href="${escapeHtml(link.url)}" style="color:${INK};font-weight:700;text-decoration:underline;">${escapeHtml(link.label)}</a>`
         )
         .join("<br>")}</p>`
     : "";
@@ -79,14 +79,14 @@ export function renderEmailHtml(c: EmailContent): string {
   return `<!doctype html>
 <html lang="${c.lang}">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"></head>
-<body style="margin:0;padding:0;background:${CREAM};font-family:'Schibsted Grotesk',Helvetica,Arial,sans-serif;">
-  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:${CREAM};">
+<body style="margin:0;padding:0;background:${PAGE};font-family:'Schibsted Grotesk',Helvetica,Arial,sans-serif;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:${PAGE};">
     <tr><td align="center" style="padding:32px 16px;">
       <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:560px;">
         <tr><td style="padding:0 0 20px;">
           <span style="display:inline-block;background:${BRAND};color:${INK};padding:7px 13px;font-weight:900;font-size:22px;line-height:1;letter-spacing:-0.02em;">TallWoodMaker</span>
         </td></tr>
-        <tr><td style="background:#FFFFFF;border:1px solid ${LINE};border-radius:14px;padding:28px;">
+        <tr><td style="background:#FFFFFF;border:1px solid ${LINE};padding:28px;">
           ${p(c.greeting)}
           ${c.paragraphs.map(p).join("\n          ")}
           ${button}

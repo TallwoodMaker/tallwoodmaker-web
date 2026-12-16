@@ -7,7 +7,7 @@ import { sendBrandInquiry, type BrandInquiryState } from "@/lib/brandInquiry";
 const initialState: BrandInquiryState = { status: "idle" };
 
 const INPUT_CLASS =
-  "w-full border-[1.5px] border-cream bg-white px-4 py-3 text-[16px] text-ink placeholder:text-ink-muted";
+  "w-full border-[1.5px] border-ink bg-white px-4 py-3 text-[16px] text-ink placeholder:text-ink-muted";
 
 /**
  * Contact form on /for-brands (name, company, email, message), sent to Tom
@@ -25,7 +25,7 @@ export default function BrandInquiryForm() {
 
   if (state.status === "sent") {
     return (
-      <p role="status" className="text-[18px] font-semibold text-cream">
+      <p role="status" className="text-[18px] font-bold text-ink">
         {t("sent")}
       </p>
     );
@@ -123,12 +123,12 @@ export default function BrandInquiryForm() {
         type="submit"
         disabled={pending}
         aria-describedby={hasError ? errorId : undefined}
-        className="min-h-[52px] cursor-pointer self-start bg-brand px-7 text-[16px] font-semibold text-ink disabled:cursor-default disabled:opacity-70"
+        className="min-h-[52px] cursor-pointer self-start bg-ink px-7 text-[16px] font-bold text-cream disabled:cursor-default disabled:opacity-70"
       >
         {pending ? tl("sending") : tc("send")}
       </button>
       {hasError && (
-        <p id={errorId} role="alert" className="text-[15px] font-medium text-brand">
+        <p id={errorId} role="alert" className="text-[15px] font-bold text-ink">
           {state.status === "missing"
             ? t("missing")
             : state.status === "invalid"

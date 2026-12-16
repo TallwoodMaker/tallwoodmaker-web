@@ -42,17 +42,17 @@ export default function ShopGrid({
   return (
     <>
       {presentCategories.length > 1 && (
-        <div className="mb-8 flex flex-wrap gap-2">
+        <div className="mb-8 flex flex-wrap gap-x-7 gap-y-1 border-b border-border">
           {filters.map((value) => (
             <button
               key={value}
               type="button"
               aria-pressed={activeCategory === value}
               onClick={() => setActiveCategory(value)}
-              className={`min-h-11 cursor-pointer px-4 text-[14px] font-semibold ${
+              className={`min-h-11 cursor-pointer text-[15px] font-bold underline-offset-[8px] ${
                 activeCategory === value
-                  ? "bg-ink text-brand"
-                  : "border border-border text-ink hover:border-ink"
+                  ? "underline decoration-brand decoration-[3px]"
+                  : "decoration-1 hover:underline"
               }`}
             >
               {value === "all" ? t("all") : t(`categories.${value}`)}
@@ -89,15 +89,15 @@ export default function ShopGrid({
                     </span>
                   )}
                 </div>
-                <div className="text-[16px] font-semibold leading-snug text-ink group-hover:underline">
+                <div className="text-[17px] font-bold leading-snug text-ink group-hover:underline">
                   {product.title}
                 </div>
               </Link>
-              <p className="text-[14px] leading-[1.45] text-ink-soft">
+              <p className="text-[14px] leading-[1.45]">
                 {tp(`${product.id}.short`)}
               </p>
               {insideLines.length > 0 && (
-                <div className="text-[13px] leading-[1.45] text-ink-soft">
+                <div className="text-[13px] leading-[1.45] text-ink-muted">
                   <div className="font-semibold text-ink">{tc("inside")}</div>
                   <ul>
                     {insideLines.map((line) => (

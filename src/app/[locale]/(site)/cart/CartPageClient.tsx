@@ -39,7 +39,7 @@ export default function CartPageClient() {
           <p className="mb-4 text-[15px] text-ink-muted">{t("empty")}</p>
           <Link
             href="/shop"
-            className="inline-flex min-h-11 items-center text-sm font-semibold underline-offset-4 hover:underline"
+            className="inline-flex min-h-11 items-center text-[15px] font-bold underline underline-offset-4 hover:decoration-2"
           >
             {t("back")}
           </Link>
@@ -58,7 +58,7 @@ export default function CartPageClient() {
                 <div className="flex-1">
                   <Link
                     href={`/shop/${product.id}`}
-                    className="text-[15px] font-semibold text-ink hover:underline"
+                    className="text-[16px] font-bold text-ink underline underline-offset-4 hover:decoration-2"
                   >
                     {product.title}
                   </Link>
@@ -70,7 +70,7 @@ export default function CartPageClient() {
                 <button
                   type="button"
                   onClick={() => remove(product.id)}
-                  className="min-h-11 cursor-pointer px-2 text-sm font-semibold underline-offset-4 hover:underline"
+                  className="min-h-11 cursor-pointer px-2 text-[14px] underline underline-offset-4 hover:decoration-2"
                 >
                   {t("remove")}
                 </button>
@@ -97,13 +97,13 @@ export default function CartPageClient() {
               <button
                 type="submit"
                 disabled={pending}
-                className="min-h-11 w-full cursor-pointer bg-brand px-6 py-3.5 text-[15px] font-bold text-ink disabled:cursor-default disabled:opacity-60"
+                className="min-h-[52px] w-full cursor-pointer bg-ink px-6 text-[16px] font-bold text-cream disabled:cursor-default disabled:opacity-60"
               >
                 {pending ? t("redirecting") : t("checkout")}
               </button>
             </form>
             {state.status === "error" && (
-              <p role="alert" className="mt-3 text-[13px] text-ink">
+              <p role="alert" className="mt-3 text-[14px] font-bold text-ink">
                 {state.message}
               </p>
             )}
