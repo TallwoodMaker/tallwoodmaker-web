@@ -93,10 +93,6 @@
       "description": "Dessine, fais découper les panneaux, assemble chez toi. Un cours pas à pas qui arrive en 2027."
     }
   },
-  "topBar": {
-    "text": "Téléchargement gratuit : les 10 outils pour débuter que je rachèterais aujourd’hui",
-    "cta": "La recevoir"
-  },
   "nav": {
     "mainLabel": "Principal",
     "homeLink": "Accueil TallWoodMaker",
@@ -129,10 +125,6 @@
     "cookieSettings": "Paramètres des cookies",
     "aiCourse": "Cours IA",
     "fromZero": "À partir de zéro"
-  },
-  "paths": {
-    "home": "Fabriquer chez soi",
-    "shop": "Ton propre atelier"
   },
   "productTypes": {
     "plan": "Plan",
@@ -177,13 +169,9 @@
   },
   "home": {
     "hero": {
-      "eyebrow": "Pour bricoleurs et menuisiers · par un pro avec 15 ans de métier",
       "title": "De ta première coupe à ton <mark>propre atelier.</mark>",
       "text": "La menuiserie de A à Z, filmée sur de vrais chantiers dans un atelier de 900 m². Que tu fabriques chez toi ou que tu montes ton propre atelier, je te montre chaque étape, chaque outil et chaque erreur.",
-      "photoAlt": "Tom à la scie à panneaux dans l’atelier, sur un vrai chantier",
-      "nameTag": "Tom",
-      "nameTagRole": "Menuisier et créateur · 15 ans",
-      "badge": "De vrais chantiers, pas des décors"
+      "photoAlt": "Tom à la scie à panneaux dans l’atelier, sur un vrai chantier"
     },
     "proof": {
       "label": "En chiffres",
@@ -198,7 +186,6 @@
       "monthlyViewsOn": "vues par mois sur {platform}"
     },
     "why": {
-      "eyebrow": "Pourquoi apprendre avec moi",
       "title": "La plupart des vidéos te montrent le résultat. Moi, je te montre les décisions.",
       "text": "Ce qui prend des années à apprendre et coûte cher quand on se trompe.",
       "items": {
@@ -242,19 +229,16 @@
       }
     },
     "lead": {
-      "eyebrow": "Commence gratuitement",
       "title": "Les 10 outils pour débuter que je rachèterais aujourd’hui.",
       "text": "Pas de devinettes, pas d’outils qui ne te serviront jamais. Directement dans ta boîte mail.",
       "submit": "Envoie-moi la liste"
     },
     "plans": {
-      "eyebrow": "Plans et guides",
       "title": "Des plans tirés de vrais chantiers, pas dessinés derrière un bureau.",
       "seeAll": "Voir tous les plans",
       "note": "Tous les plans et ebooks sont des PDF en anglais. D’autres langues arrivent."
     },
     "realJobs": {
-      "eyebrow": "Vrais chantiers",
       "title": "Fabriqué pour des clients. Maintenant entre tes mains sous forme de plans."
     },
     "about": {
@@ -278,12 +262,10 @@
     "shopFloor": "L’atelier avec une scie à format et une toupie"
   },
   "buildAtHome": {
-    "badge": "Fabriquer chez soi",
     "title": "Pas besoin d’atelier pour fabriquer ta propre cuisine.",
     "text": "Fais découper et plaquer les panneaux par un service de découpe, puis assemble chez toi avec des outils de base. Je te montre le plan exact, la liste d’achats et l’ordre de chaque étape.",
     "ctaSteps": "Voir les 5 étapes",
     "ctaPlans": "Plans pour ta cuisine",
-    "roadmapEyebrow": "La feuille de route",
     "roadmapTitle": "De la pièce vide à la cuisine finie en 5 étapes.",
     "steps": {
       "measure": {
@@ -315,13 +297,11 @@
     "switchPath": "Tu fabriques pour des clients ? Passe au parcours atelier"
   },
   "ownShop": {
-    "badge": "Ton propre atelier",
     "title": "Monte un atelier rentable, pas un atelier qui <mark>te mange tes soirées.</mark>",
     "text": "15 ans de chantiers pour des clients : quoi acheter en premier, combien facturer et comment préparer un chantier en quelques minutes au lieu d’une soirée entière.",
     "ctaSteps": "Voir les 6 étapes",
     "ctaTools": "Outils et guides",
     "photoAlt": "L’atelier avec une ponceuse à large bande et une aspiration aérienne",
-    "roadmapEyebrow": "La feuille de route",
     "roadmapTitle": "Du garage vide à ton premier chantier rentable.",
     "stepLabel": "Étape {number}",
     "ownToolLabel": "Étape {number} · Mon propre outil",
@@ -982,10 +962,6 @@
     "name": "L’IA pour les menuisiers",
     "title": "Gagne des heures sur chaque chantier grâce à l’IA",
     "sub": "Devis, listes de débit et visuels pour les clients en quelques minutes. Un cours pratique par un menuisier qui a 15 ans de métier. Accès au cours au plus tard le {deliveryBy}.",
-    "brands": {
-      "title": "Pour les marques",
-      "text": "Tu fabriques des outils, des machines, des matériaux ou des logiciels pour les menuisiers ? Parlons d’une collaboration."
-    },
     "thanks": {
       "metaTitle": "Regarde ta boîte mail",
       "title": "Regarde ta boîte mail. Tes 10 prompts arrivent.",

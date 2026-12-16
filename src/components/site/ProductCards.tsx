@@ -1,7 +1,6 @@
 import Image from "next/image";
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
-import { productPath } from "@/config/paths";
 import { formatPrice } from "@/lib/format";
 import {
   bundleRegularPrice,
@@ -49,10 +48,9 @@ function Price({ product }: { product: ShopProduct }) {
   );
 }
 
-/** Homepage "Plans & guides" card: cover, path line, name, short copy, price. */
+/** Homepage "Plans & guides" card: cover, product type, name, short copy, price. */
 export function FeaturedProductCard({ product }: { product: ShopProduct }) {
   const t = useTranslations();
-  const path = productPath(product.id);
   const saving = bundleSaving(product);
 
   return (
@@ -76,11 +74,9 @@ export function FeaturedProductCard({ product }: { product: ShopProduct }) {
           </span>
         )}
       </div>
-      {path && (
-        <span className="text-[13px] text-ink-muted">
-          {t(`paths.${path}`)} · {t(`productTypes.${product.type}`)}
-        </span>
-      )}
+      <span className="text-[13px] text-ink-muted">
+        {t(`productTypes.${product.type}`)}
+      </span>
       <span className="font-display text-[22px] font-bold group-hover:underline">
         {product.title}
       </span>

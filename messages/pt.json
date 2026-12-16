@@ -93,10 +93,6 @@
       "description": "Desenha, manda cortar as placas e monta em casa. Um curso passo a passo que chega em 2027."
     }
   },
-  "topBar": {
-    "text": "Download grátis: as 10 ferramentas para começar que eu voltaria a comprar hoje",
-    "cta": "Quero a lista"
-  },
   "nav": {
     "mainLabel": "Principal",
     "homeLink": "Página inicial TallWoodMaker",
@@ -129,10 +125,6 @@
     "cookieSettings": "Definições de cookies",
     "aiCourse": "Curso de IA",
     "fromZero": "Do zero"
-  },
-  "paths": {
-    "home": "Construir em casa",
-    "shop": "A tua oficina"
   },
   "productTypes": {
     "plan": "Plano",
@@ -177,13 +169,9 @@
   },
   "home": {
     "hero": {
-      "eyebrow": "Para amadores e marceneiros · por um profissional com 15 anos no ofício",
       "title": "Do primeiro corte à tua <mark>própria oficina.</mark>",
       "text": "Marcenaria de A a Z, filmada em trabalhos reais numa oficina de 900 m². Quer construas em casa, quer estejas a montar a tua oficina, mostro-te cada passo, cada ferramenta e cada erro.",
-      "photoAlt": "Tom na seccionadora da oficina, num trabalho real",
-      "nameTag": "Tom",
-      "nameTagRole": "Marceneiro e criador · 15 anos",
-      "badge": "Trabalhos reais, não cenários"
+      "photoAlt": "Tom na seccionadora da oficina, num trabalho real"
     },
     "proof": {
       "label": "Em números",
@@ -198,7 +186,6 @@
       "monthlyViewsOn": "visualizações por mês no {platform}"
     },
     "why": {
-      "eyebrow": "Porquê aprender comigo",
       "title": "A maioria dos vídeos mostra o resultado. Eu mostro as decisões.",
       "text": "Aquilo que leva anos a aprender e custa dinheiro quando corre mal.",
       "items": {
@@ -242,19 +229,16 @@
       }
     },
     "lead": {
-      "eyebrow": "Começa grátis",
       "title": "As 10 ferramentas para começar que eu voltaria a comprar hoje.",
       "text": "Sem adivinhar, sem ferramentas que nunca vais usar. Direto para o teu email.",
       "submit": "Envia-me a lista"
     },
     "plans": {
-      "eyebrow": "Planos e guias",
       "title": "Planos de trabalhos reais, não desenhados numa secretária.",
       "seeAll": "Ver todos os planos",
       "note": "Todos os planos e ebooks são PDF em inglês. Mais idiomas a caminho."
     },
     "realJobs": {
-      "eyebrow": "Trabalhos reais",
       "title": "Feitos para clientes. Agora nas tuas mãos como planos."
     },
     "about": {
@@ -278,12 +262,10 @@
     "shopFloor": "O chão da oficina com uma esquadrejadora e uma tupia"
   },
   "buildAtHome": {
-    "badge": "Construir em casa",
     "title": "Não precisas de oficina para construir a tua cozinha.",
     "text": "Manda cortar e orlar os painéis num serviço de corte e monta em casa com ferramentas básicas. Mostro-te o plano exato, a lista de compras e a ordem de cada passo.",
     "ctaSteps": "Ver os 5 passos",
     "ctaPlans": "Planos para a tua cozinha",
-    "roadmapEyebrow": "O roteiro",
     "roadmapTitle": "De uma divisão vazia a uma cozinha acabada em 5 passos.",
     "steps": {
       "measure": {
@@ -315,13 +297,11 @@
     "switchPath": "Constróis para clientes? Vai para o caminho da oficina"
   },
   "ownShop": {
-    "badge": "A tua oficina",
     "title": "Monta uma oficina que dá lucro, não uma que <mark>te come as noites.</mark>",
     "text": "15 anos a fazer trabalhos para clientes: o que comprar primeiro, quanto cobrar e como planear um trabalho em minutos em vez de uma noite inteira.",
     "ctaSteps": "Ver os 6 passos",
     "ctaTools": "Ferramentas e guias",
     "photoAlt": "A oficina com uma lixadora de banda larga e aspiração por cima",
-    "roadmapEyebrow": "O roteiro",
     "roadmapTitle": "De uma garagem vazia ao primeiro trabalho com lucro.",
     "stepLabel": "Passo {number}",
     "ownToolLabel": "Passo {number} · A minha própria ferramenta",
@@ -982,10 +962,6 @@
     "name": "IA para marceneiros",
     "title": "Poupa horas em cada trabalho com IA",
     "sub": "Orçamentos, listas de corte e visualizações para clientes em minutos. Um curso prático de um marceneiro com 15 anos de ofício. Acesso ao curso até {deliveryBy}.",
-    "brands": {
-      "title": "Para marcas",
-      "text": "Fazes ferramentas, máquinas, materiais ou software para marceneiros? Vamos falar sobre trabalhar juntos."
-    },
     "thanks": {
       "metaTitle": "Vê a tua caixa de entrada",
       "title": "Vê a tua caixa de entrada. Os teus 10 prompts vão a caminho.",

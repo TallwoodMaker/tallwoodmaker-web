@@ -93,10 +93,6 @@
       "description": "Navrhni, nech si nařezat desky, slož doma. Kurz krok za krokem, chystám ho na rok 2027."
     }
   },
-  "topBar": {
-    "text": "Zdarma ke stažení: 10 nástrojů, které bych si dnes koupil znovu",
-    "cta": "Chci ho"
-  },
   "nav": {
     "mainLabel": "Hlavní",
     "homeLink": "TallWoodMaker – úvod",
@@ -129,10 +125,6 @@
     "cookieSettings": "Nastavení cookies",
     "aiCourse": "AI kurz",
     "fromZero": "Od nuly"
-  },
-  "paths": {
-    "home": "Stavím doma",
-    "shop": "Vlastní dílna"
   },
   "productTypes": {
     "plan": "Plán",
@@ -177,13 +169,9 @@
   },
   "home": {
     "hero": {
-      "eyebrow": "Pro kutily a truhláře · od profíka s 15 lety v oboru",
       "title": "Od prvního řezu po <mark>vlastní dílnu.</mark>",
       "text": "Truhlařina od A do Z, natáčená na skutečných zakázkách v dílně o rozloze 900 m². Ať stavíš doma, nebo zakládáš vlastní dílnu, ukážu ti každý krok, každý nástroj a každou chybu.",
-      "photoAlt": "Tom u formátovací pily v dílně při skutečné zakázce",
-      "nameTag": "Tom",
-      "nameTagRole": "Truhlář a tvůrce · 15 let",
-      "badge": "Skutečné zakázky, žádné kulisy"
+      "photoAlt": "Tom u formátovací pily v dílně při skutečné zakázce"
     },
     "proof": {
       "label": "V číslech",
@@ -198,7 +186,6 @@
       "monthlyViewsOn": "zhlédnutí měsíčně na {platform}"
     },
     "why": {
-      "eyebrow": "Proč se učit ode mě",
       "title": "Většina videí ti ukáže výsledek. Já ti ukážu rozhodnutí.",
       "text": "Věci, které se člověk učí roky a jejichž špatné rozhodnutí stojí peníze.",
       "items": {
@@ -242,19 +229,16 @@
       }
     },
     "lead": {
-      "eyebrow": "Začni zdarma",
       "title": "10 základních nástrojů, které bych si dnes koupil znovu.",
       "text": "Žádné hádání, žádné nástroje, které nikdy nepoužiješ. Přímo do tvé schránky.",
       "submit": "Pošli mi seznam"
     },
     "plans": {
-      "eyebrow": "Plány a návody",
       "title": "Plány ze skutečných zakázek, ne nakreslené od stolu.",
       "seeAll": "Všechny plány",
       "note": "Všechny plány a e-knihy jsou PDF v angličtině. Další jazyky připravuju."
     },
     "realJobs": {
-      "eyebrow": "Skutečné zakázky",
       "title": "Postavené pro klienty. Teď v tvých rukou jako plány."
     },
     "about": {
@@ -278,12 +262,10 @@
     "shopFloor": "Dílna s formátovací pilou a spodní frézkou"
   },
   "buildAtHome": {
-    "badge": "Stavím doma",
     "title": "Na vlastní kuchyň nepotřebuješ dílnu.",
     "text": "Desky si nech nařezat a olepit v nářezovém centru a smontuj je doma se základním nářadím. Ukážu ti přesný plán, nákupní seznam a pořadí každého kroku.",
     "ctaSteps": "Ukaž mi 5 kroků",
     "ctaPlans": "Plány pro tvou kuchyň",
-    "roadmapEyebrow": "Postup",
     "roadmapTitle": "Z prázdné místnosti k hotové kuchyni v 5 krocích.",
     "steps": {
       "measure": {
@@ -315,13 +297,11 @@
     "switchPath": "Stavíš pro klienty? Přejdi na cestu „Vlastní dílna“"
   },
   "ownShop": {
-    "badge": "Vlastní dílna",
     "title": "Postav dílnu, která vydělává, ne takovou, co ti <mark>sežere večery.</mark>",
     "text": "15 let zakázek pro klienty: co koupit jako první, kolik si účtovat a jak naplánovat zakázku za pár minut místo celého večera.",
     "ctaSteps": "Ukaž mi 6 kroků",
     "ctaTools": "Nástroje a návody",
     "photoAlt": "Dílna s širokopásovou bruskou a odsáváním nad stroji",
-    "roadmapEyebrow": "Postup",
     "roadmapTitle": "Z prázdné garáže k první zakázce se ziskem.",
     "stepLabel": "Krok {number}",
     "ownToolLabel": "Krok {number} · Můj vlastní nástroj",
@@ -982,10 +962,6 @@
     "name": "AI pro truhláře",
     "title": "Ušetři s AI hodiny na každé zakázce",
     "sub": "Cenové nabídky, nářezové plány a vizualizace pro zákazníky během pár minut. Praktický kurz od truhláře s 15 lety v oboru. Přístup ke kurzu nejpozději {deliveryBy}.",
-    "brands": {
-      "title": "Pro značky",
-      "text": "Vyrábíte nářadí, stroje, materiály nebo software pro truhláře? Pojďme se domluvit na spolupráci."
-    },
     "thanks": {
       "metaTitle": "Podívej se do e-mailu",
       "title": "Podívej se do e-mailu. Tvých 10 promptů je na cestě.",

@@ -69,7 +69,6 @@ function Hero() {
   return (
     <section className="container-page section-px flex flex-wrap items-center gap-x-14 gap-y-10 pb-[clamp(40px,6vw,72px)] pt-[clamp(40px,7vw,72px)]">
       <div className="flex min-w-0 flex-[1_1_520px] flex-col gap-6">
-        <div className="text-[15px] font-bold">{t("eyebrow")}</div>
         <h1 className="text-[clamp(34px,4.6vw,56px)] font-bold leading-[1.05] tracking-[-0.02em]">
           {t.rich("title", {
             mark: (chunks) => <span>{chunks}</span>,
@@ -90,13 +89,6 @@ function Hero() {
             sizes="(max-width: 960px) 100vw, 560px"
             className="object-cover"
           />
-        </div>
-        <div className="absolute bottom-4 left-4 flex flex-col gap-0.5 bg-white px-3.5 py-3">
-          <span className="text-[15px] font-semibold">{t("nameTag")}</span>
-          <span className="text-[13px] text-ink-muted">{t("nameTagRole")}</span>
-        </div>
-        <div className="absolute right-4 top-4 bg-ink px-3.5 py-2 text-[13px] font-medium text-cream sm:bottom-4 sm:top-auto">
-          {t("badge")}
         </div>
       </div>
     </section>
@@ -139,7 +131,6 @@ function WhySection() {
   return (
     <section className="container-page section-px section-py flex flex-col gap-10">
       <div className="flex max-w-[820px] flex-col gap-4">
-        <div className="text-[15px] font-bold">{t("eyebrow")}</div>
         <h2 className="text-[clamp(24px,3vw,32px)] font-bold leading-[1.1] tracking-[-0.02em]">
           {t("title")}
         </h2>
@@ -182,7 +173,6 @@ function CheckList({ points }: { points: string[] }) {
 
 function TwoPaths() {
   const t = useTranslations("home.paths");
-  const tp = useTranslations("paths");
 
   return (
     <section className="container-page section-px section-py flex flex-col gap-10 border-t border-border">
@@ -191,7 +181,6 @@ function TwoPaths() {
       </h2>
       <div className="flex flex-wrap gap-6">
         <div className="flex min-w-0 flex-[1_1_420px] flex-col gap-5 border border-border bg-white p-[clamp(24px,4vw,32px)]">
-          <span className="text-[15px] font-bold">{tp("home")}</span>
           <h3 className="text-[clamp(24px,3vw,30px)] font-bold leading-[1.1]">
             {t("home.title")}
           </h3>
@@ -204,7 +193,6 @@ function TwoPaths() {
           </Link>
         </div>
         <div className="flex min-w-0 flex-[1_1_420px] flex-col gap-5 border border-border bg-white p-[clamp(24px,4vw,32px)]">
-          <span className="text-[15px] font-bold">{tp("shop")}</span>
           <h3 className="text-[clamp(24px,3vw,30px)] font-bold leading-[1.1]">
             {t("shop.title")}
           </h3>
@@ -227,7 +215,6 @@ function LeadMagnet() {
   return (
     <section id="start" className="scroll-mt-4 bg-brand">
       <div className="container-page section-px section-py flex flex-col gap-4">
-        <div className="text-[15px] font-bold">{t("eyebrow")}</div>
         <h2 className="max-w-[820px] text-[clamp(24px,3vw,32px)] font-bold leading-[1.1] tracking-[-0.02em]">
           {t("title")}
         </h2>
@@ -254,12 +241,9 @@ function Plans({ products }: { products: ShopProduct[] }) {
       className="container-page section-px section-py flex flex-col gap-9"
     >
       <div className="flex flex-wrap items-end justify-between gap-4">
-        <div className="flex flex-col gap-2.5">
-          <div className="text-[15px] font-bold">{t("eyebrow")}</div>
-          <h2 className="text-[clamp(24px,3vw,32px)] font-bold tracking-[-0.02em]">
-            {t("title")}
-          </h2>
-        </div>
+        <h2 className="text-[clamp(24px,3vw,32px)] font-bold tracking-[-0.02em]">
+          {t("title")}
+        </h2>
         <Link
           href="/shop"
           className="inline-flex min-h-11 items-center text-[16px] font-bold link-action"
@@ -284,12 +268,9 @@ function RealJobs() {
   return (
     <section className="border-t border-border">
       <div className="container-page section-px section-py flex flex-col gap-9">
-        <div className="flex flex-col gap-2.5">
-          <div className="text-[15px] font-bold">{t("eyebrow")}</div>
-          <h2 className="text-[clamp(24px,3vw,32px)] font-bold tracking-[-0.02em]">
-            {t("title")}
-          </h2>
-        </div>
+        <h2 className="text-[clamp(24px,3vw,32px)] font-bold tracking-[-0.02em]">
+          {t("title")}
+        </h2>
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
           {REAL_JOB_PHOTOS.map((photo, i) => (
             <div

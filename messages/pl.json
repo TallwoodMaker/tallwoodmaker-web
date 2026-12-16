@@ -93,10 +93,6 @@
       "description": "Zaprojektuj, zleć pocięcie płyt, złóż w domu. Kurs krok po kroku, start w 2027 roku."
     }
   },
-  "topBar": {
-    "text": "Do pobrania za darmo: lista 10 narzędzi na start, które kupiłbym dziś jeszcze raz",
-    "cta": "Pobierz"
-  },
   "nav": {
     "mainLabel": "Główna",
     "homeLink": "TallWoodMaker – strona główna",
@@ -129,10 +125,6 @@
     "cookieSettings": "Ustawienia cookies",
     "aiCourse": "Kurs AI",
     "fromZero": "Od zera"
-  },
-  "paths": {
-    "home": "Buduję w domu",
-    "shop": "Własny warsztat"
   },
   "productTypes": {
     "plan": "Plan",
@@ -177,13 +169,9 @@
   },
   "home": {
     "hero": {
-      "eyebrow": "Dla majsterkowiczów i stolarzy · od fachowca z 15-letnim stażem",
       "title": "Od pierwszego cięcia do <mark>własnego warsztatu.</mark>",
       "text": "Stolarstwo od A do Z, nagrywane przy prawdziwych zleceniach w warsztacie 900 m². Czy budujesz w domu, czy zakładasz własny warsztat, pokazuję ci każdy krok, każde narzędzie i każdy błąd.",
-      "photoAlt": "Tom przy pile panelowej w warsztacie, przy prawdziwym zleceniu",
-      "nameTag": "Tom",
-      "nameTagRole": "Stolarz i twórca · 15 lat",
-      "badge": "Prawdziwe zlecenia, nie scenografia"
+      "photoAlt": "Tom przy pile panelowej w warsztacie, przy prawdziwym zleceniu"
     },
     "proof": {
       "label": "W liczbach",
@@ -198,7 +186,6 @@
       "monthlyViewsOn": "wyświetleń miesięcznie na {platform}"
     },
     "why": {
-      "eyebrow": "Dlaczego warto uczyć się ode mnie",
       "title": "Większość filmów pokazuje efekt. Ja pokazuję decyzje.",
       "text": "To, czego uczysz się latami i co kosztuje, kiedy zrobisz to źle.",
       "items": {
@@ -242,19 +229,16 @@
       }
     },
     "lead": {
-      "eyebrow": "Zacznij za darmo",
       "title": "Lista 10 narzędzi na start, które kupiłbym dziś jeszcze raz.",
       "text": "Bez zgadywania i bez narzędzi, których nigdy nie użyjesz. Prosto na twoją skrzynkę.",
       "submit": "Wyślij mi listę"
     },
     "plans": {
-      "eyebrow": "Plany i poradniki",
       "title": "Plany z prawdziwych zleceń, a nie rysowane zza biurka.",
       "seeAll": "Zobacz wszystkie plany",
       "note": "Wszystkie plany i ebooki to pliki PDF po angielsku. Kolejne języki są w drodze."
     },
     "realJobs": {
-      "eyebrow": "Prawdziwe zlecenia",
       "title": "Zrobione dla klientów. Teraz masz je jako plany."
     },
     "about": {
@@ -278,12 +262,10 @@
     "shopFloor": "Hala warsztatu z formatówką i frezarką dolnowrzecionową"
   },
   "buildAtHome": {
-    "badge": "Buduję w domu",
     "title": "Do zbudowania własnej kuchni nie potrzebujesz warsztatu.",
     "text": "Zamów rozkrój i oklejanie obrzeży w usłudze cięcia, a złóż wszystko w domu prostymi narzędziami. Pokażę ci dokładny plan, listę zakupów i kolejność każdego kroku.",
     "ctaSteps": "Zobacz 5 kroków",
     "ctaPlans": "Plany do twojej kuchni",
-    "roadmapEyebrow": "Plan działania",
     "roadmapTitle": "Od pustego pomieszczenia do gotowej kuchni w 5 krokach.",
     "steps": {
       "measure": {
@@ -315,13 +297,11 @@
     "switchPath": "Robisz dla klientów? Przejdź do ścieżki warsztatowej"
   },
   "ownShop": {
-    "badge": "Własny warsztat",
     "title": "Zbuduj warsztat, który zarabia, a nie taki, który <mark>zjada ci wieczory.</mark>",
     "text": "15 lat realizowania zleceń dla klientów: co kupić najpierw, ile liczyć za robotę i jak zaplanować zlecenie w kilka minut zamiast przez cały wieczór.",
     "ctaSteps": "Zobacz 6 kroków",
     "ctaTools": "Narzędzia i poradniki",
     "photoAlt": "Warsztat ze szlifierką szerokotaśmową i odciągiem pod sufitem",
-    "roadmapEyebrow": "Plan działania",
     "roadmapTitle": "Od pustego garażu do pierwszego zlecenia z zyskiem.",
     "stepLabel": "Krok {number}",
     "ownToolLabel": "Krok {number} · Moje własne narzędzie",
@@ -982,10 +962,6 @@
     "name": "AI dla stolarzy",
     "title": "Oszczędzaj godziny na każdym zleceniu dzięki AI",
     "sub": "Wyceny, listy rozkroju i wizualizacje dla klientów w kilka minut. Praktyczny kurs od stolarza z 15-letnim stażem w zawodzie. Dostęp do kursu najpóźniej {deliveryBy}.",
-    "brands": {
-      "title": "Dla marek",
-      "text": "Produkujesz narzędzia, maszyny, materiały albo oprogramowanie dla stolarzy? Porozmawiajmy o współpracy."
-    },
     "thanks": {
       "metaTitle": "Sprawdź skrzynkę",
       "title": "Sprawdź skrzynkę. Twoje 10 promptów jest już w drodze.",

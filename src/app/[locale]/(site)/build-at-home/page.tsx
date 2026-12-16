@@ -51,9 +51,6 @@ function BuildAtHome() {
           (per the brief: hide the photo column rather than show a stand-in). */}
       <section className="container-page section-px pb-[clamp(40px,6vw,72px)] pt-[clamp(40px,7vw,72px)]">
         <div className="flex max-w-[860px] flex-col gap-[22px]">
-          <span className="text-[15px] font-bold">
-            {t("badge")}
-          </span>
           <h1 className="text-[clamp(34px,4.6vw,56px)] font-bold leading-[1.03] tracking-[-0.02em]">
             {t("title")}
           </h1>
@@ -82,12 +79,9 @@ function BuildAtHome() {
         className="scroll-mt-4 border-y border-border"
       >
         <div className="container-page section-px section-py flex flex-col gap-9">
-          <div className="flex flex-col gap-2.5">
-            <div className="text-[15px] font-bold">{t("roadmapEyebrow")}</div>
-            <h2 className="text-[clamp(24px,3vw,32px)] font-bold tracking-[-0.02em]">
-              {t("roadmapTitle")}
-            </h2>
-          </div>
+          <h2 className="text-[clamp(24px,3vw,32px)] font-bold tracking-[-0.02em]">
+            {t("roadmapTitle")}
+          </h2>
           <ol className="flex flex-col border-b border-border">
             {HOME_STEPS.map((step, i) => {
               const product = step.productId

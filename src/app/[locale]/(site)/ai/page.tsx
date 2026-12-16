@@ -171,31 +171,7 @@ async function AiPresalePage({
         </div>
       </section>
 
-      <BrandsCard />
     </>
-  );
-}
-
-function BrandsCard() {
-  const t = useTranslations("ai");
-  const tb = useTranslations("forBrands");
-  return (
-    <section className="container-page section-px max-w-[860px] py-[clamp(40px,6vw,64px)]">
-      <div className="flex flex-col gap-3 border border-border bg-white p-[clamp(24px,4vw,32px)]">
-        <h2 className="text-[clamp(22px,2.6vw,28px)] font-bold leading-[1.1] tracking-[-0.02em]">
-          {t("brands.title")}
-        </h2>
-        <p className="text-[16px] leading-[1.55] text-ink-soft">
-          {t("brands.text")}
-        </p>
-        <Link
-          href="/for-brands"
-          className="inline-flex min-h-11 items-center self-start font-bold link-action"
-        >
-          {tb("title")}
-        </Link>
-      </div>
-    </section>
   );
 }
 
@@ -228,7 +204,6 @@ function Ai() {
         </div>
       </section>
 
-      <BrandsCard />
     </>
   );
 }

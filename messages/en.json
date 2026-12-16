@@ -93,10 +93,6 @@
       "description": "Design it, have the boards cut, assemble at home. A step-by-step course coming in 2027."
     }
   },
-  "topBar": {
-    "text": "Free download: the 10-tool starter list I'd buy again today",
-    "cta": "Get it"
-  },
   "nav": {
     "mainLabel": "Main",
     "homeLink": "TallWoodMaker home",
@@ -129,10 +125,6 @@
     "cookieSettings": "Cookie settings",
     "aiCourse": "AI course",
     "fromZero": "From Zero"
-  },
-  "paths": {
-    "home": "Build at home",
-    "shop": "Your own shop"
   },
   "productTypes": {
     "plan": "Plan",
@@ -177,13 +169,9 @@
   },
   "home": {
     "hero": {
-      "eyebrow": "For DIYers & woodworkers · by a pro with 15 years in the trade",
       "title": "From your first cut to your <mark>own workshop.</mark>",
       "text": "Woodworking from A to Z, filmed on real jobs in a 900 m² shop. Whether you build at home or you're setting up your own workshop, I show you every step, every tool and every mistake.",
-      "photoAlt": "Tom at the panel saw in the workshop, on a real job",
-      "nameTag": "Tom",
-      "nameTagRole": "Woodworker & creator · 15 yrs",
-      "badge": "Real jobs, not sets"
+      "photoAlt": "Tom at the panel saw in the workshop, on a real job"
     },
     "proof": {
       "label": "In numbers",
@@ -198,7 +186,6 @@
       "monthlyViewsOn": "monthly views on {platform}"
     },
     "why": {
-      "eyebrow": "Why learn from me",
       "title": "Most videos show you the result. I show you the decisions.",
       "text": "The stuff that takes years to learn and costs money to get wrong.",
       "items": {
@@ -242,19 +229,16 @@
       }
     },
     "lead": {
-      "eyebrow": "Start free",
       "title": "The 10-tool starter list I'd buy again today.",
       "text": "No guesswork, no tools you'll never use. Straight to your inbox.",
       "submit": "Send me the list"
     },
     "plans": {
-      "eyebrow": "Plans & guides",
       "title": "Plans from real jobs, not drawn at a desk.",
       "seeAll": "See all plans",
       "note": "All plans and ebooks are PDFs in English. More languages are coming."
     },
     "realJobs": {
-      "eyebrow": "Real jobs",
       "title": "Built for clients. Now in your hands as plans."
     },
     "about": {
@@ -278,12 +262,10 @@
     "shopFloor": "The shop floor with a sliding table saw and spindle moulder"
   },
   "buildAtHome": {
-    "badge": "Build at home",
     "title": "You don't need a workshop to build your own kitchen.",
     "text": "Get the panels cut and edged at a cutting service, assemble at home with basic tools. I'll show you the exact plan, the shopping list and the order of every step.",
     "ctaSteps": "See the 5 steps",
     "ctaPlans": "Plans for your kitchen",
-    "roadmapEyebrow": "The roadmap",
     "roadmapTitle": "From empty room to finished kitchen in 5 steps.",
     "steps": {
       "measure": {
@@ -315,13 +297,11 @@
     "switchPath": "Building for clients? Go to the shop path"
   },
   "ownShop": {
-    "badge": "Your own shop",
     "title": "Build a workshop that pays, not one that <mark>eats your evenings.</mark>",
     "text": "15 years of running jobs for clients: what to buy first, what to charge, and how to plan a job in minutes instead of a whole evening.",
     "ctaSteps": "See the 6 steps",
     "ctaTools": "Tools & guides",
     "photoAlt": "The workshop with a wide-belt sander and overhead dust extraction",
-    "roadmapEyebrow": "The roadmap",
     "roadmapTitle": "From empty garage to your first job with profit.",
     "stepLabel": "Step {number}",
     "ownToolLabel": "Step {number} · My own tool",
@@ -982,10 +962,6 @@
     "name": "AI for Woodworkers",
     "title": "Save hours on every job with AI",
     "sub": "Quotes, cut lists and client visualizations in minutes. A practical course from a woodworker with 15 years in the trade. Course access by {deliveryBy}.",
-    "brands": {
-      "title": "For brands",
-      "text": "Do you make tools, machines, materials or software for woodworkers? Let's talk about working together."
-    },
     "thanks": {
       "metaTitle": "Check your inbox",
       "title": "Check your inbox. Your 10 prompts are on the way.",

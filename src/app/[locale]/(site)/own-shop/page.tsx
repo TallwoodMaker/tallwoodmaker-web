@@ -51,9 +51,6 @@ function OwnShop() {
       <section>
         <div className="container-page section-px flex flex-wrap items-center gap-x-14 gap-y-10 pb-[clamp(40px,6vw,72px)] pt-[clamp(40px,7vw,72px)]">
           <div className="flex min-w-0 flex-[1_1_560px] flex-col gap-[22px]">
-            <span className="text-[15px] font-bold">
-              {t("badge")}
-            </span>
             <h1 className="text-[clamp(34px,4.6vw,56px)] font-bold leading-[1.03] tracking-[-0.02em]">
               {t.rich("title", {
                 mark: (chunks) => <span>{chunks}</span>,
@@ -94,12 +91,9 @@ function OwnShop() {
         id="roadmap"
         className="container-page section-px section-py flex scroll-mt-4 flex-col gap-9 border-t border-border"
       >
-        <div className="flex flex-col gap-2.5">
-          <div className="text-[15px] font-bold">{t("roadmapEyebrow")}</div>
-          <h2 className="text-[clamp(24px,3vw,32px)] font-bold tracking-[-0.02em]">
-            {t("roadmapTitle")}
-          </h2>
-        </div>
+        <h2 className="text-[clamp(24px,3vw,32px)] font-bold tracking-[-0.02em]">
+          {t("roadmapTitle")}
+        </h2>
         <ol className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {SHOP_STEPS.map((step, i) => {
             const number = String(i + 1).padStart(2, "0");

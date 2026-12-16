@@ -93,10 +93,6 @@
       "description": "Entwerfen, Platten zuschneiden lassen, zu Hause zusammenbauen. Ein Schritt-für-Schritt-Kurs, kommt 2027."
     }
   },
-  "topBar": {
-    "text": "Kostenloser Download: die 10 Werkzeuge, die ich heute wieder kaufen würde",
-    "cta": "Holen"
-  },
   "nav": {
     "mainLabel": "Hauptnavigation",
     "homeLink": "TallWoodMaker Startseite",
@@ -129,10 +125,6 @@
     "cookieSettings": "Cookie-Einstellungen",
     "aiCourse": "KI-Kurs",
     "fromZero": "Von null"
-  },
-  "paths": {
-    "home": "Zu Hause bauen",
-    "shop": "Eigene Werkstatt"
   },
   "productTypes": {
     "plan": "Bauplan",
@@ -177,13 +169,9 @@
   },
   "home": {
     "hero": {
-      "eyebrow": "Für Heimwerker & Holzwerker · von einem Profi mit 15 Jahren im Handwerk",
       "title": "Vom ersten Schnitt zur <mark>eigenen Werkstatt.</mark>",
       "text": "Holzbearbeitung von A bis Z, gefilmt bei echten Aufträgen in einer 900-m²-Werkstatt. Ob du zu Hause baust oder gerade deine eigene Werkstatt aufbaust: Ich zeige dir jeden Schritt, jedes Werkzeug und jeden Fehler.",
-      "photoAlt": "Tom an der Plattensäge in der Werkstatt, bei einem echten Auftrag",
-      "nameTag": "Tom",
-      "nameTagRole": "Schreiner & Creator · 15 J.",
-      "badge": "Echte Aufträge, keine Kulissen"
+      "photoAlt": "Tom an der Plattensäge in der Werkstatt, bei einem echten Auftrag"
     },
     "proof": {
       "label": "In Zahlen",
@@ -198,7 +186,6 @@
       "monthlyViewsOn": "Aufrufe pro Monat auf {platform}"
     },
     "why": {
-      "eyebrow": "Warum von mir lernen",
       "title": "Die meisten Videos zeigen dir das Ergebnis. Ich zeige dir die Entscheidungen.",
       "text": "Das, was man erst nach Jahren lernt und was Geld kostet, wenn man es falsch macht.",
       "items": {
@@ -242,19 +229,16 @@
       }
     },
     "lead": {
-      "eyebrow": "Kostenlos starten",
       "title": "Die 10 Werkzeuge, die ich heute wieder kaufen würde.",
       "text": "Kein Rätselraten, keine Werkzeuge, die du nie benutzt. Direkt in dein Postfach.",
       "submit": "Schick mir die Liste"
     },
     "plans": {
-      "eyebrow": "Baupläne & Anleitungen",
       "title": "Baupläne aus echten Aufträgen, nicht am Schreibtisch gezeichnet.",
       "seeAll": "Alle Baupläne ansehen",
       "note": "Alle Baupläne und E-Books sind PDFs auf Englisch. Weitere Sprachen folgen."
     },
     "realJobs": {
-      "eyebrow": "Echte Aufträge",
       "title": "Für Kunden gebaut. Jetzt als Bauplan in deinen Händen."
     },
     "about": {
@@ -278,12 +262,10 @@
     "shopFloor": "Die Werkstatt mit Formatkreissäge und Tischfräse"
   },
   "buildAtHome": {
-    "badge": "Zu Hause bauen",
     "title": "Für die eigene Küche brauchst du keine Werkstatt.",
     "text": "Lass die Platten beim Zuschnittservice zuschneiden und bekanten, montiere zu Hause mit einfachem Werkzeug. Ich zeige dir den genauen Plan, die Einkaufsliste und die Reihenfolge aller Schritte.",
     "ctaSteps": "Die 5 Schritte ansehen",
     "ctaPlans": "Baupläne für deine Küche",
-    "roadmapEyebrow": "Der Fahrplan",
     "roadmapTitle": "Vom leeren Raum zur fertigen Küche in 5 Schritten.",
     "steps": {
       "measure": {
@@ -315,13 +297,11 @@
     "switchPath": "Du baust für Kunden? Zum Weg für die Werkstatt"
   },
   "ownShop": {
-    "badge": "Eigene Werkstatt",
     "title": "Eine Werkstatt, die sich rechnet, statt dir <mark>die Abende zu fressen.</mark>",
     "text": "15 Jahre Aufträge für Kunden: was du zuerst kaufst, was du verlangst und wie du einen Auftrag in Minuten planst statt an einem ganzen Abend.",
     "ctaSteps": "Die 6 Schritte ansehen",
     "ctaTools": "Werkzeuge & Anleitungen",
     "photoAlt": "Die Werkstatt mit Breitbandschleifmaschine und Absaugung von oben",
-    "roadmapEyebrow": "Der Fahrplan",
     "roadmapTitle": "Von der leeren Garage zum ersten Auftrag mit Gewinn.",
     "stepLabel": "Schritt {number}",
     "ownToolLabel": "Schritt {number} · Mein eigenes Tool",
@@ -982,10 +962,6 @@
     "name": "KI für Holzwerker",
     "title": "Spar bei jedem Auftrag Stunden mit KI",
     "sub": "Angebote, Zuschnittlisten und Visualisierungen für Kunden in Minuten. Ein praktischer Kurs von einem Schreiner mit 15 Jahren im Handwerk. Kurszugang bis {deliveryBy}.",
-    "brands": {
-      "title": "Für Marken",
-      "text": "Du stellst Werkzeuge, Maschinen, Materialien oder Software für Holzwerker her? Lass uns über eine Zusammenarbeit sprechen."
-    },
     "thanks": {
       "metaTitle": "Schau in dein Postfach",
       "title": "Schau in dein Postfach. Deine 10 Prompts sind unterwegs.",

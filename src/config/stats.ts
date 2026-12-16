@@ -20,7 +20,7 @@ export const STATS: {
   workshopM2: number | null;
 } = {
   // Numbers as given by Tom on 2026-10-29, confirmed 2026-12-07 and 2026-12-16.
-  asOf: { year: 2026, month: 10 },
+  asOf: { year: 2026, month: 12 },
   followers: { instagram: 12600, tiktok: 10500, youtube: 1217 },
   // TODO(Tom): which platform are the 3M monthly views on?
   monthlyViews: { value: 3000000, platform: null },

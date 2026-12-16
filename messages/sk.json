@@ -93,10 +93,6 @@
       "description": "Navrhni, daj si narezať dosky, zlož doma. Kurz krok za krokom, chystám ho na rok 2027."
     }
   },
-  "topBar": {
-    "text": "Na stiahnutie zadarmo: zoznam 10 nástrojov, ktoré by som si dnes kúpil znova",
-    "cta": "Chcem ho"
-  },
   "nav": {
     "mainLabel": "Hlavné menu",
     "homeLink": "TallWoodMaker, domovská stránka",
@@ -129,10 +125,6 @@
     "cookieSettings": "Nastavenia cookies",
     "aiCourse": "AI kurz",
     "fromZero": "Od nuly"
-  },
-  "paths": {
-    "home": "Robím doma",
-    "shop": "Vlastná dielňa"
   },
   "productTypes": {
     "plan": "Plán",
@@ -177,13 +169,9 @@
   },
   "home": {
     "hero": {
-      "eyebrow": "Pre domácich majstrov a stolárov · od profíka s 15 rokmi v remesle",
       "title": "Od prvého rezu po <mark>vlastnú dielňu.</mark>",
       "text": "Stolárčina od A po Z, natáčaná na skutočných zákazkách v 900 m² dielni. Či robíš doma, alebo si zariaďuješ vlastnú dielňu, ukážem ti každý krok, každý nástroj a každú chybu.",
-      "photoAlt": "Tom pri deliacej píle v dielni, na skutočnej zákazke",
-      "nameTag": "Tom",
-      "nameTagRole": "Stolár a tvorca · 15 rokov",
-      "badge": "Skutočné zákazky, žiadne kulisy"
+      "photoAlt": "Tom pri deliacej píle v dielni, na skutočnej zákazke"
     },
     "proof": {
       "label": "V číslach",
@@ -198,7 +186,6 @@
       "monthlyViewsOn": "zhliadnutí mesačne na {platform}"
     },
     "why": {
-      "eyebrow": "Prečo sa učiť odo mňa",
       "title": "Väčšina videí ti ukáže výsledok. Ja ti ukážem rozhodnutia.",
       "text": "To, čo sa človek učí roky a čo stojí peniaze, keď to urobí zle.",
       "items": {
@@ -242,19 +229,16 @@
       }
     },
     "lead": {
-      "eyebrow": "Začni zadarmo",
       "title": "Zoznam 10 nástrojov, ktoré by som si dnes kúpil znova.",
       "text": "Žiadne tipovanie, žiadne nástroje, ktoré nikdy nepoužiješ. Priamo do tvojej schránky.",
       "submit": "Pošli mi zoznam"
     },
     "plans": {
-      "eyebrow": "Plány a návody",
       "title": "Plány zo skutočných zákaziek, nie nakreslené za stolom.",
       "seeAll": "Všetky plány",
       "note": "Všetky plány a e-booky sú PDF v angličtine. Ďalšie jazyky pribudnú."
     },
     "realJobs": {
-      "eyebrow": "Skutočné zákazky",
       "title": "Vyrobené pre zákazníkov. Teraz ako plány pre teba."
     },
     "about": {
@@ -278,12 +262,10 @@
     "shopFloor": "Dielňa s formátovacou pílou a spodnou frézou"
   },
   "buildAtHome": {
-    "badge": "Robím doma",
     "title": "Na vlastnú kuchyňu nepotrebuješ dielňu.",
     "text": "Porez a olepovanie dosiek si objednaj na mieru a doma ich poskladáš so základným náradím. Ukážem ti presný plán, nákupný zoznam a poradie všetkých krokov.",
     "ctaSteps": "Pozri si 5 krokov",
     "ctaPlans": "Plány pre tvoju kuchyňu",
-    "roadmapEyebrow": "Postup",
     "roadmapTitle": "Z prázdnej miestnosti po hotovú kuchyňu v 5 krokoch.",
     "steps": {
       "measure": {
@@ -315,13 +297,11 @@
     "switchPath": "Robíš pre zákazníkov? Prejdi na cestu vlastnej dielne"
   },
   "ownShop": {
-    "badge": "Vlastná dielňa",
     "title": "Postav si dielňu, ktorá zarába, nie takú, ktorá ti <mark>zožerie večery.</mark>",
     "text": "15 rokov práce pre zákazníkov: čo kúpiť ako prvé, koľko si pýtať a ako naplánovať zákazku za pár minút namiesto celého večera.",
     "ctaSteps": "Pozri si 6 krokov",
     "ctaTools": "Nástroje a návody",
     "photoAlt": "Dielňa so širokopásovou brúskou a odsávaním zhora",
-    "roadmapEyebrow": "Postup",
     "roadmapTitle": "Z prázdnej garáže po prvú zákazku so ziskom.",
     "stepLabel": "Krok {number}",
     "ownToolLabel": "Krok {number} · Môj vlastný nástroj",
@@ -982,10 +962,6 @@
     "name": "AI pre stolárov",
     "title": "Ušetri s AI hodiny na každej zákazke",
     "sub": "Cenové ponuky, nárezové plány a vizualizácie pre zákazníkov za pár minút. Praktický kurz od stolára s 15 rokmi v odbore. Prístup ku kurzu najneskôr {deliveryBy}.",
-    "brands": {
-      "title": "Pre značky",
-      "text": "Vyrábate náradie, stroje, materiály alebo softvér pre stolárov? Poďme sa dohodnúť na spolupráci."
-    },
     "thanks": {
       "metaTitle": "Pozri si e-mail",
       "title": "Pozri si e-mail. Tvojich 10 promptov je na ceste.",

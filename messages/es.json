@@ -93,10 +93,6 @@
       "description": "Diséñalo, encarga el corte de los tableros y móntalo en casa. Un curso paso a paso que llega en 2027."
     }
   },
-  "topBar": {
-    "text": "Descarga gratis: la lista de 10 herramientas para empezar que volvería a comprar hoy",
-    "cta": "Descargar"
-  },
   "nav": {
     "mainLabel": "Principal",
     "homeLink": "Inicio de TallWoodMaker",
@@ -129,10 +125,6 @@
     "cookieSettings": "Configuración de cookies",
     "aiCourse": "Curso de IA",
     "fromZero": "Desde cero"
-  },
-  "paths": {
-    "home": "Construir en casa",
-    "shop": "Tu propio taller"
   },
   "productTypes": {
     "plan": "Plano",
@@ -177,13 +169,9 @@
   },
   "home": {
     "hero": {
-      "eyebrow": "Para aficionados y carpinteros · de un profesional con 15 años en el oficio",
       "title": "De tu primer corte a tu <mark>propio taller.</mark>",
       "text": "Carpintería de la A a la Z, grabada en trabajos reales en un taller de 900 m². Tanto si construyes en casa como si estás montando tu propio taller, te enseño cada paso, cada herramienta y cada error.",
-      "photoAlt": "Tom en la seccionadora del taller, en un trabajo real",
-      "nameTag": "Tom",
-      "nameTagRole": "Carpintero y creador · 15 años",
-      "badge": "Trabajos reales, no decorados"
+      "photoAlt": "Tom en la seccionadora del taller, en un trabajo real"
     },
     "proof": {
       "label": "En cifras",
@@ -198,7 +186,6 @@
       "monthlyViewsOn": "visualizaciones al mes en {platform}"
     },
     "why": {
-      "eyebrow": "Por qué aprender conmigo",
       "title": "La mayoría de vídeos te enseñan el resultado. Yo te enseño las decisiones.",
       "text": "Lo que cuesta años aprender y dinero equivocarse.",
       "items": {
@@ -242,19 +229,16 @@
       }
     },
     "lead": {
-      "eyebrow": "Empieza gratis",
       "title": "La lista de 10 herramientas para empezar que volvería a comprar hoy.",
       "text": "Sin adivinar, sin herramientas que nunca vas a usar. Directo a tu correo.",
       "submit": "Envíame la lista"
     },
     "plans": {
-      "eyebrow": "Planos y guías",
       "title": "Planos de trabajos reales, no dibujados en una oficina.",
       "seeAll": "Ver todos los planos",
       "note": "Todos los planos y ebooks son PDF en inglés. Pronto habrá más idiomas."
     },
     "realJobs": {
-      "eyebrow": "Trabajos reales",
       "title": "Hechos para clientes. Ahora en tus manos como planos."
     },
     "about": {
@@ -278,12 +262,10 @@
     "shopFloor": "La nave del taller con una escuadradora y una tupí"
   },
   "buildAtHome": {
-    "badge": "Construir en casa",
     "title": "No necesitas taller para hacerte tu propia cocina.",
     "text": "Encarga el corte y el canteado de los tableros a un servicio de corte y monta en casa con herramientas básicas. Te enseño el plano exacto, la lista de compra y el orden de cada paso.",
     "ctaSteps": "Ver los 5 pasos",
     "ctaPlans": "Planos para tu cocina",
-    "roadmapEyebrow": "La hoja de ruta",
     "roadmapTitle": "De una habitación vacía a la cocina terminada en 5 pasos.",
     "steps": {
       "measure": {
@@ -315,13 +297,11 @@
     "switchPath": "¿Trabajas para clientes? Ve al camino del taller"
   },
   "ownShop": {
-    "badge": "Tu propio taller",
     "title": "Monta un taller que sea rentable, no uno que <mark>se coma tus tardes.</mark>",
     "text": "15 años haciendo trabajos para clientes: qué comprar primero, cuánto cobrar y cómo preparar un trabajo en minutos en lugar de en una tarde entera.",
     "ctaSteps": "Ver los 6 pasos",
     "ctaTools": "Herramientas y guías",
     "photoAlt": "El taller con una lijadora de banda ancha y aspiración de polvo aérea",
-    "roadmapEyebrow": "La hoja de ruta",
     "roadmapTitle": "De un garaje vacío a tu primer trabajo con beneficio.",
     "stepLabel": "Paso {number}",
     "ownToolLabel": "Paso {number} · Mi propia herramienta",
@@ -982,10 +962,6 @@
     "name": "IA para carpinteros",
     "title": "Ahorra horas en cada trabajo con IA",
     "sub": "Presupuestos, listas de corte y visualizaciones para clientes en minutos. Un curso práctico de un carpintero con 15 años de oficio. Acceso al curso a más tardar el {deliveryBy}.",
-    "brands": {
-      "title": "Para marcas",
-      "text": "¿Fabricas herramientas, máquinas, materiales o software para carpinteros? Hablemos de trabajar juntos."
-    },
     "thanks": {
       "metaTitle": "Revisa tu correo",
       "title": "Revisa tu correo. Tus 10 prompts van en camino.",
