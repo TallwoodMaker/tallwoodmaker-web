@@ -935,6 +935,38 @@
       "thanks": "Dziękuję. Dostęp do pełnego kursu dostaniesz do {deliveryBy}. Będę pisać, gdy kolejne lekcje będą gotowe.",
       "refund": "Jeśli kurs nie zostanie dostarczony do tego dnia, dostaniesz pełny zwrot pieniędzy. Masz też 14 dni od uzyskania dostępu, żeby poprosić o zwrot. Wystarczy odpowiedzieć na tego maila.",
       "footer": "Dostajesz tego maila, bo kupiłeś kurs {course} na tallwoodmaker.com."
+    },
+    "presaleSeries": {
+      "ladder": {
+        "subject": "AI policzyła. Ja zbudowałem drabinkę.",
+        "body": "klient potrzebował przesuwnej drabinki do łóżka na antresoli. Bez specjalnych okuć, nic spawanego.\n\nZrobiłem zdjęcie swojego szkicu, podałem AI kilka wymiarów i poprosiłem o rysunek dla mojego CNC. Potem sam sprawdziłem liczby i ją zbudowałem.\n\nNagrałem całość: co wpisałem, co AI zrobiła dobrze i co musiałem sprawdzić. Trwa to około 15 minut.\n\n[button]\n\nNa końcu opowiadam o kursie, który teraz nagrywam, {course}, i o tym, jak go dostać w cenie dla założycieli.",
+        "button": "Obejrzyj film"
+      },
+      "whatsInside": {
+        "subject": "Co jest w kursie (i dla kogo nie jest)",
+        "body": "{course} ma 7 modułów: pierwsze kroki, pomiar u klienta, wyceny i klienci, w warsztacie, promocja, prowadzenie firmy i budowa własnej aplikacji.\n\nJest dla stolarzy, którzy robią zlecenia dla klientów i chcą spędzać mniej czasu przy biurku.\n\nNie jest dla Ciebie, jeśli chcesz, żeby AI robiła stolarkę za Ciebie. Nie potrafi. Nadal to Ty mierzysz, sprawdzasz każdą liczbę i odpowiadasz za zlecenie.\n\nCzłonkowie założyciele dostają cały kurs za {price}. Nagrywam go teraz, a dostęp dostaniesz najpóźniej {deliveryBy}.\n\n[button]",
+        "button": "Zobacz ofertę"
+      },
+      "notComputerPerson": {
+        "subject": "„Nie znam się na komputerach”",
+        "body": "ja też nie. Jestem stolarzem z 15-letnim stażem w zawodzie.\n\nJeśli umiesz napisać wiadomość w telefonie, dasz radę zrobić to, co pokazuję w kursie. Opisujesz zlecenie własnymi słowami i sprawdzasz, co wraca.\n\nNie masz czasu? Lekcje są krótkie, a każda to zadanie, które wykorzystasz przy następnym zleceniu.\n\nA jeśli to nie dla Ciebie, masz 14 dni od uzyskania dostępu, żeby poprosić o zwrot pieniędzy.\n\nWolne miejsca dla założycieli: {left} z {seats}.\n\n[button]",
+        "button": "Zobacz ofertę"
+      },
+      "whyPrice": {
+        "subject": "Dlaczego cena dla założycieli to {price}",
+        "body": "dostałem uczciwe pytanie: dlaczego tak tanio?\n\nBo kurs nie jest jeszcze gotowy. Nagrywam go teraz. Członkowie założyciele płacą mniej, dostają lekcje jako pierwsi i mogą mi powiedzieć, co chcą w nich zobaczyć.\n\nDostęp dostaniesz najpóźniej {deliveryBy}. Jeśli do tego czasu nie dostarczę kursu, dostaniesz pełny zwrot pieniędzy.\n\nPrzedsprzedaż kończy się {endsAt}. Potem cena wzrośnie.\n\n[button]",
+        "button": "Zostań członkiem założycielem"
+      },
+      "endsTomorrow": {
+        "subject": "Cena dla założycieli kończy się jutro",
+        "body": "krótkie przypomnienie: cena {price} dla założycieli kursu {course} kończy się jutro, {endsAt}.\n\nWolne miejsca: {left} z {seats}.\n\nJeśli nie znasz jeszcze filmu z drabinką, jest na tej samej stronie.\n\n[button]",
+        "button": "Obejrzyj i zdecyduj"
+      },
+      "lastDay": {
+        "subject": "Ostatni dzień",
+        "body": "dziś jest ostatni dzień, żeby dostać kurs {course} w cenie {price} dla założycieli.\n\nCały kurs, wszystkie 7 modułów, dostęp najpóźniej {deliveryBy}. Pełny zwrot pieniędzy, jeśli nie dostarczę kursu, i 14 dni na zmianę zdania od uzyskania dostępu.\n\nPo dzisiejszym dniu nie napiszę już do Ciebie w sprawie tej oferty.\n\n[button]",
+        "button": "Zostań członkiem założycielem"
+      }
     }
   },
   "unsubscribe": {

@@ -935,6 +935,38 @@
       "thanks": "Děkuji. Přístup k celému kurzu dostaneš do {deliveryBy}. Napíšu ti vždy, když budou hotové další lekce.",
       "refund": "Pokud kurz do té doby nedodám, vrátím ti celou částku. O vrácení peněz můžeš požádat také do 14 dnů poté, co dostaneš přístup. Stačí odpovědět na tento e-mail.",
       "footer": "Tento e-mail dostáváš, protože sis na tallwoodmaker.com koupil kurz {course}."
+    },
+    "presaleSeries": {
+      "ladder": {
+        "subject": "AI udělala výpočty. Já postavil žebřík.",
+        "body": "zákazník potřeboval posuvný žebřík k vyvýšené posteli. Bez speciálního kování, nic svařovaného.\n\nVyfotil jsem svůj náčrt, dal jsem AI pár rozměrů a požádal o výkres pro své CNC. Potom jsem si čísla sám zkontroloval a žebřík jsem postavil.\n\nCelé jsem to natočil: co jsem napsal, co AI udělala správně a co jsem musel zkontrolovat. Trvá to asi 15 minut.\n\n[button]\n\nNa konci mluvím o kurzu {course}, který právě natáčím, a o tom, jak ho získat za cenu pro zakládající členy.",
+        "button": "Podívej se na video"
+      },
+      "whatsInside": {
+        "subject": "Co je v kurzu (a pro koho není)",
+        "body": "{course} má 7 modulů: začínáme, zaměření, cenové nabídky a zákazníci, v dílně, propagace, chod firmy a vlastní aplikace.\n\nJe pro truhláře, kteří dělají zakázky pro zákazníky a chtějí trávit méně času u stolu.\n\nNení pro tebe, pokud chceš, aby AI dělala truhlařinu za tebe. To neumí. Pořád měříš ty, kontroluješ každé číslo a za zakázku odpovídáš ty.\n\nZakládající členové dostanou celý kurz za {price}. Právě ho natáčím a přístup dostaneš nejpozději {deliveryBy}.\n\n[button]",
+        "button": "Podívej se na nabídku"
+      },
+      "notComputerPerson": {
+        "subject": "„Já nejsem na počítače“",
+        "body": "já taky ne. Jsem truhlář s 15 lety v oboru.\n\nPokud umíš napsat zprávu na mobilu, zvládneš to, co ukazuju v kurzu. Zakázku popíšeš vlastními slovy a zkontroluješ, co se ti vrátí.\n\nNemáš čas? Lekce jsou krátké a každá je úkol, který použiješ na další zakázce.\n\nA pokud to není pro tebe, do 14 dnů po získání přístupu můžeš požádat o vrácení peněz.\n\nVolná zakládající místa: {left} z {seats}.\n\n[button]",
+        "button": "Podívej se na nabídku"
+      },
+      "whyPrice": {
+        "subject": "Proč je cena pro zakládající členy {price}",
+        "body": "dostal jsem férovou otázku: proč tak málo?\n\nProtože kurz ještě není hotový. Právě ho natáčím. Zakládající členové platí méně, dostanou lekce jako první a můžou mi říct, co v nich chtějí vidět.\n\nPřístup dostaneš nejpozději {deliveryBy}. Pokud kurz do té doby nedodám, vrátím ti celou částku.\n\nPředprodej končí {endsAt}. Potom cena stoupne.\n\n[button]",
+        "button": "Staň se zakládajícím členem"
+      },
+      "endsTomorrow": {
+        "subject": "Cena pro zakládající členy končí zítra",
+        "body": "krátká připomínka: cena {price} pro zakládající členy kurzu {course} končí zítra, {endsAt}.\n\nVolná místa: {left} z {seats}.\n\nPokud ti video se žebříkem uteklo, je na stejné stránce.\n\n[button]",
+        "button": "Podívej se a rozhodni se"
+      },
+      "lastDay": {
+        "subject": "Poslední den",
+        "body": "dnes je poslední den, kdy můžeš získat kurz {course} za cenu {price} pro zakládající členy.\n\nCelý kurz, všech 7 modulů, přístup nejpozději {deliveryBy}. Vrátím ti celou částku, pokud kurz nedodám, a po získání přístupu máš 14 dní na rozmyšlenou.\n\nPo dnešku ti už o této nabídce nenapíšu.\n\n[button]",
+        "button": "Staň se zakládajícím členem"
+      }
     }
   },
   "unsubscribe": {

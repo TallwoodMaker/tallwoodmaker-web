@@ -10,7 +10,8 @@ export const maxDuration = 300;
  * rejected, and nothing runs if CRON_SECRET isn't configured.
  *
  * With "?dry=1" (and the same header) nothing is sent or stored: the
- * answer only counts who would get which email right now.
+ * answer only counts who would get which email right now, or at the
+ * moment given in "&at=" (e.g. at=2026-12-27T09:00:00Z).
  */
 export async function GET(request: Request) {
   const secret = process.env.CRON_SECRET;
@@ -19,9 +20,14 @@ export async function GET(request: Request) {
   }
 
   try {
-    const result = await sendDuePresaleEmails(new Date(), {
-      dryRun: new URL(request.url).searchParams.get("dry") === "1",
-    });
+    // "at" (a moment to pretend it is) only counts in a dry run.
+    const query = new URL(request.url).searchParams;
+    const dryRun = query.get("dry") === "1";
+    const at = dryRun ? new Date(query.get("at") ?? "") : null;
+    const result = await sendDuePresaleEmails(
+      at && !Number.isNaN(at.getTime()) ? at : new Date(),
+      { dryRun }
+    );
     console.log("Pre-sale emails:", JSON.stringify(result));
     return Response.json(result);
   } catch (error) {

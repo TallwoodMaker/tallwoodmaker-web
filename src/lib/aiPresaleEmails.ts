@@ -12,11 +12,12 @@ import {
 } from "@/lib/email/presaleSeriesEmail";
 
 /**
- * An email is sent by the runs in the two days after its `sendAt`. A run
- * that failed is made up for by the next day's; after that the email is
- * dropped instead of arriving late, out of step with the ones after it.
+ * An email is sent only by a run in the 24 hours after its `sendAt`: with
+ * `sendAt` at midnight that is its own day and no other. The texts name
+ * days ("ends tomorrow", "last day"), so an email that missed its day is
+ * dropped instead of arriving late.
  */
-const SEND_WINDOW_MS = 48 * 60 * 60 * 1000;
+const SEND_WINDOW_MS = 24 * 60 * 60 * 1000;
 
 /** Stop starting new sends this long into a run (the function has 300 s). */
 const RUN_BUDGET_MS = 240 * 1000;

@@ -935,6 +935,38 @@
       "thanks": "Merci. Tu auras accès au cours complet au plus tard le {deliveryBy}. Je t’écrirai au fur et à mesure que les leçons seront prêtes.",
       "refund": "Si le cours n’est pas livré d’ici là, tu es remboursé intégralement. Tu as aussi 14 jours après ton accès pour demander un remboursement. Il suffit de répondre à cet e-mail.",
       "footer": "Tu reçois cet e-mail parce que tu as acheté le cours {course} sur tallwoodmaker.com."
+    },
+    "presaleSeries": {
+      "ladder": {
+        "subject": "L’IA a fait les calculs. J’ai construit l’échelle.",
+        "body": "Un client avait besoin d’une échelle coulissante pour un lit mezzanine. Pas de quincaillerie spéciale, rien de soudé.\n\nJ’ai pris mon croquis en photo, j’ai donné quelques cotes à l’IA et je lui ai demandé un plan pour ma CNC. Ensuite j’ai vérifié les chiffres moi-même et je l’ai construite.\n\nJ’ai tout filmé : ce que j’ai tapé, ce que l’IA a fait juste et ce que j’ai dû vérifier. Ça dure environ 15 minutes.\n\n[button]\n\nÀ la fin, j’explique le cours que j’enregistre en ce moment, {course}, et comment l’avoir au prix de membre fondateur.",
+        "button": "Voir la vidéo"
+      },
+      "whatsInside": {
+        "subject": "Ce qu’il y a dans le cours (et pour qui il n’est pas)",
+        "body": "{course} compte 7 modules : premiers pas, prise de cotes, devis et clients, à l’atelier, promotion, gérer l’entreprise et créer ta propre application.\n\nIl est pour les menuisiers qui travaillent pour des clients et veulent passer moins de temps au bureau.\n\nIl n’est pas pour toi si tu veux que l’IA fasse la menuiserie. Elle ne peut pas. C’est toujours toi qui mesures, qui vérifies chaque chiffre et qui réponds du chantier.\n\nLes membres fondateurs ont le cours complet pour {price}. Je l’enregistre en ce moment et tu y auras accès au plus tard le {deliveryBy}.\n\n[button]",
+        "button": "Voir l’offre"
+      },
+      "notComputerPerson": {
+        "subject": "« Je ne suis pas doué en informatique »",
+        "body": "Moi non plus. Je suis menuisier, avec 15 ans de métier.\n\nSi tu sais écrire un message sur ton téléphone, tu peux faire ce que je montre dans le cours. Tu décris le chantier avec tes mots et tu vérifies ce qui revient.\n\nPas le temps ? Les leçons sont courtes et chacune est une tâche que tu peux utiliser sur ton prochain chantier.\n\nEt si ce n’est pas pour toi, tu as 14 jours après ton accès pour demander à être remboursé.\n\nPlaces de fondateur libres : {left} sur {seats}.\n\n[button]",
+        "button": "Voir l’offre"
+      },
+      "whyPrice": {
+        "subject": "Pourquoi le prix fondateur est de {price}",
+        "body": "On m’a posé une bonne question : pourquoi si bas ?\n\nParce que le cours n’est pas encore terminé. Je l’enregistre en ce moment. Les membres fondateurs paient moins, reçoivent les leçons en premier et peuvent me dire ce qu’ils veulent y voir.\n\nTu y auras accès au plus tard le {deliveryBy}. Si je ne livre pas d’ici là, tu es remboursé intégralement.\n\nLa prévente se termine le {endsAt}. Ensuite le prix augmente.\n\n[button]",
+        "button": "Devenir membre fondateur"
+      },
+      "endsTomorrow": {
+        "subject": "Le prix fondateur se termine demain",
+        "body": "Un petit rappel : le prix de membre fondateur de {price} pour {course} se termine demain, le {endsAt}.\n\nPlaces libres : {left} sur {seats}.\n\nSi tu n’as pas encore vu la vidéo de l’échelle, elle est sur la même page.\n\n[button]",
+        "button": "Regarder et décider"
+      },
+      "lastDay": {
+        "subject": "Dernier jour",
+        "body": "Aujourd’hui est le dernier jour pour avoir {course} au prix de membre fondateur de {price}.\n\nLe cours complet, les 7 modules, accès au plus tard le {deliveryBy}. Remboursement intégral si je ne livre pas, et 14 jours pour changer d’avis après ton accès.\n\nAprès aujourd’hui, je ne t’écrirai plus au sujet de cette offre.\n\n[button]",
+        "button": "Devenir membre fondateur"
+      }
     }
   },
   "unsubscribe": {

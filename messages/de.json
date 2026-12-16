@@ -935,6 +935,38 @@
       "thanks": "Danke. Du bekommst den Zugang zum ganzen Kurs bis {deliveryBy}. Ich schreibe dir, sobald neue Lektionen fertig sind.",
       "refund": "Wird der Kurs bis dahin nicht geliefert, bekommst du den vollen Betrag zurück. Außerdem kannst du 14 Tage nachdem du den Zugang bekommen hast dein Geld zurückverlangen. Antworte einfach auf diese E-Mail.",
       "footer": "Du bekommst diese E-Mail, weil du auf tallwoodmaker.com den Kurs {course} gekauft hast."
+    },
+    "presaleSeries": {
+      "ladder": {
+        "subject": "Die KI hat gerechnet. Ich habe die Leiter gebaut.",
+        "body": "ein Kunde brauchte eine Schiebeleiter für ein Hochbett. Keine Spezialbeschläge, nichts geschweißt.\n\nIch habe meine Skizze fotografiert, der KI ein paar Maße gegeben und um eine Zeichnung für meine CNC gebeten. Dann habe ich die Zahlen selbst geprüft und die Leiter gebaut.\n\nIch habe alles aufgenommen: was ich eingegeben habe, was die KI richtig gemacht hat und was ich prüfen musste. Es dauert etwa 15 Minuten.\n\n[button]\n\nAm Ende erkläre ich den Kurs, den ich gerade aufnehme, {course}, und wie du ihn zum Preis für Gründungsmitglieder bekommst.",
+        "button": "Video ansehen"
+      },
+      "whatsInside": {
+        "subject": "Was im Kurs steckt (und für wen er nichts ist)",
+        "body": "{course} hat 7 Module: erste Schritte, Aufmaß, Angebote und Kunden, in der Werkstatt, Werbung, den Betrieb führen und die eigene App bauen.\n\nEr ist für Schreiner, die Aufträge für Kunden machen und weniger Zeit am Schreibtisch verbringen wollen.\n\nEr ist nichts für dich, wenn die KI das Schreinern übernehmen soll. Das kann sie nicht. Du misst weiterhin selbst, prüfst jede Zahl und trägst die Verantwortung für den Auftrag.\n\nGründungsmitglieder bekommen den ganzen Kurs für {price}. Ich nehme ihn gerade auf, und du bekommst den Zugang bis {deliveryBy}.\n\n[button]",
+        "button": "Angebot ansehen"
+      },
+      "notComputerPerson": {
+        "subject": "„Ich bin kein Computermensch“",
+        "body": "ich auch nicht. Ich bin Schreiner mit 15 Jahren im Handwerk.\n\nWenn du auf dem Handy eine Nachricht schreiben kannst, schaffst du, was ich im Kurs zeige. Du beschreibst den Auftrag in deinen eigenen Worten und prüfst, was zurückkommt.\n\nKeine Zeit? Die Lektionen sind kurz, und jede ist eine Aufgabe, die du beim nächsten Auftrag brauchen kannst.\n\nUnd wenn er nichts für dich ist, kannst du 14 Tage lang, nachdem du den Zugang bekommen hast, dein Geld zurückverlangen.\n\nFreie Gründungsplätze: {left} von {seats}.\n\n[button]",
+        "button": "Angebot ansehen"
+      },
+      "whyPrice": {
+        "subject": "Warum der Gründungspreis {price} beträgt",
+        "body": "eine faire Frage, die ich bekommen habe: Warum so günstig?\n\nWeil der Kurs noch nicht fertig ist. Ich nehme ihn gerade auf. Gründungsmitglieder zahlen weniger, bekommen die Lektionen zuerst und können mir sagen, was sie darin sehen wollen.\n\nDu bekommst den Zugang bis {deliveryBy}. Wenn ich bis dahin nicht liefere, bekommst du dein Geld vollständig zurück.\n\nDer Vorverkauf endet am {endsAt}. Danach steigt der Preis.\n\n[button]",
+        "button": "Gründungsmitglied werden"
+      },
+      "endsTomorrow": {
+        "subject": "Der Gründungspreis endet morgen",
+        "body": "eine kurze Erinnerung: Der Preis von {price} für Gründungsmitglieder von {course} endet morgen, am {endsAt}.\n\nFreie Plätze: {left} von {seats}.\n\nFalls du das Video mit der Leiter noch nicht gesehen hast: Es ist auf derselben Seite.\n\n[button]",
+        "button": "Ansehen und entscheiden"
+      },
+      "lastDay": {
+        "subject": "Letzter Tag",
+        "body": "heute ist der letzte Tag, an dem du {course} zum Preis von {price} für Gründungsmitglieder bekommst.\n\nDer ganze Kurs, alle 7 Module, Zugang bis {deliveryBy}. Volle Rückerstattung, wenn ich nicht liefere, und 14 Tage Bedenkzeit, nachdem du den Zugang bekommen hast.\n\nNach heute schreibe ich dir zu diesem Angebot nicht mehr.\n\n[button]",
+        "button": "Gründungsmitglied werden"
+      }
     }
   },
   "unsubscribe": {

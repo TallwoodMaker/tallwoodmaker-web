@@ -20,6 +20,8 @@ export type EmailContent = {
   greeting: string;
   paragraphs: string[];
   button?: { label: string; url: string };
+  /** Paragraphs that come after the button instead of before it. */
+  paragraphsAfter?: string[];
   /** Small text link under the button (e.g. the English version). */
   secondaryLink?: { label: string; url: string };
   /** Plain list of links, one per line (order downloads). */
@@ -27,7 +29,8 @@ export type EmailContent = {
   /** Closing line above the sign-off; omitted when not set. */
   reply?: string;
   signoff: string;
-  signoffRole: string;
+  /** Small line under the name; omitted when not set. */
+  signoffRole?: string;
   footer: string;
   /** Left out of transactional emails (order confirmations). */
   unsubscribeLabel?: string;
@@ -61,6 +64,12 @@ export function renderEmailHtml(c: EmailContent): string {
         .join("<br>")}</p>`
     : "";
 
+  const after = (c.paragraphsAfter ?? []).map(p).join("\n          ");
+
+  const role = c.signoffRole
+    ? `<p style="margin:2px 0 0;font-size:14px;line-height:1.4;color:${MUTED};">${escapeHtml(c.signoffRole)}</p>`
+    : "";
+
   const unsubscribe =
     c.unsubscribeUrl && c.unsubscribeLabel
       ? `<br>
@@ -83,9 +92,10 @@ export function renderEmailHtml(c: EmailContent): string {
           ${button}
           ${secondary}
           ${links}
+          ${after}
           ${c.reply ? p(c.reply) : ""}
           <p style="margin:24px 0 0;font-size:16px;line-height:1.4;color:${INK};font-weight:600;">${escapeHtml(c.signoff)}</p>
-          <p style="margin:2px 0 0;font-size:14px;line-height:1.4;color:${MUTED};">${escapeHtml(c.signoffRole)}</p>
+          ${role}
         </td></tr>
         <tr><td style="padding:20px 4px 0;font-size:13px;line-height:1.5;color:${MUTED};">
           ${escapeHtml(c.footer)}${unsubscribe}
@@ -110,9 +120,10 @@ export function renderEmailText(c: EmailContent): string {
     ...(c.links?.length
       ? [...c.links.map((link) => `${link.label}: ${link.url}`), ""]
       : []),
+    ...(c.paragraphsAfter ?? []).flatMap((t) => [t, ""]),
     ...(c.reply ? [c.reply, ""] : []),
     c.signoff,
-    c.signoffRole,
+    ...(c.signoffRole ? [c.signoffRole] : []),
     "",
     "—",
     c.footer,

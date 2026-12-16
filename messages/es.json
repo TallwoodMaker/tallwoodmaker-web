@@ -935,6 +935,38 @@
       "thanks": "Gracias. Tendrás acceso al curso completo antes del {deliveryBy}. Te escribiré a medida que las lecciones estén listas.",
       "refund": "Si el curso no se entrega para entonces, te devuelvo todo el importe. También tienes 14 días desde que tengas acceso para pedir la devolución. Solo responde a este correo.",
       "footer": "Recibes este correo porque compraste el curso {course} en tallwoodmaker.com."
+    },
+    "presaleSeries": {
+      "ladder": {
+        "subject": "La IA hizo los cálculos. Yo construí la escalera.",
+        "body": "Un cliente necesitaba una escalera corredera para una cama alta. Sin herrajes especiales, nada soldado.\n\nHice una foto de mi boceto, le di a la IA unas cuantas medidas y le pedí un plano para mi CNC. Después comprobé los números yo mismo y la construí.\n\nLo grabé todo: lo que escribí, lo que la IA hizo bien y lo que tuve que comprobar. Dura unos 15 minutos.\n\n[button]\n\nAl final explico el curso que estoy grabando ahora, {course}, y cómo conseguirlo al precio de miembro fundador.",
+        "button": "Ver el vídeo"
+      },
+      "whatsInside": {
+        "subject": "Qué hay en el curso (y para quién no es)",
+        "body": "{course} tiene 7 módulos: primeros pasos, toma de medidas, presupuestos y clientes, en el taller, promoción, llevar la empresa y crear tu propia app.\n\nEs para carpinteros que hacen trabajos para clientes y quieren pasar menos tiempo en el escritorio.\n\nNo es para ti si quieres que la IA haga la carpintería. No puede. Sigues midiendo tú, compruebas cada número y respondes tú del trabajo.\n\nLos miembros fundadores reciben el curso completo por {price}. Lo estoy grabando ahora y tendrás acceso a más tardar el {deliveryBy}.\n\n[button]",
+        "button": "Ver la oferta"
+      },
+      "notComputerPerson": {
+        "subject": "«Yo no soy de ordenadores»",
+        "body": "Yo tampoco. Soy carpintero, con 15 años de oficio.\n\nSi sabes escribir un mensaje en el móvil, puedes hacer lo que enseño en el curso. Describes el trabajo con tus propias palabras y compruebas lo que te devuelve.\n\n¿No tienes tiempo? Las lecciones son cortas y cada una es una tarea que puedes usar en tu próximo trabajo.\n\nY si no es para ti, tienes 14 días desde que tengas acceso para pedir que te devuelva el dinero.\n\nPlazas de fundador libres: {left} de {seats}.\n\n[button]",
+        "button": "Ver la oferta"
+      },
+      "whyPrice": {
+        "subject": "Por qué el precio de fundador es {price}",
+        "body": "Me hicieron una pregunta justa: ¿por qué tan bajo?\n\nPorque el curso aún no está terminado. Lo estoy grabando ahora. Los miembros fundadores pagan menos, reciben las lecciones primero y pueden decirme qué quieren ver en ellas.\n\nTendrás acceso a más tardar el {deliveryBy}. Si no lo entrego para entonces, te devuelvo todo el dinero.\n\nLa preventa termina el {endsAt}. Después el precio sube.\n\n[button]",
+        "button": "Hazte miembro fundador"
+      },
+      "endsTomorrow": {
+        "subject": "El precio de fundador termina mañana",
+        "body": "Un recordatorio breve: el precio de miembro fundador de {price} para {course} termina mañana, el {endsAt}.\n\nPlazas libres: {left} de {seats}.\n\nSi aún no has visto el vídeo de la escalera, está en la misma página.\n\n[button]",
+        "button": "Míralo y decide"
+      },
+      "lastDay": {
+        "subject": "Último día",
+        "body": "Hoy es el último día para conseguir {course} al precio de miembro fundador de {price}.\n\nEl curso completo, los 7 módulos, acceso a más tardar el {deliveryBy}. Reembolso completo si no lo entrego, y 14 días para cambiar de opinión desde que tengas acceso.\n\nDespués de hoy no volveré a escribirte sobre esta oferta.\n\n[button]",
+        "button": "Hazte miembro fundador"
+      }
     }
   },
   "unsubscribe": {

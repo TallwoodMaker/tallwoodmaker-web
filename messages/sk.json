@@ -935,6 +935,38 @@
       "thanks": "Ďakujem. Prístup k celému kurzu dostaneš do {deliveryBy}. Napíšem ti vždy, keď budú hotové ďalšie lekcie.",
       "refund": "Ak kurz dovtedy nedodám, vrátim ti celú sumu. O vrátenie peňazí môžeš požiadať aj do 14 dní po tom, čo dostaneš prístup. Stačí odpovedať na tento e-mail.",
       "footer": "Tento e-mail dostávaš, pretože si si na tallwoodmaker.com kúpil kurz {course}."
+    },
+    "presaleSeries": {
+      "ladder": {
+        "subject": "AI spravila výpočty. Ja som postavil rebrík.",
+        "body": "zákazník potreboval posuvný rebrík k vyvýšenej posteli. Bez špeciálneho kovania, nič zvárané.\n\nOdfotil som svoj náčrt, dal som AI pár rozmerov a požiadal o výkres pre moje CNC. Potom som si čísla sám skontroloval a rebrík som postavil.\n\nCelé som to nahral: čo som napísal, čo AI spravila správne a čo som musel skontrolovať. Trvá to asi 15 minút.\n\n[button]\n\nNa konci hovorím o kurze {course}, ktorý práve nahrávam, a o tom, ako ho získať za cenu pre zakladajúcich členov.",
+        "button": "Pozri si video"
+      },
+      "whatsInside": {
+        "subject": "Čo je v kurze (a pre koho nie je)",
+        "body": "{course} má 7 modulov: začíname, zameranie, cenové ponuky a zákazníci, v dielni, propagácia, chod firmy a vlastná aplikácia.\n\nJe pre stolárov, ktorí robia zákazky pre zákazníkov a chcú tráviť menej času za stolom.\n\nNie je pre teba, ak chceš, aby AI robila stolárčinu za teba. To nevie. Stále meriaš ty, kontroluješ každé číslo a za zákazku zodpovedáš ty.\n\nZakladajúci členovia dostanú celý kurz za {price}. Práve ho nahrávam a prístup dostaneš najneskôr {deliveryBy}.\n\n[button]",
+        "button": "Pozri ponuku"
+      },
+      "notComputerPerson": {
+        "subject": "„Ja nie som na počítače“",
+        "body": "ani ja. Som stolár s 15 rokmi v odbore.\n\nAk vieš napísať správu na mobile, zvládneš to, čo ukazujem v kurze. Zákazku opíšeš vlastnými slovami a skontroluješ, čo sa ti vráti.\n\nNemáš čas? Lekcie sú krátke a každá je úloha, ktorú použiješ na ďalšej zákazke.\n\nA ak to nie je pre teba, do 14 dní po získaní prístupu môžeš požiadať o vrátenie peňazí.\n\nVoľné zakladajúce miesta: {left} z {seats}.\n\n[button]",
+        "button": "Pozri ponuku"
+      },
+      "whyPrice": {
+        "subject": "Prečo je cena pre zakladajúcich členov {price}",
+        "body": "dostal som férovú otázku: prečo tak málo?\n\nLebo kurz ešte nie je hotový. Práve ho nahrávam. Zakladajúci členovia platia menej, dostanú lekcie ako prví a môžu mi povedať, čo v nich chcú vidieť.\n\nPrístup dostaneš najneskôr {deliveryBy}. Ak kurz dovtedy nedodám, vrátim ti celú sumu.\n\nPredpredaj sa končí {endsAt}. Potom cena stúpne.\n\n[button]",
+        "button": "Staň sa zakladajúcim členom"
+      },
+      "endsTomorrow": {
+        "subject": "Cena pre zakladajúcich členov sa končí zajtra",
+        "body": "krátka pripomienka: cena {price} pre zakladajúcich členov kurzu {course} sa končí zajtra, {endsAt}.\n\nVoľné miesta: {left} z {seats}.\n\nAk ti video s rebríkom ušlo, je na tej istej stránke.\n\n[button]",
+        "button": "Pozri a rozhodni sa"
+      },
+      "lastDay": {
+        "subject": "Posledný deň",
+        "body": "dnes je posledný deň, keď môžeš získať kurz {course} za cenu {price} pre zakladajúcich členov.\n\nCelý kurz, všetkých 7 modulov, prístup najneskôr {deliveryBy}. Vrátim ti celú sumu, ak kurz nedodám, a po získaní prístupu máš 14 dní na rozmyslenie.\n\nPo dnešku ti už o tejto ponuke nenapíšem.\n\n[button]",
+        "button": "Staň sa zakladajúcim členom"
+      }
     }
   },
   "unsubscribe": {
