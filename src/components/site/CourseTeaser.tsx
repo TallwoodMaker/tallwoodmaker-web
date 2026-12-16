@@ -34,7 +34,7 @@ export function CourseTeaserCard({
       <p className="text-[16px] leading-[1.55] text-ink-soft">{t("teaser")}</p>
       <Link
         href={LAUNCH_WAITLISTS[course].page}
-        className="mt-auto inline-flex min-h-11 items-center self-start text-[16px] font-bold underline underline-offset-4 hover:decoration-2"
+        className="mt-auto inline-flex min-h-11 items-center self-start text-[16px] font-bold link-action"
       >
         {tf("submit")}
       </Link>

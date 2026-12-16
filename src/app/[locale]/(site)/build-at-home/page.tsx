@@ -63,13 +63,13 @@ function BuildAtHome() {
           <div className="mt-1.5 flex flex-wrap items-center gap-x-8 gap-y-2">
             <a
               href="#roadmap"
-              className="inline-flex min-h-11 items-center bg-ink px-[22px] py-3 font-bold text-cream hover:text-cream"
+              className="inline-flex min-h-11 items-center bg-brand px-[22px] py-3 font-bold text-ink hover:bg-ink hover:text-cream"
             >
               {t("ctaSteps")}
             </a>
             <a
               href="#products"
-              className="inline-flex min-h-11 items-center font-bold underline underline-offset-4 hover:decoration-2"
+              className="inline-flex min-h-11 items-center font-bold link-action"
             >
               {t("ctaPlans")}
             </a>
@@ -129,7 +129,7 @@ function BuildAtHome() {
                       {showProduct && product && (
                         <Link
                           href={`/shop/${product.id}`}
-                          className="inline-flex min-h-11 items-center text-[15px] font-bold underline underline-offset-4 hover:decoration-2"
+                          className="inline-flex min-h-11 items-center text-[15px] font-bold link-action"
                         >
                           {product.title} · {formatPrice(locale, product.priceEur)}
                         </Link>
@@ -191,7 +191,7 @@ function BuildAtHome() {
       <div className="container-page section-px py-8">
         <Link
           href="/own-shop"
-          className="inline-flex min-h-11 items-center text-[16px] font-bold underline underline-offset-4 hover:decoration-2"
+          className="inline-flex min-h-11 items-center text-[16px] font-bold link-action"
         >
           {t("switchPath")}
         </Link>

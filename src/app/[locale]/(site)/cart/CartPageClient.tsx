@@ -39,7 +39,7 @@ export default function CartPageClient() {
           <p className="mb-4 text-[15px] text-ink-muted">{t("empty")}</p>
           <Link
             href="/shop"
-            className="inline-flex min-h-11 items-center text-[15px] font-bold underline underline-offset-4 hover:decoration-2"
+            className="inline-flex min-h-11 items-center text-[15px] font-bold link-action"
           >
             {t("back")}
           </Link>
@@ -97,7 +97,7 @@ export default function CartPageClient() {
               <button
                 type="submit"
                 disabled={pending}
-                className="min-h-[52px] w-full cursor-pointer bg-ink px-6 text-[16px] font-bold text-cream disabled:cursor-default disabled:opacity-60"
+                className="min-h-[52px] w-full cursor-pointer bg-brand px-6 text-[16px] font-bold text-ink enabled:hover:bg-ink enabled:hover:text-cream disabled:cursor-default disabled:opacity-60"
               >
                 {pending ? t("redirecting") : t("checkout")}
               </button>

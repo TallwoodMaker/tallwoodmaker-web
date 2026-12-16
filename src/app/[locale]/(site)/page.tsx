@@ -149,7 +149,7 @@ function WhySection() {
         {WHY_ITEMS.map((key) => (
           <div
             key={key}
-            className="flex flex-col gap-2 border-t border-ink py-5"
+            className="flex flex-col gap-2 border-t-4 border-brand py-5"
           >
             <h3 className="text-[20px] font-bold leading-[1.2]">
               {t(`items.${key}.title`)}
@@ -168,8 +168,11 @@ function CheckList({ points }: { points: string[] }) {
   return (
     <ul className="flex flex-col gap-3 text-[16px]">
       {points.map((point) => (
-        <li key={point} className="flex gap-2.5">
-          <span aria-hidden="true">✓</span>
+        <li key={point} className="flex gap-3">
+          <span
+            aria-hidden="true"
+            className="mt-[9px] h-2 w-2 flex-none bg-brand"
+          />
           {point}
         </li>
       ))}
@@ -195,7 +198,7 @@ function TwoPaths() {
           <CheckList points={t.raw("home.points") as string[]} />
           <Link
             href="/build-at-home"
-            className="mt-auto inline-flex min-h-11 items-center self-start text-[16px] font-bold underline underline-offset-4 hover:decoration-2"
+            className="mt-auto inline-flex min-h-11 items-center self-start text-[16px] font-bold link-action"
           >
             {t("home.cta")}
           </Link>
@@ -208,7 +211,7 @@ function TwoPaths() {
           <CheckList points={t.raw("shop.points") as string[]} />
           <Link
             href="/own-shop"
-            className="mt-auto inline-flex min-h-11 items-center self-start text-[16px] font-bold underline underline-offset-4 hover:decoration-2"
+            className="mt-auto inline-flex min-h-11 items-center self-start text-[16px] font-bold link-action"
           >
             {t("shop.cta")}
           </Link>
@@ -259,7 +262,7 @@ function Plans({ products }: { products: ShopProduct[] }) {
         </div>
         <Link
           href="/shop"
-          className="inline-flex min-h-11 items-center text-[16px] font-bold underline underline-offset-4 hover:decoration-2"
+          className="inline-flex min-h-11 items-center text-[16px] font-bold link-action"
         >
           {t("seeAll")}
         </Link>
@@ -342,13 +345,13 @@ function AboutTeaser() {
         <div className="mt-1.5 flex flex-wrap gap-x-8 gap-y-1">
           <Link
             href="/build-at-home"
-            className="inline-flex min-h-11 items-center font-bold underline underline-offset-4 hover:decoration-2"
+            className="inline-flex min-h-11 items-center font-bold link-action"
           >
             {t("homeCta")}
           </Link>
           <Link
             href="/own-shop"
-            className="inline-flex min-h-11 items-center font-bold underline underline-offset-4 hover:decoration-2"
+            className="inline-flex min-h-11 items-center font-bold link-action"
           >
             {t("shopCta")}
           </Link>

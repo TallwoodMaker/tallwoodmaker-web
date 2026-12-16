@@ -23,7 +23,7 @@ export default function PromoBanner({
           <p className="m-0 text-ink-muted">{description}</p>
         </div>
         {linkHref && linkLabel && (
-          <Link href={linkHref} className="text-[15px] font-bold underline underline-offset-4 hover:decoration-2">
+          <Link href={linkHref} className="text-[15px] font-bold link-action">
             {linkLabel}
           </Link>
         )}

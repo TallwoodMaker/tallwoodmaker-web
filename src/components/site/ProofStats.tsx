@@ -49,7 +49,10 @@ export default function ProofStats() {
     <div className="container-page section-px flex flex-col gap-4 py-8">
       <div className="grid grid-cols-[repeat(auto-fit,minmax(200px,1fr))] gap-6">
         {stats.map((stat) => (
-          <div key={stat.key} className="flex flex-col gap-1">
+          <div
+            key={stat.key}
+            className="flex flex-col gap-1 border-t-4 border-brand pt-4"
+          >
             <span className="font-display text-[36px] font-bold leading-tight">
               {stat.value}
             </span>

@@ -156,7 +156,7 @@ export default function CookiePreferencesModal() {
           <button
             type="button"
             onClick={acceptAll}
-            className="cursor-pointer bg-ink px-5 py-2.5 text-[14px] font-bold text-cream"
+            className="cursor-pointer bg-brand px-5 py-2.5 text-[14px] font-bold text-ink enabled:hover:bg-ink enabled:hover:text-cream"
           >
             {t("accept")}
           </button>

@@ -77,7 +77,7 @@ export default async function BenefitsPage({
                   href={deal.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex min-h-11 items-center text-[15px] font-bold underline underline-offset-4 hover:decoration-2"
+                  className="inline-flex min-h-11 items-center text-[15px] font-bold link-action"
                 >
                   {t("visit")}
                 </a>

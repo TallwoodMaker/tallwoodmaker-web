@@ -115,7 +115,7 @@ export default function Header() {
           {buttonFrom && (
             <Link
               href={STARTER_FORM_HREF}
-              className={`ml-1 hidden min-h-11 items-center whitespace-nowrap bg-ink px-3.5 text-cream hover:text-cream ${buttonFrom} ${MENU_TEXT}`}
+              className={`ml-1 hidden min-h-11 items-center whitespace-nowrap bg-brand px-3.5 text-ink hover:bg-ink hover:text-cream ${buttonFrom} ${MENU_TEXT}`}
             >
               {t("getFreeList")}
             </Link>
@@ -188,7 +188,7 @@ export default function Header() {
             <Link
               href={STARTER_FORM_HREF}
               onClick={() => setMobileOpen(false)}
-              className={`flex min-h-[52px] items-center justify-center bg-ink px-5 text-center text-cream hover:text-cream ${MENU_TEXT}`}
+              className={`flex min-h-[52px] items-center justify-center bg-brand px-5 text-center text-ink hover:bg-ink hover:text-cream ${MENU_TEXT}`}
             >
               {t("getFreeList")}
             </Link>

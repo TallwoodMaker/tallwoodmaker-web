@@ -69,7 +69,7 @@ function ForBrands() {
             href={MEDIA_KIT_URL}
             target="_blank"
             rel="noopener"
-            className="inline-flex min-h-11 items-center self-start font-bold underline underline-offset-4 hover:decoration-2"
+            className="inline-flex min-h-11 items-center self-start font-bold link-action"
           >
             {t("mediaKit")}
           </a>
@@ -121,7 +121,7 @@ function ForBrands() {
                     href={item.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="font-display text-[22px] font-bold text-ink underline underline-offset-4 hover:decoration-2 hover:text-ink"
+                    className="font-display text-[22px] font-bold link-action"
                   >
                     {item.brand}
                   </a>
@@ -152,13 +152,13 @@ function ForBrands() {
               href={AI_INSTAGRAM.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex min-h-11 items-center font-bold text-ink underline underline-offset-4 hover:decoration-2 hover:text-ink"
+              className="inline-flex min-h-11 items-center font-bold link-action"
             >
               Instagram · {AI_INSTAGRAM.handle}
             </a>
             <Link
               href="/ai"
-              className="inline-flex min-h-11 items-center font-bold text-ink underline underline-offset-4 hover:decoration-2 hover:text-ink"
+              className="inline-flex min-h-11 items-center font-bold link-action"
             >
               {ta("name")}
             </Link>
@@ -184,7 +184,7 @@ function ForBrands() {
           </div>
           <a
             href={`mailto:${BRAND_INQUIRY_EMAIL}`}
-            className="inline-flex min-h-11 items-center self-start text-[16px] font-bold underline underline-offset-4 hover:decoration-2"
+            className="inline-flex min-h-11 items-center self-start text-[16px] font-bold link-action"
           >
             {BRAND_INQUIRY_EMAIL}
           </a>

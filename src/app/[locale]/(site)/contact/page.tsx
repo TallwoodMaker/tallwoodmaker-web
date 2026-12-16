@@ -61,7 +61,7 @@ export default async function ContactPage({
           </div>
           <button
             type="button"
-            className="min-h-[52px] w-fit cursor-pointer bg-ink px-7 text-[16px] font-bold text-cream"
+            className="min-h-[52px] w-fit cursor-pointer bg-brand px-7 text-[16px] font-bold text-ink enabled:hover:bg-ink enabled:hover:text-cream"
           >
             {t("send")}
           </button>

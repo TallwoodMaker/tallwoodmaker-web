@@ -132,7 +132,7 @@ export default async function ShopProductPage({
                         key={line}
                         className="flex gap-2.5 text-[15px] leading-[1.6]"
                       >
-                        <span className="mt-[9px] h-1.5 w-1.5 flex-none bg-ink" />
+                        <span className="mt-[8px] h-2 w-2 flex-none bg-brand" />
                         <span>
                           <strong className="font-semibold text-ink">{lead}</strong>
                           {rest.length > 0 ? ` — ${rest.join(" — ")}` : ""}

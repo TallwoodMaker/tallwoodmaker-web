@@ -63,13 +63,13 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
           <div className="mt-1.5 flex flex-wrap gap-x-8 gap-y-1">
             <Link
               href="/build-at-home"
-              className="inline-flex min-h-11 items-center font-bold underline underline-offset-4 hover:decoration-2"
+              className="inline-flex min-h-11 items-center font-bold link-action"
             >
               {th("homeCta")}
             </Link>
             <Link
               href="/own-shop"
-              className="inline-flex min-h-11 items-center font-bold underline underline-offset-4 hover:decoration-2"
+              className="inline-flex min-h-11 items-center font-bold link-action"
             >
               {th("shopCta")}
             </Link>
@@ -258,7 +258,7 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
       <section className="container-page section-px pb-[clamp(56px,8vw,96px)]">
         <Link
           href="/videos"
-          className="inline-flex min-h-11 items-center bg-ink px-[22px] py-3 font-bold text-cream hover:text-cream"
+          className="inline-flex min-h-11 items-center bg-brand px-[22px] py-3 font-bold text-ink hover:bg-ink hover:text-cream"
         >
           {t("followBuild")}
         </Link>

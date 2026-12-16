@@ -190,7 +190,7 @@ function BrandsCard() {
         </p>
         <Link
           href="/for-brands"
-          className="inline-flex min-h-11 items-center self-start font-bold text-ink underline underline-offset-4 hover:decoration-2 hover:text-ink"
+          className="inline-flex min-h-11 items-center self-start font-bold link-action"
         >
           {tb("title")}
         </Link>

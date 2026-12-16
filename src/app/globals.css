@@ -45,6 +45,25 @@
 }
 
 /*
+ * A text link that asks for an action ("Start the home path", "See all
+ * plans"): thick yellow underline, yellow background on hover and focus.
+ * Text stays black. Not for links inside running text or on the yellow band.
+ */
+@utility link-action {
+  margin-inline: -4px;
+  padding-inline: 4px;
+  text-decoration-line: underline;
+  text-decoration-color: var(--color-brand);
+  text-decoration-thickness: 3px;
+  text-underline-offset: 5px;
+  &:hover,
+  &:focus-visible {
+    background-color: var(--color-brand);
+    color: var(--color-ink);
+  }
+}
+
+/*
  * Headings (and display-font titles like card names and stats) are weight
  * 800. Deliberately unlayered so it wins over the font-bold utilities those
  * elements already carry.

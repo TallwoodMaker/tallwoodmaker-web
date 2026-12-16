@@ -218,7 +218,7 @@ export default function WorkshopWaitlistForm() {
         <button
           type="submit"
           disabled={pending}
-          className="h-[52px] w-full cursor-pointer bg-ink px-6 text-[17px] font-bold text-cream disabled:cursor-default disabled:opacity-70"
+          className="h-[52px] w-full cursor-pointer bg-brand px-6 text-[17px] font-bold text-ink enabled:hover:bg-ink enabled:hover:text-cream disabled:cursor-default disabled:opacity-70"
         >
           {pending ? t("form.sending") : t("form.submit")}
         </button>

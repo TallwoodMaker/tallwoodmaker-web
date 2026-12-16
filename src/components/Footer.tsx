@@ -38,7 +38,7 @@ export default function Footer() {
   const tn = useTranslations("nav");
 
   return (
-    <footer className="on-dark bg-ink text-on-dark">
+    <footer className="on-dark border-t-[6px] border-brand bg-ink text-on-dark">
       <div className="container-page section-px grid gap-x-8 gap-y-10 py-14 sm:grid-cols-2 lg:grid-cols-[1.2fr_1fr_1fr_1fr_1fr]">
         <div className="flex flex-col items-start gap-4 sm:col-span-2 lg:col-span-1">
           <LogoMark />

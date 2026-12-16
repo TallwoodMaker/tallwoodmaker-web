@@ -104,7 +104,7 @@ export default async function AiThanksPage({
         <section className="container-page section-px max-w-[860px] py-[clamp(24px,4vw,40px)]">
           <Link
             href="/ai"
-            className="inline-flex min-h-11 items-center text-[16px] font-bold underline underline-offset-4 hover:decoration-2"
+            className="inline-flex min-h-11 items-center text-[16px] font-bold link-action"
           >
             {t("presaleLink")}
           </Link>

@@ -46,7 +46,7 @@ export default function PresaleCheckoutForm({
       <button
         type="submit"
         disabled={pending}
-        className="min-h-[56px] cursor-pointer self-start bg-ink px-7 text-[17px] font-semibold text-cream disabled:cursor-default disabled:opacity-70"
+        className="min-h-[56px] cursor-pointer self-start bg-brand px-7 text-[17px] font-semibold text-ink enabled:hover:bg-ink enabled:hover:text-cream disabled:cursor-default disabled:opacity-70"
       >
         {pending ? t("redirecting") : label}
       </button>
