@@ -958,7 +958,33 @@
       "smallPrint": "Digital download. 30-day money-back guarantee."
     },
     "teaser": "Quotes, cut lists and client visualizations in minutes.",
-    "opens": "Opens January 2027"
+    "opens": "Opens January 2027",
+    "presale": {
+      "title": "AI did the math. I built the ladder.",
+      "sub": "Watch how I used AI on a real job, then get the full course at the founding member price.",
+      "videoPlay": "Play video",
+      "videoNote": "The video loads from YouTube when you press play.",
+      "offerTitle": "Become a founding member",
+      "offerText": "The full AI for Woodworkers course, all 7 modules, for a one-time founding price. I'm recording it now. You get access by {deliveryBy}.",
+      "modules": {
+        "gettingStarted": "Getting started",
+        "siteMeasurement": "Site measurement",
+        "quotesClients": "Quotes and clients",
+        "workshop": "In the workshop",
+        "promotion": "Promotion",
+        "company": "Running the company",
+        "ownApp": "Build your own app"
+      },
+      "priceNote": "One-time payment. Price goes up after the pre-sale.",
+      "seatsLeft": "{left} of {seats} founding places left",
+      "ends": "Pre-sale ends {endsAt}",
+      "guarantee": "Full refund if the course isn't delivered by {deliveryBy}. And 14 days after you get access, if it's not for you.",
+      "cta": "Become a founding member – {price}",
+      "toolkitCode": "Bought the AI Toolkit? Enter your code at checkout and {credit} comes off.",
+      "terms": "By ordering you agree to the <terms>Terms of Service</terms>.",
+      "unavailable": "The pre-sale has ended or all founding places are taken.",
+      "waitlistTitle": "Not ready yet? Get 10 free AI prompts for woodworkers."
+    }
   },
   "waitlistForm": {
     "title": "Join the waitlist",

@@ -958,7 +958,33 @@
       "smallPrint": "Digitálny produkt na stiahnutie. 30-dňová záruka vrátenia peňazí."
     },
     "teaser": "Cenové ponuky, nárezové plány a vizualizácie pre zákazníkov za pár minút.",
-    "opens": "Otvára sa v januári 2027"
+    "opens": "Otvára sa v januári 2027",
+    "presale": {
+      "title": "AI spravila výpočty. Ja som postavil rebrík.",
+      "sub": "Pozri si, ako som AI použil na skutočnej zákazke, a potom získaj celý kurz za cenu pre zakladajúcich členov.",
+      "videoPlay": "Prehrať video",
+      "videoNote": "Video sa načíta z YouTube, keď stlačíš prehrať.",
+      "offerTitle": "Staň sa zakladajúcim členom",
+      "offerText": "Celý kurz AI pre stolárov, všetkých 7 modulov, za jednorazovú zakladajúcu cenu. Práve ho nahrávam. Prístup dostaneš do {deliveryBy}.",
+      "modules": {
+        "gettingStarted": "Začíname",
+        "siteMeasurement": "Zameranie",
+        "quotesClients": "Cenové ponuky a zákazníci",
+        "workshop": "V dielni",
+        "promotion": "Propagácia",
+        "company": "Chod firmy",
+        "ownApp": "Postav si vlastnú aplikáciu"
+      },
+      "priceNote": "Jednorazová platba. Po predpredaji cena stúpne.",
+      "seatsLeft": "Zostáva {left} z {seats} zakladajúcich miest",
+      "ends": "Predpredaj končí {endsAt}",
+      "guarantee": "Vrátim ti celú sumu, ak kurz nedodám do {deliveryBy}. A aj do 14 dní po tom, čo dostaneš prístup, ak to nie je pre teba.",
+      "cta": "Staň sa zakladajúcim členom – {price}",
+      "toolkitCode": "Kúpil si AI Toolkit? Zadaj pri platbe svoj kód a z ceny sa odpočíta {credit}.",
+      "terms": "Objednávkou súhlasíš s <terms>obchodnými podmienkami</terms>.",
+      "unavailable": "Predpredaj sa skončil alebo sú všetky zakladajúce miesta obsadené.",
+      "waitlistTitle": "Ešte nie si rozhodnutý? Získaj 10 AI promptov pre stolárov zadarmo."
+    }
   },
   "waitlistForm": {
     "title": "Pridaj sa na čakaciu listinu",

@@ -958,7 +958,33 @@
       "smallPrint": "Téléchargement numérique. Garantie satisfait ou remboursé de 30 jours."
     },
     "teaser": "Devis, listes de débit et visuels pour les clients en quelques minutes.",
-    "opens": "Ouverture en janvier 2027"
+    "opens": "Ouverture en janvier 2027",
+    "presale": {
+      "title": "L’IA a fait les calculs. J’ai construit l’échelle.",
+      "sub": "Regarde comment j’ai utilisé l’IA sur un vrai chantier, puis obtiens le cours complet au prix membre fondateur.",
+      "videoPlay": "Lire la vidéo",
+      "videoNote": "La vidéo se charge depuis YouTube quand tu appuies sur lecture.",
+      "offerTitle": "Deviens membre fondateur",
+      "offerText": "Le cours complet L’IA pour les menuisiers, les 7 modules, pour un prix fondateur payé une seule fois. Je l’enregistre en ce moment. Tu y auras accès au plus tard le {deliveryBy}.",
+      "modules": {
+        "gettingStarted": "Premiers pas",
+        "siteMeasurement": "Prise de cotes",
+        "quotesClients": "Devis et clients",
+        "workshop": "À l’atelier",
+        "promotion": "Promotion",
+        "company": "Gérer l’entreprise",
+        "ownApp": "Crée ta propre application"
+      },
+      "priceNote": "Paiement unique. Le prix augmente après la prévente.",
+      "seatsLeft": "Il reste {left} places de fondateur sur {seats}",
+      "ends": "La prévente se termine le {endsAt}",
+      "guarantee": "Remboursement intégral si le cours n’est pas livré au plus tard le {deliveryBy}. Et pendant 14 jours après ton accès, s’il ne te convient pas.",
+      "cta": "Devenir membre fondateur – {price}",
+      "toolkitCode": "Tu as acheté l’AI Toolkit ? Saisis ton code au moment du paiement et {credit} sont déduits.",
+      "terms": "En commandant, tu acceptes les <terms>Conditions d’utilisation</terms>.",
+      "unavailable": "La prévente est terminée ou toutes les places de fondateur sont prises.",
+      "waitlistTitle": "Pas encore prêt ? Reçois 10 prompts IA gratuits pour menuisiers."
+    }
   },
   "waitlistForm": {
     "title": "Rejoins la liste d’attente",

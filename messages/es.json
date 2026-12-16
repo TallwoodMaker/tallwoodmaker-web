@@ -958,7 +958,33 @@
       "smallPrint": "Descarga digital. Garantía de devolución de 30 días."
     },
     "teaser": "Presupuestos, listas de corte y visualizaciones para clientes en minutos.",
-    "opens": "Se abre en enero de 2027"
+    "opens": "Se abre en enero de 2027",
+    "presale": {
+      "title": "La IA hizo los cálculos. Yo construí la escalera.",
+      "sub": "Mira cómo usé la IA en un trabajo real y consigue después el curso completo al precio de miembro fundador.",
+      "videoPlay": "Reproducir vídeo",
+      "videoNote": "El vídeo se carga desde YouTube cuando pulsas reproducir.",
+      "offerTitle": "Hazte miembro fundador",
+      "offerText": "El curso completo IA para carpinteros, los 7 módulos, por un precio fundador de pago único. Lo estoy grabando ahora. Tendrás acceso antes del {deliveryBy}.",
+      "modules": {
+        "gettingStarted": "Primeros pasos",
+        "siteMeasurement": "Toma de medidas",
+        "quotesClients": "Presupuestos y clientes",
+        "workshop": "En el taller",
+        "promotion": "Promoción",
+        "company": "Llevar la empresa",
+        "ownApp": "Crea tu propia app"
+      },
+      "priceNote": "Pago único. El precio sube después de la preventa.",
+      "seatsLeft": "Quedan {left} de {seats} plazas de fundador",
+      "ends": "La preventa termina el {endsAt}",
+      "guarantee": "Reembolso completo si el curso no se entrega antes del {deliveryBy}. Y durante 14 días desde que tengas acceso, si no es para ti.",
+      "cta": "Hazte miembro fundador – {price}",
+      "toolkitCode": "¿Compraste el AI Toolkit? Introduce tu código al pagar y se descuentan {credit}.",
+      "terms": "Al hacer el pedido aceptas los <terms>Términos del servicio</terms>.",
+      "unavailable": "La preventa ha terminado o todas las plazas de fundador están ocupadas.",
+      "waitlistTitle": "¿Todavía no? Consigue 10 prompts de IA gratis para carpinteros."
+    }
   },
   "waitlistForm": {
     "title": "Únete a la lista de espera",

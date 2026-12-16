@@ -958,7 +958,33 @@
       "smallPrint": "Digitální produkt ke stažení. 30denní záruka vrácení peněz."
     },
     "teaser": "Cenové nabídky, nářezové plány a vizualizace pro zákazníky během pár minut.",
-    "opens": "Otevírá se v lednu 2027"
+    "opens": "Otevírá se v lednu 2027",
+    "presale": {
+      "title": "AI udělala výpočty. Já postavil žebřík.",
+      "sub": "Podívej se, jak jsem AI použil na skutečné zakázce, a pak získej celý kurz za cenu pro zakládající členy.",
+      "videoPlay": "Přehrát video",
+      "videoNote": "Video se načte z YouTube, až stiskneš přehrát.",
+      "offerTitle": "Staň se zakládajícím členem",
+      "offerText": "Celý kurz AI pro truhláře, všech 7 modulů, za jednorázovou zakládající cenu. Právě ho natáčím. Přístup dostaneš do {deliveryBy}.",
+      "modules": {
+        "gettingStarted": "Začínáme",
+        "siteMeasurement": "Zaměření",
+        "quotesClients": "Cenové nabídky a zákazníci",
+        "workshop": "V dílně",
+        "promotion": "Propagace",
+        "company": "Chod firmy",
+        "ownApp": "Postav si vlastní aplikaci"
+      },
+      "priceNote": "Jednorázová platba. Po předprodeji cena stoupne.",
+      "seatsLeft": "Zbývá {left} z {seats} zakládajících míst",
+      "ends": "Předprodej končí {endsAt}",
+      "guarantee": "Vrátím ti celou částku, pokud kurz nedodám do {deliveryBy}. A také do 14 dnů poté, co dostaneš přístup, pokud to není pro tebe.",
+      "cta": "Staň se zakládajícím členem – {price}",
+      "toolkitCode": "Koupil sis AI Toolkit? Zadej při platbě svůj kód a z ceny se odečte {credit}.",
+      "terms": "Objednávkou souhlasíš s <terms>obchodními podmínkami</terms>.",
+      "unavailable": "Předprodej skončil nebo jsou všechna zakládající místa obsazená.",
+      "waitlistTitle": "Ještě nejsi rozhodnutý? Získej 10 AI promptů pro truhláře zdarma."
+    }
   },
   "waitlistForm": {
     "title": "Přidej se na čekací listinu",

@@ -13,6 +13,21 @@ export function formatPrice(locale: string, amount: number): string {
 }
 
 /**
+ * A day in the visitor's language, e.g. "15 February 2027". Takes a date
+ * ("2027-02-15") or a moment ("2027-01-06T23:59:59+01:00"); a moment is
+ * shown as the day it falls on in Bratislava.
+ */
+export function formatLongDate(locale: string, iso: string): string {
+  const dateOnly = /^\d{4}-\d{2}-\d{2}$/.test(iso);
+  return new Intl.DateTimeFormat(locale === "en" ? "en-GB" : locale, {
+    day: "numeric",
+    month: "long",
+    year: "numeric",
+    timeZone: dateOnly ? "UTC" : "Europe/Bratislava",
+  }).format(new Date(dateOnly ? `${iso}T12:00:00Z` : iso));
+}
+
+/**
  * Proof stat rounded *down* with a "+", same in every language:
  * 24317 → "24K+", 2_400_000 → "2M+". Never rounds up, so the number on
  * the site is never higher than the real one.

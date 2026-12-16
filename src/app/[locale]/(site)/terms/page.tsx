@@ -3,6 +3,8 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { pageMetadata } from "@/i18n/metadata";
 import type { Locale } from "@/i18n/routing";
 import { Link } from "@/i18n/navigation";
+import { AI_PRESALE } from "@/config/aiPresale";
+import { formatLongDate } from "@/lib/format";
 
 export async function generateMetadata({
   params,
@@ -17,7 +19,10 @@ export async function generateMetadata({
   });
 }
 
-const LAST_UPDATED = "September 25, 2026";
+const LAST_UPDATED = "December 16, 2026";
+
+// The date promised to pre-sale buyers, from the same config as /ai.
+const PRESALE_DELIVERY = formatLongDate("en", AI_PRESALE.deliveryBy);
 
 const SECTIONS: { heading: string; paragraphs: string[] }[] = [
   {
@@ -71,7 +76,8 @@ const SECTIONS: { heading: string; paragraphs: string[] }[] = [
   {
     heading: "6. Online Courses",
     paragraphs: [
-      "We may from time to time offer paid online courses. Unless stated otherwise for a specific course, courses are treated as digital content or digital services under these Terms: Section 3 (license), Section 4 (right of withdrawal for one-time course purchases) and Section 5.4 (right of withdrawal for any course sold on a subscription basis) apply to courses in the same way they apply to Shop products and Premium, respectively. Specific pricing, format, and access duration for a course will be described on that course's own order page, and that description forms part of your contract with us for that course.",
+      "6.1 Courses in general. We may from time to time offer paid online courses. Unless stated otherwise for a specific course, courses are treated as digital content or digital services under these Terms: Section 3 (license), Section 4 (right of withdrawal for one-time course purchases) and Section 5.4 (right of withdrawal for any course sold on a subscription basis) apply to courses in the same way they apply to Shop products and Premium, respectively. Specific pricing, format, and access duration for a course will be described on that course's own order page, and that description forms part of your contract with us for that course.",
+      `6.2 Pre-sale of 'AI for Woodworkers' (founding members). We may sell the course 'AI for Woodworkers' in a pre-sale, before it is finished. If you buy it in the pre-sale, you pay the one-time price shown on the order page and you get access to the full course by ${PRESALE_DELIVERY} at the latest. Nothing is delivered at the time of payment, so you are not asked to give up your right of withdrawal and Section 4.2 does not apply to this purchase. If you do not get access to the course by ${PRESALE_DELIVERY}, we will refund the full price you paid. You can also ask for a full refund, without giving a reason, within 14 days of the day you get access. To ask for a refund, email tom@tallwoodmaker.com; we refund to the original payment method. Your statutory rights as a consumer are not affected.`,
     ],
   },
   {

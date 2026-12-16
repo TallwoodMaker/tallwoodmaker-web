@@ -958,7 +958,33 @@
       "smallPrint": "Digitaler Download. 30 Tage Geld-zurück-Garantie."
     },
     "teaser": "Angebote, Zuschnittlisten und Visualisierungen für Kunden in Minuten.",
-    "opens": "Start im Januar 2027"
+    "opens": "Start im Januar 2027",
+    "presale": {
+      "title": "Die KI hat gerechnet. Ich habe die Leiter gebaut.",
+      "sub": "Sieh dir an, wie ich KI bei einem echten Auftrag eingesetzt habe, und hol dir dann den ganzen Kurs zum Preis für Gründungsmitglieder.",
+      "videoPlay": "Video abspielen",
+      "videoNote": "Das Video wird von YouTube geladen, sobald du auf Abspielen drückst.",
+      "offerTitle": "Werde Gründungsmitglied",
+      "offerText": "Der ganze Kurs KI für Holzwerker, alle 7 Module, zum einmaligen Gründungspreis. Ich nehme ihn gerade auf. Du bekommst den Zugang bis {deliveryBy}.",
+      "modules": {
+        "gettingStarted": "Erste Schritte",
+        "siteMeasurement": "Aufmaß",
+        "quotesClients": "Angebote und Kunden",
+        "workshop": "In der Werkstatt",
+        "promotion": "Werbung",
+        "company": "Den Betrieb führen",
+        "ownApp": "Bau deine eigene App"
+      },
+      "priceNote": "Einmalzahlung. Nach dem Vorverkauf steigt der Preis.",
+      "seatsLeft": "Noch {left} von {seats} Gründungsplätzen frei",
+      "ends": "Der Vorverkauf endet am {endsAt}",
+      "guarantee": "Volle Rückerstattung, wenn der Kurs nicht bis {deliveryBy} geliefert wird. Und 14 Tage nachdem du den Zugang bekommen hast, falls er nichts für dich ist.",
+      "cta": "Gründungsmitglied werden – {price}",
+      "toolkitCode": "Du hast das AI Toolkit gekauft? Gib deinen Code an der Kasse ein und {credit} werden abgezogen.",
+      "terms": "Mit der Bestellung stimmst du den <terms>Nutzungsbedingungen</terms> zu.",
+      "unavailable": "Der Vorverkauf ist beendet oder alle Gründungsplätze sind vergeben.",
+      "waitlistTitle": "Noch nicht so weit? Hol dir 10 kostenlose KI-Prompts für Holzwerker."
+    }
   },
   "waitlistForm": {
     "title": "Auf die Warteliste",

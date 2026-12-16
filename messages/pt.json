@@ -958,7 +958,33 @@
       "smallPrint": "Download digital. Garantia de devolução de 30 dias."
     },
     "teaser": "Orçamentos, listas de corte e visualizações para clientes em minutos.",
-    "opens": "Abre em janeiro de 2027"
+    "opens": "Abre em janeiro de 2027",
+    "presale": {
+      "title": "A IA fez as contas. Eu construí a escada.",
+      "sub": "Vê como usei a IA num trabalho real e depois fica com o curso completo ao preço de membro fundador.",
+      "videoPlay": "Reproduzir vídeo",
+      "videoNote": "O vídeo é carregado do YouTube quando carregas em reproduzir.",
+      "offerTitle": "Torna-te membro fundador",
+      "offerText": "O curso completo IA para marceneiros, os 7 módulos, por um preço de fundador pago uma só vez. Estou a gravá-lo agora. Tens acesso até {deliveryBy}.",
+      "modules": {
+        "gettingStarted": "Primeiros passos",
+        "siteMeasurement": "Medição no local",
+        "quotesClients": "Orçamentos e clientes",
+        "workshop": "Na oficina",
+        "promotion": "Promoção",
+        "company": "Gerir a empresa",
+        "ownApp": "Cria a tua própria app"
+      },
+      "priceNote": "Pagamento único. O preço sobe depois da pré-venda.",
+      "seatsLeft": "Restam {left} de {seats} lugares de fundador",
+      "ends": "A pré-venda termina a {endsAt}",
+      "guarantee": "Reembolso total se o curso não for entregue até {deliveryBy}. E durante 14 dias depois de teres acesso, se não for para ti.",
+      "cta": "Tornar-me membro fundador – {price}",
+      "toolkitCode": "Compraste o AI Toolkit? Introduz o teu código no pagamento e são descontados {credit}.",
+      "terms": "Ao encomendar, aceitas os <terms>Termos de Serviço</terms>.",
+      "unavailable": "A pré-venda terminou ou todos os lugares de fundador estão ocupados.",
+      "waitlistTitle": "Ainda não? Recebe 10 prompts de IA grátis para marceneiros."
+    }
   },
   "waitlistForm": {
     "title": "Entra na lista de espera",

@@ -958,7 +958,33 @@
       "smallPrint": "Produkt cyfrowy do pobrania. 30-dniowa gwarancja zwrotu pieniędzy."
     },
     "teaser": "Wyceny, listy rozkroju i wizualizacje dla klientów w kilka minut.",
-    "opens": "Start w styczniu 2027"
+    "opens": "Start w styczniu 2027",
+    "presale": {
+      "title": "AI zrobiła obliczenia. Ja zbudowałem drabinę.",
+      "sub": "Zobacz, jak użyłem AI przy prawdziwym zleceniu, a potem kup pełny kurs w cenie dla członków założycieli.",
+      "videoPlay": "Odtwórz wideo",
+      "videoNote": "Wideo wczyta się z YouTube, gdy naciśniesz odtwarzanie.",
+      "offerTitle": "Zostań członkiem założycielem",
+      "offerText": "Pełny kurs AI dla stolarzy, wszystkie 7 modułów, w jednorazowej cenie założycielskiej. Właśnie go nagrywam. Dostęp dostaniesz do {deliveryBy}.",
+      "modules": {
+        "gettingStarted": "Pierwsze kroki",
+        "siteMeasurement": "Pomiar u klienta",
+        "quotesClients": "Wyceny i klienci",
+        "workshop": "W warsztacie",
+        "promotion": "Promocja",
+        "company": "Prowadzenie firmy",
+        "ownApp": "Zbuduj własną aplikację"
+      },
+      "priceNote": "Płatność jednorazowa. Po przedsprzedaży cena wzrośnie.",
+      "seatsLeft": "Wolnych miejsc dla założycieli: {left} z {seats}",
+      "ends": "Przedsprzedaż kończy się {endsAt}",
+      "guarantee": "Pełny zwrot pieniędzy, jeśli kurs nie zostanie dostarczony do {deliveryBy}. A także przez 14 dni od uzyskania dostępu, jeśli to nie dla Ciebie.",
+      "cta": "Zostań członkiem założycielem – {price}",
+      "toolkitCode": "Masz już AI Toolkit? Wpisz swój kod przy płatności, a od ceny odejmie się {credit}.",
+      "terms": "Składając zamówienie, akceptujesz <terms>Regulamin</terms>.",
+      "unavailable": "Przedsprzedaż się zakończyła albo wszystkie miejsca dla założycieli są zajęte.",
+      "waitlistTitle": "Jeszcze nie teraz? Odbierz 10 darmowych promptów AI dla stolarzy."
+    }
   },
   "waitlistForm": {
     "title": "Zapisz się na listę oczekujących",
