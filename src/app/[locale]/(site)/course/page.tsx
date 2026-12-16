@@ -7,7 +7,7 @@ import { COURSE_NAME } from "@/config/freeMagnets";
 import CourseWaitlistForm from "./CourseWaitlistForm";
 
 const SUB =
-  "The online course: from the first drawing to the installed piece, and on to your first paying client. Opens in January.";
+  "The online course: from the first drawing to the installed piece, and on to your first paying client. Coming in 2027.";
 
 export const metadata: Metadata = {
   title: `${COURSE_NAME}: the online course`,
@@ -22,8 +22,8 @@ export const metadata: Metadata = {
 };
 
 /**
- * Waitlist for the course "Furniture Without a Big Shop" (opens in
- * January). English only. The free PDFs and /free/thanks link here.
+ * Waitlist for the course "Furniture Without a Big Shop" (coming in
+ * 2027). English only. The free PDFs and /free/thanks link here.
  */
 export default async function CoursePage({
   params,
@@ -36,7 +36,7 @@ export default async function CoursePage({
     <>
       <section className="container-page section-px flex max-w-[860px] flex-col gap-6 py-[clamp(40px,7vw,72px)]">
         <p className="self-start rounded-full bg-ink px-4 py-1.5 text-[13px] font-bold tracking-[0.03em] text-brand">
-          Online course · opens in January
+          Online course · coming in 2027
         </p>
         <h1 className="text-[clamp(38px,5.6vw,64px)] font-bold leading-[1.03] tracking-[-0.03em]">
           {COURSE_NAME}

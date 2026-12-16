@@ -908,6 +908,7 @@
       "subjectGift": "Deine 10 KI-Prompts für Holzwerker",
       "gift": "Danke, dass du dich auf die Warteliste für „KI für Holzwerker“ eingetragen hast. Hier sind deine 10 Prompts.",
       "launch": "Kurszugang bis {deliveryBy}. Weil du auf der Warteliste stehst, bekommst du den Einführungspreis.",
+      "launchPresale": "Kurszugang bis {deliveryBy}.",
       "button": "Die 10 Prompts herunterladen"
     },
     "toolkit": {

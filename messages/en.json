@@ -908,6 +908,7 @@
       "subjectGift": "Your 10 AI prompts for woodworkers",
       "gift": "Thanks for joining the waitlist for AI for Woodworkers. Here are your 10 prompts.",
       "launch": "Course access by {deliveryBy}. As a waitlist member, you get the launch price.",
+      "launchPresale": "Course access by {deliveryBy}.",
       "button": "Download the 10 prompts"
     },
     "toolkit": {

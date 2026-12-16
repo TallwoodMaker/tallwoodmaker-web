@@ -908,6 +908,7 @@
       "subjectGift": "Tvojich 10 AI promptov pre stolárov",
       "gift": "Ďakujem za prihlásenie na čakaciu listinu kurzu „AI pre stolárov“. Tu je tvojich 10 promptov.",
       "launch": "Prístup ku kurzu najneskôr {deliveryBy}. Keďže si na čakacej listine, dostaneš uvádzaciu cenu.",
+      "launchPresale": "Prístup ku kurzu najneskôr {deliveryBy}.",
       "button": "Stiahnuť 10 promptov"
     },
     "toolkit": {

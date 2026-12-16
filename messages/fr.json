@@ -908,6 +908,7 @@
       "subjectGift": "Tes 10 prompts d’IA pour menuisiers",
       "gift": "Merci pour ton inscription sur la liste d’attente de « L’IA pour les menuisiers ». Voici tes 10 prompts.",
       "launch": "Accès au cours au plus tard le {deliveryBy}. Comme tu es sur la liste d’attente, tu as le prix de lancement.",
+      "launchPresale": "Accès au cours au plus tard le {deliveryBy}.",
       "button": "Télécharger les 10 prompts"
     },
     "toolkit": {

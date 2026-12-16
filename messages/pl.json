@@ -908,6 +908,7 @@
       "subjectGift": "Twoje 10 promptów AI dla stolarzy",
       "gift": "Dzięki za zapis na listę oczekujących na kurs „AI dla stolarzy”. Oto Twoje 10 promptów.",
       "launch": "Dostęp do kursu najpóźniej {deliveryBy}. Jako osoba z listy oczekujących dostaniesz cenę premierową.",
+      "launchPresale": "Dostęp do kursu najpóźniej {deliveryBy}.",
       "button": "Pobierz 10 promptów"
     },
     "toolkit": {

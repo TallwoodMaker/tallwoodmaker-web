@@ -908,6 +908,7 @@
       "subjectGift": "Tus 10 prompts de IA para carpinteros",
       "gift": "Gracias por apuntarte a la lista de espera de «IA para carpinteros». Aquí tienes tus 10 prompts.",
       "launch": "Acceso al curso a más tardar el {deliveryBy}. Por estar en la lista de espera, tendrás el precio de lanzamiento.",
+      "launchPresale": "Acceso al curso a más tardar el {deliveryBy}.",
       "button": "Descargar los 10 prompts"
     },
     "toolkit": {

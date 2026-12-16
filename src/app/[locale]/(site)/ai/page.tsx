@@ -59,7 +59,6 @@ async function AiPresalePage({
   presale: Extract<AiPresale, { active: true }>;
 }) {
   const t = await getTranslations("ai");
-  const tf = await getTranslations("waitlistForm");
   const price = formatPrice(locale, AI_PRESALE.priceEur);
   const deliveryBy = formatLongDate(locale, AI_PRESALE.deliveryBy);
   const toolkit = getShopProduct(AI_TOOLKIT.productId);
@@ -165,10 +164,8 @@ async function AiPresalePage({
           <h2 className="text-[clamp(24px,3vw,32px)] font-bold leading-[1.1] tracking-[-0.02em]">
             {t("presale.waitlistTitle")}
           </h2>
+          {/* No "launch price" line here: the founding price is on sale. */}
           <LaunchWaitlistForm waitlist="ai" courseName={t("name")} />
-          <p className="text-[16px] font-semibold leading-[1.5]">
-            {tf("perk")}
-          </p>
         </div>
       </section>
 

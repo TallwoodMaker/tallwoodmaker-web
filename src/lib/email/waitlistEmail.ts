@@ -5,6 +5,7 @@ import { localizedUrl, SITE_URL } from "@/i18n/metadata";
 import type { Locale } from "@/i18n/routing";
 import { AI_PRESALE } from "@/config/aiPresale";
 import type { LaunchWaitlist } from "@/config/launchWaitlists";
+import { getAiPresale } from "@/lib/aiPresale";
 import { formatLongDate } from "@/lib/format";
 import { FROM } from "./leadEmails";
 import { renderEmailHtml, renderEmailText } from "./template";
@@ -43,6 +44,12 @@ export async function sendWaitlistEmail(
   const unsubscribeUrl = `${localizedUrl(locale, "/unsubscribe")}?token=${token}`;
   const oneClickUrl = `${SITE_URL}/api/unsubscribe?token=${token}`;
   const hasGift = !!waitlist.giftStoragePath;
+  // While the founding price is on sale on /ai, the AI email doesn't
+  // promise a "launch price": it only says when the course arrives.
+  const presaleOn =
+    waitlist.key === "ai" &&
+    AI_PRESALE.enabled &&
+    (await getAiPresale()).active;
 
   const content = {
     lang: locale,
@@ -50,7 +57,7 @@ export async function sendWaitlistEmail(
     paragraphs: [
       tw(hasGift ? "gift" : "joined"),
       // Only the AI course's line names a date; the other one ignores it.
-      tw("launch", {
+      tw(presaleOn ? "launchPresale" : "launch", {
         deliveryBy: formatLongDate(locale, AI_PRESALE.deliveryBy),
       }),
     ],

@@ -908,6 +908,7 @@
       "subjectGift": "Os teus 10 prompts de IA para marceneiros",
       "gift": "Obrigado por entrares na lista de espera de «IA para marceneiros». Aqui estão os teus 10 prompts.",
       "launch": "Acesso ao curso até {deliveryBy}. Por estares na lista de espera, tens o preço de lançamento.",
+      "launchPresale": "Acesso ao curso até {deliveryBy}.",
       "button": "Descarregar os 10 prompts"
     },
     "toolkit": {

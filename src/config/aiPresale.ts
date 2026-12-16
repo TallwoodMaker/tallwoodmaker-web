@@ -21,7 +21,11 @@ export const AI_PRESALE = {
   /** leads.source of a buyer who wasn't in `leads` before. */
   leadSource: "ai-presale",
   priceEur: 97,
-  /** Founding places. The page shows how many are left. */
+  /**
+   * Founding places. The page shows how many are left. Places aren't
+   * reserved during checkout: if two people pay for the last one at the
+   * same moment, both orders stand and both get the course (Tom's call).
+   */
   seats: 50,
   /** Last moment to buy (Europe/Bratislava, UTC+1 in January). */
   endsAt: "2027-01-06T23:59:59+01:00",

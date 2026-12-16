@@ -122,7 +122,7 @@ export default async function FreeThanksPage({
 
       <section className="container-page section-px max-w-[860px] py-[clamp(28px,4vw,44px)]">
         <p className="text-[17px] leading-[1.55]">
-          The full course “{COURSE_NAME}” opens in January.{" "}
+          The full course “{COURSE_NAME}” is coming in 2027.{" "}
           <Link
             href="/course"
             className="font-semibold underline underline-offset-4"

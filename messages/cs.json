@@ -908,6 +908,7 @@
       "subjectGift": "Tvých 10 AI promptů pro truhláře",
       "gift": "Díky za přihlášení na čekací listinu kurzu „AI pro truhláře“. Tady je tvých 10 promptů.",
       "launch": "Přístup ke kurzu nejpozději {deliveryBy}. Protože jsi na čekací listině, dostaneš zaváděcí cenu.",
+      "launchPresale": "Přístup ke kurzu nejpozději {deliveryBy}.",
       "button": "Stáhnout 10 promptů"
     },
     "toolkit": {
