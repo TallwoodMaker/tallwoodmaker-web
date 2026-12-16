@@ -229,7 +229,7 @@
           "A lista exata de placas e ferragens para encomendar",
           "Um resultado que parece feito por um profissional"
         ],
-        "cta": "Começar o caminho em casa →"
+        "cta": "Começar o caminho em casa"
       },
       "shop": {
         "title": "Monta uma oficina que dá lucro, não uma que te come as noites.",
@@ -238,7 +238,7 @@
           "Comprar só as máquinas que se pagam a si próprias",
           "Planear um trabalho em minutos, não numa noite inteira"
         ],
-        "cta": "Começar o caminho da oficina →"
+        "cta": "Começar o caminho da oficina"
       }
     },
     "lead": {
@@ -250,7 +250,7 @@
     "plans": {
       "eyebrow": "Planos e guias",
       "title": "Planos de trabalhos reais, não desenhados numa secretária.",
-      "seeAll": "Ver todos os planos →",
+      "seeAll": "Ver todos os planos",
       "note": "Todos os planos e ebooks são PDF em inglês. Mais idiomas a caminho."
     },
     "realJobs": {
@@ -312,7 +312,7 @@
     "listTitle": "Não sabes por onde começar?",
     "listText": "Recebe a lista das 10 ferramentas para começar que eu voltaria a comprar hoje. Grátis.",
     "listSubmit": "Envia-me a lista",
-    "switchPath": "Constróis para clientes? Vai para o caminho da oficina →"
+    "switchPath": "Constróis para clientes? Vai para o caminho da oficina"
   },
   "ownShop": {
     "badge": "A tua oficina",
@@ -337,7 +337,7 @@
       "cutting": {
         "title": "Planos de corte sem desperdício",
         "text": "Criei o MebCut para isto. Tira uma foto à tua lista de corte e recebe o plano de corte em segundos.",
-        "cta": "Experimenta o MebCut grátis →"
+        "cta": "Experimenta o MebCut grátis"
       },
       "pricing": {
         "title": "Orçamentar com lucro",
@@ -358,7 +358,7 @@
       "text": "Planos de corte a partir de uma foto, assistente de corte no smartphone.",
       "price": "Grátis para começar"
     },
-    "switchPath": "Constróis para ti? Vai para o caminho em casa →",
+    "switchPath": "Constróis para ti? Vai para o caminho em casa",
     "freeVideo": "Vídeo grátis"
   },
   "workshop": {
@@ -399,13 +399,13 @@
       "title": "Já estás na lista.",
       "already": "Já estás na lista. Vemo-nos no lançamento!",
       "text": "Acabei de te enviar um email de confirmação. O workshop é lançado no final de novembro e vais ter acesso primeiro e o desconto de lançamento.",
-      "link": "Entretanto: planos e guias para a tua própria oficina →"
+      "link": "Entretanto: planos e guias para a tua própria oficina"
     }
   },
   "start": {
     "title": "Do primeiro corte à tua <mark>própria oficina.</mark>",
     "text": "Escolhe o teu caminho, ou recebe primeiro a lista grátis das 10 ferramentas para começar.",
-    "shopLink": "Ou vai diretamente à loja →",
+    "shopLink": "Ou vai diretamente à loja",
     "leadTitle": "As 10 ferramentas para começar que eu voltaria a comprar hoje.",
     "leadText": "Sem adivinhar, sem ferramentas que nunca vais usar. Direto para o teu email.",
     "submit": "Envia-me a lista"
@@ -529,7 +529,7 @@
     "instagramCardText": "Cortes diários, reels e bastidores da oficina.",
     "tiktokCardTitle": "Ver no TikTok",
     "tiktokCardText": "Os TikToks mais recentes estão na página Vídeos.",
-    "tiktokCardCta": "Vídeos →",
+    "tiktokCardCta": "Vídeos",
     "facebookText": "Resumos semanais e diretos da oficina.",
     "followBuild": "Acompanha a construção"
   },
@@ -556,7 +556,7 @@
     "whatYouLearn": "O que vais aprender",
     "whatsIncluded": "O que está incluído",
     "onItsOwn": "{price} em separado",
-    "view": "Ver →",
+    "view": "Ver",
     "sampleEbook": "Uma página de exemplo do ebook",
     "samplePlan": "Uma página de exemplo do plano",
     "sampleAlt": "Página de exemplo de {title}",
@@ -760,7 +760,7 @@
         "discount": "10% de desconto na tua encomenda"
       }
     },
-    "visit": "Visitar site →",
+    "visit": "Visitar site",
     "noCode": "Não precisas de código. O desconto é aplicado automaticamente através do link acima.",
     "moreTitle": "Mais ofertas em breve",
     "moreText": "Estou a adicionar mais códigos de desconto para as ferramentas e materiais que uso mesmo na oficina. Volta em breve."

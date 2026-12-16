@@ -68,7 +68,7 @@ export default async function AiThanksPage({
       {showOffer && product && (
         <section className="bg-brand">
           <div className="container-page section-px max-w-[860px] py-[clamp(32px,5vw,56px)]">
-            <div className="flex flex-col gap-4 bg-white p-[clamp(20px,4vw,32px)]">
+            <div className="flex flex-col gap-4 border border-border bg-white p-[clamp(24px,4vw,32px)]">
               <h2 className="text-[clamp(24px,3vw,32px)] font-bold leading-[1.1] tracking-[-0.02em]">
                 {t("offerTitle")}
               </h2>
@@ -88,7 +88,7 @@ export default async function AiThanksPage({
               />
               <a
                 href={AI_TOOLKIT.declineUrl}
-                className="inline-flex min-h-11 items-center self-start text-[15px] text-ink-muted underline underline-offset-4 hover:text-ink"
+                className="inline-flex min-h-11 items-center self-start text-[15px] text-ink underline underline-offset-4 hover:decoration-2 hover:text-ink"
               >
                 {t("decline")}
               </a>
@@ -104,9 +104,9 @@ export default async function AiThanksPage({
         <section className="container-page section-px max-w-[860px] py-[clamp(24px,4vw,40px)]">
           <Link
             href="/ai"
-            className="inline-flex min-h-11 items-center text-[16px] font-semibold underline underline-offset-4"
+            className="inline-flex min-h-11 items-center text-[16px] font-bold underline underline-offset-4 hover:decoration-2"
           >
-            {t("presaleLink")} →
+            {t("presaleLink")}
           </Link>
         </section>
       )}

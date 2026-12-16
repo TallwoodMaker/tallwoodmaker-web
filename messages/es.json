@@ -229,7 +229,7 @@
           "La lista exacta de tableros y herrajes que hay que pedir",
           "Un resultado que parece hecho por un profesional"
         ],
-        "cta": "Empieza el camino de casa →"
+        "cta": "Empieza el camino de casa"
       },
       "shop": {
         "title": "Monta un taller que sea rentable, no uno que se coma tus tardes.",
@@ -238,7 +238,7 @@
           "Compra solo las máquinas que se pagan solas",
           "Prepara un trabajo en minutos, no en una tarde entera"
         ],
-        "cta": "Empieza el camino del taller →"
+        "cta": "Empieza el camino del taller"
       }
     },
     "lead": {
@@ -250,7 +250,7 @@
     "plans": {
       "eyebrow": "Planos y guías",
       "title": "Planos de trabajos reales, no dibujados en una oficina.",
-      "seeAll": "Ver todos los planos →",
+      "seeAll": "Ver todos los planos",
       "note": "Todos los planos y ebooks son PDF en inglés. Pronto habrá más idiomas."
     },
     "realJobs": {
@@ -312,7 +312,7 @@
     "listTitle": "¿No sabes por dónde empezar?",
     "listText": "Llévate la lista de 10 herramientas para empezar que volvería a comprar hoy. Gratis.",
     "listSubmit": "Envíame la lista",
-    "switchPath": "¿Trabajas para clientes? Ve al camino del taller →"
+    "switchPath": "¿Trabajas para clientes? Ve al camino del taller"
   },
   "ownShop": {
     "badge": "Tu propio taller",
@@ -337,7 +337,7 @@
       "cutting": {
         "title": "Planes de corte sin desperdicio",
         "text": "Para esto creé MebCut. Haz una foto de tu despiece y obtén el plan de corte en segundos.",
-        "cta": "Prueba MebCut gratis →"
+        "cta": "Prueba MebCut gratis"
       },
       "pricing": {
         "title": "Presupuestar con beneficio",
@@ -358,7 +358,7 @@
       "text": "Planes de corte a partir de una foto y asistente de corte en el móvil.",
       "price": "Gratis para empezar"
     },
-    "switchPath": "¿Construyes para ti? Ve al camino de casa →",
+    "switchPath": "¿Construyes para ti? Ve al camino de casa",
     "freeVideo": "Vídeo gratis"
   },
   "workshop": {
@@ -399,13 +399,13 @@
       "title": "Ya estás en la lista.",
       "already": "Ya estás en la lista. ¡Nos vemos en el lanzamiento!",
       "text": "Te acabo de enviar un email de confirmación. El taller se lanza a finales de noviembre y tendrás acceso antes que nadie y el descuento de lanzamiento.",
-      "link": "Mientras tanto: planos y guías para tu propio taller →"
+      "link": "Mientras tanto: planos y guías para tu propio taller"
     }
   },
   "start": {
     "title": "De tu primer corte a tu <mark>propio taller.</mark>",
     "text": "Elige tu camino o, primero, llévate gratis la lista de 10 herramientas para empezar.",
-    "shopLink": "O ve directamente a la tienda →",
+    "shopLink": "O ve directamente a la tienda",
     "leadTitle": "La lista de 10 herramientas para empezar que volvería a comprar hoy.",
     "leadText": "Sin adivinar, sin herramientas que nunca vas a usar. Directo a tu correo.",
     "submit": "Envíame la lista"
@@ -529,7 +529,7 @@
     "instagramCardText": "Clips diarios, reels y lo que no se ve del taller.",
     "tiktokCardTitle": "Ver en TikTok",
     "tiktokCardText": "Los últimos TikToks están en la página de Vídeos.",
-    "tiktokCardCta": "Vídeos →",
+    "tiktokCardCta": "Vídeos",
     "facebookText": "Resúmenes semanales y directos desde el taller.",
     "followBuild": "Sigue el proyecto"
   },
@@ -556,7 +556,7 @@
     "whatYouLearn": "Lo que aprenderás",
     "whatsIncluded": "Qué incluye",
     "onItsOwn": "{price} por separado",
-    "view": "Ver →",
+    "view": "Ver",
     "sampleEbook": "Una página de muestra del ebook",
     "samplePlan": "Una página de muestra del plano",
     "sampleAlt": "Página de muestra de {title}",
@@ -760,7 +760,7 @@
         "discount": "10 % de descuento en tu pedido"
       }
     },
-    "visit": "Visitar web →",
+    "visit": "Visitar web",
     "noCode": "No hace falta código. El descuento se aplica automáticamente a través del enlace de arriba.",
     "moreTitle": "Pronto habrá más ofertas",
     "moreText": "Estoy añadiendo más códigos de descuento para las herramientas y materiales que uso de verdad en el taller. Vuelve pronto."

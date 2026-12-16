@@ -229,7 +229,7 @@
           "The exact board and hardware list to order",
           "A result that looks like a pro built it"
         ],
-        "cta": "Start the home path →"
+        "cta": "Start the home path"
       },
       "shop": {
         "title": "Build a workshop that pays, not one that eats your evenings.",
@@ -238,7 +238,7 @@
           "Buy only the machines that pay for themselves",
           "Plan a job in minutes, not a whole evening"
         ],
-        "cta": "Start the shop path →"
+        "cta": "Start the shop path"
       }
     },
     "lead": {
@@ -250,7 +250,7 @@
     "plans": {
       "eyebrow": "Plans & guides",
       "title": "Plans from real jobs, not drawn at a desk.",
-      "seeAll": "See all plans →",
+      "seeAll": "See all plans",
       "note": "All plans and ebooks are PDFs in English. More languages are coming."
     },
     "realJobs": {
@@ -312,7 +312,7 @@
     "listTitle": "Not sure where to start?",
     "listText": "Get the 10-tool starter list I'd buy again today. Free.",
     "listSubmit": "Send me the list",
-    "switchPath": "Building for clients? Go to the shop path →"
+    "switchPath": "Building for clients? Go to the shop path"
   },
   "ownShop": {
     "badge": "Your own shop",
@@ -337,7 +337,7 @@
       "cutting": {
         "title": "Cutting plans without waste",
         "text": "I built MebCut for this. Snap a photo of your cut list and get the cutting plan in seconds.",
-        "cta": "Try MebCut free →"
+        "cta": "Try MebCut free"
       },
       "pricing": {
         "title": "Price with profit",
@@ -358,7 +358,7 @@
       "text": "Cutting plans from a photo, cutting assistant on your phone.",
       "price": "Free to start"
     },
-    "switchPath": "Building for yourself? Go to the home path →",
+    "switchPath": "Building for yourself? Go to the home path",
     "freeVideo": "Free video"
   },
   "workshop": {
@@ -399,13 +399,13 @@
       "title": "You're on the list.",
       "already": "You're already on the list. See you at launch!",
       "text": "I've just sent you a confirmation email. The workshop launches at the end of November, and you'll get first access and the launch discount.",
-      "link": "Meanwhile: plans and guides for your own shop →"
+      "link": "Meanwhile: plans and guides for your own shop"
     }
   },
   "start": {
     "title": "From your first cut to your <mark>own workshop.</mark>",
     "text": "Pick your path, or get the free 10-tool starter list first.",
-    "shopLink": "Or go straight to the shop →",
+    "shopLink": "Or go straight to the shop",
     "leadTitle": "The 10-tool starter list I'd buy again today.",
     "leadText": "No guesswork, no tools you'll never use. Straight to your inbox.",
     "submit": "Send me the list"
@@ -529,7 +529,7 @@
     "instagramCardText": "Daily cuts, reels and behind-the-scenes from the shop.",
     "tiktokCardTitle": "Watch on TikTok",
     "tiktokCardText": "The latest TikToks are on the Videos page.",
-    "tiktokCardCta": "Videos →",
+    "tiktokCardCta": "Videos",
     "facebookText": "Weekly recaps and live streams from the shop.",
     "followBuild": "Follow the build"
   },
@@ -556,7 +556,7 @@
     "whatYouLearn": "What you'll learn",
     "whatsIncluded": "What's included",
     "onItsOwn": "{price} on its own",
-    "view": "View →",
+    "view": "View",
     "sampleEbook": "A sample page from the ebook",
     "samplePlan": "A sample page from the plan",
     "sampleAlt": "Sample page from {title}",
@@ -760,7 +760,7 @@
         "discount": "10% off your order"
       }
     },
-    "visit": "Visit site →",
+    "visit": "Visit site",
     "noCode": "No code needed. The discount applies automatically through the link above.",
     "moreTitle": "More deals coming soon",
     "moreText": "I'm adding more discount codes for the tools and materials I actually use in the shop. Check back soon."

@@ -16,15 +16,12 @@ import { FeaturedProductCard } from "@/components/site/ProductCards";
 import LeadForm from "@/components/LeadForm";
 import { STARTER_FORM_ID } from "@/lib/nav";
 
-// Six shop photos from the About gallery for the "Real jobs" strip. The
-// section hides itself if fewer than 3 are listed here.
+// Three shop photos from the About gallery for the "Real jobs" strip: one
+// wide, two below it. The section hides itself if fewer than 3 are listed.
 const REAL_JOB_PHOTOS = [
   { src: "/images/workshop/workshop-4.jpg", altKey: "panelSaw" },
   { src: "/images/workshop/workshop-3.jpg", altKey: "edgeBander" },
   { src: "/images/workshop/workshop-1.jpg", altKey: "cnc" },
-  { src: "/images/workshop/workshop-11.jpg", altKey: "edgeBanderLine" },
-  { src: "/images/workshop/workshop-8.jpg", altKey: "workshopWide" },
-  { src: "/images/workshop/workshop-10.jpg", altKey: "shopFloor" },
 ] as const;
 
 const WHY_ITEMS = ["board", "order", "walls", "charge"] as const;
@@ -47,9 +44,9 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
   const { locale } = await params;
   setRequestLocale(locale);
 
-  const featured = HOME_FEATURED_PRODUCT_IDS.map((id) => getShopProduct(id)).filter(
-    (p): p is ShopProduct => !!p && p.available
-  );
+  const featured = HOME_FEATURED_PRODUCT_IDS.map((id) =>
+    getShopProduct(id),
+  ).filter((p): p is ShopProduct => !!p && p.available);
 
   return (
     <>
@@ -70,22 +67,20 @@ function Hero() {
   const t = useTranslations("home.hero");
 
   return (
-    <section className="container-page section-px flex flex-wrap items-center gap-14 pb-14 pt-[clamp(40px,7vw,72px)]">
+    <section className="container-page section-px flex flex-wrap items-center gap-x-14 gap-y-10 pb-[clamp(40px,6vw,72px)] pt-[clamp(40px,7vw,72px)]">
       <div className="flex min-w-0 flex-[1_1_520px] flex-col gap-6">
-        <div className="text-[15px] font-bold text-ink-muted">{t("eyebrow")}</div>
-        <h1 className="text-[clamp(34px,4.6vw,56px)] font-bold leading-[1.02] tracking-[-0.02em]">
+        <div className="text-[15px] font-bold">{t("eyebrow")}</div>
+        <h1 className="text-[clamp(34px,4.6vw,56px)] font-bold leading-[1.05] tracking-[-0.02em]">
           {t.rich("title", {
             mark: (chunks) => <span>{chunks}</span>,
           })}
         </h1>
-        <p className="max-w-[560px] text-[19px] leading-[1.55] text-ink-soft">
-          {t("text")}
-        </p>
+        <p className="max-w-[560px] text-[19px] leading-[1.55]">{t("text")}</p>
         <div className="mt-2">
           <PathCards />
         </div>
       </div>
-      <div className="relative min-w-0 flex-[1_1_420px]">
+      <div className="relative min-w-0 flex-[1_1_460px]">
         <div className="relative aspect-[4/5] overflow-hidden bg-sand">
           <Image
             src="/images/workshop/hero-panelsaw-centered.jpg"
@@ -96,16 +91,6 @@ function Hero() {
             className="object-cover"
           />
         </div>
-        <svg
-          aria-hidden="true"
-          width="34"
-          height="34"
-          viewBox="0 0 34 34"
-          className="absolute -right-3 -top-3 hidden sm:block"
-        >
-          <circle cx="17" cy="17" r="9" fill="none" stroke="#141413" strokeWidth="1.5" />
-          <path d="M17 0v34M0 17h34" stroke="#141413" strokeWidth="1.5" />
-        </svg>
         <div className="absolute bottom-4 left-4 flex flex-col gap-0.5 bg-white px-3.5 py-3">
           <span className="text-[15px] font-semibold">{t("nameTag")}</span>
           <span className="text-[13px] text-ink-muted">{t("nameTagRole")}</span>
@@ -125,10 +110,7 @@ function ProofStrip() {
   if (stats.length === 0 && BRAND_LOGOS.length === 0) return null;
 
   return (
-    <section
-      aria-label={t("label")}
-      className="border-y border-border bg-white"
-    >
+    <section aria-label={t("label")} className="border-y border-border">
       <ProofStats />
       {BRAND_LOGOS.length > 0 && (
         <div className="container-page section-px flex flex-wrap items-center gap-7 pb-7">
@@ -155,39 +137,36 @@ function WhySection() {
   const t = useTranslations("home.why");
 
   return (
-    <section className="bg-ink text-cream">
-      <div className="container-page section-px section-py flex flex-col gap-12">
-        <div className="flex max-w-[820px] flex-col gap-[18px]">
-          <div className="text-[15px] font-bold text-brand">{t("eyebrow")}</div>
-          <h2 className="text-[clamp(24px,3vw,32px)] font-bold leading-[1.05] tracking-[-0.02em]">
-            {t("title")}
-          </h2>
-          <p className="text-[18px] leading-[1.6] text-on-dark">{t("text")}</p>
-        </div>
-        <div className="grid grid-cols-[repeat(auto-fit,minmax(240px,1fr))] gap-4">
-          {WHY_ITEMS.map((key, i) => (
-            <div
-              key={key}
-              className="flex flex-col gap-2.5 border border-line-dark p-6"
-            >
-              <span className="text-[13px] text-brand">
-                {String(i + 1).padStart(2, "0")}
-              </span>
-              <h3 className="text-[21px] font-bold">{t(`items.${key}.title`)}</h3>
-              <p className="text-[15px] leading-[1.5] text-on-dark">
-                {t(`items.${key}.text`)}
-              </p>
-            </div>
-          ))}
-        </div>
+    <section className="container-page section-px section-py flex flex-col gap-10">
+      <div className="flex max-w-[820px] flex-col gap-4">
+        <div className="text-[15px] font-bold">{t("eyebrow")}</div>
+        <h2 className="text-[clamp(24px,3vw,32px)] font-bold leading-[1.1] tracking-[-0.02em]">
+          {t("title")}
+        </h2>
+        <p className="text-[18px] leading-[1.6]">{t("text")}</p>
+      </div>
+      <div className="grid grid-cols-1 gap-x-8 sm:grid-cols-2 lg:grid-cols-4">
+        {WHY_ITEMS.map((key) => (
+          <div
+            key={key}
+            className="flex flex-col gap-2 border-t border-ink py-5"
+          >
+            <h3 className="text-[20px] font-bold leading-[1.2]">
+              {t(`items.${key}.title`)}
+            </h3>
+            <p className="text-[15px] leading-[1.5] text-ink-muted">
+              {t(`items.${key}.text`)}
+            </p>
+          </div>
+        ))}
       </div>
     </section>
   );
 }
 
-function CheckList({ points, dark = false }: { points: string[]; dark?: boolean }) {
+function CheckList({ points }: { points: string[] }) {
   return (
-    <ul className={`flex flex-col gap-3 text-[16px] ${dark ? "text-[#e8e4d8]" : ""}`}>
+    <ul className="flex flex-col gap-3 text-[16px]">
       {points.map((point) => (
         <li key={point} className="flex gap-2.5">
           <span aria-hidden="true">✓</span>
@@ -203,37 +182,33 @@ function TwoPaths() {
   const tp = useTranslations("paths");
 
   return (
-    <section className="container-page section-px section-py flex flex-col gap-10">
+    <section className="container-page section-px section-py flex flex-col gap-10 border-t border-border">
       <h2 className="text-[clamp(24px,3vw,32px)] font-bold tracking-[-0.02em]">
         {t("title")}
       </h2>
       <div className="flex flex-wrap gap-6">
-        <div className="flex min-w-0 flex-[1_1_420px] flex-col gap-5 border-[1.5px] border-ink bg-white p-[clamp(24px,4vw,36px)]">
-          <span className="self-start bg-brand px-3.5 py-1.5 text-[13px] font-semibold">
-            {tp("home")}
-          </span>
+        <div className="flex min-w-0 flex-[1_1_420px] flex-col gap-5 border border-border bg-white p-[clamp(24px,4vw,32px)]">
+          <span className="text-[15px] font-bold">{tp("home")}</span>
           <h3 className="text-[clamp(24px,3vw,30px)] font-bold leading-[1.1]">
             {t("home.title")}
           </h3>
           <CheckList points={t.raw("home.points") as string[]} />
           <Link
             href="/build-at-home"
-            className="mt-auto inline-flex min-h-11 items-center self-start text-[16px] font-semibold underline-offset-4 hover:underline"
+            className="mt-auto inline-flex min-h-11 items-center self-start text-[16px] font-bold underline underline-offset-4 hover:decoration-2"
           >
             {t("home.cta")}
           </Link>
         </div>
-        <div className="flex min-w-0 flex-[1_1_420px] flex-col gap-5 border-[1.5px] border-ink bg-ink p-[clamp(24px,4vw,36px)] text-cream">
-          <span className="self-start bg-cream px-3.5 py-1.5 text-[13px] font-semibold text-ink">
-            {tp("shop")}
-          </span>
+        <div className="flex min-w-0 flex-[1_1_420px] flex-col gap-5 border border-border bg-white p-[clamp(24px,4vw,32px)]">
+          <span className="text-[15px] font-bold">{tp("shop")}</span>
           <h3 className="text-[clamp(24px,3vw,30px)] font-bold leading-[1.1]">
             {t("shop.title")}
           </h3>
-          <CheckList points={t.raw("shop.points") as string[]} dark />
+          <CheckList points={t.raw("shop.points") as string[]} />
           <Link
             href="/own-shop"
-            className="mt-auto inline-flex min-h-11 items-center self-start text-[16px] font-semibold text-brand underline-offset-4 hover:text-brand hover:underline"
+            className="mt-auto inline-flex min-h-11 items-center self-start text-[16px] font-bold underline underline-offset-4 hover:decoration-2"
           >
             {t("shop.cta")}
           </Link>
@@ -248,9 +223,9 @@ function LeadMagnet() {
 
   return (
     <section id="start" className="scroll-mt-4 bg-brand">
-      <div className="container-page section-px flex flex-col gap-4 py-[clamp(48px,7vw,72px)]">
+      <div className="container-page section-px section-py flex flex-col gap-4">
         <div className="text-[15px] font-bold">{t("eyebrow")}</div>
-        <h2 className="max-w-[820px] text-[clamp(24px,3vw,32px)] font-bold leading-[1.05] tracking-[-0.02em]">
+        <h2 className="max-w-[820px] text-[clamp(24px,3vw,32px)] font-bold leading-[1.1] tracking-[-0.02em]">
           {t("title")}
         </h2>
         <p className="text-[18px] leading-[1.5]">{t("text")}</p>
@@ -271,17 +246,20 @@ function Plans({ products }: { products: ShopProduct[] }) {
   const t = useTranslations("home.plans");
 
   return (
-    <section id="plans" className="container-page section-px section-py flex flex-col gap-9">
+    <section
+      id="plans"
+      className="container-page section-px section-py flex flex-col gap-9"
+    >
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div className="flex flex-col gap-2.5">
-          <div className="text-[15px] font-bold text-ink-muted">{t("eyebrow")}</div>
+          <div className="text-[15px] font-bold">{t("eyebrow")}</div>
           <h2 className="text-[clamp(24px,3vw,32px)] font-bold tracking-[-0.02em]">
             {t("title")}
           </h2>
         </div>
         <Link
           href="/shop"
-          className="inline-flex min-h-11 items-center text-[16px] font-semibold underline-offset-4 hover:underline"
+          className="inline-flex min-h-11 items-center text-[16px] font-bold underline underline-offset-4 hover:decoration-2"
         >
           {t("seeAll")}
         </Link>
@@ -301,25 +279,33 @@ function RealJobs() {
   const tg = useTranslations("gallery");
 
   return (
-    <section className="border-t border-border bg-white">
+    <section className="border-t border-border">
       <div className="container-page section-px section-py flex flex-col gap-9">
         <div className="flex flex-col gap-2.5">
-          <div className="text-[15px] font-bold text-ink-muted">{t("eyebrow")}</div>
+          <div className="text-[15px] font-bold">{t("eyebrow")}</div>
           <h2 className="text-[clamp(24px,3vw,32px)] font-bold tracking-[-0.02em]">
             {t("title")}
           </h2>
         </div>
-        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {REAL_JOB_PHOTOS.map((photo) => (
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+          {REAL_JOB_PHOTOS.map((photo, i) => (
             <div
               key={photo.src}
-              className="relative aspect-[4/3] overflow-hidden bg-sand"
+              className={`relative overflow-hidden bg-sand ${
+                i === 0
+                  ? "aspect-[4/3] sm:col-span-2 sm:aspect-[16/9]"
+                  : "aspect-[4/3]"
+              }`}
             >
               <Image
                 src={photo.src}
                 alt={tg(photo.altKey)}
                 fill
-                sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 400px"
+                sizes={
+                  i === 0
+                    ? "(max-width: 1280px) 100vw, 1232px"
+                    : "(max-width: 640px) 100vw, 620px"
+                }
                 className="object-cover"
               />
             </div>
@@ -336,14 +322,14 @@ function AboutTeaser() {
   return (
     <section
       id="about"
-      className="container-page section-px section-py flex flex-wrap items-center gap-12"
+      className="container-page section-px section-py flex flex-wrap items-center gap-x-14 gap-y-10 border-t border-border"
     >
-      <div className="relative aspect-square w-full max-w-[360px] flex-[0_1_360px] overflow-hidden bg-sand">
+      <div className="relative aspect-[4/5] w-full max-w-[480px] flex-[1_1_380px] overflow-hidden bg-sand">
         <Image
           src="/images/workshop/hero-centered.jpg"
           alt={t("portraitAlt")}
           fill
-          sizes="360px"
+          sizes="(max-width: 640px) 100vw, 480px"
           className="object-cover"
         />
       </div>
@@ -351,18 +337,18 @@ function AboutTeaser() {
         <h2 className="text-[clamp(24px,3vw,32px)] font-bold tracking-[-0.02em]">
           {t("title")}
         </h2>
-        <p className="text-[18px] leading-[1.6] text-ink-soft">{t("p1")}</p>
-        <p className="text-[18px] leading-[1.6] text-ink-soft">{t("p2")}</p>
-        <div className="mt-1.5 flex flex-wrap gap-3">
+        <p className="text-[18px] leading-[1.6]">{t("p1")}</p>
+        <p className="text-[18px] leading-[1.6]">{t("p2")}</p>
+        <div className="mt-1.5 flex flex-wrap gap-x-8 gap-y-1">
           <Link
             href="/build-at-home"
-            className="inline-flex min-h-11 items-center bg-brand px-[22px] py-3 font-semibold text-ink hover:text-ink"
+            className="inline-flex min-h-11 items-center font-bold underline underline-offset-4 hover:decoration-2"
           >
             {t("homeCta")}
           </Link>
           <Link
             href="/own-shop"
-            className="inline-flex min-h-11 items-center bg-ink px-[22px] py-3 font-semibold text-cream hover:text-cream"
+            className="inline-flex min-h-11 items-center font-bold underline underline-offset-4 hover:decoration-2"
           >
             {t("shopCta")}
           </Link>

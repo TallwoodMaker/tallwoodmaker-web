@@ -229,7 +229,7 @@
           "Dokładna lista płyt i okuć do zamówienia",
           "Efekt, jakby zrobił to fachowiec"
         ],
-        "cta": "Zacznij ścieżkę domową →"
+        "cta": "Zacznij ścieżkę domową"
       },
       "shop": {
         "title": "Zbuduj warsztat, który zarabia, a nie taki, który zjada ci wieczory.",
@@ -238,7 +238,7 @@
           "Kupujesz tylko maszyny, które się zwracają",
           "Planujesz zlecenie w kilka minut, a nie cały wieczór"
         ],
-        "cta": "Zacznij ścieżkę warsztatową →"
+        "cta": "Zacznij ścieżkę warsztatową"
       }
     },
     "lead": {
@@ -250,7 +250,7 @@
     "plans": {
       "eyebrow": "Plany i poradniki",
       "title": "Plany z prawdziwych zleceń, a nie rysowane zza biurka.",
-      "seeAll": "Zobacz wszystkie plany →",
+      "seeAll": "Zobacz wszystkie plany",
       "note": "Wszystkie plany i ebooki to pliki PDF po angielsku. Kolejne języki są w drodze."
     },
     "realJobs": {
@@ -312,7 +312,7 @@
     "listTitle": "Nie wiesz, od czego zacząć?",
     "listText": "Pobierz listę 10 narzędzi na start, które kupiłbym dziś jeszcze raz. Za darmo.",
     "listSubmit": "Wyślij mi listę",
-    "switchPath": "Robisz dla klientów? Przejdź do ścieżki warsztatowej →"
+    "switchPath": "Robisz dla klientów? Przejdź do ścieżki warsztatowej"
   },
   "ownShop": {
     "badge": "Własny warsztat",
@@ -337,7 +337,7 @@
       "cutting": {
         "title": "Rozkrój bez odpadów",
         "text": "Właśnie po to zrobiłem MebCut. Zrób zdjęcie listy formatek i w kilka sekund dostajesz plan rozkroju.",
-        "cta": "Wypróbuj MebCut za darmo →"
+        "cta": "Wypróbuj MebCut za darmo"
       },
       "pricing": {
         "title": "Wyceniaj z zyskiem",
@@ -358,7 +358,7 @@
       "text": "Plany rozkroju ze zdjęcia, asystent cięcia w telefonie.",
       "price": "Darmowy start"
     },
-    "switchPath": "Budujesz dla siebie? Przejdź do ścieżki domowej →",
+    "switchPath": "Budujesz dla siebie? Przejdź do ścieżki domowej",
     "freeVideo": "Darmowy film"
   },
   "workshop": {
@@ -399,13 +399,13 @@
       "title": "Jesteś na liście.",
       "already": "Już jesteś na liście. Do zobaczenia na starcie!",
       "text": "Właśnie wysłałem Ci e-mail z potwierdzeniem. Warsztat startuje pod koniec listopada, a Ty dostaniesz pierwszeństwo dostępu i zniżkę na start.",
-      "link": "W międzyczasie: plany i poradniki dla własnego warsztatu →"
+      "link": "W międzyczasie: plany i poradniki dla własnego warsztatu"
     }
   },
   "start": {
     "title": "Od pierwszego cięcia do <mark>własnego warsztatu.</mark>",
     "text": "Wybierz swoją ścieżkę albo najpierw pobierz darmową listę 10 narzędzi na start.",
-    "shopLink": "Albo przejdź prosto do sklepu →",
+    "shopLink": "Albo przejdź prosto do sklepu",
     "leadTitle": "Lista 10 narzędzi na start, które kupiłbym dziś jeszcze raz.",
     "leadText": "Bez zgadywania i bez narzędzi, których nigdy nie użyjesz. Prosto na twoją skrzynkę.",
     "submit": "Wyślij mi listę"
@@ -529,7 +529,7 @@
     "instagramCardText": "Codzienne klipy, rolki i kulisy z warsztatu.",
     "tiktokCardTitle": "Oglądaj na TikToku",
     "tiktokCardText": "Najnowsze TikToki znajdziesz na stronie Filmy.",
-    "tiktokCardCta": "Filmy →",
+    "tiktokCardCta": "Filmy",
     "facebookText": "Cotygodniowe podsumowania i transmisje na żywo z warsztatu.",
     "followBuild": "Śledź budowę"
   },
@@ -556,7 +556,7 @@
     "whatYouLearn": "Czego się nauczysz",
     "whatsIncluded": "Co zawiera",
     "onItsOwn": "{price} osobno",
-    "view": "Zobacz →",
+    "view": "Zobacz",
     "sampleEbook": "Przykładowa strona z ebooka",
     "samplePlan": "Przykładowa strona z planu",
     "sampleAlt": "Przykładowa strona z: {title}",
@@ -760,7 +760,7 @@
         "discount": "10% zniżki na zamówienie"
       }
     },
-    "visit": "Odwiedź stronę →",
+    "visit": "Odwiedź stronę",
     "noCode": "Kod nie jest potrzebny. Zniżka nalicza się automatycznie przez link powyżej.",
     "moreTitle": "Więcej ofert wkrótce",
     "moreText": "Dodaję kolejne kody rabatowe na narzędzia i materiały, których naprawdę używam w warsztacie. Zajrzyj niedługo."

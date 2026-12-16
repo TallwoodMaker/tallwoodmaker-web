@@ -66,9 +66,7 @@ async function AiPresalePage({
   return (
     <>
       <section className="container-page section-px flex max-w-[860px] flex-col gap-6 pb-8 pt-[clamp(40px,7vw,72px)]">
-        <p className="self-start bg-ink px-4 py-1.5 text-[13px] font-bold tracking-[0.03em] text-brand">
-          {t("name")}
-        </p>
+        <p className="text-[15px] font-bold">{t("name")}</p>
         <h1 className="text-[clamp(34px,4.6vw,56px)] font-bold leading-[1.03] tracking-[-0.02em]">
           {t("presale.title")}
         </h1>
@@ -90,7 +88,7 @@ async function AiPresalePage({
         id="offer"
         className="container-page section-px max-w-[860px] scroll-mt-24 pb-[clamp(40px,6vw,64px)]"
       >
-        <div className="flex flex-col gap-5 border border-border bg-white p-[clamp(20px,4vw,36px)]">
+        <div className="flex flex-col gap-5 border border-border bg-white p-[clamp(24px,4vw,32px)]">
           <h2 className="text-[clamp(24px,3vw,32px)] font-bold leading-[1.1] tracking-[-0.02em]">
             {t("presale.offerTitle")}
           </h2>
@@ -150,7 +148,11 @@ async function AiPresalePage({
           <p className="text-[13px] leading-[1.5] text-ink-muted">
             {t.rich("presale.terms", {
               terms: (chunks) => (
-                <Link href="/terms" target="_blank" className="underline">
+                <Link
+                  href="/terms"
+                  target="_blank"
+                  className="underline hover:decoration-2"
+                >
                   {chunks}
                 </Link>
               ),
@@ -179,7 +181,7 @@ function BrandsCard() {
   const tb = useTranslations("forBrands");
   return (
     <section className="container-page section-px max-w-[860px] py-[clamp(40px,6vw,64px)]">
-      <div className="flex flex-col gap-3 border border-border bg-white p-[clamp(20px,4vw,32px)]">
+      <div className="flex flex-col gap-3 border border-border bg-white p-[clamp(24px,4vw,32px)]">
         <h2 className="text-[clamp(22px,2.6vw,28px)] font-bold leading-[1.1] tracking-[-0.02em]">
           {t("brands.title")}
         </h2>
@@ -188,9 +190,9 @@ function BrandsCard() {
         </p>
         <Link
           href="/for-brands"
-          className="inline-flex min-h-11 items-center self-start font-semibold text-ink underline underline-offset-4 hover:text-ink"
+          className="inline-flex min-h-11 items-center self-start font-bold text-ink underline underline-offset-4 hover:decoration-2 hover:text-ink"
         >
-          {tb("title")} →
+          {tb("title")}
         </Link>
       </div>
     </section>
@@ -205,9 +207,7 @@ function Ai() {
   return (
     <>
       <section className="container-page section-px flex max-w-[860px] flex-col gap-6 py-[clamp(40px,7vw,72px)]">
-        <p className="self-start bg-ink px-4 py-1.5 text-[13px] font-bold tracking-[0.03em] text-brand">
-          {t("name")}
-        </p>
+        <p className="text-[15px] font-bold">{t("name")}</p>
         <h1 className="text-[clamp(34px,4.6vw,56px)] font-bold leading-[1.03] tracking-[-0.02em]">
           {t("title")}
         </h1>

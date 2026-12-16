@@ -229,7 +229,7 @@
           "Presný zoznam dosiek a kovania na objednanie",
           "Výsledok ako od stolára"
         ],
-        "cta": "Začni cestu Robím doma →"
+        "cta": "Začni cestu Robím doma"
       },
       "shop": {
         "title": "Postav si dielňu, ktorá zarába, nie takú, ktorá ti zožerie večery.",
@@ -238,7 +238,7 @@
           "Kúpiš len stroje, ktoré sa ti zaplatia",
           "Zákazku naplánuješ za pár minút, nie za celý večer"
         ],
-        "cta": "Začni s vlastnou dielňou →"
+        "cta": "Začni s vlastnou dielňou"
       }
     },
     "lead": {
@@ -250,7 +250,7 @@
     "plans": {
       "eyebrow": "Plány a návody",
       "title": "Plány zo skutočných zákaziek, nie nakreslené za stolom.",
-      "seeAll": "Všetky plány →",
+      "seeAll": "Všetky plány",
       "note": "Všetky plány a e-booky sú PDF v angličtine. Ďalšie jazyky pribudnú."
     },
     "realJobs": {
@@ -312,7 +312,7 @@
     "listTitle": "Nevieš, kde začať?",
     "listText": "Stiahni si zoznam 10 nástrojov, ktoré by som si dnes kúpil znova. Zadarmo.",
     "listSubmit": "Pošli mi zoznam",
-    "switchPath": "Robíš pre zákazníkov? Prejdi na cestu vlastnej dielne →"
+    "switchPath": "Robíš pre zákazníkov? Prejdi na cestu vlastnej dielne"
   },
   "ownShop": {
     "badge": "Vlastná dielňa",
@@ -337,7 +337,7 @@
       "cutting": {
         "title": "Rezné plány bez odpadu",
         "text": "Presne na toto som vytvoril MebCut. Odfoť kusovník a rezný plán máš za pár sekúnd.",
-        "cta": "Vyskúšaj MebCut zadarmo →"
+        "cta": "Vyskúšaj MebCut zadarmo"
       },
       "pricing": {
         "title": "Cena so ziskom",
@@ -358,7 +358,7 @@
       "text": "Rezné plány z fotky, asistent na rezanie v mobile.",
       "price": "Na začiatok zadarmo"
     },
-    "switchPath": "Robíš pre seba? Prejdi na cestu Robím doma →",
+    "switchPath": "Robíš pre seba? Prejdi na cestu Robím doma",
     "freeVideo": "Video zadarmo"
   },
   "workshop": {
@@ -399,13 +399,13 @@
       "title": "Si na zozname.",
       "already": "Už si na zozname. Uvidíme sa pri spustení!",
       "text": "Práve som ti poslal potvrdzujúci e-mail. Workshop spúšťam koncom novembra a ty dostaneš prednostný prístup aj zľavu pri spustení.",
-      "link": "Zatiaľ: plány a návody pre vlastnú dielňu →"
+      "link": "Zatiaľ: plány a návody pre vlastnú dielňu"
     }
   },
   "start": {
     "title": "Od prvého rezu po <mark>vlastnú dielňu.</mark>",
     "text": "Vyber si cestu, alebo si najprv stiahni zadarmo zoznam 10 nástrojov na začiatok.",
-    "shopLink": "Alebo rovno do obchodu →",
+    "shopLink": "Alebo rovno do obchodu",
     "leadTitle": "Zoznam 10 nástrojov, ktoré by som si dnes kúpil znova.",
     "leadText": "Žiadne tipovanie, žiadne nástroje, ktoré nikdy nepoužiješ. Priamo do tvojej schránky.",
     "submit": "Pošli mi zoznam"
@@ -529,7 +529,7 @@
     "instagramCardText": "Denné zostrihy, reels a zákulisie z dielne.",
     "tiktokCardTitle": "Pozri na TikToku",
     "tiktokCardText": "Najnovšie TikToky nájdeš na stránke Videá.",
-    "tiktokCardCta": "Videá →",
+    "tiktokCardCta": "Videá",
     "facebookText": "Týždenné zhrnutia a živé vysielania z dielne.",
     "followBuild": "Sleduj výrobu"
   },
@@ -556,7 +556,7 @@
     "whatYouLearn": "Čo sa naučíš",
     "whatsIncluded": "Čo obsahuje",
     "onItsOwn": "{price} samostatne",
-    "view": "Zobraziť →",
+    "view": "Zobraziť",
     "sampleEbook": "Ukážková strana z e-booku",
     "samplePlan": "Ukážková strana z plánu",
     "sampleAlt": "Ukážková strana: {title}",
@@ -760,7 +760,7 @@
         "discount": "10 % zľava na objednávku"
       }
     },
-    "visit": "Navštíviť web →",
+    "visit": "Navštíviť web",
     "noCode": "Kód netreba. Zľava sa uplatní automaticky cez odkaz vyššie.",
     "moreTitle": "Ďalšie zľavy čoskoro",
     "moreText": "Pridávam ďalšie zľavové kódy na nástroje a materiály, ktoré v dielni naozaj používam. Pozri sa sem čoskoro."

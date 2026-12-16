@@ -58,7 +58,7 @@ export default async function AiWelcomePage({
         <p className="max-w-[560px] text-[17px] leading-[1.6] text-ink-muted">
           {t.rich("notConfirmedText", {
             email: (chunks) => (
-              <a href={`mailto:${SUPPORT_EMAIL}`} className="underline">
+              <a href={`mailto:${SUPPORT_EMAIL}`} className="underline hover:decoration-2">
                 {chunks}
               </a>
             ),

@@ -229,7 +229,7 @@
           "La liste exacte des panneaux et de la quincaillerie à commander",
           "Un résultat qui a l’air fait par un pro"
         ],
-        "cta": "Commencer le parcours maison →"
+        "cta": "Commencer le parcours maison"
       },
       "shop": {
         "title": "Monte un atelier rentable, pas un atelier qui te mange tes soirées.",
@@ -238,7 +238,7 @@
           "N’acheter que les machines qui se rentabilisent",
           "Préparer un chantier en quelques minutes, pas en une soirée entière"
         ],
-        "cta": "Commencer le parcours atelier →"
+        "cta": "Commencer le parcours atelier"
       }
     },
     "lead": {
@@ -250,7 +250,7 @@
     "plans": {
       "eyebrow": "Plans et guides",
       "title": "Des plans tirés de vrais chantiers, pas dessinés derrière un bureau.",
-      "seeAll": "Voir tous les plans →",
+      "seeAll": "Voir tous les plans",
       "note": "Tous les plans et ebooks sont des PDF en anglais. D’autres langues arrivent."
     },
     "realJobs": {
@@ -312,7 +312,7 @@
     "listTitle": "Tu ne sais pas par où commencer ?",
     "listText": "Reçois la liste des 10 outils pour débuter que je rachèterais aujourd’hui. Gratuite.",
     "listSubmit": "Envoie-moi la liste",
-    "switchPath": "Tu fabriques pour des clients ? Passe au parcours atelier →"
+    "switchPath": "Tu fabriques pour des clients ? Passe au parcours atelier"
   },
   "ownShop": {
     "badge": "Ton propre atelier",
@@ -337,7 +337,7 @@
       "cutting": {
         "title": "Des plans de découpe sans gaspillage",
         "text": "J’ai créé MebCut pour ça. Prends en photo ta liste de débit et obtiens le plan de découpe en quelques secondes.",
-        "cta": "Essaie MebCut gratuitement →"
+        "cta": "Essaie MebCut gratuitement"
       },
       "pricing": {
         "title": "Chiffrer avec du bénéfice",
@@ -358,7 +358,7 @@
       "text": "Des plans de découpe à partir d’une photo, un assistant de découpe sur ton téléphone.",
       "price": "Gratuit pour commencer"
     },
-    "switchPath": "Tu fabriques pour toi ? Passe au parcours maison →",
+    "switchPath": "Tu fabriques pour toi ? Passe au parcours maison",
     "freeVideo": "Vidéo gratuite"
   },
   "workshop": {
@@ -399,13 +399,13 @@
       "title": "Tu es sur la liste.",
       "already": "Tu es déjà sur la liste. À bientôt pour le lancement !",
       "text": "Je viens de t’envoyer un e-mail de confirmation. L’atelier sera lancé fin novembre, et tu auras l’accès en premier et la remise de lancement.",
-      "link": "En attendant : plans et guides pour ton propre atelier →"
+      "link": "En attendant : plans et guides pour ton propre atelier"
     }
   },
   "start": {
     "title": "De ta première coupe à ton <mark>propre atelier.</mark>",
     "text": "Choisis ton parcours, ou reçois d’abord la liste gratuite des 10 outils pour débuter.",
-    "shopLink": "Ou va directement à la boutique →",
+    "shopLink": "Ou va directement à la boutique",
     "leadTitle": "Les 10 outils pour débuter que je rachèterais aujourd’hui.",
     "leadText": "Pas de devinettes, pas d’outils qui ne te serviront jamais. Directement dans ta boîte mail.",
     "submit": "Envoie-moi la liste"
@@ -529,7 +529,7 @@
     "instagramCardText": "Extraits quotidiens, reels et coulisses de l’atelier.",
     "tiktokCardTitle": "Regarder sur TikTok",
     "tiktokCardText": "Les derniers TikTok sont sur la page Vidéos.",
-    "tiktokCardCta": "Vidéos →",
+    "tiktokCardCta": "Vidéos",
     "facebookText": "Récaps hebdomadaires et lives depuis l’atelier.",
     "followBuild": "Suivre la fabrication"
   },
@@ -556,7 +556,7 @@
     "whatYouLearn": "Ce que tu vas apprendre",
     "whatsIncluded": "Ce qui est inclus",
     "onItsOwn": "{price} à l’unité",
-    "view": "Voir →",
+    "view": "Voir",
     "sampleEbook": "Une page d’exemple de l’ebook",
     "samplePlan": "Une page d’exemple du plan",
     "sampleAlt": "Page d’exemple de {title}",
@@ -760,7 +760,7 @@
         "discount": "10 % de réduction sur ta commande"
       }
     },
-    "visit": "Voir le site →",
+    "visit": "Voir le site",
     "noCode": "Pas besoin de code. La réduction s’applique automatiquement via le lien ci-dessus.",
     "moreTitle": "D’autres offres bientôt",
     "moreText": "J’ajoute d’autres codes promo pour les outils et matériaux que j’utilise vraiment à l’atelier. Repasse bientôt."

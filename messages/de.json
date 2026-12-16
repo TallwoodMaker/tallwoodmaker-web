@@ -229,7 +229,7 @@
           "Die genaue Platten- und Beschlagliste zum Bestellen",
           "Ein Ergebnis, das aussieht wie vom Profi"
         ],
-        "cta": "Zum Weg für zu Hause →"
+        "cta": "Zum Weg für zu Hause"
       },
       "shop": {
         "title": "Eine Werkstatt, die sich rechnet, statt dir die Abende zu fressen.",
@@ -238,7 +238,7 @@
           "Nur die Maschinen kaufen, die sich selbst bezahlen",
           "Einen Auftrag in Minuten planen statt einen ganzen Abend"
         ],
-        "cta": "Zum Weg für die Werkstatt →"
+        "cta": "Zum Weg für die Werkstatt"
       }
     },
     "lead": {
@@ -250,7 +250,7 @@
     "plans": {
       "eyebrow": "Baupläne & Anleitungen",
       "title": "Baupläne aus echten Aufträgen, nicht am Schreibtisch gezeichnet.",
-      "seeAll": "Alle Baupläne ansehen →",
+      "seeAll": "Alle Baupläne ansehen",
       "note": "Alle Baupläne und E-Books sind PDFs auf Englisch. Weitere Sprachen folgen."
     },
     "realJobs": {
@@ -312,7 +312,7 @@
     "listTitle": "Du weißt nicht, wo du anfangen sollst?",
     "listText": "Hol dir die Liste mit den 10 Werkzeugen, die ich heute wieder kaufen würde. Kostenlos.",
     "listSubmit": "Schick mir die Liste",
-    "switchPath": "Du baust für Kunden? Zum Weg für die Werkstatt →"
+    "switchPath": "Du baust für Kunden? Zum Weg für die Werkstatt"
   },
   "ownShop": {
     "badge": "Eigene Werkstatt",
@@ -337,7 +337,7 @@
       "cutting": {
         "title": "Zuschnittpläne ohne Verschnitt",
         "text": "Genau dafür habe ich MebCut gebaut. Fotografier deine Zuschnittliste und du hast den Zuschnittplan in Sekunden.",
-        "cta": "MebCut kostenlos testen →"
+        "cta": "MebCut kostenlos testen"
       },
       "pricing": {
         "title": "Mit Gewinn kalkulieren",
@@ -358,7 +358,7 @@
       "text": "Zuschnittpläne aus einem Foto, Zuschnittassistent auf dem Handy.",
       "price": "Kostenlos starten"
     },
-    "switchPath": "Du baust für dich selbst? Zum Weg für zu Hause →",
+    "switchPath": "Du baust für dich selbst? Zum Weg für zu Hause",
     "freeVideo": "Gratis-Video"
   },
   "workshop": {
@@ -399,13 +399,13 @@
       "title": "Du stehst auf der Liste.",
       "already": "Du stehst schon auf der Liste. Wir sehen uns zum Start!",
       "text": "Ich habe dir gerade eine Bestätigung per E-Mail geschickt. Der Workshop startet Ende November, und du bekommst vor allen anderen Zugang und den Startrabatt.",
-      "link": "Bis dahin: Pläne und Anleitungen für deine eigene Werkstatt →"
+      "link": "Bis dahin: Pläne und Anleitungen für deine eigene Werkstatt"
     }
   },
   "start": {
     "title": "Vom ersten Schnitt zur <mark>eigenen Werkstatt.</mark>",
     "text": "Wähl deinen Weg oder hol dir zuerst die kostenlose Starterliste mit 10 Werkzeugen.",
-    "shopLink": "Oder direkt zum Shop →",
+    "shopLink": "Oder direkt zum Shop",
     "leadTitle": "Die 10 Werkzeuge, die ich heute wieder kaufen würde.",
     "leadText": "Kein Rätselraten, keine Werkzeuge, die du nie benutzt. Direkt in dein Postfach.",
     "submit": "Schick mir die Liste"
@@ -529,7 +529,7 @@
     "instagramCardText": "Tägliche Clips, Reels und Blicke hinter die Kulissen der Werkstatt.",
     "tiktokCardTitle": "Auf TikTok ansehen",
     "tiktokCardText": "Die neuesten TikToks findest du auf der Videoseite.",
-    "tiktokCardCta": "Videos →",
+    "tiktokCardCta": "Videos",
     "facebookText": "Wöchentliche Rückblicke und Livestreams aus der Werkstatt.",
     "followBuild": "Dem Projekt folgen"
   },
@@ -556,7 +556,7 @@
     "whatYouLearn": "Was du lernst",
     "whatsIncluded": "Was enthalten ist",
     "onItsOwn": "{price} einzeln",
-    "view": "Ansehen →",
+    "view": "Ansehen",
     "sampleEbook": "Eine Beispielseite aus dem E-Book",
     "samplePlan": "Eine Beispielseite aus dem Bauplan",
     "sampleAlt": "Beispielseite aus {title}",
@@ -760,7 +760,7 @@
         "discount": "10 % Rabatt auf deine Bestellung"
       }
     },
-    "visit": "Zur Website →",
+    "visit": "Zur Website",
     "noCode": "Kein Code nötig. Der Rabatt wird über den Link oben automatisch angewendet.",
     "moreTitle": "Weitere Angebote folgen",
     "moreText": "Ich füge weitere Rabattcodes für die Werkzeuge und Materialien hinzu, die ich in der Werkstatt wirklich benutze. Schau bald wieder vorbei."
