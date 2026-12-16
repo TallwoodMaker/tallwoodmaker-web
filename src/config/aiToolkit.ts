@@ -19,7 +19,7 @@ export const AI_TOOLKIT = {
   leadSource: "ai-toolkit",
   creditCoupon: {
     test: "W2gNtXm6",
-    live: null,
+    live: "u94vp1Mg",
   } as { test: string; live: string | null },
   /** Last day the credit code can be used (Europe/Bratislava). */
   creditUntil: "2027-03-31",
