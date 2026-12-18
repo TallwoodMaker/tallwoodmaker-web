@@ -3,6 +3,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { pageMetadata } from "@/i18n/metadata";
 import type { Locale } from "@/i18n/routing";
 import { Link } from "@/i18n/navigation";
+import { LEGAL_SK, PRIVACY_SECTIONS_SK } from "@/config/legalSk";
 
 export async function generateMetadata({
   params,
@@ -13,7 +14,10 @@ export async function generateMetadata({
     locale: locale as Locale,
     path: "/privacy",
     title: t("title"),
-    description: "How TallWoodMaker collects, uses, and protects your personal data.",
+    description:
+      locale === "sk"
+        ? "Ako TallWoodMaker získava, používa a chráni vaše osobné údaje."
+        : "How TallWoodMaker collects, uses, and protects your personal data.",
   });
 }
 
@@ -120,6 +124,8 @@ export default async function PrivacyPage({
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations();
+  const sk = locale === "sk";
+  const sections = sk ? PRIVACY_SECTIONS_SK : SECTIONS;
   return (
     <>
 
@@ -127,18 +133,30 @@ export default async function PrivacyPage({
         <h1 className="mb-4 hyphens-auto break-words text-[clamp(34px,4.6vw,56px)] font-bold leading-[1.08] tracking-[-0.02em]">
           {t("meta.privacy.title")}
         </h1>
-        {locale !== "en" && (
-          <p lang={locale} className="mb-4 inline-block bg-sand px-3 py-1.5 text-[14px] font-medium">
-            {t("legal.englishOnly")}
+        {sk ? (
+          <p className="mb-4 inline-block bg-sand px-3 py-1.5 text-[14px] font-medium">
+            {LEGAL_SK.translationNote}{" "}
+            <Link href="/privacy" locale="en" className="underline">
+              {LEGAL_SK.englishLink}
+            </Link>
           </p>
+        ) : (
+          locale !== "en" && (
+            <p lang={locale} className="mb-4 inline-block bg-sand px-3 py-1.5 text-[14px] font-medium">
+              {t("legal.englishOnly")}
+            </p>
+          )
         )}
         <p className="max-w-[560px] text-[17px] leading-[1.6] text-ink-muted">
-          Last updated: {LAST_UPDATED}
+          {sk ? `${LEGAL_SK.lastUpdatedLabel}: ${LEGAL_SK.lastUpdated}` : `Last updated: ${LAST_UPDATED}`}
         </p>
       </section>
 
-      <section className="container-page section-px grid gap-10 border-t border-border pb-[clamp(24px,5vw,64px)] pt-12">
-        {SECTIONS.map((section) => (
+      <section
+        lang={sk ? undefined : "en"}
+        className="container-page section-px grid gap-10 border-t border-border pb-[clamp(24px,5vw,64px)] pt-12"
+      >
+        {sections.map((section) => (
           <div key={section.heading} className="max-w-[720px]">
             <h2 className="mb-3 text-xl font-bold">{section.heading}</h2>
             <div className="grid gap-3">
@@ -152,17 +170,19 @@ export default async function PrivacyPage({
         ))}
 
         <p className="max-w-[720px] text-[14px] leading-[1.6] text-ink-muted">
-          Questions about this policy, or want to exercise your rights? Email{" "}
+          {sk
+            ? "Otázky k týmto zásadám alebo chcete uplatniť svoje práva? Napíšte na"
+            : "Questions about this policy, or want to exercise your rights? Email"}{" "}
           <a href="mailto:tom@tallwoodmaker.com" className="underline">
             tom@tallwoodmaker.com
           </a>
-          . See also our{" "}
+          . {sk ? "Pozrite si aj" : "See also our"}{" "}
           <Link href="/terms" className="underline">
-            Terms of Service
+            {sk ? t("meta.terms.title") : "Terms of Service"}
           </Link>{" "}
-          and{" "}
+          {sk ? "a" : "and"}{" "}
           <Link href="/cookies" className="underline">
-            Cookie Policy
+            {sk ? t("meta.cookies.title") : "Cookie Policy"}
           </Link>
           .
         </p>

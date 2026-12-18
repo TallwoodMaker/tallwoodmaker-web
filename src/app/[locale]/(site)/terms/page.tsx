@@ -5,6 +5,7 @@ import type { Locale } from "@/i18n/routing";
 import { Link } from "@/i18n/navigation";
 import { AI_PRESALE } from "@/config/aiPresale";
 import { formatLongDate } from "@/lib/format";
+import { LEGAL_SK, termsSectionsSk } from "@/config/legalSk";
 
 export async function generateMetadata({
   params,
@@ -15,7 +16,10 @@ export async function generateMetadata({
     locale: locale as Locale,
     path: "/terms",
     title: t("title"),
-    description: "The terms that govern purchases in the Shop, TallWoodMaker Community and Premium memberships, and Courses on tallwoodmaker.com.",
+    description:
+      locale === "sk"
+        ? "Podmienky, ktorými sa riadia nákupy v Obchode, členstvá TallWoodMaker Community a Premium a Kurzy na tallwoodmaker.com."
+        : "The terms that govern purchases in the Shop, TallWoodMaker Community and Premium memberships, and Courses on tallwoodmaker.com.",
   });
 }
 
@@ -147,6 +151,10 @@ export default async function TermsPage({
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations();
+  const sk = locale === "sk";
+  const sections = sk
+    ? termsSectionsSk(formatLongDate("sk", AI_PRESALE.deliveryBy))
+    : SECTIONS;
   return (
     <>
 
@@ -154,18 +162,30 @@ export default async function TermsPage({
         <h1 className="mb-4 hyphens-auto break-words text-[clamp(34px,4.6vw,56px)] font-bold leading-[1.08] tracking-[-0.02em]">
           {t("meta.terms.title")}
         </h1>
-        {locale !== "en" && (
-          <p lang={locale} className="mb-4 inline-block bg-sand px-3 py-1.5 text-[14px] font-medium">
-            {t("legal.englishOnly")}
+        {sk ? (
+          <p className="mb-4 inline-block bg-sand px-3 py-1.5 text-[14px] font-medium">
+            {LEGAL_SK.translationNote}{" "}
+            <Link href="/terms" locale="en" className="underline">
+              {LEGAL_SK.englishLink}
+            </Link>
           </p>
+        ) : (
+          locale !== "en" && (
+            <p lang={locale} className="mb-4 inline-block bg-sand px-3 py-1.5 text-[14px] font-medium">
+              {t("legal.englishOnly")}
+            </p>
+          )
         )}
         <p className="max-w-[560px] text-[17px] leading-[1.6] text-ink-muted">
-          Last updated: {LAST_UPDATED}
+          {sk ? `${LEGAL_SK.lastUpdatedLabel}: ${LEGAL_SK.lastUpdated}` : `Last updated: ${LAST_UPDATED}`}
         </p>
       </section>
 
-      <section className="container-page section-px grid gap-10 border-t border-border pb-[clamp(24px,5vw,64px)] pt-12">
-        {SECTIONS.map((section) => (
+      <section
+        lang={sk ? undefined : "en"}
+        className="container-page section-px grid gap-10 border-t border-border pb-[clamp(24px,5vw,64px)] pt-12"
+      >
+        {sections.map((section) => (
           <div key={section.heading} className="max-w-[720px]">
             <h2 className="mb-3 text-xl font-bold">{section.heading}</h2>
             <div className="grid gap-3">
@@ -179,17 +199,17 @@ export default async function TermsPage({
         ))}
 
         <p className="max-w-[720px] text-[14px] leading-[1.6] text-ink-muted">
-          Questions about these Terms? Email{" "}
+          {sk ? "Otázky k týmto podmienkam? Napíšte na" : "Questions about these Terms? Email"}{" "}
           <a href="mailto:tom@tallwoodmaker.com" className="underline">
             tom@tallwoodmaker.com
           </a>
-          . See also our{" "}
+          . {sk ? "Pozrite si aj" : "See also our"}{" "}
           <Link href="/privacy" className="underline">
-            Privacy Policy
+            {sk ? t("meta.privacy.title") : "Privacy Policy"}
           </Link>{" "}
-          and{" "}
+          {sk ? "a" : "and"}{" "}
           <Link href="/cookies" className="underline">
-            Cookie Policy
+            {sk ? t("meta.cookies.title") : "Cookie Policy"}
           </Link>
           .
         </p>
