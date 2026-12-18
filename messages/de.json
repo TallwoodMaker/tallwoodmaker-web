@@ -234,39 +234,30 @@
     "shopFloor": "Die Werkstatt mit Formatkreissäge und Tischfräse"
   },
   "buildAtHome": {
-    "title": "Für die eigene Küche brauchst du keine Werkstatt.",
-    "text": "Lass die Platten beim Zuschnittservice zuschneiden und bekanten, montiere zu Hause mit einfachem Werkzeug. Ich zeige dir den genauen Plan, die Einkaufsliste und die Reihenfolge aller Schritte.",
-    "ctaSteps": "Die 5 Schritte ansehen",
-    "ctaPlans": "Baupläne für deine Küche",
-    "roadmapTitle": "Vom leeren Raum zur fertigen Küche in 5 Schritten.",
+    "title": "Bau deine eigene Küche ohne Werkstatt.",
+    "text": "Du brauchst keine Tischkreissäge und keine Kantenanleimmaschine. Du brauchst einen guten Plan, einen Zuschnittservice und ein freies Wochenende.",
+    "cta": "Kostenlose Werkzeugliste holen",
+    "photoAlt": "Eine fertige Küche nach Maß aus einem meiner Aufträge",
+    "howTitle": "So funktioniert es",
+    "step": "Schritt {number}",
     "steps": {
-      "measure": {
-        "title": "Aufmaß & Planung",
-        "text": "Wie du den Raum aufmisst und die Schränke so planst, dass nichts mit Leitungen und Steckdosen kollidiert."
+      "plan": {
+        "title": "Fang mit einem Plan an",
+        "text": "Korpuszeichnungen, eine Zuschnittliste und die Beschläge, die du brauchst, alles durchgerechnet, bevor du Geld ausgibst."
       },
       "order": {
-        "title": "Material bestellen",
-        "text": "Wie viele Platten, wo du sie zuschneiden lässt, welche Beschläge du bestellst."
+        "title": "Bestell zugeschnittene Platten",
+        "text": "Ein Zuschnittservice schneidet und bekantet jedes Teil. Du holst sie fertig zum Zusammenbau ab."
       },
-      "boxes": {
-        "title": "Korpusse bauen",
-        "text": "Rechtwinklige, stabile Korpusse zu Hause montieren, in Serie."
-      },
-      "install": {
-        "title": "Montieren",
-        "text": "Schiefe Wände, Hängeschränke aufhängen, Arbeitsplatte einpassen."
-      },
-      "finish": {
-        "title": "Fertigstellen",
-        "text": "Türen in einem Durchgang, Sockelblenden, Beleuchtung und die abschließende Checkliste."
+      "assemble": {
+        "title": "Bau zuhause zusammen",
+        "text": "Exzenterverbinder, Konfirmatschrauben und ein Bohrer. Ich zeige jede Verbindung im Video."
       }
     },
-    "freeVideo": "Kostenloses Video",
-    "productsTitle": "Alles, um zu Hause zu bauen",
-    "listTitle": "Du weißt nicht, wo du anfangen sollst?",
-    "listText": "Hol dir die Liste mit den 10 Werkzeugen, die ich heute wieder kaufen würde. Kostenlos.",
-    "listSubmit": "Schick mir die Liste",
-    "switchPath": "Du baust für Kunden? Zum Weg für die Werkstatt"
+    "productsTitle": "Womit du anfängst",
+    "listText": "Alles, was du für eine erste Küche brauchst, passt in einen Schrank.",
+    "videosTitle": "Schau dir zuerst einen Bau an",
+    "videosAll": "Alle Videos"
   },
   "ownShop": {
     "title": "Eine Werkstatt, die sich rechnet, statt dir <mark>die Abende zu fressen.</mark>",

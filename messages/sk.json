@@ -234,39 +234,30 @@
     "shopFloor": "Dielňa s formátovacou pílou a spodnou frézou"
   },
   "buildAtHome": {
-    "title": "Na vlastnú kuchyňu nepotrebuješ dielňu.",
-    "text": "Porez a olepovanie dosiek si objednaj na mieru a doma ich poskladáš so základným náradím. Ukážem ti presný plán, nákupný zoznam a poradie všetkých krokov.",
-    "ctaSteps": "Pozri si 5 krokov",
-    "ctaPlans": "Plány pre tvoju kuchyňu",
-    "roadmapTitle": "Z prázdnej miestnosti po hotovú kuchyňu v 5 krokoch.",
+    "title": "Postav si vlastnú kuchyňu bez dielne.",
+    "text": "Nepotrebuješ stolovú pílu ani olepovačku hrán. Potrebuješ dobrý plán, nárezové centrum a voľný víkend.",
+    "cta": "Získaj zoznam nástrojov zadarmo",
+    "photoAlt": "Hotová kuchyňa na mieru z jednej z mojich zákaziek",
+    "howTitle": "Ako to funguje",
+    "step": "Krok {number}",
     "steps": {
-      "measure": {
-        "title": "Zameranie a plán",
-        "text": "Ako zamerať miestnosť a rozvrhnúť skrinky tak, aby nič nekolidovalo s rúrami a zásuvkami."
+      "plan": {
+        "title": "Začni plánom",
+        "text": "Výkresy skriniek, nárezový plán a potrebné kovanie, všetko spočítané skôr, než čokoľvek minieš."
       },
       "order": {
-        "title": "Objednávka materiálu",
-        "text": "Koľko dosiek, kde si objednať porez a olepovanie na mieru a aké kovanie kúpiť."
+        "title": "Objednaj dosky narezané na mieru",
+        "text": "Nárezové centrum nareže a olepí každý dielec. Vyzdvihneš si ich pripravené na skladanie."
       },
-      "boxes": {
-        "title": "Výroba korpusov",
-        "text": "Ako doma poskladať pravouhlé a pevné korpusy, po sériách."
-      },
-      "install": {
-        "title": "Montáž",
-        "text": "Krivé steny, vešanie horných skriniek, osadenie pracovnej dosky."
-      },
-      "finish": {
-        "title": "Dokončenie",
-        "text": "Dvierka naraz, sokle, osvetlenie a záverečný kontrolný zoznam."
+      "assemble": {
+        "title": "Poskladaj doma",
+        "text": "Excentre, konfirmáty a vŕtačka. Každý spoj ukazujem na videu."
       }
     },
-    "freeVideo": "Video zadarmo",
-    "productsTitle": "Všetko na výrobu doma",
-    "listTitle": "Nevieš, kde začať?",
-    "listText": "Stiahni si zoznam 10 nástrojov, ktoré by som si dnes kúpil znova. Zadarmo.",
-    "listSubmit": "Pošli mi zoznam",
-    "switchPath": "Robíš pre zákazníkov? Prejdi na cestu vlastnej dielne"
+    "productsTitle": "Čím začať",
+    "listText": "Všetko, čo potrebuješ na prvú kuchyňu, sa zmestí do jednej skrinky.",
+    "videosTitle": "Najprv si pozri stavbu",
+    "videosAll": "Všetky videá"
   },
   "ownShop": {
     "title": "Postav si dielňu, ktorá zarába, nie takú, ktorá ti <mark>zožerie večery.</mark>",

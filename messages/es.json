@@ -234,39 +234,30 @@
     "shopFloor": "La nave del taller con una escuadradora y una tupí"
   },
   "buildAtHome": {
-    "title": "No necesitas taller para hacerte tu propia cocina.",
-    "text": "Encarga el corte y el canteado de los tableros a un servicio de corte y monta en casa con herramientas básicas. Te enseño el plano exacto, la lista de compra y el orden de cada paso.",
-    "ctaSteps": "Ver los 5 pasos",
-    "ctaPlans": "Planos para tu cocina",
-    "roadmapTitle": "De una habitación vacía a la cocina terminada en 5 pasos.",
+    "title": "Haz tu propia cocina sin taller.",
+    "text": "No necesitas una sierra de mesa ni una canteadora. Necesitas un buen plano, un servicio de corte y un fin de semana libre.",
+    "cta": "Recibe la lista de herramientas gratis",
+    "photoAlt": "Una cocina a medida terminada, de uno de mis trabajos",
+    "howTitle": "Cómo funciona",
+    "step": "Paso {number}",
     "steps": {
-      "measure": {
-        "title": "Medir y planificar",
-        "text": "Cómo medir la habitación y distribuir los muebles para que nada choque con tuberías y enchufes."
+      "plan": {
+        "title": "Empieza con un plano",
+        "text": "Planos de los módulos, una lista de corte y los herrajes que necesitas, todo calculado antes de gastar nada."
       },
       "order": {
-        "title": "Pedir el material",
-        "text": "Cuántos tableros, dónde cortarlos y qué herrajes pedir."
+        "title": "Pide los tableros cortados a medida",
+        "text": "Un servicio de corte corta y cantea cada pieza. Las recoges listas para montar."
       },
-      "boxes": {
-        "title": "Montar los cascos",
-        "text": "Montar en casa cascos rectos y robustos, en serie."
-      },
-      "install": {
-        "title": "Instalar",
-        "text": "Paredes torcidas, colgar los muebles altos y ajustar la encimera."
-      },
-      "finish": {
-        "title": "Rematar",
-        "text": "Puertas de una sola pasada, zócalos, iluminación y la lista de comprobación final."
+      "assemble": {
+        "title": "Monta en casa",
+        "text": "Excéntricas, tornillos confirmat y un taladro. Enseño cada unión en vídeo."
       }
     },
-    "freeVideo": "Vídeo gratis",
-    "productsTitle": "Todo para construir en casa",
-    "listTitle": "¿No sabes por dónde empezar?",
-    "listText": "Llévate la lista de 10 herramientas para empezar que volvería a comprar hoy. Gratis.",
-    "listSubmit": "Envíame la lista",
-    "switchPath": "¿Trabajas para clientes? Ve al camino del taller"
+    "productsTitle": "Por dónde empezar",
+    "listText": "Todo lo que necesitas para una primera cocina cabe en un armario.",
+    "videosTitle": "Mira primero un montaje",
+    "videosAll": "Todos los vídeos"
   },
   "ownShop": {
     "title": "Monta un taller que sea rentable, no uno que <mark>se coma tus tardes.</mark>",

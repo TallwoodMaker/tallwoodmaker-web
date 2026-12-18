@@ -47,6 +47,12 @@ export const SHOP_PATH_PRODUCT_IDS = [
   "ebook-zero-to-first-client",
 ];
 
+/** "What to start with" on /build-at-home. */
+export const HOME_START_PRODUCT_IDS = [
+  "ebook-kitchen-from-scratch",
+  "ebook-wardrobes-closets",
+];
+
 /** Products featured on the homepage "Plans & guides" section. */
 export const HOME_FEATURED_PRODUCT_IDS = [
   "bundle-kitchen-starter",

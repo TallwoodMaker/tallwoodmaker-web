@@ -3,6 +3,8 @@ import { useTranslations } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { pageMetadata } from "@/i18n/metadata";
 import type { Locale } from "@/i18n/routing";
+import { LONG_FORM_VIDEOS } from "@/config/videos";
+import VideoCard from "@/components/site/VideoCard";
 import TikTokCreatorEmbed from "@/components/TikTokCreatorEmbed";
 import {
   FacebookIcon,
@@ -10,29 +12,6 @@ import {
   TikTokIcon,
   YouTubeIcon,
 } from "@/components/SocialIcons";
-
-// Moved here from the old homepage. Titles are the YouTube titles, so they
-// stay in English.
-const LONG_FORM_VIDEOS = [
-  {
-    id: "h_7bRppzupc",
-    title: "Inside My €650,000 Dream Woodshop (900m² Full Tour 2025)",
-    tag: "Workshop Tour",
-    duration: "14:23",
-  },
-  {
-    id: "Lr1ormzIZEo",
-    title: "Sunday Reset, CNC Fix & Projects | Day in the Workshop Ep.7",
-    tag: "Day in the Workshop",
-    duration: "4:00",
-  },
-  {
-    id: "xUvPfp6E0zw",
-    title: "23 Minutes from the Life of a Woodworking CNC Operator",
-    tag: "Day in the Workshop",
-    duration: "23:49",
-  },
-];
 
 const CHANNELS = [
   {
@@ -125,30 +104,7 @@ function Videos() {
           <h2 className="text-[clamp(24px,3vw,32px)] font-bold">{t("longFormTitle")}</h2>
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {LONG_FORM_VIDEOS.map((video) => (
-              <a
-                key={video.id}
-                href={`https://www.youtube.com/watch?v=${video.id}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group text-ink hover:text-ink"
-              >
-                <div className="relative mb-3 aspect-video overflow-hidden bg-sand">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
-                    src={`https://i.ytimg.com/vi/${video.id}/hqdefault.jpg`}
-                    alt=""
-                    loading="lazy"
-                    className="h-full w-full object-cover"
-                  />
-                  <span className="absolute bottom-0 right-0 bg-ink px-2 py-1 text-[12px] font-bold text-cream">
-                    {video.duration}
-                  </span>
-                </div>
-                <div className="mb-1 text-[16px] font-bold group-hover:underline">
-                  {video.title}
-                </div>
-                <div className="text-sm text-ink-muted">{video.tag}</div>
-              </a>
+              <VideoCard key={video.id} video={video} />
             ))}
           </div>
         </div>

@@ -234,39 +234,30 @@
     "shopFloor": "L’atelier avec une scie à format et une toupie"
   },
   "buildAtHome": {
-    "title": "Pas besoin d’atelier pour fabriquer ta propre cuisine.",
-    "text": "Fais découper et plaquer les panneaux par un service de découpe, puis assemble chez toi avec des outils de base. Je te montre le plan exact, la liste d’achats et l’ordre de chaque étape.",
-    "ctaSteps": "Voir les 5 étapes",
-    "ctaPlans": "Plans pour ta cuisine",
-    "roadmapTitle": "De la pièce vide à la cuisine finie en 5 étapes.",
+    "title": "Fabrique ta cuisine sans atelier.",
+    "text": "Tu n’as pas besoin d’une scie sur table ni d’une plaqueuse de chants. Il te faut un bon plan, un service de découpe et un week-end libre.",
+    "cta": "Recevoir la liste d’outils gratuite",
+    "photoAlt": "Une cuisine sur mesure terminée, issue d’un de mes chantiers",
+    "howTitle": "Comment ça marche",
+    "step": "Étape {number}",
     "steps": {
-      "measure": {
-        "title": "Mesurer et planifier",
-        "text": "Comment mesurer la pièce et implanter les meubles pour que rien ne gêne les tuyaux et les prises."
+      "plan": {
+        "title": "Commence par un plan",
+        "text": "Les plans des caissons, une liste de débit et la quincaillerie nécessaire, tout est calculé avant que tu dépenses quoi que ce soit."
       },
       "order": {
-        "title": "Commander le matériel",
-        "text": "Combien de panneaux, où les faire découper, quelle quincaillerie commander."
+        "title": "Commande des panneaux découpés sur mesure",
+        "text": "Un service de découpe coupe et plaque les chants de chaque pièce. Tu les récupères prêtes à assembler."
       },
-      "boxes": {
-        "title": "Monter les caissons",
-        "text": "Assembler chez toi des caissons d’équerre et solides, en série."
-      },
-      "install": {
-        "title": "Poser",
-        "text": "Murs de travers, accrochage des meubles hauts, pose du plan de travail."
-      },
-      "finish": {
-        "title": "Finir",
-        "text": "Les portes en une seule passe, les plinthes, l’éclairage et la check-list finale."
+      "assemble": {
+        "title": "Assemble chez toi",
+        "text": "Des excentriques, des vis confirmat et une perceuse. Je montre chaque assemblage en vidéo."
       }
     },
-    "freeVideo": "Vidéo gratuite",
-    "productsTitle": "Tout pour fabriquer chez toi",
-    "listTitle": "Tu ne sais pas par où commencer ?",
-    "listText": "Reçois la liste des 10 outils pour débuter que je rachèterais aujourd’hui. Gratuite.",
-    "listSubmit": "Envoie-moi la liste",
-    "switchPath": "Tu fabriques pour des clients ? Passe au parcours atelier"
+    "productsTitle": "Par quoi commencer",
+    "listText": "Tout ce qu’il te faut pour une première cuisine tient dans un placard.",
+    "videosTitle": "Regarde d’abord une réalisation",
+    "videosAll": "Toutes les vidéos"
   },
   "ownShop": {
     "title": "Monte un atelier rentable, pas un atelier qui <mark>te mange tes soirées.</mark>",

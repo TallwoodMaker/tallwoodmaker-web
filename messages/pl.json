@@ -234,39 +234,30 @@
     "shopFloor": "Hala warsztatu z formatówką i frezarką dolnowrzecionową"
   },
   "buildAtHome": {
-    "title": "Do zbudowania własnej kuchni nie potrzebujesz warsztatu.",
-    "text": "Zamów rozkrój i oklejanie obrzeży w usłudze cięcia, a złóż wszystko w domu prostymi narzędziami. Pokażę ci dokładny plan, listę zakupów i kolejność każdego kroku.",
-    "ctaSteps": "Zobacz 5 kroków",
-    "ctaPlans": "Plany do twojej kuchni",
-    "roadmapTitle": "Od pustego pomieszczenia do gotowej kuchni w 5 krokach.",
+    "title": "Zrób własną kuchnię bez warsztatu.",
+    "text": "Nie potrzebujesz piły stołowej ani okleiniarki. Potrzebujesz dobrego planu, usługi cięcia płyt i wolnego weekendu.",
+    "cta": "Pobierz darmową listę narzędzi",
+    "photoAlt": "Gotowa kuchnia na wymiar z jednego z moich zleceń",
+    "howTitle": "Jak to działa",
+    "step": "Krok {number}",
     "steps": {
-      "measure": {
-        "title": "Pomiar i projekt",
-        "text": "Jak zmierzyć pomieszczenie i rozplanować szafki, żeby nic nie kolidowało z rurami i gniazdkami."
+      "plan": {
+        "title": "Zacznij od planu",
+        "text": "Rysunki szafek, lista formatek i potrzebne okucia, wszystko policzone, zanim wydasz pieniądze."
       },
       "order": {
-        "title": "Zamów materiał",
-        "text": "Ile płyt, gdzie zlecić rozkrój i jakie okucia zamówić."
+        "title": "Zamów płyty docięte na wymiar",
+        "text": "Usługa cięcia tnie i okleja każdą formatkę. Odbierasz je gotowe do złożenia."
       },
-      "boxes": {
-        "title": "Złóż korpusy",
-        "text": "Składanie prostych, sztywnych korpusów w domu, seriami."
-      },
-      "install": {
-        "title": "Montaż",
-        "text": "Krzywe ściany, wieszanie szafek górnych, dopasowanie blatu."
-      },
-      "finish": {
-        "title": "Wykończenie",
-        "text": "Fronty za jednym podejściem, cokoły, oświetlenie i końcowa lista kontrolna."
+      "assemble": {
+        "title": "Złóż w domu",
+        "text": "Mimośrody, konfirmaty i wiertarka. Każde połączenie pokazuję na wideo."
       }
     },
-    "freeVideo": "Darmowy film",
-    "productsTitle": "Wszystko do budowania w domu",
-    "listTitle": "Nie wiesz, od czego zacząć?",
-    "listText": "Pobierz listę 10 narzędzi na start, które kupiłbym dziś jeszcze raz. Za darmo.",
-    "listSubmit": "Wyślij mi listę",
-    "switchPath": "Robisz dla klientów? Przejdź do ścieżki warsztatowej"
+    "productsTitle": "Od czego zacząć",
+    "listText": "Wszystko, czego potrzebujesz do pierwszej kuchni, mieści się w jednej szafce.",
+    "videosTitle": "Najpierw zobacz, jak to powstaje",
+    "videosAll": "Wszystkie filmy"
   },
   "ownShop": {
     "title": "Zbuduj warsztat, który zarabia, a nie taki, który <mark>zjada ci wieczory.</mark>",

@@ -234,39 +234,30 @@
     "shopFloor": "Dílna s formátovací pilou a spodní frézkou"
   },
   "buildAtHome": {
-    "title": "Na vlastní kuchyň nepotřebuješ dílnu.",
-    "text": "Desky si nech nařezat a olepit v nářezovém centru a smontuj je doma se základním nářadím. Ukážu ti přesný plán, nákupní seznam a pořadí každého kroku.",
-    "ctaSteps": "Ukaž mi 5 kroků",
-    "ctaPlans": "Plány pro tvou kuchyň",
-    "roadmapTitle": "Z prázdné místnosti k hotové kuchyni v 5 krocích.",
+    "title": "Postav si vlastní kuchyň bez dílny.",
+    "text": "Nepotřebuješ stolní pilu ani olepovačku hran. Potřebuješ dobrý plán, nářezové centrum a volný víkend.",
+    "cta": "Získej seznam nástrojů zdarma",
+    "photoAlt": "Hotová kuchyň na míru z jedné z mých zakázek",
+    "howTitle": "Jak to funguje",
+    "step": "Krok {number}",
     "steps": {
-      "measure": {
-        "title": "Zaměř a naplánuj",
-        "text": "Jak zaměřit místnost a rozvrhnout skříňky, aby nic nekolidovalo s trubkami a zásuvkami."
+      "plan": {
+        "title": "Začni plánem",
+        "text": "Výkresy skříněk, nářezový plán a potřebné kování, všechno spočítané dřív, než cokoli utratíš."
       },
       "order": {
-        "title": "Objednej materiál",
-        "text": "Kolik desek, kde je nechat nařezat a jaké kování objednat."
+        "title": "Objednej desky nařezané na míru",
+        "text": "Nářezové centrum nařeže a olepí každý dílec. Vyzvedneš si je připravené ke složení."
       },
-      "boxes": {
-        "title": "Postav korpusy",
-        "text": "Jak doma smontovat pravoúhlé a pevné korpusy, po sériích."
-      },
-      "install": {
-        "title": "Namontuj",
-        "text": "Křivé zdi, zavěšení horních skříněk, osazení pracovní desky."
-      },
-      "finish": {
-        "title": "Dokonči",
-        "text": "Dvířka najednou, sokly, osvětlení a závěrečný kontrolní seznam."
+      "assemble": {
+        "title": "Slož doma",
+        "text": "Excentry, konfirmáty a vrtačka. Každý spoj ukazuju na videu."
       }
     },
-    "freeVideo": "Video zdarma",
-    "productsTitle": "Všechno pro stavbu doma",
-    "listTitle": "Nevíš, kde začít?",
-    "listText": "Stáhni si seznam 10 základních nástrojů, které bych si dnes koupil znovu. Zdarma.",
-    "listSubmit": "Pošli mi seznam",
-    "switchPath": "Stavíš pro klienty? Přejdi na cestu „Vlastní dílna“"
+    "productsTitle": "Čím začít",
+    "listText": "Všechno, co potřebuješ na první kuchyň, se vejde do jedné skříňky.",
+    "videosTitle": "Nejdřív se podívej na stavbu",
+    "videosAll": "Všechna videa"
   },
   "ownShop": {
     "title": "Postav dílnu, která vydělává, ne takovou, co ti <mark>sežere večery.</mark>",

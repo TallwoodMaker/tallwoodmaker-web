@@ -234,39 +234,30 @@
     "shopFloor": "The shop floor with a sliding table saw and spindle moulder"
   },
   "buildAtHome": {
-    "title": "You don't need a workshop to build your own kitchen.",
-    "text": "Get the panels cut and edged at a cutting service, assemble at home with basic tools. I'll show you the exact plan, the shopping list and the order of every step.",
-    "ctaSteps": "See the 5 steps",
-    "ctaPlans": "Plans for your kitchen",
-    "roadmapTitle": "From empty room to finished kitchen in 5 steps.",
+    "title": "Build your own kitchen without a workshop.",
+    "text": "You don't need a table saw or an edge bander. You need a good plan, a cutting service and a free weekend.",
+    "cta": "Get the free tool list",
+    "photoAlt": "A finished custom kitchen from one of my jobs",
+    "howTitle": "How it works",
+    "step": "Step {number}",
     "steps": {
-      "measure": {
-        "title": "Measure & plan",
-        "text": "How to measure the room and lay out the cabinets so nothing clashes with pipes and sockets."
+      "plan": {
+        "title": "Start with a plan",
+        "text": "Cabinet drawings, a cut list and the hardware you need, all worked out before you spend anything."
       },
       "order": {
-        "title": "Order the material",
-        "text": "How many boards, where to get them cut, which hardware to order."
+        "title": "Order panels cut to size",
+        "text": "A cutting service cuts and edge-bands every part. You pick them up ready to assemble."
       },
-      "boxes": {
-        "title": "Build the boxes",
-        "text": "Assembling square, sturdy carcasses at home, in batches."
-      },
-      "install": {
-        "title": "Install",
-        "text": "Crooked walls, hanging wall cabinets, fitting the worktop."
-      },
-      "finish": {
-        "title": "Finish",
-        "text": "Doors in one pass, plinths, lighting and the final checklist."
+      "assemble": {
+        "title": "Assemble at home",
+        "text": "Cam locks, confirmat screws and a drill. I show every joint on video."
       }
     },
-    "freeVideo": "Free video",
-    "productsTitle": "Everything for building at home",
-    "listTitle": "Not sure where to start?",
-    "listText": "Get the 10-tool starter list I'd buy again today. Free.",
-    "listSubmit": "Send me the list",
-    "switchPath": "Building for clients? Go to the shop path"
+    "productsTitle": "What to start with",
+    "listText": "Everything you need for a first kitchen fits in one cupboard.",
+    "videosTitle": "Watch a build first",
+    "videosAll": "All videos"
   },
   "ownShop": {
     "title": "Build a workshop that pays, not one that <mark>eats your evenings.</mark>",

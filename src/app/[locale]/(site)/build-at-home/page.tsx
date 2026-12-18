@@ -1,19 +1,17 @@
 import type { Metadata } from "next";
-import { useLocale, useTranslations } from "next-intl";
+import Image from "next/image";
+import { useTranslations } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { Link } from "@/i18n/navigation";
 import { pageMetadata } from "@/i18n/metadata";
 import type { Locale } from "@/i18n/routing";
-import { HOME_PATH_PRODUCT_IDS, HOME_STEPS } from "@/config/paths";
-import { formatPrice } from "@/lib/format";
-import {
-  bundleSaving,
-  getShopProduct,
-  type ShopProduct,
-} from "@/lib/shopProducts";
-import { PathProductCard } from "@/components/site/ProductCards";
-import LeadForm from "@/components/LeadForm";
-import ComingCourses from "@/components/site/CourseTeaser";
+import { SHOP_ENABLED } from "@/lib/config";
+import { HOME_START_PRODUCT_IDS } from "@/config/paths";
+import { LONG_FORM_VIDEOS } from "@/config/videos";
+import { getShopProduct, type ShopProduct } from "@/lib/shopProducts";
+import { STARTER_FORM_ID } from "@/lib/nav";
+import { ProductTile } from "@/components/site/ProductCards";
+import VideoCard from "@/components/site/VideoCard";
+import { ArrowLink, Label, StarterListBand } from "@/components/site/blocks";
 
 export async function generateMetadata({
   params,
@@ -36,160 +34,95 @@ export default async function BuildAtHomePage({
   return <BuildAtHome />;
 }
 
+const STEPS = ["plan", "order", "assemble"] as const;
+
 function BuildAtHome() {
   const t = useTranslations("buildAtHome");
-  const tc = useTranslations("productCard");
-  const locale = useLocale();
+  const th = useTranslations("home.lead");
 
-  const products = HOME_PATH_PRODUCT_IDS.map((id) => getShopProduct(id)).filter(
-    (p): p is ShopProduct => !!p && p.available
-  );
+  const products = HOME_START_PRODUCT_IDS.map((id) =>
+    getShopProduct(id),
+  ).filter((p): p is ShopProduct => !!p && p.available && !p.hidden);
 
   return (
     <>
-      {/* No suitable "assembled at home" photo yet, so the hero is text-only
-          (per the brief: hide the photo column rather than show a stand-in). */}
-      <section className="container-page section-px pb-[clamp(40px,6vw,72px)] pt-[clamp(40px,7vw,72px)]">
-        <div className="flex max-w-[860px] flex-col gap-[22px]">
-          <h1 className="text-[clamp(34px,4.6vw,56px)] font-bold leading-[1.03] tracking-[-0.02em]">
-            {t("title")}
-          </h1>
-          <p className="max-w-[600px] text-[19px] leading-[1.55]">
+      <section className="container-page section-px grid gap-x-16 gap-y-10 pb-[clamp(48px,7vw,96px)] pt-[clamp(40px,6vw,80px)] nav:grid-cols-2 nav:items-center">
+        <div className="flex min-w-0 flex-col items-start gap-6">
+          <h1>{t("title")}</h1>
+          <p className="max-w-[560px] text-[19px] leading-[1.55] text-ink-soft">
             {t("text")}
           </p>
-          <div className="mt-1.5 flex flex-wrap items-center gap-x-8 gap-y-2">
-            <a
-              href="#roadmap"
-              className="inline-flex min-h-11 items-center bg-brand px-[22px] py-3 font-bold text-ink hover:bg-ink hover:text-cream"
-            >
-              {t("ctaSteps")}
-            </a>
-            <a
-              href="#products"
-              className="inline-flex min-h-11 items-center font-bold link-action"
-            >
-              {t("ctaPlans")}
-            </a>
-          </div>
+          <a href={`#${STARTER_FORM_ID}`} className="btn btn-primary mt-2">
+            {t("cta")}
+          </a>
+        </div>
+        <div className="relative aspect-[4/3] overflow-hidden bg-sand">
+          <Image
+            src="/projects/kitchen.jpg"
+            alt={t("photoAlt")}
+            fill
+            priority
+            sizes="(max-width: 900px) 100vw, 590px"
+            className="object-cover"
+          />
         </div>
       </section>
 
-      <section
-        id="roadmap"
-        className="scroll-mt-4 border-y border-border"
-      >
-        <div className="container-page section-px section-py flex flex-col gap-9">
-          <h2 className="text-[clamp(24px,3vw,32px)] font-bold tracking-[-0.02em]">
-            {t("roadmapTitle")}
-          </h2>
-          <ol className="flex flex-col border-b border-border">
-            {HOME_STEPS.map((step, i) => {
-              const product = step.productId
-                ? getShopProduct(step.productId)
-                : undefined;
-              const showProduct = product?.available;
-              return (
-                <li
-                  key={step.key}
-                  className="flex flex-wrap items-center gap-x-6 gap-y-3 border-t border-border py-6"
-                >
-                  <span
-                    aria-hidden="true"
-                    className="w-10 flex-none font-display text-[32px] font-bold leading-none"
-                  >
-                    {i + 1}
-                  </span>
-                  <div className="flex min-w-0 flex-[1_1_320px] flex-col gap-1">
-                    <h3 className="text-[22px] font-bold">
-                      <span className="sr-only">{i + 1}. </span>
-                      {t(`steps.${step.key}.title`)}
-                    </h3>
-                    <p className="text-[15px] text-ink-muted">
-                      {t(`steps.${step.key}.text`)}
-                    </p>
-                  </div>
-                  {(step.videoUrl || showProduct) && (
-                    <div className="flex flex-wrap gap-x-6 gap-y-1">
-                      {step.videoUrl && (
-                        <a
-                          href={step.videoUrl}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="inline-flex min-h-11 items-center text-[15px] underline underline-offset-4 hover:decoration-2"
-                        >
-                          {t("freeVideo")}
-                        </a>
-                      )}
-                      {showProduct && product && (
-                        <Link
-                          href={`/shop/${product.id}`}
-                          className="inline-flex min-h-11 items-center text-[15px] font-bold link-action"
-                        >
-                          {product.title} · {formatPrice(locale, product.priceEur)}
-                        </Link>
-                      )}
-                    </div>
-                  )}
-                </li>
-              );
-            })}
+      <section className="section-line">
+        <div className="container-page section-px section-py flex flex-col gap-10">
+          <h2>{t("howTitle")}</h2>
+          <ol className="grid gap-x-8 gap-y-10 nav:grid-cols-3">
+            {STEPS.map((step, i) => (
+              <li
+                key={step}
+                className="flex flex-col gap-3 border-t-4 border-brand pt-5"
+              >
+                <Label>{t("step", { number: i + 1 })}</Label>
+                <h3 className="font-display text-[24px] leading-[1.15]">
+                  {t(`steps.${step}.title`)}
+                </h3>
+                <p className="text-[17px] leading-[1.55] text-ink-soft">
+                  {t(`steps.${step}.text`)}
+                </p>
+              </li>
+            ))}
           </ol>
         </div>
       </section>
 
-      {products.length > 0 && (
-        <section
-          id="products"
-          className="container-page section-px section-py flex scroll-mt-4 flex-col gap-8"
-        >
-          <h2 className="text-[clamp(24px,3vw,32px)] font-bold tracking-[-0.02em]">
-            {t("productsTitle")}
-          </h2>
-          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {products.map((product, i) => {
-              const saving = bundleSaving(product);
-              const featured = i === 0 && product.type === "bundle";
-              return (
-                <PathProductCard
-                  key={product.id}
-                  product={product}
-                  featured={featured}
-                  badge={
-                    featured && saving !== null
-                      ? tc("bestStart", { amount: saving })
-                      : undefined
-                  }
-                />
-              );
-            })}
+      {SHOP_ENABLED && products.length > 0 && (
+        <section className="section-line">
+          <div className="container-page section-px section-py flex flex-col gap-10">
+            <h2>{t("productsTitle")}</h2>
+            <div className="grid grid-cols-1 gap-x-8 gap-y-10 sm:grid-cols-2 nav:grid-cols-3">
+              {products.map((product) => (
+                <ProductTile key={product.id} product={product} />
+              ))}
+            </div>
           </div>
         </section>
       )}
 
-      <ComingCourses courses={["zero"]} />
+      <StarterListBand
+        id={STARTER_FORM_ID}
+        label={th("label")}
+        title={th("title")}
+        text={t("listText")}
+        submitLabel={th("submit")}
+        path="home"
+      />
 
-      <section id="list" className="bg-brand">
-        <div className="container-page section-px section-py flex flex-wrap items-center justify-between gap-8">
-          <div className="flex min-w-0 flex-[1_1_460px] flex-col gap-2.5">
-            <h2 className="text-[clamp(24px,3vw,32px)] font-bold tracking-[-0.02em]">
-              {t("listTitle")}
-            </h2>
-            <p className="text-[18px]">{t("listText")}</p>
-          </div>
-          <div className="min-w-0 flex-[1_1_420px]">
-            <LeadForm source="starter-list" path="home" submitLabel={t("listSubmit")} />
-          </div>
+      <section className="container-page section-px section-py flex flex-col gap-10">
+        <div className="flex flex-wrap items-end justify-between gap-x-8 gap-y-2">
+          <h2>{t("videosTitle")}</h2>
+          <ArrowLink href="/videos">{t("videosAll")}</ArrowLink>
+        </div>
+        <div className="grid grid-cols-1 gap-x-8 gap-y-10 sm:grid-cols-2 nav:grid-cols-3">
+          {LONG_FORM_VIDEOS.slice(0, 4).map((video) => (
+            <VideoCard key={video.id} video={video} />
+          ))}
         </div>
       </section>
-
-      <div className="container-page section-px py-8">
-        <Link
-          href="/own-shop"
-          className="inline-flex min-h-11 items-center text-[16px] font-bold link-action"
-        >
-          {t("switchPath")}
-        </Link>
-      </div>
     </>
   );
 }

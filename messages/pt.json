@@ -234,39 +234,30 @@
     "shopFloor": "O chão da oficina com uma esquadrejadora e uma tupia"
   },
   "buildAtHome": {
-    "title": "Não precisas de oficina para construir a tua cozinha.",
-    "text": "Manda cortar e orlar os painéis num serviço de corte e monta em casa com ferramentas básicas. Mostro-te o plano exato, a lista de compras e a ordem de cada passo.",
-    "ctaSteps": "Ver os 5 passos",
-    "ctaPlans": "Planos para a tua cozinha",
-    "roadmapTitle": "De uma divisão vazia a uma cozinha acabada em 5 passos.",
+    "title": "Faz a tua própria cozinha sem oficina.",
+    "text": "Não precisas de uma serra de bancada nem de uma orladora. Precisas de um bom plano, de um serviço de corte e de um fim de semana livre.",
+    "cta": "Recebe a lista de ferramentas grátis",
+    "photoAlt": "Uma cozinha por medida acabada, de um dos meus trabalhos",
+    "howTitle": "Como funciona",
+    "step": "Passo {number}",
     "steps": {
-      "measure": {
-        "title": "Medir e planear",
-        "text": "Como medir a divisão e distribuir os armários para que nada choque com canos e tomadas."
+      "plan": {
+        "title": "Começa com um plano",
+        "text": "Desenhos dos módulos, uma lista de corte e as ferragens de que precisas, tudo calculado antes de gastares alguma coisa."
       },
       "order": {
-        "title": "Encomendar o material",
-        "text": "Quantas placas, onde as mandar cortar, que ferragens encomendar."
+        "title": "Encomenda os painéis cortados à medida",
+        "text": "Um serviço de corte corta e orla cada peça. Vais buscá-las prontas a montar."
       },
-      "boxes": {
-        "title": "Montar as caixas",
-        "text": "Montar em casa caixas esquadriadas e robustas, em série."
-      },
-      "install": {
-        "title": "Instalar",
-        "text": "Paredes tortas, pendurar os armários de parede, ajustar a bancada."
-      },
-      "finish": {
-        "title": "Acabar",
-        "text": "Portas de uma só vez, rodapés, iluminação e a lista de verificação final."
+      "assemble": {
+        "title": "Monta em casa",
+        "text": "Excêntricos, parafusos confirmat e um berbequim. Mostro cada união em vídeo."
       }
     },
-    "freeVideo": "Vídeo grátis",
-    "productsTitle": "Tudo para construir em casa",
-    "listTitle": "Não sabes por onde começar?",
-    "listText": "Recebe a lista das 10 ferramentas para começar que eu voltaria a comprar hoje. Grátis.",
-    "listSubmit": "Envia-me a lista",
-    "switchPath": "Constróis para clientes? Vai para o caminho da oficina"
+    "productsTitle": "Por onde começar",
+    "listText": "Tudo o que precisas para uma primeira cozinha cabe num armário.",
+    "videosTitle": "Vê primeiro uma construção",
+    "videosAll": "Todos os vídeos"
   },
   "ownShop": {
     "title": "Monta uma oficina que dá lucro, não uma que <mark>te come as noites.</mark>",
