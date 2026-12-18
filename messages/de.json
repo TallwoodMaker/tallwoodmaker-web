@@ -473,22 +473,24 @@
     "followBuild": "Dem Projekt folgen"
   },
   "shop": {
-    "title": "Baupläne & Anleitungen",
-    "text": "Baupläne, Zuschnittlisten und E-Books aus echten Aufträgen, nicht am Schreibtisch gezeichnet.",
-    "note": "Alle Baupläne und E-Books sind PDFs auf Englisch. Weitere Sprachen folgen.",
+    "title": "Shop",
+    "text": "Pläne, E-Books und Kurse. Digital, direkt nach der Zahlung an deine E-Mail gesendet. Die PDFs sind auf Englisch.",
     "all": "Alle",
-    "categories": {
-      "ebooks": "E-Books",
-      "plans": "Baupläne",
-      "bundles": "Pakete"
-    },
     "addToCart": "In den Warenkorb",
     "inCartRemove": "Im Warenkorb · Entfernen",
     "placeholder": {
       "plan": "Vorschau des Bauplans",
       "ebook": "E-Book-Cover",
       "bundle": "Paket-Cover"
-    }
+    },
+    "filterLabel": "Produkte filtern",
+    "audience": {
+      "home": "Für Heimwerker",
+      "shop": "Für Werkstattinhaber",
+      "ai": "KI"
+    },
+    "buy": "Kaufen",
+    "buyAria": "{product} kaufen"
   },
   "product": {
     "back": "← Zurück zum Shop",

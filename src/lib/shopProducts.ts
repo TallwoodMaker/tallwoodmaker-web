@@ -6,6 +6,12 @@ export type ShopProductCategory = "ebooks" | "plans" | "bundles";
 // Labels live in messages/<locale>.json under shop.categories.
 export const SHOP_CATEGORIES: ShopProductCategory[] = ["ebooks", "plans", "bundles"];
 
+// Who the product is for: the filter buttons on /shop (labels under
+// shop.audience in messages/<locale>.json) and the small label on a card.
+export type ShopAudience = "home" | "shop" | "ai";
+
+export const SHOP_AUDIENCES: ShopAudience[] = ["home", "shop", "ai"];
+
 export type ProductInside = {
   pages: number | null;
   drawings: number | null;
@@ -21,6 +27,7 @@ export type ShopProduct = {
   description: string;
   type: "plan" | "ebook" | "bundle";
   category: ShopProductCategory;
+  audience: ShopAudience;
   priceEur: number;
   stripePriceId: string;
   storagePath: string;
@@ -82,6 +89,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
       "Full dimensioned plan and cut list for a simple, sturdy kids' chair — beginner-friendly, no jigs required.",
     type: "plan",
     category: "plans",
+    audience: "home",
     priceEur: 4.99,
     stripePriceId: "price_1UIS0OCa2aoiD18oHS8iwiTY",
     storagePath: "plans/kids-chair.pdf",
@@ -98,6 +106,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
       "How I went from making things for myself to landing my first paying woodworking client — the exact steps, in order.",
     type: "ebook",
     category: "ebooks",
+    audience: "shop",
     priceEur: 19,
     stripePriceId: "price_1UIRv7Ca2aoiD18osZlUAuYB",
     storagePath: "ebooks/zero-to-first-client-en.pdf",
@@ -115,6 +124,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
       "Four kitchen cabinet types, one module system — dimensioned plans and cut lists for base, wall, tall/pantry, and corner cabinets that all fit together.",
     type: "plan",
     category: "plans",
+    audience: "home",
     priceEur: 24,
     stripePriceId: "price_1UJxLVCa2aoiD18ooGWIzIcI",
     storagePath: "plans/kitchen-cabinet-library.pdf",
@@ -139,6 +149,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
       "Everything I wish I knew before building my first kitchen — measuring, cutting, installing, and finishing, start to end, without a professional workshop.",
     type: "ebook",
     category: "ebooks",
+    audience: "home",
     priceEur: 19,
     // Stripe product prod_VKca8EX6yTJvYa (live)
     stripePriceId: "price_1UJxLWCa2aoiD18obo3YKlof",
@@ -164,6 +175,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
       "Three wardrobe systems, one guide — built-in sliding-door, freestanding hinged, and walk-in open shelving, planned, built, and fitted.",
     type: "ebook",
     category: "ebooks",
+    audience: "home",
     priceEur: 19,
     // Stripe product prod_VKca7yKGVqUi9U (live)
     stripePriceId: "price_1UJxLWCa2aoiD18o2Eul7ki9",
@@ -190,6 +202,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
       "Three wardrobe systems, one shared construction method — dimensioned plans and cut lists for built-in sliding-door, freestanding hinged-door, and walk-in open systems.",
     type: "plan",
     category: "plans",
+    audience: "home",
     priceEur: 24,
     stripePriceId: "price_1UK0EYCa2aoiD18oKn7q7G2M",
     storagePath: "plans/wardrobe-cabinet-library.pdf",
@@ -214,6 +227,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
       "A twin-over-full solid pine bunk bed, built safe from the start — fixed ladder, full-height guard rail, complete cut list, and step-by-step assembly.",
     type: "plan",
     category: "plans",
+    audience: "home",
     priceEur: 4.9,
     // Stripe product prod_VKcakOindifAMb (live; replaces the old test-mode
     // product prod_VJXRX1r8w7gpze)
@@ -241,6 +255,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
       "Everything you need to build your own kitchen — the complete how-to ebook plus the matching cabinet plans, together for less than buying them separately.",
     type: "bundle",
     category: "bundles",
+    audience: "home",
     priceEur: 33,
     stripePriceId: "price_1UJxXMCa2aoiD18oiINDUZAU",
     storagePath: "bundles/kitchen-starter-bundle.zip",
@@ -267,6 +282,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
       "Business mindset + client-ready kitchen & wardrobe plans — everything to go from building for yourself to building for paying clients.",
     type: "bundle",
     category: "bundles",
+    audience: "shop",
     priceEur: 63,
     stripePriceId: "price_1UK0LhCa2aoiD18ooWt0PCgs",
     storagePath: "bundles/complete-builder-bundle.zip",
@@ -302,6 +318,7 @@ export const SHOP_PRODUCTS: ShopProduct[] = [
       "50 prompts for the whole job (quotes, cut lists, client visuals, messages, content, admin) and a ready-to-use quote template in Word.",
     type: "ebook",
     category: "ebooks",
+    audience: "ai",
     priceEur: 19,
     stripePriceId: "price_1Ujw19Ca2aoiD18o61evvTiy",
     stripePriceIdTest: "price_1Ujw10Ca2aoiD18oQH2Q1YlV",

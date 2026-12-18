@@ -473,22 +473,24 @@
     "followBuild": "Follow the build"
   },
   "shop": {
-    "title": "Plans & guides",
-    "text": "Plans, cutting lists and ebooks from real jobs, not drawn at a desk.",
-    "note": "All plans and ebooks are PDFs in English. More languages are coming.",
+    "title": "Shop",
+    "text": "Plans, e-books and courses. Digital, sent to your e-mail right after payment. PDFs are in English.",
     "all": "All",
-    "categories": {
-      "ebooks": "Ebooks",
-      "plans": "Plans",
-      "bundles": "Bundles"
-    },
     "addToCart": "Add to cart",
     "inCartRemove": "In cart · Remove",
     "placeholder": {
       "plan": "plan preview",
       "ebook": "ebook cover",
       "bundle": "bundle cover"
-    }
+    },
+    "filterLabel": "Filter products",
+    "audience": {
+      "home": "For home builders",
+      "shop": "For shop owners",
+      "ai": "AI"
+    },
+    "buy": "Buy",
+    "buyAria": "Buy {product}"
   },
   "product": {
     "back": "← Back to shop",

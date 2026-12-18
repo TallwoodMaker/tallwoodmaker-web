@@ -473,22 +473,24 @@
     "followBuild": "Śledź budowę"
   },
   "shop": {
-    "title": "Plany i poradniki",
-    "text": "Plany, listy formatek i ebooki z prawdziwych zleceń, a nie rysowane zza biurka.",
-    "note": "Wszystkie plany i ebooki to pliki PDF po angielsku. Kolejne języki są w drodze.",
+    "title": "Sklep",
+    "text": "Plany, ebooki i kursy. Cyfrowe, wysyłane na twój e-mail zaraz po płatności. Pliki PDF są po angielsku.",
     "all": "Wszystko",
-    "categories": {
-      "ebooks": "Ebooki",
-      "plans": "Plany",
-      "bundles": "Pakiety"
-    },
     "addToCart": "Dodaj do koszyka",
     "inCartRemove": "W koszyku · Usuń",
     "placeholder": {
       "plan": "podgląd planu",
       "ebook": "okładka ebooka",
       "bundle": "okładka pakietu"
-    }
+    },
+    "filterLabel": "Filtruj produkty",
+    "audience": {
+      "home": "Dla budujących w domu",
+      "shop": "Dla właścicieli warsztatów",
+      "ai": "AI"
+    },
+    "buy": "Kup",
+    "buyAria": "Kup {product}"
   },
   "product": {
     "back": "← Wróć do sklepu",

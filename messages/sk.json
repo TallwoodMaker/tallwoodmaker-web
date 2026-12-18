@@ -473,22 +473,24 @@
     "followBuild": "Sleduj výrobu"
   },
   "shop": {
-    "title": "Plány a návody",
-    "text": "Plány, kusovníky a e-booky zo skutočných zákaziek, nie nakreslené za stolom.",
-    "note": "Všetky plány a e-booky sú PDF v angličtine. Ďalšie jazyky pribudnú.",
+    "title": "Obchod",
+    "text": "Plány, e-booky a kurzy. Digitálne, prídu ti na e-mail hneď po zaplatení. PDF sú v angličtine.",
     "all": "Všetko",
-    "categories": {
-      "ebooks": "E-booky",
-      "plans": "Plány",
-      "bundles": "Balíky"
-    },
     "addToCart": "Pridať do košíka",
     "inCartRemove": "V košíku · Odstrániť",
     "placeholder": {
       "plan": "náhľad plánu",
       "ebook": "obálka e-booku",
       "bundle": "obálka balíka"
-    }
+    },
+    "filterLabel": "Filtrovať produkty",
+    "audience": {
+      "home": "Pre domácich majstrov",
+      "shop": "Pre majiteľov dielní",
+      "ai": "AI"
+    },
+    "buy": "Kúpiť",
+    "buyAria": "Kúpiť {product}"
   },
   "product": {
     "back": "← Späť do obchodu",

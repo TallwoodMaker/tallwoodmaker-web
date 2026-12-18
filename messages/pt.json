@@ -473,22 +473,24 @@
     "followBuild": "Acompanha a construção"
   },
   "shop": {
-    "title": "Planos e guias",
-    "text": "Planos, listas de corte e ebooks de trabalhos reais, não desenhados numa secretária.",
-    "note": "Todos os planos e ebooks são PDF em inglês. Mais idiomas a caminho.",
+    "title": "Loja",
+    "text": "Planos, ebooks e cursos. Digitais, enviados para o teu e-mail logo após o pagamento. Os PDF estão em inglês.",
     "all": "Todos",
-    "categories": {
-      "ebooks": "Ebooks",
-      "plans": "Planos",
-      "bundles": "Packs"
-    },
     "addToCart": "Adicionar ao carrinho",
     "inCartRemove": "No carrinho · Remover",
     "placeholder": {
       "plan": "pré-visualização do plano",
       "ebook": "capa do ebook",
       "bundle": "capa do pack"
-    }
+    },
+    "filterLabel": "Filtrar produtos",
+    "audience": {
+      "home": "Para quem constrói em casa",
+      "shop": "Para donos de oficina",
+      "ai": "IA"
+    },
+    "buy": "Comprar",
+    "buyAria": "Comprar {product}"
   },
   "product": {
     "back": "← Voltar à loja",

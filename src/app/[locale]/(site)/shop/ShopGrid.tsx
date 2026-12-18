@@ -1,132 +1,95 @@
 "use client";
 
 import { useState } from "react";
-import { useLocale, useTranslations } from "next-intl";
+import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import {
-  bundleRegularPrice,
-  bundleSaving,
-  productInside,
+  SHOP_AUDIENCES,
+  type ShopAudience,
   type ShopProduct,
-  type ShopProductCategory,
 } from "@/lib/shopProducts";
-import { formatPrice } from "@/lib/format";
-import ProductThumbnail from "./ProductThumbnail";
-import AddToCartButton from "./AddToCartButton";
+import { ProductCover, ProductPrice } from "@/components/site/ProductCards";
+import BuyButton from "./BuyButton";
 
-type FilterValue = "all" | ShopProductCategory;
+type FilterValue = "all" | ShopAudience;
 
-export default function ShopGrid({
-  products,
-  categories,
-}: {
-  products: ShopProduct[];
-  categories: ShopProductCategory[];
-}) {
+/**
+ * Product grid of /shop with the audience filter. Filtering happens in the
+ * browser, without a page load. A filter with no product on sale isn't
+ * shown.
+ */
+export default function ShopGrid({ products }: { products: ShopProduct[] }) {
   const t = useTranslations("shop");
-  const tc = useTranslations("productCard");
+  const tt = useTranslations("productTypes");
   const tp = useTranslations("products");
-  const locale = useLocale();
-  const [activeCategory, setActiveCategory] = useState<FilterValue>("all");
+  const [active, setActive] = useState<FilterValue>("all");
 
-  const presentCategoryIds = new Set(products.map((p) => p.category));
-  const presentCategories = categories.filter((c) => presentCategoryIds.has(c));
-
+  const present = SHOP_AUDIENCES.filter((audience) =>
+    products.some((p) => p.audience === audience),
+  );
+  const filters: FilterValue[] = ["all", ...present];
   const filtered =
-    activeCategory === "all"
-      ? products
-      : products.filter((p) => p.category === activeCategory);
-
-  const filters: FilterValue[] = ["all", ...presentCategories];
+    active === "all" ? products : products.filter((p) => p.audience === active);
 
   return (
     <>
-      {presentCategories.length > 1 && (
-        <div className="mb-8 flex flex-wrap gap-x-7 gap-y-1 border-b border-border">
+      {present.length > 1 && (
+        <div
+          role="group"
+          aria-label={t("filterLabel")}
+          className="mb-10 flex flex-wrap gap-2.5"
+        >
           {filters.map((value) => (
             <button
               key={value}
               type="button"
-              aria-pressed={activeCategory === value}
-              onClick={() => setActiveCategory(value)}
-              className={`min-h-11 cursor-pointer text-[15px] font-bold underline-offset-[8px] ${
-                activeCategory === value
-                  ? "underline decoration-brand decoration-[3px]"
-                  : "decoration-1 hover:underline"
+              aria-pressed={active === value}
+              onClick={() => setActive(value)}
+              className={`min-h-11 cursor-pointer border-2 border-ink px-4 label-mono font-bold ${
+                active === value
+                  ? "bg-ink text-white"
+                  : "bg-white text-ink hover:bg-brand"
               }`}
             >
-              {value === "all" ? t("all") : t(`categories.${value}`)}
+              {value === "all" ? t("all") : t(`audience.${value}`)}
             </button>
           ))}
         </div>
       )}
 
-      <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-3">
-        {filtered.map((product) => {
-          const regular = bundleRegularPrice(product);
-          const saving = bundleSaving(product);
-          const inside = productInside(product);
-          // Only the lines that are filled in (src/lib/shopProducts.ts).
-          const insideLines = [
-            inside.pages !== null && tc("pages", { count: inside.pages }),
-            inside.drawings !== null &&
-              tc("drawings", { count: inside.drawings }),
-            inside.cutLists !== null &&
-              tc("cutLists", { count: inside.cutLists }),
-          ].filter((line): line is string => !!line);
-
-          return (
-            <div
-              key={product.id}
-              className="mx-auto flex w-full max-w-[280px] flex-col gap-2"
+      <ul className="grid grid-cols-1 gap-x-8 gap-y-12 sm:grid-cols-2 nav:grid-cols-3">
+        {filtered.map((product) => (
+          <li key={product.id} className="flex flex-col">
+            <Link
+              href={`/shop/${product.id}`}
+              className="group flex flex-col text-ink hover:text-ink"
             >
-              <Link href={`/shop/${product.id}`} className="group block">
-                <div className="relative mb-2 aspect-[2/3] overflow-hidden">
-                  <ProductThumbnail product={product} sizes="280px" />
-                  {saving !== null && (
-                    <span className="absolute left-2.5 top-2.5 bg-brand px-2.5 py-1 text-[13px] font-semibold text-ink">
-                      {tc("save", { amount: saving })}
-                    </span>
-                  )}
-                </div>
-                <div className="text-[17px] font-bold leading-snug text-ink group-hover:underline">
-                  {product.title}
-                </div>
-              </Link>
-              <p className="text-[14px] leading-[1.45]">
-                {tp(`${product.id}.short`)}
-              </p>
-              {insideLines.length > 0 && (
-                <div className="text-[13px] leading-[1.45] text-ink-muted">
-                  <div className="font-semibold text-ink">{tc("inside")}</div>
-                  <ul>
-                    {insideLines.map((line) => (
-                      <li key={line}>{line}</li>
-                    ))}
-                  </ul>
-                </div>
-              )}
-              <div className="text-[12px] text-ink-muted">
-                {tc("format")}
+              <ProductCover
+                product={product}
+                sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 400px"
+              />
+              <span className="mt-4 label-mono text-ink-muted">
+                {tt(product.type)} · {t(`audience.${product.audience}`)}
+              </span>
+              <span className="mt-1.5 font-display text-[22px] leading-[1.2] underline-offset-4 group-hover:underline">
+                {product.title}
+              </span>
+            </Link>
+            <p className="mt-2 text-[16px] leading-[1.5] text-ink-soft">
+              {tp(`${product.id}.short`)}
+            </p>
+            <div className="mt-auto pt-5">
+              <div className="flex items-center justify-between gap-4 border-t border-ink pt-4">
+                <ProductPrice product={product} />
+                <BuyButton
+                  productId={product.id}
+                  productTitle={product.title}
+                />
               </div>
-              <div className="mt-auto flex flex-wrap items-baseline gap-x-2 pt-1 text-[15px] font-semibold text-ink">
-                <span>{formatPrice(locale, product.priceEur)}</span>
-                {saving !== null && regular !== null && (
-                  <s
-                    className="font-normal text-ink-muted"
-                    aria-label={tc("regularPrice", {
-                      price: formatPrice(locale, regular),
-                    })}
-                  >
-                    {formatPrice(locale, regular)}
-                  </s>
-                )}
-              </div>
-              <AddToCartButton productId={product.id} compact />
             </div>
-          );
-        })}
-      </div>
+          </li>
+        ))}
+      </ul>
     </>
   );
 }

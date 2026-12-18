@@ -473,22 +473,24 @@
     "followBuild": "Suivre la fabrication"
   },
   "shop": {
-    "title": "Plans et guides",
-    "text": "Plans, fiches de débit et ebooks tirés de vrais chantiers, pas dessinés derrière un bureau.",
-    "note": "Tous les plans et ebooks sont des PDF en anglais. D’autres langues arrivent.",
+    "title": "Boutique",
+    "text": "Plans, ebooks et cours. Numériques, envoyés à ton e-mail juste après le paiement. Les PDF sont en anglais.",
     "all": "Tout",
-    "categories": {
-      "ebooks": "Ebooks",
-      "plans": "Plans",
-      "bundles": "Packs"
-    },
     "addToCart": "Ajouter au panier",
     "inCartRemove": "Dans le panier · Retirer",
     "placeholder": {
       "plan": "aperçu du plan",
       "ebook": "couverture de l’ebook",
       "bundle": "couverture du pack"
-    }
+    },
+    "filterLabel": "Filtrer les produits",
+    "audience": {
+      "home": "Pour bricoler chez soi",
+      "shop": "Pour les artisans",
+      "ai": "IA"
+    },
+    "buy": "Acheter",
+    "buyAria": "Acheter {product}"
   },
   "product": {
     "back": "← Retour à la boutique",
