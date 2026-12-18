@@ -1,4 +1,5 @@
 import "server-only";
+import { connection } from "next/server";
 import { AI_PRESALE } from "@/config/aiPresale";
 import { stripeMode } from "@/lib/offers";
 import { createAdminClient } from "@/lib/supabase/admin";
@@ -79,6 +80,19 @@ export async function getAiPresale(now: Date = new Date()): Promise<AiPresale> {
     sold,
     left: AI_PRESALE.seats - sold,
   };
+}
+
+/**
+ * The pre-sale state for a page that only mentions the offer (homepage,
+ * /shop, /ai). With the pre-sale switched off in the config the page stays
+ * static and the database isn't asked. Switched on, the page is rendered
+ * per request, because the offer must disappear the moment it ends or
+ * sells out.
+ */
+export async function getAiPresaleForPage(): Promise<AiPresale> {
+  if (!AI_PRESALE.enabled) return { active: false, reason: "disabled" };
+  await connection();
+  return getAiPresale();
 }
 
 /** What /admin/leads shows about the pre-sale. */

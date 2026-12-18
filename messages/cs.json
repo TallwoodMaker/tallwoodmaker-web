@@ -165,9 +165,49 @@
   },
   "home": {
     "hero": {
-      "title": "Od prvního řezu po <mark>vlastní dílnu.</mark>",
-      "text": "Truhlařina od A do Z, natáčená na skutečných zakázkách v dílně o rozloze 900 m². Ať stavíš doma, nebo zakládáš vlastní dílnu, ukážu ti každý krok, každý nástroj a každou chybu.",
+      "label": "{years} let truhlářem z povolání",
+      "title": "Nauč se vyrábět nábytek od truhláře z praxe.",
+      "text": "Plány, kurzy a nástroje z {years} let výroby kuchyní, skříní a celých interiérů na míru. Vyber si, kde právě jsi.",
+      "ctaHome": "Stavím doma",
+      "ctaShop": "Mám dílnu",
       "photoAlt": "Tom u formátovací pily v dílně při skutečné zakázce"
+    },
+    "paths": {
+      "home": {
+        "title": "Bez dílny. Bez velkých strojů.",
+        "text": "Postav si vlastní kuchyň nebo skříň z desek nařezaných na míru. Ukážu ti, jak ji navrhnout, objednat a složit.",
+        "cta": "Začni doma"
+      },
+      "shop": {
+        "title": "Děláš placené zakázky.",
+        "text": "Naceň zakázku tak, aby ti zbyly peníze, plánuj nářezy rychleji a papírování nech na AI.",
+        "cta": "Veď dílnu lépe"
+      }
+    },
+    "ai": {
+      "text": "Kurz pro truhláře: zaměření u zákazníka, cenové nabídky, dílenské výkresy a propagace, s pomocí AI. AI počítá. Ty to zkontroluješ a ručíš za to.",
+      "presaleLine": "Cena pro zakládající členy {price} · {seats} míst · do {date}",
+      "cta": "Zobrazit kurz"
+    },
+    "lead": {
+      "label": "PDF zdarma",
+      "title": "10 nástrojů, které bych si koupil znovu.",
+      "text": "Kdybych dnes začínal znovu, tohle je všechno, co bych si koupil jako první.",
+      "submit": "Pošli mi seznam"
+    },
+    "shop": {
+      "title": "Z obchodu",
+      "seeAll": "Všechny plány a e-knihy"
+    },
+    "about": {
+      "title": "Jsem Tom. 207 cm, odtud ten název.",
+      "text": "Už {years} let vyrábím kuchyně, nábytek a celé interiéry pro zákazníky na Slovensku. Teď tu práci natáčím a učím, co umím. Všechno tady vychází ze skutečných zakázek.",
+      "cta": "Více o mně",
+      "portraitAlt": "Portrét Toma v dílně s pilovým kotoučem v ruce",
+      "p1": "Už 15 let stavím pro klienty kuchyně, skříně a celé interiéry. Všechno, co natáčím, je skutečná zakázka, ne kulisa. Sdílím to, co mi trvalo roky se naučit, plány, čísla i chyby, abys je mohl přeskočit.",
+      "p2": "Ať stavíš svou první kuchyň doma, nebo svou první dílnu, začni tady.",
+      "homeCta": "Stavím doma",
+      "shopCta": "Zakládám dílnu"
     },
     "proof": {
       "label": "V číslech",
@@ -180,70 +220,6 @@
       "workedWith": "Spolupracoval jsem s",
       "asOf": "Stav: {date}",
       "monthlyViewsOn": "zhlédnutí měsíčně na {platform}"
-    },
-    "why": {
-      "title": "Většina videí ti ukáže výsledek. Já ti ukážu rozhodnutí.",
-      "text": "Věci, které se člověk učí roky a jejichž špatné rozhodnutí stojí peníze.",
-      "items": {
-        "board": {
-          "title": "Jakou desku koupit",
-          "text": "Dřevotříska, MDF nebo překližka, a kde na tom opravdu záleží."
-        },
-        "order": {
-          "title": "Kolik objednat",
-          "text": "Řezné plány, po kterých zbydou odřezky, ne díry v rozpočtu."
-        },
-        "walls": {
-          "title": "Křivé zdi",
-          "text": "Jak pověsit skříňky rovně, když v místnosti nic rovné není."
-        },
-        "charge": {
-          "title": "Kolik si účtovat",
-          "text": "Nacenit zakázku tak, aby se zaplatilo kování i tvoje hodiny."
-        }
-      }
-    },
-    "paths": {
-      "title": "Dvě cesty. Vyber si tu svou.",
-      "home": {
-        "title": "Na vlastní kuchyň nepotřebuješ dílnu.",
-        "points": [
-          "Jasný plán od zaměření po poslední dvířka",
-          "Přesný seznam desek a kování k objednání",
-          "Výsledek, jako by ho stavěl profík"
-        ],
-        "cta": "Začít cestu „Stavím doma“"
-      },
-      "shop": {
-        "title": "Postav dílnu, která vydělává, ne takovou, co ti sežere večery.",
-        "points": [
-          "Víš přesně, kolik si účtovat",
-          "Kupuješ jen stroje, které se samy zaplatí",
-          "Zakázku naplánuješ za pár minut, ne za celý večer"
-        ],
-        "cta": "Začít cestu „Vlastní dílna“"
-      }
-    },
-    "lead": {
-      "title": "10 základních nástrojů, které bych si dnes koupil znovu.",
-      "text": "Žádné hádání, žádné nástroje, které nikdy nepoužiješ. Přímo do tvé schránky.",
-      "submit": "Pošli mi seznam"
-    },
-    "plans": {
-      "title": "Plány ze skutečných zakázek, ne nakreslené od stolu.",
-      "seeAll": "Všechny plány",
-      "note": "Všechny plány a e-knihy jsou PDF v angličtině. Další jazyky připravuju."
-    },
-    "realJobs": {
-      "title": "Postavené pro klienty. Teď v tvých rukou jako plány."
-    },
-    "about": {
-      "title": "Ahoj, jsem Tom.",
-      "p1": "Už 15 let stavím pro klienty kuchyně, skříně a celé interiéry. Všechno, co natáčím, je skutečná zakázka, ne kulisa. Sdílím to, co mi trvalo roky se naučit, plány, čísla i chyby, abys je mohl přeskočit.",
-      "p2": "Ať stavíš svou první kuchyň doma, nebo svou první dílnu, začni tady.",
-      "homeCta": "Stavím doma",
-      "shopCta": "Zakládám dílnu",
-      "portraitAlt": "Portrét Toma v dílně s pilovým kotoučem v ruce"
     },
     "coming": {
       "title": "Chystám na rok 2027"
@@ -956,7 +932,7 @@
   },
   "ai": {
     "name": "AI pro truhláře",
-    "title": "Ušetři s AI hodiny na každé zakázce",
+    "title": "Skutečná dílna. Skutečná AI.",
     "sub": "Cenové nabídky, nářezové plány a vizualizace pro zákazníky během pár minut. Praktický kurz od truhláře s 15 lety v oboru. Přístup ke kurzu nejpozději {deliveryBy}.",
     "thanks": {
       "metaTitle": "Podívej se do e-mailu",

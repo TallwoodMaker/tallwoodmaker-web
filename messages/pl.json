@@ -165,9 +165,49 @@
   },
   "home": {
     "hero": {
-      "title": "Od pierwszego cięcia do <mark>własnego warsztatu.</mark>",
-      "text": "Stolarstwo od A do Z, nagrywane przy prawdziwych zleceniach w warsztacie 900 m². Czy budujesz w domu, czy zakładasz własny warsztat, pokazuję ci każdy krok, każde narzędzie i każdy błąd.",
+      "label": "{years} lat w zawodzie stolarza",
+      "title": "Naucz się robić meble od stolarza, który robi je na co dzień.",
+      "text": "Plany, kursy i narzędzia z {years} lat robienia kuchni, szaf i całych wnętrz na wymiar. Wybierz, gdzie jesteś.",
+      "ctaHome": "Buduję w domu",
+      "ctaShop": "Mam warsztat",
       "photoAlt": "Tom przy pile panelowej w warsztacie, przy prawdziwym zleceniu"
+    },
+    "paths": {
+      "home": {
+        "title": "Bez warsztatu. Bez dużych maszyn.",
+        "text": "Zrób własną kuchnię albo szafę z płyt dociętych na wymiar. Pokażę ci, jak ją zaprojektować, zamówić i złożyć.",
+        "cta": "Zacznij w domu"
+      },
+      "shop": {
+        "title": "Robisz płatne zlecenia.",
+        "text": "Wyceń zlecenie tak, żeby zostały pieniądze, szybciej planuj rozkrój i zostaw papierologię AI.",
+        "cta": "Prowadź warsztat lepiej"
+      }
+    },
+    "ai": {
+      "text": "Kurs dla stolarzy: pomiary u klienta, wyceny, rysunki warsztatowe i promocja, zrobione z AI. AI liczy. Ty sprawdzasz i bierzesz za to odpowiedzialność.",
+      "presaleLine": "Cena dla założycieli {price} · {seats} miejsc · do {date}",
+      "cta": "Zobacz kurs"
+    },
+    "lead": {
+      "label": "Darmowy PDF",
+      "title": "10 narzędzi, które kupiłbym jeszcze raz.",
+      "text": "Gdybym zaczynał dziś od nowa, to wszystko, co kupiłbym na początek.",
+      "submit": "Wyślij mi listę"
+    },
+    "shop": {
+      "title": "Ze sklepu",
+      "seeAll": "Wszystkie plany i ebooki"
+    },
+    "about": {
+      "title": "Jestem Tom. 207 cm, stąd nazwa.",
+      "text": "Od {years} lat robię kuchnie, meble i całe wnętrza dla klientów na Słowacji. Teraz filmuję tę pracę i uczę tego, co umiem. Wszystko tutaj pochodzi z prawdziwych zleceń.",
+      "cta": "Więcej o mnie",
+      "portraitAlt": "Portret Toma w warsztacie, z tarczą piły w rękach",
+      "p1": "Od 15 lat robię dla klientów kuchnie, szafy i całe wnętrza. Wszystko, co nagrywam, to prawdziwe zlecenia, a nie scenografia. Dzielę się tym, czego uczyłem się latami: planami, liczbami i błędami, żebyś ty mógł je ominąć.",
+      "p2": "Czy budujesz pierwszą kuchnię w domu, czy zakładasz pierwszy warsztat, zacznij tutaj.",
+      "homeCta": "Buduję w domu",
+      "shopCta": "Zakładam warsztat"
     },
     "proof": {
       "label": "W liczbach",
@@ -180,70 +220,6 @@
       "workedWith": "Współpracowałem z",
       "asOf": "Stan: {date}",
       "monthlyViewsOn": "wyświetleń miesięcznie na {platform}"
-    },
-    "why": {
-      "title": "Większość filmów pokazuje efekt. Ja pokazuję decyzje.",
-      "text": "To, czego uczysz się latami i co kosztuje, kiedy zrobisz to źle.",
-      "items": {
-        "board": {
-          "title": "Jaką płytę kupić",
-          "text": "Płyta wiórowa, MDF czy sklejka, i gdzie to naprawdę ma znaczenie."
-        },
-        "order": {
-          "title": "Ile zamówić",
-          "text": "Listy formatek, po których zostają odpady, a nie braki."
-        },
-        "walls": {
-          "title": "Krzywe ściany",
-          "text": "Szafki wiszą w poziomie, nawet gdy nic w pomieszczeniu nie jest proste."
-        },
-        "charge": {
-          "title": "Ile liczyć za robotę",
-          "text": "Wycena zlecenia, w której okucia i twoje godziny są opłacone."
-        }
-      }
-    },
-    "paths": {
-      "title": "Dwie ścieżki. Wybierz swoją.",
-      "home": {
-        "title": "Do zbudowania własnej kuchni nie potrzebujesz warsztatu.",
-        "points": [
-          "Jasny plan, od pomiarów do ostatnich drzwiczek",
-          "Dokładna lista płyt i okuć do zamówienia",
-          "Efekt, jakby zrobił to fachowiec"
-        ],
-        "cta": "Zacznij ścieżkę domową"
-      },
-      "shop": {
-        "title": "Zbuduj warsztat, który zarabia, a nie taki, który zjada ci wieczory.",
-        "points": [
-          "Wiesz dokładnie, ile liczyć za robotę",
-          "Kupujesz tylko maszyny, które się zwracają",
-          "Planujesz zlecenie w kilka minut, a nie cały wieczór"
-        ],
-        "cta": "Zacznij ścieżkę warsztatową"
-      }
-    },
-    "lead": {
-      "title": "Lista 10 narzędzi na start, które kupiłbym dziś jeszcze raz.",
-      "text": "Bez zgadywania i bez narzędzi, których nigdy nie użyjesz. Prosto na twoją skrzynkę.",
-      "submit": "Wyślij mi listę"
-    },
-    "plans": {
-      "title": "Plany z prawdziwych zleceń, a nie rysowane zza biurka.",
-      "seeAll": "Zobacz wszystkie plany",
-      "note": "Wszystkie plany i ebooki to pliki PDF po angielsku. Kolejne języki są w drodze."
-    },
-    "realJobs": {
-      "title": "Zrobione dla klientów. Teraz masz je jako plany."
-    },
-    "about": {
-      "title": "Cześć, jestem Tom.",
-      "p1": "Od 15 lat robię dla klientów kuchnie, szafy i całe wnętrza. Wszystko, co nagrywam, to prawdziwe zlecenia, a nie scenografia. Dzielę się tym, czego uczyłem się latami: planami, liczbami i błędami, żebyś ty mógł je ominąć.",
-      "p2": "Czy budujesz pierwszą kuchnię w domu, czy zakładasz pierwszy warsztat, zacznij tutaj.",
-      "homeCta": "Buduję w domu",
-      "shopCta": "Zakładam warsztat",
-      "portraitAlt": "Portret Toma w warsztacie, z tarczą piły w rękach"
     },
     "coming": {
       "title": "Już w 2027"
@@ -956,7 +932,7 @@
   },
   "ai": {
     "name": "AI dla stolarzy",
-    "title": "Oszczędzaj godziny na każdym zleceniu dzięki AI",
+    "title": "Prawdziwy warsztat. Prawdziwe AI.",
     "sub": "Wyceny, listy rozkroju i wizualizacje dla klientów w kilka minut. Praktyczny kurs od stolarza z 15-letnim stażem w zawodzie. Dostęp do kursu najpóźniej {deliveryBy}.",
     "thanks": {
       "metaTitle": "Sprawdź skrzynkę",

@@ -165,9 +165,49 @@
   },
   "home": {
     "hero": {
-      "title": "De ta première coupe à ton <mark>propre atelier.</mark>",
-      "text": "La menuiserie de A à Z, filmée sur de vrais chantiers dans un atelier de 900 m². Que tu fabriques chez toi ou que tu montes ton propre atelier, je te montre chaque étape, chaque outil et chaque erreur.",
+      "label": "{years} ans de métier comme menuisier",
+      "title": "Apprends à fabriquer des meubles avec un menuisier en activité.",
+      "text": "Des plans, des cours et des outils tirés de {years} ans de cuisines, de dressings et d’intérieurs complets sur mesure. Choisis où tu en es.",
+      "ctaHome": "Je fabrique chez moi",
+      "ctaShop": "J’ai un atelier",
       "photoAlt": "Tom à la scie à panneaux dans l’atelier, sur un vrai chantier"
+    },
+    "paths": {
+      "home": {
+        "title": "Pas d’atelier. Pas de grosses machines.",
+        "text": "Fabrique ta cuisine ou ton dressing avec des panneaux découpés sur mesure. Je te montre comment concevoir, commander et assembler.",
+        "cta": "Commencer chez soi"
+      },
+      "shop": {
+        "title": "Tu prends des chantiers payés.",
+        "text": "Chiffre un chantier pour qu’il te reste de l’argent, planifie tes découpes plus vite et laisse la paperasse à l’IA.",
+        "cta": "Mieux gérer ton atelier"
+      }
+    },
+    "ai": {
+      "text": "Un cours pour menuisiers : relevés sur chantier, devis, plans d’atelier et promotion, faits avec l’IA. L’IA fait les calculs. Tu vérifies et tu en réponds.",
+      "presaleLine": "Prix fondateur {price} · {seats} places · jusqu’au {date}",
+      "cta": "Voir le cours"
+    },
+    "lead": {
+      "label": "PDF gratuit",
+      "title": "10 outils que je rachèterais.",
+      "text": "Si je recommençais aujourd’hui, c’est tout ce que j’achèterais en premier.",
+      "submit": "Envoie-moi la liste"
+    },
+    "shop": {
+      "title": "De la boutique",
+      "seeAll": "Tous les plans et ebooks"
+    },
+    "about": {
+      "title": "Je suis Tom. 207 cm, d’où le nom.",
+      "text": "Depuis {years} ans, je fabrique des cuisines, des meubles et des intérieurs complets pour des clients en Slovaquie. Aujourd’hui je filme ce travail et j’enseigne ce que je sais. Tout ce qui est ici vient de vrais chantiers.",
+      "cta": "En savoir plus sur moi",
+      "portraitAlt": "Portrait de Tom dans l’atelier, une lame de scie à la main",
+      "p1": "Depuis 15 ans, je fabrique des cuisines, des dressings et des agencements complets pour des clients. Tout ce que je filme est un vrai chantier, pas un décor. Je partage ce qui m’a pris des années à apprendre, les plans, les chiffres et les erreurs, pour que tu puisses les éviter.",
+      "p2": "Que tu fabriques ta première cuisine chez toi ou que tu montes ton premier atelier, commence ici.",
+      "homeCta": "Je fabrique chez moi",
+      "shopCta": "Je monte mon atelier"
     },
     "proof": {
       "label": "En chiffres",
@@ -180,70 +220,6 @@
       "workedWith": "Ils m’ont fait confiance",
       "asOf": "Mise à jour : {date}",
       "monthlyViewsOn": "vues par mois sur {platform}"
-    },
-    "why": {
-      "title": "La plupart des vidéos te montrent le résultat. Moi, je te montre les décisions.",
-      "text": "Ce qui prend des années à apprendre et coûte cher quand on se trompe.",
-      "items": {
-        "board": {
-          "title": "Quel panneau acheter",
-          "text": "Aggloméré, MDF ou contreplaqué, et là où ça compte vraiment."
-        },
-        "order": {
-          "title": "Combien commander",
-          "text": "Des fiches de débit qui laissent des chutes, pas des manques."
-        },
-        "walls": {
-          "title": "Murs de travers",
-          "text": "Poser des meubles de niveau quand rien dans la pièce ne l’est."
-        },
-        "charge": {
-          "title": "Combien facturer",
-          "text": "Chiffrer un chantier pour que la quincaillerie et tes heures soient payées."
-        }
-      }
-    },
-    "paths": {
-      "title": "Deux parcours. Choisis le tien.",
-      "home": {
-        "title": "Pas besoin d’atelier pour fabriquer ta propre cuisine.",
-        "points": [
-          "Un plan clair, de la prise de mesures à la dernière porte",
-          "La liste exacte des panneaux et de la quincaillerie à commander",
-          "Un résultat qui a l’air fait par un pro"
-        ],
-        "cta": "Commencer le parcours maison"
-      },
-      "shop": {
-        "title": "Monte un atelier rentable, pas un atelier qui te mange tes soirées.",
-        "points": [
-          "Savoir exactement combien facturer",
-          "N’acheter que les machines qui se rentabilisent",
-          "Préparer un chantier en quelques minutes, pas en une soirée entière"
-        ],
-        "cta": "Commencer le parcours atelier"
-      }
-    },
-    "lead": {
-      "title": "Les 10 outils pour débuter que je rachèterais aujourd’hui.",
-      "text": "Pas de devinettes, pas d’outils qui ne te serviront jamais. Directement dans ta boîte mail.",
-      "submit": "Envoie-moi la liste"
-    },
-    "plans": {
-      "title": "Des plans tirés de vrais chantiers, pas dessinés derrière un bureau.",
-      "seeAll": "Voir tous les plans",
-      "note": "Tous les plans et ebooks sont des PDF en anglais. D’autres langues arrivent."
-    },
-    "realJobs": {
-      "title": "Fabriqué pour des clients. Maintenant entre tes mains sous forme de plans."
-    },
-    "about": {
-      "title": "Salut, moi c’est Tom.",
-      "p1": "Depuis 15 ans, je fabrique des cuisines, des dressings et des agencements complets pour des clients. Tout ce que je filme est un vrai chantier, pas un décor. Je partage ce qui m’a pris des années à apprendre, les plans, les chiffres et les erreurs, pour que tu puisses les éviter.",
-      "p2": "Que tu fabriques ta première cuisine chez toi ou que tu montes ton premier atelier, commence ici.",
-      "homeCta": "Je fabrique chez moi",
-      "shopCta": "Je monte mon atelier",
-      "portraitAlt": "Portrait de Tom dans l’atelier, une lame de scie à la main"
     },
     "coming": {
       "title": "À venir en 2027"
@@ -956,7 +932,7 @@
   },
   "ai": {
     "name": "L’IA pour les menuisiers",
-    "title": "Gagne des heures sur chaque chantier grâce à l’IA",
+    "title": "Vrai atelier. Vraie IA.",
     "sub": "Devis, listes de débit et visuels pour les clients en quelques minutes. Un cours pratique par un menuisier qui a 15 ans de métier. Accès au cours au plus tard le {deliveryBy}.",
     "thanks": {
       "metaTitle": "Regarde ta boîte mail",

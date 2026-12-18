@@ -2,40 +2,22 @@ import Image from "next/image";
 import { useLocale, useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { formatPrice } from "@/lib/format";
-import {
-  bundleRegularPrice,
-  bundleSaving,
-  type ShopProduct,
-} from "@/lib/shopProducts";
+import { bundleRegularPrice, type ShopProduct } from "@/lib/shopProducts";
 
-/** Small "PDF in English" note shown on product cards outside English. */
-export function PdfInEnglishNote({ className = "" }: { className?: string }) {
-  const locale = useLocale();
-  const t = useTranslations("productCard");
-  if (locale === "en") return null;
-  return (
-    <span
-      className={`inline-flex items-center gap-1.5 text-[12px] text-ink-muted ${className}`}
-    >
-      <span aria-hidden="true">EN</span>
-      {t("pdfInEnglish")}
-    </span>
-  );
-}
-
-function Price({ product }: { product: ShopProduct }) {
+/** Price of a product; a bundle also shows what its parts cost one by one. */
+export function ProductPrice({ product }: { product: ShopProduct }) {
   const locale = useLocale();
   const t = useTranslations("productCard");
   const regular = bundleRegularPrice(product);
 
   return (
-    <span className="text-[17px] font-semibold">
+    <span className="text-[18px] font-extrabold">
       {formatPrice(locale, product.priceEur)}
       {regular !== null && regular > product.priceEur && (
         <>
           {" "}
           <s
-            className="font-normal text-ink-muted"
+            className="text-[15px] font-normal text-ink-muted"
             aria-label={t("regularPrice", {
               price: formatPrice(locale, regular),
             })}
@@ -48,55 +30,62 @@ function Price({ product }: { product: ShopProduct }) {
   );
 }
 
-/** Homepage "Plans & guides" card: cover, product type, name, short copy, price. */
-export function FeaturedProductCard({ product }: { product: ShopProduct }) {
-  const t = useTranslations();
-  const saving = bundleSaving(product);
-
+/** Cover of a product in a 4:3 frame; a plain grey area without one. */
+export function ProductCover({
+  product,
+  sizes,
+}: {
+  product: ShopProduct;
+  sizes: string;
+}) {
   return (
-    <Link
-      href={`/shop/${product.id}`}
-      className="group flex flex-col gap-3.5 text-ink hover:text-ink"
-    >
-      <div className="relative aspect-[4/3] overflow-hidden bg-sand">
-        {product.imageUrl && (
-          <Image
-            src={product.imageUrl}
-            alt=""
-            fill
-            sizes="(max-width: 768px) 100vw, 400px"
-            className="object-contain p-4"
-          />
-        )}
-        {saving !== null && (
-          <span className="absolute left-3 top-3 bg-brand px-2.5 py-1 text-[13px] font-semibold text-ink">
-            {t("productCard.save", { amount: saving })}
-          </span>
-        )}
-      </div>
-      <span className="text-[13px] text-ink-muted">
-        {t(`productTypes.${product.type}`)}
-      </span>
-      <span className="font-display text-[22px] font-bold group-hover:underline">
-        {product.title}
-      </span>
-      <span className="text-[15px]">
-        {t(`products.${product.id}.short`)}
-      </span>
-      <Price product={product} />
-      <PdfInEnglishNote />
-    </Link>
+    <div className="relative aspect-[4/3] overflow-hidden bg-sand">
+      {product.imageUrl && (
+        <Image
+          src={product.imageUrl}
+          alt=""
+          fill
+          sizes={sizes}
+          className="object-contain p-5"
+        />
+      )}
+    </div>
   );
 }
 
 /**
- * Text card used on the path pages. `featured` gets a black frame and a
- * yellow badge.
+ * Product on the homepage and the path pages: cover, type, name and price
+ * (all from src/lib/shopProducts.ts). The whole tile links to the product.
  */
+export function ProductTile({ product }: { product: ShopProduct }) {
+  const t = useTranslations("productTypes");
+
+  return (
+    <Link
+      href={`/shop/${product.id}`}
+      className="group flex flex-col text-ink hover:text-ink"
+    >
+      <ProductCover
+        product={product}
+        sizes="(max-width: 640px) 100vw, (max-width: 900px) 50vw, 400px"
+      />
+      <span className="mt-4 label-mono text-ink-muted">{t(product.type)}</span>
+      <span className="mt-1.5 font-display text-[22px] leading-[1.2] underline-offset-4 group-hover:underline">
+        {product.title}
+      </span>
+      <span className="mt-auto pt-4">
+        <span className="block border-t border-ink pt-3">
+          <ProductPrice product={product} />
+        </span>
+      </span>
+    </Link>
+  );
+}
+
+/** Text card of the old path pages. Removed once those pages are rebuilt. */
 export function PathProductCard({
   product,
   badge,
-  featured = false,
 }: {
   product: ShopProduct;
   badge?: string;
@@ -107,11 +96,7 @@ export function PathProductCard({
   return (
     <Link
       href={`/shop/${product.id}`}
-      className={`group flex flex-col gap-2.5 border bg-white p-6 text-ink ${
-        featured
-          ? "border-ink hover:text-ink"
-          : "border-border hover:border-ink hover:text-ink"
-      }`}
+      className="group flex flex-col gap-2.5 border border-border bg-white p-6 text-ink hover:text-ink"
     >
       {badge && (
         <span className="self-start bg-brand px-2.5 py-1 text-[12px] font-semibold text-ink">
@@ -121,12 +106,9 @@ export function PathProductCard({
       <span className="font-display text-[22px] font-bold underline underline-offset-4 group-hover:decoration-2">
         {product.title}
       </span>
-      <span className="text-[15px]">
-        {t(`${product.id}.short`)}
-      </span>
-      <span className="mt-auto flex flex-wrap items-center justify-between gap-2 pt-2">
-        <Price product={product} />
-        <PdfInEnglishNote />
+      <span className="text-[15px]">{t(`${product.id}.short`)}</span>
+      <span className="mt-auto pt-2">
+        <ProductPrice product={product} />
       </span>
     </Link>
   );

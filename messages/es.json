@@ -165,9 +165,49 @@
   },
   "home": {
     "hero": {
-      "title": "De tu primer corte a tu <mark>propio taller.</mark>",
-      "text": "Carpintería de la A a la Z, grabada en trabajos reales en un taller de 900 m². Tanto si construyes en casa como si estás montando tu propio taller, te enseño cada paso, cada herramienta y cada error.",
+      "label": "{years} años de carpintero profesional",
+      "title": "Aprende a hacer muebles con un carpintero en activo.",
+      "text": "Planos, cursos y herramientas de {years} años haciendo cocinas, armarios e interiores completos a medida. Elige dónde estás.",
+      "ctaHome": "Construyo en casa",
+      "ctaShop": "Tengo un taller",
       "photoAlt": "Tom en la seccionadora del taller, en un trabajo real"
+    },
+    "paths": {
+      "home": {
+        "title": "Sin taller. Sin grandes máquinas.",
+        "text": "Haz tu propia cocina o tu armario con tableros cortados a medida. Te enseño a diseñarlo, pedirlo y montarlo.",
+        "cta": "Empieza en casa"
+      },
+      "shop": {
+        "title": "Haces trabajos de pago.",
+        "text": "Pon precio a un trabajo de forma que te quede dinero, planifica los cortes más rápido y deja el papeleo a la IA.",
+        "cta": "Lleva mejor tu taller"
+      }
+    },
+    "ai": {
+      "text": "Un curso para carpinteros: mediciones en obra, presupuestos, planos de taller y promoción, hechos con IA. La IA hace los cálculos. Tú los revisas y respondes por ellos.",
+      "presaleLine": "Precio de fundador {price} · {seats} plazas · hasta el {date}",
+      "cta": "Ver el curso"
+    },
+    "lead": {
+      "label": "PDF gratis",
+      "title": "10 herramientas que volvería a comprar.",
+      "text": "Si empezara hoy de cero, esto es todo lo que compraría primero.",
+      "submit": "Envíame la lista"
+    },
+    "shop": {
+      "title": "De la tienda",
+      "seeAll": "Todos los planos y ebooks"
+    },
+    "about": {
+      "title": "Soy Tom. 207 cm, de ahí el nombre.",
+      "text": "Llevo {years} años haciendo cocinas, muebles e interiores completos para clientes en Eslovaquia. Ahora grabo el trabajo y enseño lo que sé. Todo lo que hay aquí sale de trabajos reales.",
+      "cta": "Más sobre mí",
+      "portraitAlt": "Retrato de Tom en el taller, sujetando un disco de sierra",
+      "p1": "Llevo 15 años haciendo cocinas, armarios e interiores completos para clientes. Todo lo que grabo es un trabajo real, no un decorado. Comparto lo que me costó años aprender, los planos, los números y los errores, para que tú te los ahorres.",
+      "p2": "Tanto si vas a hacer tu primera cocina en casa como tu primer taller, empieza aquí.",
+      "homeCta": "Construyo en casa",
+      "shopCta": "Estoy montando mi taller"
     },
     "proof": {
       "label": "En cifras",
@@ -180,70 +220,6 @@
       "workedWith": "He trabajado con",
       "asOf": "Datos de {date}",
       "monthlyViewsOn": "visualizaciones al mes en {platform}"
-    },
-    "why": {
-      "title": "La mayoría de vídeos te enseñan el resultado. Yo te enseño las decisiones.",
-      "text": "Lo que cuesta años aprender y dinero equivocarse.",
-      "items": {
-        "board": {
-          "title": "Qué tablero comprar",
-          "text": "Aglomerado, MDF o contrachapado, y dónde importa de verdad."
-        },
-        "order": {
-          "title": "Cuánto material pedir",
-          "text": "Listas de corte que dejan retales, no huecos."
-        },
-        "walls": {
-          "title": "Paredes torcidas",
-          "text": "Colgar muebles a nivel cuando nada en la habitación lo está."
-        },
-        "charge": {
-          "title": "Cuánto cobrar",
-          "text": "Presupuestar un trabajo para que los herrajes y tus horas queden pagados."
-        }
-      }
-    },
-    "paths": {
-      "title": "Dos caminos. Elige el tuyo.",
-      "home": {
-        "title": "No necesitas taller para hacerte tu propia cocina.",
-        "points": [
-          "Un plan claro, desde tomar medidas hasta la última puerta",
-          "La lista exacta de tableros y herrajes que hay que pedir",
-          "Un resultado que parece hecho por un profesional"
-        ],
-        "cta": "Empieza el camino de casa"
-      },
-      "shop": {
-        "title": "Monta un taller que sea rentable, no uno que se coma tus tardes.",
-        "points": [
-          "Sabe exactamente cuánto cobrar",
-          "Compra solo las máquinas que se pagan solas",
-          "Prepara un trabajo en minutos, no en una tarde entera"
-        ],
-        "cta": "Empieza el camino del taller"
-      }
-    },
-    "lead": {
-      "title": "La lista de 10 herramientas para empezar que volvería a comprar hoy.",
-      "text": "Sin adivinar, sin herramientas que nunca vas a usar. Directo a tu correo.",
-      "submit": "Envíame la lista"
-    },
-    "plans": {
-      "title": "Planos de trabajos reales, no dibujados en una oficina.",
-      "seeAll": "Ver todos los planos",
-      "note": "Todos los planos y ebooks son PDF en inglés. Pronto habrá más idiomas."
-    },
-    "realJobs": {
-      "title": "Hechos para clientes. Ahora en tus manos como planos."
-    },
-    "about": {
-      "title": "Hola, soy Tom.",
-      "p1": "Llevo 15 años haciendo cocinas, armarios e interiores completos para clientes. Todo lo que grabo es un trabajo real, no un decorado. Comparto lo que me costó años aprender, los planos, los números y los errores, para que tú te los ahorres.",
-      "p2": "Tanto si vas a hacer tu primera cocina en casa como tu primer taller, empieza aquí.",
-      "homeCta": "Construyo en casa",
-      "shopCta": "Estoy montando mi taller",
-      "portraitAlt": "Retrato de Tom en el taller, sujetando un disco de sierra"
     },
     "coming": {
       "title": "Llega en 2027"
@@ -956,7 +932,7 @@
   },
   "ai": {
     "name": "IA para carpinteros",
-    "title": "Ahorra horas en cada trabajo con IA",
+    "title": "Taller real. IA real.",
     "sub": "Presupuestos, listas de corte y visualizaciones para clientes en minutos. Un curso práctico de un carpintero con 15 años de oficio. Acceso al curso a más tardar el {deliveryBy}.",
     "thanks": {
       "metaTitle": "Revisa tu correo",

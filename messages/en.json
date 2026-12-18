@@ -165,9 +165,49 @@
   },
   "home": {
     "hero": {
-      "title": "From your first cut to your <mark>own workshop.</mark>",
-      "text": "Woodworking from A to Z, filmed on real jobs in a 900 m² shop. Whether you build at home or you're setting up your own workshop, I show you every step, every tool and every mistake.",
+      "label": "{years} years a pro woodworker",
+      "title": "Learn furniture making from a working carpenter.",
+      "text": "Plans, courses and tools from {years} years of custom kitchens, wardrobes and full interiors. Pick where you are.",
+      "ctaHome": "I build at home",
+      "ctaShop": "I own a shop",
       "photoAlt": "Tom at the panel saw in the workshop, on a real job"
+    },
+    "paths": {
+      "home": {
+        "title": "No shop. No big machines.",
+        "text": "Build your own kitchen or wardrobe from panels cut to size. I show you how to design it, order it and put it together.",
+        "cta": "Start at home"
+      },
+      "shop": {
+        "title": "You take paid jobs.",
+        "text": "Price a job so money is left over, plan your cuts faster and let AI do the paperwork.",
+        "cta": "Run a better shop"
+      }
+    },
+    "ai": {
+      "text": "A course for woodworkers: site measurements, quotes, shop drawings and promotion, done with AI. AI does the math. You check it and stand behind it.",
+      "presaleLine": "Founding price {price} · {seats} seats · until {date}",
+      "cta": "See the course"
+    },
+    "lead": {
+      "label": "Free PDF",
+      "title": "10 tools I'd buy again.",
+      "text": "If I started over today, this is all I would buy first.",
+      "submit": "Send me the list"
+    },
+    "shop": {
+      "title": "From the shop",
+      "seeAll": "All plans and e-books"
+    },
+    "about": {
+      "title": "I'm Tom. 207 cm, hence the name.",
+      "text": "For {years} years I have built kitchens, furniture and whole interiors for clients in Slovakia. Now I film the work and teach what I know. Everything here comes from real jobs.",
+      "cta": "More about me",
+      "portraitAlt": "Portrait of Tom in the workshop, holding a saw blade",
+      "p1": "I've built kitchens, wardrobes and full interiors for clients for 15 years. Everything I film is a real job, not a set. I share what took me years to learn, the plans, the numbers and the mistakes, so you can skip them.",
+      "p2": "Whether you're building your first kitchen at home or your first workshop, start here.",
+      "homeCta": "I build at home",
+      "shopCta": "I'm setting up my shop"
     },
     "proof": {
       "label": "In numbers",
@@ -180,70 +220,6 @@
       "workedWith": "Worked with",
       "asOf": "as of {date}",
       "monthlyViewsOn": "monthly views on {platform}"
-    },
-    "why": {
-      "title": "Most videos show you the result. I show you the decisions.",
-      "text": "The stuff that takes years to learn and costs money to get wrong.",
-      "items": {
-        "board": {
-          "title": "Which board to buy",
-          "text": "Chipboard, MDF or plywood, and where it actually matters."
-        },
-        "order": {
-          "title": "How much to order",
-          "text": "Cutting lists that leave offcuts, not gaps."
-        },
-        "walls": {
-          "title": "Crooked walls",
-          "text": "Hanging cabinets level when nothing in the room is."
-        },
-        "charge": {
-          "title": "What to charge",
-          "text": "Pricing a job so the hardware and your hours are paid."
-        }
-      }
-    },
-    "paths": {
-      "title": "Two paths. Pick yours.",
-      "home": {
-        "title": "You don't need a workshop to build your own kitchen.",
-        "points": [
-          "A clear plan, from measuring to the last door",
-          "The exact board and hardware list to order",
-          "A result that looks like a pro built it"
-        ],
-        "cta": "Start the home path"
-      },
-      "shop": {
-        "title": "Build a workshop that pays, not one that eats your evenings.",
-        "points": [
-          "Know exactly what to charge",
-          "Buy only the machines that pay for themselves",
-          "Plan a job in minutes, not a whole evening"
-        ],
-        "cta": "Start the shop path"
-      }
-    },
-    "lead": {
-      "title": "The 10-tool starter list I'd buy again today.",
-      "text": "No guesswork, no tools you'll never use. Straight to your inbox.",
-      "submit": "Send me the list"
-    },
-    "plans": {
-      "title": "Plans from real jobs, not drawn at a desk.",
-      "seeAll": "See all plans",
-      "note": "All plans and ebooks are PDFs in English. More languages are coming."
-    },
-    "realJobs": {
-      "title": "Built for clients. Now in your hands as plans."
-    },
-    "about": {
-      "title": "Hi, I'm Tom.",
-      "p1": "I've built kitchens, wardrobes and full interiors for clients for 15 years. Everything I film is a real job, not a set. I share what took me years to learn, the plans, the numbers and the mistakes, so you can skip them.",
-      "p2": "Whether you're building your first kitchen at home or your first workshop, start here.",
-      "homeCta": "I build at home",
-      "shopCta": "I'm setting up my shop",
-      "portraitAlt": "Portrait of Tom in the workshop, holding a saw blade"
     },
     "coming": {
       "title": "Coming in 2027"
@@ -956,7 +932,7 @@
   },
   "ai": {
     "name": "AI for Woodworkers",
-    "title": "Save hours on every job with AI",
+    "title": "Real shop. Real AI.",
     "sub": "Quotes, cut lists and client visualizations in minutes. A practical course from a woodworker with 15 years in the trade. Course access by {deliveryBy}.",
     "thanks": {
       "metaTitle": "Check your inbox",

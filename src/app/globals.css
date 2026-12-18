@@ -36,7 +36,7 @@
   --color-brand: #f2b705;
 
   /* The menu moves into the full-screen panel below this width. */
-  --breakpoint-nav: 900px;
+  --breakpoint-nav: 56.25rem; /* 900px, in rem so it sorts with sm/md/lg */
 }
 
 /* Site grid: content is at most 1240px wide, with 32px gutters (20px on a

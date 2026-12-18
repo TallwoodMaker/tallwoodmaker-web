@@ -27,6 +27,17 @@ export function formatLongDate(locale: string, iso: string): string {
   }).format(new Date(dateOnly ? `${iso}T12:00:00Z` : iso));
 }
 
+/** The same day in short form, e.g. "6 Jan 2027". */
+export function formatShortDate(locale: string, iso: string): string {
+  const dateOnly = /^\d{4}-\d{2}-\d{2}$/.test(iso);
+  return new Intl.DateTimeFormat(locale === "en" ? "en-GB" : locale, {
+    day: "numeric",
+    month: "short",
+    year: "numeric",
+    timeZone: dateOnly ? "UTC" : "Europe/Bratislava",
+  }).format(new Date(dateOnly ? `${iso}T12:00:00Z` : iso));
+}
+
 /**
  * Proof stat rounded *down* with a "+", same in every language:
  * 24317 → "24K+", 2_400_000 → "2M+". Never rounds up, so the number on

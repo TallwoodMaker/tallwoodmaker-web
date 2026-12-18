@@ -165,9 +165,49 @@
   },
   "home": {
     "hero": {
-      "title": "Do primeiro corte à tua <mark>própria oficina.</mark>",
-      "text": "Marcenaria de A a Z, filmada em trabalhos reais numa oficina de 900 m². Quer construas em casa, quer estejas a montar a tua oficina, mostro-te cada passo, cada ferramenta e cada erro.",
+      "label": "{years} anos como marceneiro profissional",
+      "title": "Aprende a fazer móveis com um marceneiro no ativo.",
+      "text": "Planos, cursos e ferramentas de {years} anos a fazer cozinhas, roupeiros e interiores completos por medida. Escolhe onde estás.",
+      "ctaHome": "Construo em casa",
+      "ctaShop": "Tenho uma oficina",
       "photoAlt": "Tom na seccionadora da oficina, num trabalho real"
+    },
+    "paths": {
+      "home": {
+        "title": "Sem oficina. Sem grandes máquinas.",
+        "text": "Faz a tua própria cozinha ou roupeiro com painéis cortados à medida. Mostro-te como desenhar, encomendar e montar.",
+        "cta": "Começa em casa"
+      },
+      "shop": {
+        "title": "Fazes trabalhos pagos.",
+        "text": "Põe preço num trabalho de forma a sobrar dinheiro, planeia os cortes mais depressa e deixa a papelada para a IA.",
+        "cta": "Gere melhor a tua oficina"
+      }
+    },
+    "ai": {
+      "text": "Um curso para marceneiros: medições em obra, orçamentos, desenhos de oficina e divulgação, feitos com IA. A IA faz as contas. Tu verificas e respondes por elas.",
+      "presaleLine": "Preço de fundador {price} · {seats} lugares · até {date}",
+      "cta": "Ver o curso"
+    },
+    "lead": {
+      "label": "PDF grátis",
+      "title": "10 ferramentas que voltaria a comprar.",
+      "text": "Se começasse hoje do zero, isto é tudo o que compraria primeiro.",
+      "submit": "Envia-me a lista"
+    },
+    "shop": {
+      "title": "Da loja",
+      "seeAll": "Todos os planos e ebooks"
+    },
+    "about": {
+      "title": "Sou o Tom. 207 cm, daí o nome.",
+      "text": "Há {years} anos que faço cozinhas, móveis e interiores completos para clientes na Eslováquia. Agora filmo o trabalho e ensino o que sei. Tudo o que está aqui vem de trabalhos reais.",
+      "cta": "Mais sobre mim",
+      "portraitAlt": "Retrato do Tom na oficina, a segurar uma lâmina de serra",
+      "p1": "Há 15 anos que faço cozinhas, roupeiros e interiores completos para clientes. Tudo o que filmo é um trabalho real, não um cenário. Partilho o que levei anos a aprender, os planos, os números e os erros, para que os possas evitar.",
+      "p2": "Quer estejas a construir a tua primeira cozinha em casa ou a tua primeira oficina, começa aqui.",
+      "homeCta": "Construo em casa",
+      "shopCta": "Estou a montar a minha oficina"
     },
     "proof": {
       "label": "Em números",
@@ -180,70 +220,6 @@
       "workedWith": "Trabalhei com",
       "asOf": "Dados de {date}",
       "monthlyViewsOn": "visualizações por mês no {platform}"
-    },
-    "why": {
-      "title": "A maioria dos vídeos mostra o resultado. Eu mostro as decisões.",
-      "text": "Aquilo que leva anos a aprender e custa dinheiro quando corre mal.",
-      "items": {
-        "board": {
-          "title": "Que placa comprar",
-          "text": "Aglomerado, MDF ou contraplacado, e onde isso faz mesmo diferença."
-        },
-        "order": {
-          "title": "Quanto encomendar",
-          "text": "Listas de corte que deixam sobras, não faltas."
-        },
-        "walls": {
-          "title": "Paredes tortas",
-          "text": "Pendurar armários nivelados quando nada na divisão está direito."
-        },
-        "charge": {
-          "title": "Quanto cobrar",
-          "text": "Orçamentar um trabalho para que as ferragens e as tuas horas fiquem pagas."
-        }
-      }
-    },
-    "paths": {
-      "title": "Dois caminhos. Escolhe o teu.",
-      "home": {
-        "title": "Não precisas de oficina para construir a tua cozinha.",
-        "points": [
-          "Um plano claro, da medição à última porta",
-          "A lista exata de placas e ferragens para encomendar",
-          "Um resultado que parece feito por um profissional"
-        ],
-        "cta": "Começar o caminho em casa"
-      },
-      "shop": {
-        "title": "Monta uma oficina que dá lucro, não uma que te come as noites.",
-        "points": [
-          "Saber exatamente quanto cobrar",
-          "Comprar só as máquinas que se pagam a si próprias",
-          "Planear um trabalho em minutos, não numa noite inteira"
-        ],
-        "cta": "Começar o caminho da oficina"
-      }
-    },
-    "lead": {
-      "title": "As 10 ferramentas para começar que eu voltaria a comprar hoje.",
-      "text": "Sem adivinhar, sem ferramentas que nunca vais usar. Direto para o teu email.",
-      "submit": "Envia-me a lista"
-    },
-    "plans": {
-      "title": "Planos de trabalhos reais, não desenhados numa secretária.",
-      "seeAll": "Ver todos os planos",
-      "note": "Todos os planos e ebooks são PDF em inglês. Mais idiomas a caminho."
-    },
-    "realJobs": {
-      "title": "Feitos para clientes. Agora nas tuas mãos como planos."
-    },
-    "about": {
-      "title": "Olá, sou o Tom.",
-      "p1": "Há 15 anos que faço cozinhas, roupeiros e interiores completos para clientes. Tudo o que filmo é um trabalho real, não um cenário. Partilho o que levei anos a aprender, os planos, os números e os erros, para que os possas evitar.",
-      "p2": "Quer estejas a construir a tua primeira cozinha em casa ou a tua primeira oficina, começa aqui.",
-      "homeCta": "Construo em casa",
-      "shopCta": "Estou a montar a minha oficina",
-      "portraitAlt": "Retrato do Tom na oficina, a segurar uma lâmina de serra"
     },
     "coming": {
       "title": "Chega em 2027"
@@ -956,7 +932,7 @@
   },
   "ai": {
     "name": "IA para marceneiros",
-    "title": "Poupa horas em cada trabalho com IA",
+    "title": "Oficina real. IA real.",
     "sub": "Orçamentos, listas de corte e visualizações para clientes em minutos. Um curso prático de um marceneiro com 15 anos de ofício. Acesso ao curso até {deliveryBy}.",
     "thanks": {
       "metaTitle": "Vê a tua caixa de entrada",

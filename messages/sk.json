@@ -165,9 +165,49 @@
   },
   "home": {
     "hero": {
-      "title": "Od prvého rezu po <mark>vlastnú dielňu.</mark>",
-      "text": "Stolárčina od A po Z, natáčaná na skutočných zákazkách v 900 m² dielni. Či robíš doma, alebo si zariaďuješ vlastnú dielňu, ukážem ti každý krok, každý nástroj a každú chybu.",
+      "label": "{years} rokov stolárom z povolania",
+      "title": "Nauč sa vyrábať nábytok od stolára z praxe.",
+      "text": "Plány, kurzy a nástroje z {years} rokov výroby kuchýň, skríň a celých interiérov na mieru. Vyber si, kde práve si.",
+      "ctaHome": "Robím doma",
+      "ctaShop": "Mám dielňu",
       "photoAlt": "Tom pri deliacej píle v dielni, na skutočnej zákazke"
+    },
+    "paths": {
+      "home": {
+        "title": "Bez dielne. Bez veľkých strojov.",
+        "text": "Postav si vlastnú kuchyňu alebo skriňu z dosiek narezaných na mieru. Ukážem ti, ako ju navrhnúť, objednať a poskladať.",
+        "cta": "Začni doma"
+      },
+      "shop": {
+        "title": "Robíš platené zákazky.",
+        "text": "Naceň zákazku tak, aby ti zostali peniaze, plánuj nárezy rýchlejšie a papiere nechaj na AI.",
+        "cta": "Veď dielňu lepšie"
+      }
+    },
+    "ai": {
+      "text": "Kurz pre stolárov: zameranie u zákazníka, cenové ponuky, dielenské výkresy a propagácia, s pomocou AI. AI počíta. Ty to skontroluješ a ručíš za to.",
+      "presaleLine": "Cena pre zakladajúcich členov {price} · {seats} miest · do {date}",
+      "cta": "Pozrieť kurz"
+    },
+    "lead": {
+      "label": "PDF zadarmo",
+      "title": "10 nástrojov, ktoré by som si kúpil znova.",
+      "text": "Keby som dnes začínal odznova, toto je všetko, čo by som si kúpil ako prvé.",
+      "submit": "Pošli mi zoznam"
+    },
+    "shop": {
+      "title": "Z obchodu",
+      "seeAll": "Všetky plány a e-booky"
+    },
+    "about": {
+      "title": "Som Tom. 207 cm, odtiaľ ten názov.",
+      "text": "Už {years} rokov vyrábam kuchyne, nábytok a celé interiéry pre zákazníkov na Slovensku. Teraz tú prácu natáčam a učím, čo viem. Všetko tu vychádza zo skutočných zákaziek.",
+      "cta": "Viac o mne",
+      "portraitAlt": "Portrét Toma v dielni s pílovým kotúčom v ruke",
+      "p1": "Už 15 rokov robím pre zákazníkov kuchyne, skrine a kompletné interiéry. Všetko, čo natáčam, je skutočná zákazka, nie kulisy. Delím sa o to, čo mi trvalo roky, kým som sa naučil: plány, čísla aj chyby, aby si ich ty mohol preskočiť.",
+      "p2": "Či robíš svoju prvú kuchyňu doma, alebo zariaďuješ svoju prvú dielňu, začni tu.",
+      "homeCta": "Robím doma",
+      "shopCta": "Zariaďujem si dielňu"
     },
     "proof": {
       "label": "V číslach",
@@ -180,70 +220,6 @@
       "workedWith": "Spolupracoval som s",
       "asOf": "Stav: {date}",
       "monthlyViewsOn": "zhliadnutí mesačne na {platform}"
-    },
-    "why": {
-      "title": "Väčšina videí ti ukáže výsledok. Ja ti ukážem rozhodnutia.",
-      "text": "To, čo sa človek učí roky a čo stojí peniaze, keď to urobí zle.",
-      "items": {
-        "board": {
-          "title": "Akú platňu kúpiť",
-          "text": "Laminovaná drevotrieska, MDF alebo preglejka, a kde na tom naozaj záleží."
-        },
-        "order": {
-          "title": "Koľko objednať",
-          "text": "Rozpis, po ktorom ti ostanú odrezky, nie chýbajúce diely."
-        },
-        "walls": {
-          "title": "Krivé steny",
-          "text": "Ako zavesiť skrinky rovno, keď v miestnosti nie je rovné nič."
-        },
-        "charge": {
-          "title": "Koľko si pýtať",
-          "text": "Ako naceniť zákazku, aby bolo zaplatené kovanie aj tvoje hodiny."
-        }
-      }
-    },
-    "paths": {
-      "title": "Dve cesty. Vyber si svoju.",
-      "home": {
-        "title": "Na vlastnú kuchyňu nepotrebuješ dielňu.",
-        "points": [
-          "Jasný plán od zamerania až po posledné dvierka",
-          "Presný zoznam dosiek a kovania na objednanie",
-          "Výsledok ako od stolára"
-        ],
-        "cta": "Začni cestu Robím doma"
-      },
-      "shop": {
-        "title": "Postav si dielňu, ktorá zarába, nie takú, ktorá ti zožerie večery.",
-        "points": [
-          "Budeš presne vedieť, koľko si pýtať",
-          "Kúpiš len stroje, ktoré sa ti zaplatia",
-          "Zákazku naplánuješ za pár minút, nie za celý večer"
-        ],
-        "cta": "Začni s vlastnou dielňou"
-      }
-    },
-    "lead": {
-      "title": "Zoznam 10 nástrojov, ktoré by som si dnes kúpil znova.",
-      "text": "Žiadne tipovanie, žiadne nástroje, ktoré nikdy nepoužiješ. Priamo do tvojej schránky.",
-      "submit": "Pošli mi zoznam"
-    },
-    "plans": {
-      "title": "Plány zo skutočných zákaziek, nie nakreslené za stolom.",
-      "seeAll": "Všetky plány",
-      "note": "Všetky plány a e-booky sú PDF v angličtine. Ďalšie jazyky pribudnú."
-    },
-    "realJobs": {
-      "title": "Vyrobené pre zákazníkov. Teraz ako plány pre teba."
-    },
-    "about": {
-      "title": "Ahoj, som Tom.",
-      "p1": "Už 15 rokov robím pre zákazníkov kuchyne, skrine a kompletné interiéry. Všetko, čo natáčam, je skutočná zákazka, nie kulisy. Delím sa o to, čo mi trvalo roky, kým som sa naučil: plány, čísla aj chyby, aby si ich ty mohol preskočiť.",
-      "p2": "Či robíš svoju prvú kuchyňu doma, alebo zariaďuješ svoju prvú dielňu, začni tu.",
-      "homeCta": "Robím doma",
-      "shopCta": "Zariaďujem si dielňu",
-      "portraitAlt": "Portrét Toma v dielni s pílovým kotúčom v ruke"
     },
     "coming": {
       "title": "Chystám na rok 2027"
@@ -956,7 +932,7 @@
   },
   "ai": {
     "name": "AI pre stolárov",
-    "title": "Ušetri s AI hodiny na každej zákazke",
+    "title": "Skutočná dielňa. Skutočná AI.",
     "sub": "Cenové ponuky, nárezové plány a vizualizácie pre zákazníkov za pár minút. Praktický kurz od stolára s 15 rokmi v odbore. Prístup ku kurzu najneskôr {deliveryBy}.",
     "thanks": {
       "metaTitle": "Pozri si e-mail",

@@ -165,9 +165,49 @@
   },
   "home": {
     "hero": {
-      "title": "Vom ersten Schnitt zur <mark>eigenen Werkstatt.</mark>",
-      "text": "Holzbearbeitung von A bis Z, gefilmt bei echten Aufträgen in einer 900-m²-Werkstatt. Ob du zu Hause baust oder gerade deine eigene Werkstatt aufbaust: Ich zeige dir jeden Schritt, jedes Werkzeug und jeden Fehler.",
+      "label": "{years} Jahre Schreiner von Beruf",
+      "title": "Lerne Möbelbau von einem Schreiner, der jeden Tag baut.",
+      "text": "Pläne, Kurse und Werkzeuge aus {years} Jahren Küchen, Schränken und kompletten Innenausbauten nach Maß. Wähle, wo du stehst.",
+      "ctaHome": "Ich baue zu Hause",
+      "ctaShop": "Ich habe eine Werkstatt",
       "photoAlt": "Tom an der Plattensäge in der Werkstatt, bei einem echten Auftrag"
+    },
+    "paths": {
+      "home": {
+        "title": "Keine Werkstatt. Keine großen Maschinen.",
+        "text": "Bau deine eigene Küche oder deinen Schrank aus zugeschnittenen Platten. Ich zeige dir, wie du planst, bestellst und zusammenbaust.",
+        "cta": "Zuhause starten"
+      },
+      "shop": {
+        "title": "Du nimmst bezahlte Aufträge an.",
+        "text": "Kalkuliere einen Auftrag so, dass Geld übrig bleibt, plane deine Zuschnitte schneller und überlass den Papierkram der KI.",
+        "cta": "Werkstatt besser führen"
+      }
+    },
+    "ai": {
+      "text": "Ein Kurs für Schreiner: Aufmaß vor Ort, Angebote, Werkstattzeichnungen und Werbung, erledigt mit KI. Die KI rechnet. Du prüfst es und stehst dafür gerade.",
+      "presaleLine": "Gründungspreis {price} · {seats} Plätze · bis {date}",
+      "cta": "Zum Kurs"
+    },
+    "lead": {
+      "label": "Kostenloses PDF",
+      "title": "10 Werkzeuge, die ich wieder kaufen würde.",
+      "text": "Würde ich heute neu anfangen, wäre das alles, was ich zuerst kaufe.",
+      "submit": "Schick mir die Liste"
+    },
+    "shop": {
+      "title": "Aus dem Shop",
+      "seeAll": "Alle Pläne und E-Books"
+    },
+    "about": {
+      "title": "Ich bin Tom. 207 cm, daher der Name.",
+      "text": "Seit {years} Jahren baue ich Küchen, Möbel und ganze Innenausbauten für Kunden in der Slowakei. Jetzt filme ich die Arbeit und gebe weiter, was ich weiß. Alles hier stammt aus echten Aufträgen.",
+      "cta": "Mehr über mich",
+      "portraitAlt": "Porträt von Tom in der Werkstatt mit einem Sägeblatt in der Hand",
+      "p1": "Seit 15 Jahren baue ich Küchen, Schränke und komplette Innenausbauten für Kunden. Alles, was ich filme, ist ein echter Auftrag, keine Kulisse. Ich teile, wofür ich Jahre gebraucht habe, die Pläne, die Zahlen und die Fehler, damit du sie dir sparen kannst.",
+      "p2": "Ob du deine erste Küche zu Hause baust oder deine erste Werkstatt einrichtest: Fang hier an.",
+      "homeCta": "Ich baue zu Hause",
+      "shopCta": "Ich baue meine Werkstatt auf"
     },
     "proof": {
       "label": "In Zahlen",
@@ -180,70 +220,6 @@
       "workedWith": "Zusammengearbeitet mit",
       "asOf": "Stand: {date}",
       "monthlyViewsOn": "Aufrufe pro Monat auf {platform}"
-    },
-    "why": {
-      "title": "Die meisten Videos zeigen dir das Ergebnis. Ich zeige dir die Entscheidungen.",
-      "text": "Das, was man erst nach Jahren lernt und was Geld kostet, wenn man es falsch macht.",
-      "items": {
-        "board": {
-          "title": "Welche Platte kaufen",
-          "text": "Spanplatte, MDF oder Sperrholz, und wo es wirklich darauf ankommt."
-        },
-        "order": {
-          "title": "Wie viel bestellen",
-          "text": "Zuschnittlisten, bei denen Reststücke übrig bleiben, keine Lücken."
-        },
-        "walls": {
-          "title": "Schiefe Wände",
-          "text": "Schränke gerade aufhängen, wenn im Raum nichts gerade ist."
-        },
-        "charge": {
-          "title": "Was verlangen",
-          "text": "Einen Auftrag so kalkulieren, dass Beschläge und deine Stunden bezahlt sind."
-        }
-      }
-    },
-    "paths": {
-      "title": "Zwei Wege. Wähl deinen.",
-      "home": {
-        "title": "Für die eigene Küche brauchst du keine Werkstatt.",
-        "points": [
-          "Ein klarer Plan, vom Aufmaß bis zur letzten Tür",
-          "Die genaue Platten- und Beschlagliste zum Bestellen",
-          "Ein Ergebnis, das aussieht wie vom Profi"
-        ],
-        "cta": "Zum Weg für zu Hause"
-      },
-      "shop": {
-        "title": "Eine Werkstatt, die sich rechnet, statt dir die Abende zu fressen.",
-        "points": [
-          "Genau wissen, was du verlangen musst",
-          "Nur die Maschinen kaufen, die sich selbst bezahlen",
-          "Einen Auftrag in Minuten planen statt einen ganzen Abend"
-        ],
-        "cta": "Zum Weg für die Werkstatt"
-      }
-    },
-    "lead": {
-      "title": "Die 10 Werkzeuge, die ich heute wieder kaufen würde.",
-      "text": "Kein Rätselraten, keine Werkzeuge, die du nie benutzt. Direkt in dein Postfach.",
-      "submit": "Schick mir die Liste"
-    },
-    "plans": {
-      "title": "Baupläne aus echten Aufträgen, nicht am Schreibtisch gezeichnet.",
-      "seeAll": "Alle Baupläne ansehen",
-      "note": "Alle Baupläne und E-Books sind PDFs auf Englisch. Weitere Sprachen folgen."
-    },
-    "realJobs": {
-      "title": "Für Kunden gebaut. Jetzt als Bauplan in deinen Händen."
-    },
-    "about": {
-      "title": "Hallo, ich bin Tom.",
-      "p1": "Seit 15 Jahren baue ich Küchen, Schränke und komplette Innenausbauten für Kunden. Alles, was ich filme, ist ein echter Auftrag, keine Kulisse. Ich teile, wofür ich Jahre gebraucht habe, die Pläne, die Zahlen und die Fehler, damit du sie dir sparen kannst.",
-      "p2": "Ob du deine erste Küche zu Hause baust oder deine erste Werkstatt einrichtest: Fang hier an.",
-      "homeCta": "Ich baue zu Hause",
-      "shopCta": "Ich baue meine Werkstatt auf",
-      "portraitAlt": "Porträt von Tom in der Werkstatt mit einem Sägeblatt in der Hand"
     },
     "coming": {
       "title": "Neu in 2027"
@@ -956,7 +932,7 @@
   },
   "ai": {
     "name": "KI für Holzwerker",
-    "title": "Spar bei jedem Auftrag Stunden mit KI",
+    "title": "Echte Werkstatt. Echte KI.",
     "sub": "Angebote, Zuschnittlisten und Visualisierungen für Kunden in Minuten. Ein praktischer Kurs von einem Schreiner mit 15 Jahren im Handwerk. Kurszugang bis {deliveryBy}.",
     "thanks": {
       "metaTitle": "Schau in dein Postfach",
