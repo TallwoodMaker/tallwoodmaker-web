@@ -333,11 +333,12 @@ export async function lookAtThisLeft(userId: string): Promise<number> {
       .select("value")
       .eq("key", "look_at_this_per_month")
       .maybeSingle<{ value: number }>(),
+    // From the usage log, so a deleted request still counts for its month.
     admin
-      .from("community_posts")
+      .from("community_usage")
       .select("id", { count: "exact", head: true })
-      .eq("author_id", userId)
-      .eq("type", "look_at_this")
+      .eq("user_id", userId)
+      .eq("kind", "look")
       .gte("created_at", start.toISOString()),
   ]);
   const limit = Number(setting?.value ?? COMMUNITY.lookAtThisPerMonth);

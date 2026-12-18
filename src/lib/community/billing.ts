@@ -24,22 +24,27 @@ const ALL_FOUNDING = new Set<string>(
 /** How long a founding seat is kept for someone who is in the checkout. */
 const HOLD_MINUTES = 35;
 
+/** Subscription states in which Stripe still has a running subscription. */
+const LIVE_STATUSES = new Set(["active", "trialing", "past_due", "unpaid", "incomplete"]);
+
 /**
- * Founding seats still free: 100 minus every member who ever took one,
- * minus the seats held by people who are in the checkout right now
- * (someone else's, when `forUserId` is given).
+ * Founding seats still free: 100 minus every seat ever taken (a seat
+ * stays taken when its member leaves or deletes the account), minus the
+ * seats held by people who are in the checkout right now (someone else's,
+ * when `forUserId` is given). Test-mode checkouts have their own count.
  */
 export async function foundingSeatsLeft(forUserId?: string): Promise<number> {
   const admin = createAdminClient();
   const [taken, holds] = await Promise.all([
     admin
-      .from("community_memberships")
-      .select("user_id", { count: "exact", head: true })
-      .eq("founding", true),
+      .from("community_founding_seats")
+      .select("id", { count: "exact", head: true })
+      .eq("livemode", LIVE),
     (() => {
       let query = admin
         .from("community_founding_holds")
         .select("user_id", { count: "exact", head: true })
+        .eq("livemode", LIVE)
         .gt("expires_at", new Date().toISOString());
       if (forUserId) query = query.neq("user_id", forUserId);
       return query;
@@ -59,8 +64,11 @@ export type CheckoutResult =
 
 /**
  * Stripe Checkout for a monthly membership. The price is the founding one
- * while a seat is free; the seat is then held for this person until the
- * checkout expires.
+ * while a seat is free: the seat is held for this person BEFORE Stripe is
+ * asked, in one database call that lets one buyer through at a time, so
+ * seat number 100 can't go to two people. Someone who had a founding seat
+ * and left pays the regular price when they come back ("for as long as
+ * you stay").
  */
 export async function createCommunityCheckout(args: {
   userId: string;
@@ -74,13 +82,39 @@ export async function createCommunityCheckout(args: {
     return { ok: false, reason: "unavailable" };
   }
   const admin = createAdminClient();
+  let founding = false;
+  const releaseHold = () =>
+    admin.from("community_founding_holds").delete().eq("user_id", args.userId);
   try {
-    const founding = (await foundingSeatsLeft(args.userId)) > 0;
     const { data: existing } = await admin
       .from("community_memberships")
-      .select("stripe_customer_id")
+      .select("stripe_customer_id, stripe_subscription_id, subscription_status")
       .eq("user_id", args.userId)
-      .maybeSingle<Pick<Membership, "stripe_customer_id">>();
+      .maybeSingle<
+        Pick<
+          Membership,
+          "stripe_customer_id" | "stripe_subscription_id" | "subscription_status"
+        >
+      >();
+    // A subscription that is still alive at Stripe (paid, or waiting for a
+    // failed payment to be fixed) must not get a second one beside it.
+    if (
+      existing?.stripe_subscription_id &&
+      LIVE_STATUSES.has(existing.subscription_status ?? "")
+    ) {
+      return { ok: false, reason: "unavailable" };
+    }
+    const { data: claimed, error: claimError } = await admin.rpc(
+      "community_claim_founding_hold",
+      {
+        p_user: args.userId,
+        p_minutes: HOLD_MINUTES,
+        p_livemode: LIVE,
+        p_total: COMMUNITY.foundingSeats,
+      }
+    );
+    if (claimError) throw claimError;
+    founding = claimed === true;
 
     const expiresAt = Math.floor(Date.now() / 1000) + 31 * 60;
     const session = await stripe.checkout.sessions.create({
@@ -116,22 +150,14 @@ export async function createCommunityCheckout(args: {
         },
       },
     });
-    if (!session.url) return { ok: false, reason: "error" };
-
-    if (founding) {
-      await admin.from("community_founding_holds").upsert(
-        {
-          user_id: args.userId,
-          expires_at: new Date(
-            Date.now() + HOLD_MINUTES * 60 * 1000
-          ).toISOString(),
-        },
-        { onConflict: "user_id" }
-      );
+    if (!session.url) {
+      if (founding) await releaseHold();
+      return { ok: false, reason: "error" };
     }
     return { ok: true, url: session.url };
   } catch (error) {
     console.error("Community checkout failed:", error);
+    if (founding) await releaseHold();
     return { ok: false, reason: "error" };
   }
 }
@@ -181,8 +207,12 @@ export async function syncCommunitySubscription(
 
   const priceId = sub.items.data[0]?.price.id;
   const paid = sub.status === "active" || sub.status === "trialing";
-  const founding =
-    existing?.founding || (paid && !!priceId && ALL_FOUNDING.has(priceId));
+  // Nothing to record for someone we don't know whose subscription isn't
+  // running (e.g. the last event after they deleted their account).
+  if (!existing && !paid) return;
+  // "Founding" here = what this subscription costs. The seat itself is
+  // recorded below and never comes back.
+  const founding = !!priceId && ALL_FOUNDING.has(priceId);
   const locale = sub.metadata?.locale ?? "en";
 
   const { error } = await admin.from("community_memberships").upsert(
@@ -193,14 +223,28 @@ export async function syncCommunitySubscription(
       stripe_subscription_id: sub.id,
       subscription_status: sub.status,
       current_period_end: periodEnd(sub),
-      cancel_at_period_end: sub.cancel_at_period_end,
+      // The portal sets one or the other, depending on the API version.
+      cancel_at_period_end: sub.cancel_at_period_end || !!sub.cancel_at,
       founding,
     },
     { onConflict: "user_id" }
   );
-  if (error) throw error;
+  if (error) {
+    // 23503: the account was deleted in the meantime. Nothing to keep.
+    if (error.code === "23503") return;
+    throw error;
+  }
 
   if (!paid) return;
+  if (founding) {
+    const { error: seatError } = await admin
+      .from("community_founding_seats")
+      .upsert(
+        { user_id: userId, livemode: sub.livemode },
+        { onConflict: "user_id", ignoreDuplicates: true }
+      );
+    if (seatError) throw seatError;
+  }
   await ensureProfile(userId, { locale });
   await admin.from("community_founding_holds").delete().eq("user_id", userId);
 

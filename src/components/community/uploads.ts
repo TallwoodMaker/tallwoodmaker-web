@@ -15,7 +15,11 @@ export type UploadError = "tooMany" | "type" | "size" | "failed";
  * server hands out. Returns the stored paths for the action that saves
  * the post.
  */
-export function useUploads(allowPdf: boolean) {
+export function useUploads(
+  allowPdf: boolean,
+  options: { pdfOnly?: boolean; max?: number } = {}
+) {
+  const { pdfOnly = false, max = COMMUNITY.maxPhotos } = options;
   const [files, setFiles] = useState<File[]>([]);
   const [error, setError] = useState<UploadError | null>(null);
   const [progress, setProgress] = useState<{ done: number; total: number } | null>(null);
@@ -27,7 +31,7 @@ export function useUploads(allowPdf: boolean) {
       setFiles((current) => {
         const next = [...current];
         for (const file of Array.from(picked)) {
-          const image = IMAGE_TYPES.includes(file.type);
+          const image = !pdfOnly && IMAGE_TYPES.includes(file.type);
           const pdf = allowPdf && file.type === "application/pdf";
           if (!image && !pdf) {
             setError("type");
@@ -37,7 +41,12 @@ export function useUploads(allowPdf: boolean) {
             setError("size");
             continue;
           }
-          if (next.length >= COMMUNITY.maxPhotos) {
+          // A single-file field takes the newest pick.
+          if (max === 1) {
+            next.splice(0, next.length, file);
+            continue;
+          }
+          if (next.length >= max) {
             setError("tooMany");
             break;
           }
@@ -46,7 +55,7 @@ export function useUploads(allowPdf: boolean) {
         return next;
       });
     },
-    [allowPdf]
+    [allowPdf, pdfOnly, max]
   );
 
   const remove = useCallback((index: number) => {

@@ -104,11 +104,12 @@ export type Video = {
   post_id: string | null;
   purpose: "post" | "answer" | "reveal";
   status: "uploading" | "processing" | "ready" | "failed";
-  captions_status: "none" | "pending" | "ready" | "failed";
+  captions_status: "none" | "pending" | "translating" | "ready" | "failed";
   captions_langs: string[];
   transcript: string | null;
   transcript_lang: string | null;
   duration: number | null;
+  updated_at?: string;
 };
 
 /** A text as the member should see it, with the original kept beside it. */

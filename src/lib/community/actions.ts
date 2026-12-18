@@ -63,6 +63,63 @@ async function getOrigin() {
 
 const dayAgo = () => new Date(Date.now() - 24 * 60 * 60 * 1000).toISOString();
 
+type Admin = ReturnType<typeof createAdminClient>;
+
+/**
+ * How often the member did something in the last 24 hours. Counted from
+ * the usage log, which keeps its rows when a post or comment is deleted,
+ * so deleting never resets a limit.
+ */
+async function usedToday(admin: Admin, userId: string, kind: "post" | "comment") {
+  const { count, error } = await admin
+    .from("community_usage")
+    .select("id", { count: "exact", head: true })
+    .eq("user_id", userId)
+    .eq("kind", kind)
+    .gte("created_at", dayAgo());
+  if (error) throw error;
+  return count ?? 0;
+}
+
+async function logUsage(admin: Admin, userId: string, kinds: ("post" | "comment" | "look")[]) {
+  const { error } = await admin
+    .from("community_usage")
+    .insert(kinds.map((kind) => ({ user_id: userId, kind })));
+  if (error) console.error("Logging community usage failed:", error);
+}
+
+/** Cached translations of texts that are about to be deleted. */
+async function purgeTranslations(
+  admin: Admin,
+  ids: { post?: string[]; comment?: string[]; build?: string[]; video?: string[] }
+) {
+  for (const [entity, list] of Object.entries(ids)) {
+    if (!list?.length) continue;
+    const { error } = await admin
+      .from("community_translations")
+      .delete()
+      .eq("entity", entity)
+      .in("entity_id", list);
+    if (error) console.error("Removing translations failed:", error);
+  }
+}
+
+/** Everything translated under these posts: the posts, their comments, builds and videos. */
+async function purgePostTranslations(admin: Admin, postIds: string[]) {
+  if (!postIds.length) return;
+  const [{ data: comments }, { data: builds }, { data: videos }] = await Promise.all([
+    admin.from("community_comments").select("id").in("post_id", postIds),
+    admin.from("community_builds").select("id").in("post_id", postIds),
+    admin.from("community_videos").select("id").in("post_id", postIds),
+  ]);
+  await purgeTranslations(admin, {
+    post: postIds,
+    comment: (comments ?? []).map((row) => row.id),
+    build: (builds ?? []).map((row) => row.id),
+    video: (videos ?? []).map((row) => row.id),
+  });
+}
+
 // --- Sign-in and membership ---------------------------------------------------
 
 export type MagicLinkState = {
@@ -207,12 +264,9 @@ export async function createMemberPost(input: {
   const admin = createAdminClient();
   try {
     if (!member.isAdmin) {
-      const { count } = await admin
-        .from("community_posts")
-        .select("id", { count: "exact", head: true })
-        .eq("author_id", member.user.id)
-        .gte("created_at", dayAgo());
-      if ((count ?? 0) >= COMMUNITY.postsPerDay) return fail("limit");
+      if ((await usedToday(admin, member.user.id, "post")) >= COMMUNITY.postsPerDay) {
+        return fail("limit");
+      }
       if (lookAtThis && (await lookAtThisLeft(member.user.id)) <= 0) {
         return fail("limitMonth");
       }
@@ -235,13 +289,20 @@ export async function createMemberPost(input: {
       .single<{ id: string }>();
     if (error) throw error;
 
-    await attachUploads({
+    const saved = await attachUploads({
       userId: member.user.id,
       postId: post.id,
       paths: input.uploads.map((upload) => upload.path),
       names: input.uploads.map((upload) => upload.name),
       allowPdf: lookAtThis,
     });
+    // Files were sent but none could be saved: no half post, and the
+    // member's monthly request is not used up.
+    if (input.uploads.length > 0 && saved === 0) {
+      await admin.from("community_posts").delete().eq("id", post.id);
+      return fail("invalid");
+    }
+    await logUsage(admin, member.user.id, lookAtThis ? ["post", "look"] : ["post"]);
     after(() =>
       detectAndStoreLanguage("post", post.id, body.length > 20 ? body : title)
     );
@@ -279,14 +340,10 @@ export async function deleteMyPost(id: string): Promise<ActionResult> {
     return fail("auth");
   }
   try {
+    await purgePostTranslations(admin, [id]);
     await purgePostFiles([id]);
     const { error } = await admin.from("community_posts").delete().eq("id", id);
     if (error) throw error;
-    await admin
-      .from("community_translations")
-      .delete()
-      .eq("entity", "post")
-      .eq("entity_id", id);
     revalidatePath("/[locale]/community", "layout");
     return { ok: true };
   } catch (error) {
@@ -332,13 +389,11 @@ export async function addComment(input: {
       // One level only: a reply to a reply joins the same thread.
       parentId = parent.parent_id ?? parent.id;
     }
-    if (!member.isAdmin) {
-      const { count } = await admin
-        .from("community_comments")
-        .select("id", { count: "exact", head: true })
-        .eq("author_id", member.user.id)
-        .gte("created_at", dayAgo());
-      if ((count ?? 0) >= COMMUNITY.commentsPerDay) return fail("limit");
+    if (
+      !member.isAdmin &&
+      (await usedToday(admin, member.user.id, "comment")) >= COMMUNITY.commentsPerDay
+    ) {
+      return fail("limit");
     }
     const { data: comment, error } = await admin
       .from("community_comments")
@@ -352,6 +407,7 @@ export async function addComment(input: {
       .select("id")
       .single<{ id: string }>();
     if (error) throw error;
+    await logUsage(admin, member.user.id, ["comment"]);
 
     after(async () => {
       await detectAndStoreLanguage("comment", comment.id, body);
@@ -398,6 +454,14 @@ export async function deleteMyComment(id: string): Promise<ActionResult> {
   if (!comment || (comment.author_id !== member.user.id && !member.isAdmin)) {
     return fail("auth");
   }
+  // Replies go with the comment.
+  const { data: replies } = await admin
+    .from("community_comments")
+    .select("id")
+    .eq("parent_id", id);
+  await purgeTranslations(admin, {
+    comment: [id, ...(replies ?? []).map((row) => row.id)],
+  });
   const { error } = await admin.from("community_comments").delete().eq("id", id);
   if (error) return fail("error");
   revalidatePath("/[locale]/community", "layout");
@@ -494,6 +558,7 @@ export async function deleteMyBuild(id: string): Promise<ActionResult> {
     .select("path")
     .eq("build_id", id);
   await removeMediaFiles((media ?? []).map((item) => item.path));
+  await purgeTranslations(admin, { build: [id] });
   const { error } = await admin.from("community_builds").delete().eq("id", id);
   if (error) return fail("error");
   revalidatePath("/[locale]/community", "layout");
@@ -604,10 +669,9 @@ export async function updateProfile(input: {
   ) {
     return fail("invalid");
   }
-  // Through the member's own session: the database only lets them change
-  // their own row, and only these columns.
-  const supabase = await createClient();
-  const { error } = await supabase
+  // With the service role, after the checks above: members have no direct
+  // write to their profile, so the name rule can't be skipped.
+  const { error } = await createAdminClient()
     .from("community_profiles")
     .update({
       display_name: displayName,
@@ -649,7 +713,18 @@ export async function deleteMyAccount(formData: FormData) {
       .from("community_posts")
       .select("id")
       .eq("author_id", userId);
-    await purgePostFiles((posts ?? []).map((post) => post.id));
+    const postIds = (posts ?? []).map((post) => post.id);
+    await purgePostTranslations(admin, postIds);
+    // Their comments and builds under other people's posts.
+    const [{ data: ownComments }, { data: ownBuilds }] = await Promise.all([
+      admin.from("community_comments").select("id").eq("author_id", userId),
+      admin.from("community_builds").select("id").eq("author_id", userId),
+    ]);
+    await purgeTranslations(admin, {
+      comment: (ownComments ?? []).map((row) => row.id),
+      build: (ownBuilds ?? []).map((row) => row.id),
+    });
+    await purgePostFiles(postIds);
     // Photos of their builds under other people's posts.
     const { data: media } = await admin
       .from("community_media")
@@ -658,7 +733,7 @@ export async function deleteMyAccount(formData: FormData) {
     await removeMediaFiles((media ?? []).map((item) => item.path));
     await admin.storage
       .from("community-media")
-      .list(`incoming/${userId}`)
+      .list(`incoming/${userId}`, { limit: 1000 })
       .then(({ data }) =>
         data?.length
           ? removeMediaFiles(data.map((file) => `incoming/${userId}/${file.name}`))
@@ -668,6 +743,11 @@ export async function deleteMyAccount(formData: FormData) {
     // with it; removing the sign-in removes the profile and the membership.
     const { error } = await admin.auth.admin.deleteUser(userId);
     if (error) throw error;
+    // The founding seat stays taken, but no longer points at a person.
+    await admin
+      .from("community_founding_seats")
+      .update({ user_id: null })
+      .eq("user_id", userId);
   } catch (error) {
     console.error("Deleting community account failed:", error);
     return redirect({ href: "/community/profile?error=delete", locale });

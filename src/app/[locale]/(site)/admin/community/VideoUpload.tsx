@@ -13,6 +13,8 @@ type Props = {
   /** Used as the video's name in Bunny. */
   title: string;
   onChange: (videoId: string | null) => void;
+  /** True while a video is on its way: the form should not be sent yet. */
+  onBusy?: (busy: boolean) => void;
 };
 
 const KEY = "twm-community-video:";
@@ -24,20 +26,35 @@ const mb = (bytes: number) => `${(bytes / 1024 / 1024).toFixed(0)} MB`;
  * where it stopped when the same file is picked again after the page was
  * closed (the unfinished upload is remembered on this phone).
  */
-export default function VideoUpload({ purpose, title, onChange }: Props) {
+export default function VideoUpload({ purpose, title, onChange, onBusy }: Props) {
   const upload = useRef<tus.Upload | null>(null);
   const [file, setFile] = useState<File | null>(null);
   const [state, setState] = useState<"idle" | "starting" | "uploading" | "stalled" | "done" | "error">("idle");
   const [progress, setProgress] = useState({ sent: 0, total: 0 });
   const [message, setMessage] = useState<string | null>(null);
 
+  const busy = state === "starting" || state === "uploading" || state === "stalled";
+  useEffect(() => {
+    onBusy?.(busy);
+  }, [busy, onBusy]);
+
+  /**
+   * Carry on now. The library may already have a retry of its own waiting:
+   * stop that first, or two uploads would run on the same file.
+   */
+  async function carryOn() {
+    const task = upload.current;
+    if (!task) return;
+    setState("uploading");
+    setMessage(null);
+    await task.abort().catch(() => undefined);
+    if (upload.current === task) task.start();
+  }
+
   // Signal back: carry on by itself.
   useEffect(() => {
     const online = () => {
-      if (upload.current && state === "stalled") {
-        setState("uploading");
-        upload.current.start();
-      }
+      if (state === "stalled") void carryOn();
     };
     window.addEventListener("online", online);
     return () => window.removeEventListener("online", online);
@@ -48,7 +65,9 @@ export default function VideoUpload({ purpose, title, onChange }: Props) {
     setMessage(null);
     setState("starting");
     setProgress({ sent: 0, total: picked.size });
-    const fingerprint = `${KEY}${picked.name}-${picked.size}-${picked.lastModified}`;
+    // Name and size only: an iPhone gives the same video a new date each
+    // time it is picked from Photos.
+    const fingerprint = `${KEY}${picked.name}-${picked.size}`;
 
     // An unfinished upload of this very file? Then continue it.
     let creds = null;
@@ -104,7 +123,13 @@ export default function VideoUpload({ purpose, title, onChange }: Props) {
         setState("uploading");
         setProgress({ sent, total });
       },
-      onShouldRetry: () => {
+      onShouldRetry: (error) => {
+        // A refused request (expired or wrong signature) won't get better
+        // by waiting; a dropped connection or a busy server will.
+        const status = (error as tus.DetailedError).originalResponse?.getStatus() ?? 0;
+        if (status >= 400 && status < 500 && status !== 409 && status !== 423) {
+          return false;
+        }
         setState("stalled");
         return true;
       },
@@ -118,7 +143,8 @@ export default function VideoUpload({ purpose, title, onChange }: Props) {
         } catch {
           // ignore
         }
-        await finishVideoUpload(videoId);
+        // Only a hint for the server; the video is uploaded either way.
+        await finishVideoUpload(videoId).catch(() => undefined);
         setState("done");
         setMessage(null);
         onChange(videoId);
@@ -127,7 +153,10 @@ export default function VideoUpload({ purpose, title, onChange }: Props) {
     upload.current = task;
     if (resumed) {
       const previous = await task.findPreviousUploads();
-      if (previous.length) task.resumeFromPreviousUpload(previous[0]);
+      const newest = [...previous].sort(
+        (a, b) => new Date(b.creationTime).getTime() - new Date(a.creationTime).getTime()
+      )[0];
+      if (newest) task.resumeFromPreviousUpload(newest);
     }
     setState("uploading");
     task.start();
@@ -189,11 +218,7 @@ export default function VideoUpload({ purpose, title, onChange }: Props) {
               <button
                 type="button"
                 className="btn btn-primary"
-                onClick={() => {
-                  setState("uploading");
-                  setMessage(null);
-                  upload.current?.start();
-                }}
+                onClick={() => void carryOn()}
               >
                 Continue
               </button>

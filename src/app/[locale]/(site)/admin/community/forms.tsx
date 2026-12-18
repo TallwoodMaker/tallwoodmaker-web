@@ -103,11 +103,12 @@ export function NewPostForm({ defaultMonth }: { defaultMonth: string }) {
   const [month, setMonth] = useState(defaultMonth);
   const [deadline, setDeadline] = useState(endOfMonth(defaultMonth));
   const [videoId, setVideoId] = useState<string | null>(null);
+  const [videoBusy, setVideoBusy] = useState(false);
   const [result, setResult] = useState<AdminResult | null>(null);
   const [pending, startTransition] = useTransition();
   const photos = useUploads(false);
-  const plan = useUploads(true);
-  const cutlist = useUploads(true);
+  const plan = useUploads(true, { pdfOnly: true, max: 1 });
+  const cutlist = useUploads(true, { pdfOnly: true, max: 1 });
 
   return (
     <form
@@ -177,7 +178,7 @@ export function NewPostForm({ defaultMonth }: { defaultMonth: string }) {
       <Segments legend="Room" value={room} options={ROOMS} onChange={setRoom} />
 
       {type !== "what_went_wrong" && type !== "price_this_job" && (
-        <VideoUpload purpose="post" title={title} onChange={setVideoId} />
+        <VideoUpload purpose="post" title={title} onChange={setVideoId} onBusy={setVideoBusy} />
       )}
 
       <label className={LABEL}>
@@ -274,7 +275,7 @@ export function NewPostForm({ defaultMonth }: { defaultMonth: string }) {
       <FilePicker uploads={photos} allowPdf={false} label="Photos" />
 
       <Message result={result} />
-      <button type="submit" disabled={pending} className="btn btn-yellow h-[60px] w-full text-[17px]">
+      <button type="submit" disabled={pending || videoBusy} className="btn btn-yellow h-[60px] w-full text-[17px]">
         {pending ? "Publishing…" : "Publish"}
       </button>
     </form>
@@ -293,6 +294,7 @@ export function AnswerForm({
 }) {
   const router = useRouter();
   const [videoId, setVideoId] = useState<string | null>(null);
+  const [videoBusy, setVideoBusy] = useState(false);
   const [result, setResult] = useState<AdminResult | null>(null);
   const [pending, startTransition] = useTransition();
   const files = useUploads(true);
@@ -321,7 +323,7 @@ export function AnswerForm({
       }}
       className="flex flex-col gap-5"
     >
-      <VideoUpload purpose="answer" title={`Answer: ${title}`} onChange={setVideoId} />
+      <VideoUpload purpose="answer" title={`Answer: ${title}`} onChange={setVideoId} onBusy={setVideoBusy} />
       <label className={LABEL}>
         Answer (Slovak)
         <textarea
@@ -334,7 +336,7 @@ export function AnswerForm({
       </label>
       <FilePicker uploads={files} allowPdf label="Photos or PDF with the answer" />
       <Message result={result} />
-      <button type="submit" disabled={pending} className="btn btn-yellow h-[56px] w-full sm:w-auto sm:self-start">
+      <button type="submit" disabled={pending || videoBusy} className="btn btn-yellow h-[56px] w-full sm:w-auto sm:self-start">
         {pending ? "Saving…" : answer ? "Save answer" : "Send answer"}
       </button>
       {!answer && (
@@ -358,6 +360,7 @@ export function RevealForm({
 }) {
   const router = useRouter();
   const [videoId, setVideoId] = useState<string | null>(null);
+  const [videoBusy, setVideoBusy] = useState(false);
   const [result, setResult] = useState<AdminResult | null>(null);
   const [pending, startTransition] = useTransition();
   const photos = useUploads(false);
@@ -409,7 +412,7 @@ export function RevealForm({
           </label>
         ))}
       </div>
-      <VideoUpload purpose="reveal" title={`Reveal: ${title}`} onChange={setVideoId} />
+      <VideoUpload purpose="reveal" title={`Reveal: ${title}`} onChange={setVideoId} onBusy={setVideoBusy} />
       <label className={LABEL}>
         Why (Slovak)
         <textarea
@@ -422,7 +425,7 @@ export function RevealForm({
       </label>
       <FilePicker uploads={photos} allowPdf={false} label="Photos with the reveal" />
       <Message result={result} />
-      <button type="submit" disabled={pending} className="btn btn-yellow h-[56px] w-full sm:w-auto sm:self-start">
+      <button type="submit" disabled={pending || videoBusy} className="btn btn-yellow h-[56px] w-full sm:w-auto sm:self-start">
         {pending ? "Saving…" : reveal ? "Save reveal" : "Reveal the price"}
       </button>
       {!reveal && (
@@ -450,11 +453,12 @@ export function EditPostForm({
   const router = useRouter();
   const [room, setRoom] = useState(post.room);
   const [videoId, setVideoId] = useState<string | null>(null);
+  const [videoBusy, setVideoBusy] = useState(false);
   const [result, setResult] = useState<AdminResult | null>(null);
   const [pending, startTransition] = useTransition();
   const photos = useUploads(false);
-  const plan = useUploads(true);
-  const cutlist = useUploads(true);
+  const plan = useUploads(true, { pdfOnly: true, max: 1 });
+  const cutlist = useUploads(true, { pdfOnly: true, max: 1 });
   const botm = post.type === "build_of_the_month";
 
   return (
@@ -511,10 +515,10 @@ export function EditPostForm({
           <FilePicker uploads={cutlist} allowPdf label="Replace the cut list PDF" />
         </>
       )}
-      <VideoUpload purpose="post" title={post.title} onChange={setVideoId} />
+      <VideoUpload purpose="post" title={post.title} onChange={setVideoId} onBusy={setVideoBusy} />
       <FilePicker uploads={photos} allowPdf={false} label="Add photos" />
       <Message result={result} />
-      <button type="submit" disabled={pending} className="btn btn-primary h-[52px] w-full sm:w-auto sm:self-start">
+      <button type="submit" disabled={pending || videoBusy} className="btn btn-primary h-[52px] w-full sm:w-auto sm:self-start">
         {pending ? "Saving…" : "Save changes"}
       </button>
     </form>

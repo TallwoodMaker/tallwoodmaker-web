@@ -2,6 +2,7 @@ import "server-only";
 import { createAdminClient } from "@/lib/supabase/admin";
 import { SITE_URL } from "@/i18n/metadata";
 import { sendOwnerNotice } from "./email";
+import { MEDIA_BUCKET } from "./media";
 import { advanceVideo, deleteVideo, videoConfigured } from "./video";
 
 const DAY = 24 * 60 * 60 * 1000;
@@ -21,6 +22,7 @@ export async function communityHousekeeping(now: Date): Promise<{
     .from("community_founding_holds")
     .delete()
     .lt("expires_at", now.toISOString());
+  await sweepIncoming(now);
   if (!videoConfigured()) return { videosChecked: 0, orphansRemoved: 0 };
 
   const { data: open } = await admin
@@ -28,7 +30,7 @@ export async function communityHousekeeping(now: Date): Promise<{
     .select("id")
     .not("post_id", "is", null)
     .gt("created_at", new Date(now.getTime() - 14 * DAY).toISOString())
-    .or("status.in.(uploading,processing),captions_status.in.(none,pending)")
+    .or("status.in.(uploading,processing),captions_status.in.(none,pending,translating)")
     .limit(25);
   for (const video of open ?? []) await advanceVideo(video.id);
 
@@ -43,6 +45,37 @@ export async function communityHousekeeping(now: Date): Promise<{
     await admin.from("community_videos").delete().eq("id", video.id);
   }
   return { videosChecked: open?.length ?? 0, orphansRemoved: orphans?.length ?? 0 };
+}
+
+/** Uploaded files that never became part of a post (form abandoned): gone after two days. */
+async function sweepIncoming(now: Date) {
+  try {
+    const storage = createAdminClient().storage.from(MEDIA_BUCKET);
+    const { data: folders } = await storage.list("incoming", { limit: 1000 });
+    const cutoff = now.getTime() - 2 * DAY;
+    for (const folder of folders ?? []) {
+      const { data: files } = await storage.list(`incoming/${folder.name}`, { limit: 1000 });
+      const old = (files ?? [])
+        .filter((file) => file.created_at && new Date(file.created_at).getTime() < cutoff)
+        .map((file) => `incoming/${folder.name}/${file.name}`);
+      if (old.length) await storage.remove(old);
+    }
+  } catch (error) {
+    console.error("Sweeping abandoned uploads failed:", error);
+  }
+}
+
+/** Every row of a query, page by page (the API returns 1000 at most). */
+async function allRows<T>(
+  page: (from: number, to: number) => PromiseLike<{ data: T[] | null; error: unknown }>
+): Promise<T[]> {
+  const rows: T[] = [];
+  for (let from = 0; ; from += 1000) {
+    const { data, error } = await page(from, from + 999);
+    if (error) throw error;
+    rows.push(...(data ?? []));
+    if ((data ?? []).length < 1000) return rows;
+  }
 }
 
 export type Digest = {
@@ -154,36 +187,54 @@ export async function sendOpenEmails(options: { dryRun: boolean }): Promise<{
   alreadySent: number;
   sent: number;
   failed: number;
+  /** Not reached in this run (time limit): run it again. */
+  remaining: number;
 }> {
+  const started = Date.now();
   const { sendCommunityOpenEmail } = await import("./email");
   const admin = createAdminClient();
-  const { data: leads, error } = await admin
-    .from("leads")
-    .select("email, locale, unsubscribe_token, created_at")
-    .eq("community_waitlist", true)
-    .is("unsubscribed_at", null)
-    .order("created_at", { ascending: true });
-  if (error) throw error;
+  const leads = await allRows<{
+    email: string;
+    locale: string | null;
+    unsubscribe_token: string;
+  }>((from, to) =>
+    admin
+      .from("leads")
+      .select("email, locale, unsubscribe_token, created_at")
+      .eq("community_waitlist", true)
+      .is("unsubscribed_at", null)
+      .order("created_at", { ascending: true })
+      .order("id", { ascending: true })
+      .range(from, to)
+  );
   // Someone with several rows is one person.
   const people = new Map<string, { email: string; locale: string | null; unsubscribe_token: string }>();
-  for (const lead of leads ?? []) {
+  for (const lead of leads) {
     if (!people.has(lead.email)) people.set(lead.email, lead);
   }
-  const { data: done, error: doneError } = await admin
-    .from("community_open_email_sends")
-    .select("email");
-  if (doneError) throw doneError;
-  const already = new Set((done ?? []).map((row) => row.email));
+  const done = await allRows<{ email: string }>((from, to) =>
+    admin
+      .from("community_open_email_sends")
+      .select("email")
+      .order("email", { ascending: true })
+      .range(from, to)
+  );
+  const already = new Set(done.map((row) => row.email));
   const todo = [...people.values()].filter((lead) => !already.has(lead.email));
   const result = {
     waiting: people.size,
     alreadySent: people.size - todo.length,
     sent: 0,
     failed: 0,
+    remaining: todo.length,
   };
   if (options.dryRun) return result;
 
   for (const lead of todo) {
+    // Stop well before the function's time limit, so nobody is left
+    // claimed but unsent; the next run carries on.
+    if (Date.now() - started > 230_000) break;
+    result.remaining -= 1;
     const { error: claimError } = await admin
       .from("community_open_email_sends")
       .insert({ email: lead.email });

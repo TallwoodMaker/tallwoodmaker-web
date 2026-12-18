@@ -7,8 +7,8 @@
 --   * Members READ through their own session (anon key + their JWT), so the
 --     row level security below is what decides who sees what.
 --   * Every write goes through a server action that checks the member and
---     then uses the service role. The only direct writes a member gets are
---     "delete my own row" and "edit my own profile".
+--     then uses the service role. Members have no direct write at all, so
+--     no check in the server code can be skipped by calling the API.
 --   * Billing data (community_memberships) is never readable by members.
 
 -- ---------------------------------------------------------------------------
@@ -43,11 +43,80 @@ revoke all on public.community_memberships from anon, authenticated;
 -- people can't both pay €6 for seat number 100.
 create table if not exists public.community_founding_holds (
   user_id uuid primary key references auth.users (id) on delete cascade,
-  expires_at timestamptz not null
+  expires_at timestamptz not null,
+  -- Stripe live or test mode: test checkouts never use up real seats.
+  livemode boolean not null default true
 );
 
 alter table public.community_founding_holds enable row level security;
 revoke all on public.community_founding_holds from anon, authenticated;
+
+-- One row per founding seat ever taken. No link to auth.users on purpose:
+-- the seat stays taken after the member leaves or deletes the account
+-- (user_id is then cleared).
+create table if not exists public.community_founding_seats (
+  id bigint generated always as identity primary key,
+  user_id uuid unique,
+  livemode boolean not null default true,
+  taken_at timestamptz not null default now()
+);
+
+alter table public.community_founding_seats enable row level security;
+revoke all on public.community_founding_seats from anon, authenticated;
+
+-- Holds a founding seat for someone who is about to pay, or says no. One
+-- at a time (advisory lock), so two people can never both get the last
+-- seat. Someone who already had a seat does not get another one.
+create or replace function public.community_claim_founding_hold(
+  p_user uuid, p_minutes integer, p_livemode boolean, p_total integer
+)
+returns boolean
+language plpgsql
+security definer
+set search_path = public
+as $$
+declare
+  used integer;
+begin
+  perform pg_advisory_xact_lock(hashtext('community_founding_seats'));
+  if exists (select 1 from public.community_founding_seats s where s.user_id = p_user) then
+    return false;
+  end if;
+  select
+    (select count(*) from public.community_founding_seats s where s.livemode = p_livemode)
+    + (select count(*) from public.community_founding_holds h
+       where h.livemode = p_livemode and h.expires_at > now() and h.user_id <> p_user)
+  into used;
+  if used >= p_total then
+    return false;
+  end if;
+  insert into public.community_founding_holds (user_id, expires_at, livemode)
+  values (p_user, now() + make_interval(mins => p_minutes), p_livemode)
+  on conflict (user_id) do update
+    set expires_at = excluded.expires_at, livemode = excluded.livemode;
+  return true;
+end;
+$$;
+
+revoke all on function public.community_claim_founding_hold(uuid, integer, boolean, integer)
+  from public, anon, authenticated;
+grant execute on function public.community_claim_founding_hold(uuid, integer, boolean, integer)
+  to service_role;
+
+-- What a member did and when, for the daily and monthly limits. Kept when
+-- the post or comment itself is deleted, so deleting does not reset a limit.
+create table if not exists public.community_usage (
+  id bigint generated always as identity primary key,
+  user_id uuid not null references auth.users (id) on delete cascade,
+  kind text not null check (kind in ('post', 'comment', 'look')),
+  created_at timestamptz not null default now()
+);
+
+create index if not exists community_usage_idx
+  on public.community_usage (user_id, kind, created_at desc);
+
+alter table public.community_usage enable row level security;
+revoke all on public.community_usage from anon, authenticated;
 
 create table if not exists public.community_profiles (
   user_id uuid primary key references auth.users (id) on delete cascade,
@@ -111,19 +180,11 @@ grant execute on function public.community_is_member() to authenticated, service
 
 revoke all on public.community_profiles from anon, authenticated;
 grant select on public.community_profiles to authenticated;
-grant update (display_name, country, room, notify_comments, locale)
-  on public.community_profiles to authenticated;
 
 drop policy if exists "Members read profiles" on public.community_profiles;
 create policy "Members read profiles" on public.community_profiles
   for select to authenticated
   using (user_id = auth.uid() or (select public.community_is_member()));
-
-drop policy if exists "Members edit own profile" on public.community_profiles;
-create policy "Members edit own profile" on public.community_profiles
-  for update to authenticated
-  using (user_id = auth.uid())
-  with check (user_id = auth.uid());
 
 -- ---------------------------------------------------------------------------
 -- Posts
@@ -170,7 +231,7 @@ create index if not exists community_posts_author_idx
 
 alter table public.community_posts enable row level security;
 revoke all on public.community_posts from anon, authenticated;
-grant select, delete on public.community_posts to authenticated;
+grant select on public.community_posts to authenticated;
 
 drop policy if exists "Members read posts" on public.community_posts;
 create policy "Members read posts" on public.community_posts
@@ -185,11 +246,6 @@ create policy "Members read posts" on public.community_posts
       )
     )
   );
-
-drop policy if exists "Members delete own posts" on public.community_posts;
-create policy "Members delete own posts" on public.community_posts
-  for delete to authenticated
-  using (author_id = auth.uid() or (select public.community_is_admin()));
 
 -- ---------------------------------------------------------------------------
 -- Comments (one level of replies)
@@ -214,7 +270,7 @@ create index if not exists community_comments_author_idx
 
 alter table public.community_comments enable row level security;
 revoke all on public.community_comments from anon, authenticated;
-grant select, delete on public.community_comments to authenticated;
+grant select on public.community_comments to authenticated;
 
 -- The post check runs under the reader's own rights, so a comment is
 -- visible only where its post is (private requests stay private).
@@ -229,11 +285,6 @@ create policy "Members read comments" on public.community_comments
       and exists (select 1 from public.community_posts p where p.id = post_id)
     )
   );
-
-drop policy if exists "Members delete own comments" on public.community_comments;
-create policy "Members delete own comments" on public.community_comments
-  for delete to authenticated
-  using (author_id = auth.uid() or (select public.community_is_admin()));
 
 -- ---------------------------------------------------------------------------
 -- "I built it" results under a Build of the month
@@ -256,7 +307,7 @@ create table if not exists public.community_builds (
 
 alter table public.community_builds enable row level security;
 revoke all on public.community_builds from anon, authenticated;
-grant select, delete on public.community_builds to authenticated;
+grant select on public.community_builds to authenticated;
 
 drop policy if exists "Members read builds" on public.community_builds;
 create policy "Members read builds" on public.community_builds
@@ -269,11 +320,6 @@ create policy "Members read builds" on public.community_builds
       and exists (select 1 from public.community_posts p where p.id = post_id)
     )
   );
-
-drop policy if exists "Members delete own builds" on public.community_builds;
-create policy "Members delete own builds" on public.community_builds
-  for delete to authenticated
-  using (author_id = auth.uid() or (select public.community_is_admin()));
 
 -- ---------------------------------------------------------------------------
 -- Photos and PDFs (files live in the private bucket 'community-media')
@@ -338,7 +384,7 @@ create table if not exists public.community_videos (
   -- this, 'reveal' = why the price was what it was.
   purpose text not null default 'post' check (purpose in ('post', 'answer', 'reveal')),
   status text not null default 'uploading' check (status in ('uploading', 'processing', 'ready', 'failed')),
-  captions_status text not null default 'none' check (captions_status in ('none', 'pending', 'ready', 'failed')),
+  captions_status text not null default 'none' check (captions_status in ('none', 'pending', 'translating', 'ready', 'failed')),
   captions_langs text[] not null default '{}',
   captions_error text,
   transcript text,

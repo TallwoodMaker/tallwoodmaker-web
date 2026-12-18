@@ -82,12 +82,17 @@ async function linkVideo(
     await deleteVideo(video.id);
     await admin.from("community_videos").delete().eq("id", video.id);
   }
-  const { error } = await admin
+  const { data: linked, error } = await admin
     .from("community_videos")
     .update({ post_id: postId, purpose })
-    .eq("id", videoId);
+    .eq("id", videoId)
+    .select("id");
   if (error) throw error;
-  await advanceVideo(videoId);
+  if (!linked?.length) throw new Error(`Video ${videoId} is not known`);
+  // Only a status check; the webhook and the daily run do the same later.
+  await advanceVideo(videoId).catch((advanceError) =>
+    console.error(`Advancing video ${videoId} failed:`, advanceError)
+  );
 }
 
 // --- Video upload ---------------------------------------------------------------
@@ -234,6 +239,7 @@ export async function createAdminPost(
   const photos = (input.photos ?? []).slice(0, COMMUNITY.maxPhotos);
 
   const admin = createAdminClient();
+  let createdId: string | null = null;
   try {
     const { data: post, error } = await admin
       .from("community_posts")
@@ -251,6 +257,7 @@ export async function createAdminPost(
       .select("id")
       .single<{ id: string }>();
     if (error) throw error;
+    createdId = post.id;
     await attach(tom.user.id, post.id, photos, "photo");
     await attach(tom.user.id, post.id, input.plan?.slice(0, 1), "plan");
     await attach(tom.user.id, post.id, input.cutlist?.slice(0, 1), "cutlist");
@@ -259,6 +266,14 @@ export async function createAdminPost(
     return { ok: true, id: post.id };
   } catch (error) {
     console.error("Creating admin post failed:", error);
+    // Take the half-made post back, so the message below is true and a
+    // second try doesn't make a duplicate. The uploaded video is kept.
+    if (createdId) {
+      await admin.from("community_videos").update({ post_id: null }).eq("post_id", createdId);
+      const { data: media } = await admin.from("community_media").select("path").eq("post_id", createdId);
+      await removeMediaFiles((media ?? []).map((item) => item.path));
+      await admin.from("community_posts").delete().eq("id", createdId);
+    }
     return no("Saving failed. Nothing was published; try again.");
   }
 }

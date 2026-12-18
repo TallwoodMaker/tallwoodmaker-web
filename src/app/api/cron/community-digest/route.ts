@@ -1,3 +1,4 @@
+import { createHash, timingSafeEqual } from "node:crypto";
 import { communityHousekeeping, sendDailyDigest } from "@/lib/community/digest";
 
 export const maxDuration = 300;
@@ -11,9 +12,19 @@ export const maxDuration = 300;
  * With "?dry=1" nothing is sent or changed: the answer is the summary's
  * numbers.
  */
-export async function GET(request: Request) {
+/** "Bearer <CRON_SECRET>", compared in constant time. */
+function hasCronSecret(request: Request): boolean {
   const secret = process.env.CRON_SECRET;
-  if (!secret || request.headers.get("authorization") !== `Bearer ${secret}`) {
+  if (!secret) return false;
+  const digest = (value: string) => createHash("sha256").update(value).digest();
+  return timingSafeEqual(
+    digest(request.headers.get("authorization") ?? ""),
+    digest(`Bearer ${secret}`)
+  );
+}
+
+export async function GET(request: Request) {
+  if (!hasCronSecret(request)) {
     return new Response("Unauthorized", { status: 401 });
   }
   try {

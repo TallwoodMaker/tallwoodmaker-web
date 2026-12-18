@@ -65,12 +65,15 @@ export async function attachUploads(args: {
   const admin = createAdminClient();
   const storage = admin.storage.from(MEDIA_BUCKET);
   const prefix = `incoming/${args.userId}/`;
-  const paths = args.paths
-    .filter((path) => path.startsWith(prefix) && !path.includes(".."))
+  // Name and path stay together when a path is dropped.
+  const entries = args.paths
+    .map((path, index) => ({ path, name: args.names?.[index] }))
+    .filter(({ path }) => path.startsWith(prefix) && !path.includes(".."))
     .slice(0, COMMUNITY.maxPhotos);
+  const paths = entries.map((entry) => entry.path);
   let saved = 0;
 
-  for (const [index, path] of paths.entries()) {
+  for (const [index, { path, name }] of entries.entries()) {
     try {
       const { data: blob, error } = await storage.download(path);
       if (error || !blob) throw error ?? new Error("Download failed");
@@ -116,7 +119,7 @@ export async function attachUploads(args: {
         kind: isPdf ? "pdf" : "image",
         role: args.role ?? "photo",
         path: target,
-        name: args.names?.[index]?.slice(0, 120) ?? null,
+        name: name?.slice(0, 120) ?? null,
         width,
         height,
         bytes: body.length,

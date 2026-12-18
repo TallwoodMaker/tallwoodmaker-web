@@ -109,7 +109,10 @@ export async function POST(request: Request) {
     case "customer.subscription.deleted": {
       const subscription = event.data.object as Stripe.Subscription;
       if (isCommunitySubscription(subscription)) {
-        await syncCommunitySubscription(subscription);
+        // Events can arrive out of order: write what Stripe says now.
+        await syncCommunitySubscription(
+          await stripe.subscriptions.retrieve(subscription.id)
+        );
         break;
       }
       const customerId =

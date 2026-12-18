@@ -139,18 +139,17 @@ export function resignVideoUpload(videoId: string): UploadCredentials {
  */
 export function videoEmbedUrl(video: Video, locale: string): string | null {
   const cfg = config();
-  if (!cfg) return null;
+  // Never an unsigned link: without the token key there is no player.
+  if (!cfg?.tokenKey) return null;
   const params = new URLSearchParams();
-  if (cfg.tokenKey) {
-    const expires = Math.floor(Date.now() / 1000) + 6 * 60 * 60;
-    params.set(
-      "token",
-      createHash("sha256")
-        .update(`${cfg.tokenKey}${video.id}${expires}`)
-        .digest("hex")
-    );
-    params.set("expires", String(expires));
-  }
+  const expires = Math.floor(Date.now() / 1000) + 6 * 60 * 60;
+  params.set(
+    "token",
+    createHash("sha256")
+      .update(`${cfg.tokenKey}${video.id}${expires}`)
+      .digest("hex")
+  );
+  params.set("expires", String(expires));
   params.set("autoplay", "false");
   params.set("preload", "false");
   params.set("rememberPosition", "true");
@@ -164,6 +163,7 @@ type BunnyVideo = {
   status: number;
   length: number;
   encodeProgress: number;
+  availableResolutions?: string | null;
   captions: { srclang: string | null; label: string | null }[] | null;
 };
 
@@ -307,7 +307,8 @@ async function captionsFailed(videoId: string, reason: string) {
         }
       : undefined,
     tag: "community-captions-failed",
-    idempotencyKey: `community-captions-failed-${videoId}`,
+    // One notice per video and day (a retry the next day may fail differently).
+    idempotencyKey: `community-captions-failed-${videoId}-${new Date().toISOString().slice(0, 10)}`,
   });
 }
 
@@ -343,12 +344,18 @@ export async function advanceVideo(
     return;
   }
 
-  // Bunny: 3 finished, 4 first resolution playable, 5 failed, 8 upload failed.
-  if (info.status === 5 || info.status === 8) {
+  // Get Video status (not the webhook's numbering): 0 created, 1 uploaded,
+  // 2 processing, 3 transcoding, 4 finished, 5 error, 6 upload failed,
+  // 7 and 8 are steps of just-in-time encoding.
+  if (info.status === 5 || info.status === 6) {
     await setVideo(videoId, { status: "failed" });
     return;
   }
-  if (info.status !== 3 && info.status !== 4) {
+  const finished = info.status === 4;
+  // Playable before the encode is finished once a first resolution exists.
+  const playable =
+    finished || (info.status === 3 && !!info.availableResolutions);
+  if (!playable) {
     if (row.status === "uploading" && info.status >= 1) {
       await setVideo(videoId, { status: "processing" });
     }
@@ -369,11 +376,25 @@ export async function advanceVideo(
   try {
     if (row.captions_status === "none") {
       // Transcription needs the finished encode.
-      if (info.status !== 3) return;
-      await requestTranscription(videoId);
-      await setVideo(videoId, { captions_status: "pending", captions_error: null });
+      if (!finished) return;
+      // Webhook, cron and "check now" can arrive together: only the call
+      // that flips none -> pending asks (and pays) for the transcription.
+      if (!(await claimCaptions(videoId, "none", "pending"))) return;
+      try {
+        await requestTranscription(videoId);
+      } catch (error) {
+        await setVideo(videoId, { captions_status: "none" });
+        throw error;
+      }
       return;
     }
+    if (row.captions_status === "translating") {
+      // A run that died half way (time limit): let the next call start over.
+      const since = Date.now() - new Date(row.updated_at ?? 0).getTime();
+      if (since > 20 * 60 * 1000) await claimCaptions(videoId, "translating", "pending");
+      return;
+    }
+    if (row.captions_status !== "pending") return;
 
     // pending: are Bunny's captions there yet?
     const cues = await fetchSourceCaptions(videoId, info);
@@ -382,6 +403,8 @@ export async function advanceVideo(
       await captionsFailed(videoId, "Vo videu sa nenašla žiadna reč.");
       return;
     }
+    // Same here: one call translates, the others leave.
+    if (!(await claimCaptions(videoId, "pending", "translating"))) return;
 
     const done: string[] = [];
     await uploadCaptions(videoId, VIDEO_SOURCE_LANG, cues);
@@ -389,23 +412,28 @@ export async function advanceVideo(
 
     const targets = LOCALES.filter((lang) => lang !== VIDEO_SOURCE_LANG);
     const texts = cues.map((cue) => cue.text);
-    await Promise.all(
-      targets.map(async (lang) => {
+    // One language after another: a 10-minute video is many requests and
+    // a new API key has low rate limits. A language that fails is left out;
+    // the others stay.
+    for (const lang of targets) {
+      try {
         const translated = await translateTexts(
           texts,
           lang,
           "These are consecutive subtitle lines of one video, spoken in Slovak by a carpenter on a job. Keep every line as one subtitle with the same id; do not merge or split lines."
         );
         // A language is only offered when every line came back.
-        if (translated.some((item) => !item)) return;
+        if (translated.some((item) => !item)) continue;
         await uploadCaptions(
           videoId,
           lang,
           cues.map((cue, index) => ({ ...cue, text: translated[index]!.text }))
         );
         done.push(lang);
-      })
-    );
+      } catch (error) {
+        console.error(`Captions ${lang} for video ${videoId} failed:`, error);
+      }
+    }
 
     await setVideo(videoId, {
       captions_status: "ready",
@@ -420,6 +448,22 @@ export async function advanceVideo(
   } catch (error) {
     await captionsFailed(videoId, (error as Error).message.slice(0, 300));
   }
+}
+
+/** Moves captions_status from one value to the next; false when another call got there first. */
+async function claimCaptions(
+  videoId: string,
+  from: Video["captions_status"],
+  to: Video["captions_status"]
+): Promise<boolean> {
+  const { data, error } = await createAdminClient()
+    .from("community_videos")
+    .update({ captions_status: to, captions_error: null, updated_at: new Date().toISOString() })
+    .eq("id", videoId)
+    .eq("captions_status", from)
+    .select("id");
+  if (error) throw error;
+  return (data ?? []).length > 0;
 }
 
 /** "Try again" in the admin: forgets a failure and starts over. */
@@ -454,8 +498,9 @@ export function verifyBunnyWebhook(rawBody: string, headers: Headers): boolean {
   }
   const given = headers.get("x-bunnystream-signature") ?? "";
   const expected = createHmac("sha256", key).update(rawBody).digest("hex");
-  if (given.length !== expected.length) return false;
-  return timingSafeEqual(Buffer.from(given), Buffer.from(expected));
+  const a = Buffer.from(given);
+  const b = Buffer.from(expected);
+  return a.length === b.length && timingSafeEqual(a, b);
 }
 
 export function bunnyLibraryId(): string | null {

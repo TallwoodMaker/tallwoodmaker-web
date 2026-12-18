@@ -1,3 +1,4 @@
+import { createHash, timingSafeEqual } from "node:crypto";
 import { COMMUNITY_OPEN } from "@/lib/config";
 import { sendOpenEmails } from "@/lib/community/digest";
 
@@ -16,13 +17,19 @@ export const maxDuration = 300;
  *
  * Each address gets it once, however often this is called.
  */
-function authorized(request: Request): boolean {
+/** "Bearer <CRON_SECRET>", compared in constant time. */
+function hasCronSecret(request: Request): boolean {
   const secret = process.env.CRON_SECRET;
-  return !!secret && request.headers.get("authorization") === `Bearer ${secret}`;
+  if (!secret) return false;
+  const digest = (value: string) => createHash("sha256").update(value).digest();
+  return timingSafeEqual(
+    digest(request.headers.get("authorization") ?? ""),
+    digest(`Bearer ${secret}`)
+  );
 }
 
 export async function GET(request: Request) {
-  if (!authorized(request)) return new Response("Unauthorized", { status: 401 });
+  if (!hasCronSecret(request)) return new Response("Unauthorized", { status: 401 });
   if (new URL(request.url).searchParams.get("dry") !== "1") {
     return new Response("Use ?dry=1 to count, or POST ?send=1 to send.", { status: 400 });
   }
@@ -35,7 +42,7 @@ export async function GET(request: Request) {
 }
 
 export async function POST(request: Request) {
-  if (!authorized(request)) return new Response("Unauthorized", { status: 401 });
+  if (!hasCronSecret(request)) return new Response("Unauthorized", { status: 401 });
   if (new URL(request.url).searchParams.get("send") !== "1") {
     return new Response("Add ?send=1 to send.", { status: 400 });
   }
