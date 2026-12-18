@@ -260,49 +260,41 @@
     "videosAll": "Todos os vídeos"
   },
   "ownShop": {
-    "title": "Monta uma oficina que dá lucro, não uma que <mark>te come as noites.</mark>",
-    "text": "15 anos a fazer trabalhos para clientes: o que comprar primeiro, quanto cobrar e como planear um trabalho em minutos em vez de uma noite inteira.",
-    "ctaSteps": "Ver os 6 passos",
-    "ctaTools": "Ferramentas e guias",
-    "photoAlt": "A oficina com uma lixadora de banda larga e aspiração por cima",
-    "roadmapTitle": "De uma garagem vazia ao primeiro trabalho com lucro.",
-    "stepLabel": "Passo {number}",
-    "ownToolLabel": "Passo {number} · A minha própria ferramenta",
+    "title": "Um bom trabalho deve deixar-te dinheiro no bolso.",
+    "text": "Para marceneiros que fazem trabalhos pagos. Três coisas que gostava de ter resolvido no primeiro ano e não no décimo.",
+    "cta": "Ver os três passos",
+    "stepsTitle": "Três passos",
     "steps": {
-      "space": {
-        "title": "Espaço sem desperdiçar dinheiro",
-        "text": "Uma disposição e um espaço que funcionam antes de gastares um cêntimo em máquinas."
-      },
-      "machines": {
-        "title": "Máquinas que se pagam a si próprias",
-        "text": "O que comprar primeiro e o que deixar para um serviço de corte."
-      },
-      "cutting": {
-        "title": "Planos de corte sem desperdício",
-        "text": "Criei o MebCut para isto. Tira uma foto à tua lista de corte e recebe o plano de corte em segundos.",
-        "cta": "Experimenta o MebCut grátis"
-      },
       "pricing": {
-        "title": "Orçamentar com lucro",
-        "text": "Um preço que cobre as ferragens, as tuas horas e a margem."
+        "label": "Workshop online",
+        "title": "Orçamenta um trabalho com lucro",
+        "text": "O que me custa, o que peço, o que sobra. Um método para cada cozinha e roupeiro que orçamentas.",
+        "cta": "Entrar na lista de espera"
       },
-      "clients": {
-        "title": "Os primeiros clientes",
-        "text": "Onde os encontrar e como não te vender barato."
+      "mebcut": {
+        "label": "A minha própria ferramenta",
+        "title": "Planeia os teus cortes com o MebCut",
+        "text": "Escreve as tuas peças ou tira uma foto a uma lista de corte escrita à mão. Recebes um plano de corte para os teus painéis. O plano de corte é grátis.",
+        "cta": "Abrir o MebCut"
       },
-      "evenings": {
-        "title": "Noites em casa",
-        "text": "Processos, para que a oficina toda não dependa só de ti."
+      "ai": {
+        "label": "Curso em vídeo",
+        "title": "Deixa a papelada para a IA",
+        "text": "Medições em obra, orçamentos, desenhos e publicações para a tua oficina. A IA faz as contas, tu verificas.",
+        "cta": "Ver o AI Woodworker"
       }
     },
-    "productsTitle": "Ferramentas e guias para a tua oficina",
-    "mebcut": {
-      "label": "App · mebcut.com",
-      "text": "Planos de corte a partir de uma foto, assistente de corte no smartphone.",
-      "price": "Grátis para começar"
+    "starter": {
+      "label": "Ainda não és marceneiro?",
+      "text": "Como começar a fazer móveis para clientes quase sem investimento: desenhas, mandas cortar os painéis, montas e recebes.",
+      "cta": "Obtém o ebook – {price}"
     },
-    "switchPath": "Constróis para ti? Vai para o caminho em casa",
-    "freeVideo": "Vídeo grátis"
+    "prompts": {
+      "label": "PDF grátis",
+      "title": "10 prompts de IA para marceneiros.",
+      "text": "Copia, cola e usa no teu próximo orçamento.",
+      "submit": "Envia-me os prompts"
+    }
   },
   "workshop": {
     "label": "Workshop online · lançamento no início de 2027",

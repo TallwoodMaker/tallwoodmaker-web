@@ -260,49 +260,41 @@
     "videosAll": "Wszystkie filmy"
   },
   "ownShop": {
-    "title": "Zbuduj warsztat, który zarabia, a nie taki, który <mark>zjada ci wieczory.</mark>",
-    "text": "15 lat realizowania zleceń dla klientów: co kupić najpierw, ile liczyć za robotę i jak zaplanować zlecenie w kilka minut zamiast przez cały wieczór.",
-    "ctaSteps": "Zobacz 6 kroków",
-    "ctaTools": "Narzędzia i poradniki",
-    "photoAlt": "Warsztat ze szlifierką szerokotaśmową i odciągiem pod sufitem",
-    "roadmapTitle": "Od pustego garażu do pierwszego zlecenia z zyskiem.",
-    "stepLabel": "Krok {number}",
-    "ownToolLabel": "Krok {number} · Moje własne narzędzie",
+    "title": "Po dobrej robocie powinny zostać ci pieniądze w kieszeni.",
+    "text": "Dla stolarzy, którzy robią płatne zlecenia. Trzy rzeczy, które chciałbym mieć poukładane w pierwszym roku, a nie w dziesiątym.",
+    "cta": "Zobacz trzy kroki",
+    "stepsTitle": "Trzy kroki",
     "steps": {
-      "space": {
-        "title": "Przestrzeń bez wyrzuconych pieniędzy",
-        "text": "Układ i przestrzeń, które działają, zanim wydasz choćby grosz na maszyny."
-      },
-      "machines": {
-        "title": "Maszyny, które się zwracają",
-        "text": "Co kupić najpierw, a co zostawić usłudze cięcia."
-      },
-      "cutting": {
-        "title": "Rozkrój bez odpadów",
-        "text": "Właśnie po to zrobiłem MebCut. Zrób zdjęcie listy formatek i w kilka sekund dostajesz plan rozkroju.",
-        "cta": "Wypróbuj MebCut za darmo"
-      },
       "pricing": {
-        "title": "Wyceniaj z zyskiem",
-        "text": "Cena, która pokrywa okucia, twoje godziny i marżę."
+        "label": "Warsztat online",
+        "title": "Wyceniaj zlecenia z zyskiem",
+        "text": "Ile mnie to kosztuje, ile biorę, ile zostaje. Jedna metoda na każdą kuchnię i szafę, którą wyceniasz.",
+        "cta": "Zapisz się na listę"
       },
-      "clients": {
-        "title": "Pierwsi klienci",
-        "text": "Gdzie ich szukać i jak nie sprzedawać się za tanio."
+      "mebcut": {
+        "label": "Moje własne narzędzie",
+        "title": "Planuj rozkrój z MebCut",
+        "text": "Wpisz formatki albo zrób zdjęcie odręcznej listy. Dostajesz plan rozkroju swoich płyt. Plan rozkroju jest darmowy.",
+        "cta": "Otwórz MebCut"
       },
-      "evenings": {
-        "title": "Wieczory w domu",
-        "text": "Procesy, żeby cały warsztat nie stał na tobie."
+      "ai": {
+        "label": "Kurs wideo",
+        "title": "Zostaw papierologię AI",
+        "text": "Pomiary u klienta, wyceny, rysunki i posty dla twojego warsztatu. AI liczy, ty sprawdzasz.",
+        "cta": "Zobacz AI Woodworker"
       }
     },
-    "productsTitle": "Narzędzia i poradniki do twojego warsztatu",
-    "mebcut": {
-      "label": "Aplikacja · mebcut.com",
-      "text": "Plany rozkroju ze zdjęcia, asystent cięcia w telefonie.",
-      "price": "Darmowy start"
+    "starter": {
+      "label": "Jeszcze nie jesteś stolarzem?",
+      "text": "Jak zacząć robić meble dla klientów prawie bez inwestycji: projektujesz, zlecasz cięcie płyt, składasz, dostajesz zapłatę.",
+      "cta": "Kup ebook – {price}"
     },
-    "switchPath": "Budujesz dla siebie? Przejdź do ścieżki domowej",
-    "freeVideo": "Darmowy film"
+    "prompts": {
+      "label": "Darmowy PDF",
+      "title": "10 promptów AI dla stolarzy.",
+      "text": "Skopiuj, wklej, użyj przy następnej wycenie.",
+      "submit": "Wyślij mi prompty"
+    }
   },
   "workshop": {
     "label": "Warsztat online · start na początku 2027 roku",

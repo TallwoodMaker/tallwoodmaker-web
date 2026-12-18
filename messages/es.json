@@ -260,49 +260,41 @@
     "videosAll": "Todos los vídeos"
   },
   "ownShop": {
-    "title": "Monta un taller que sea rentable, no uno que <mark>se coma tus tardes.</mark>",
-    "text": "15 años haciendo trabajos para clientes: qué comprar primero, cuánto cobrar y cómo preparar un trabajo en minutos en lugar de en una tarde entera.",
-    "ctaSteps": "Ver los 6 pasos",
-    "ctaTools": "Herramientas y guías",
-    "photoAlt": "El taller con una lijadora de banda ancha y aspiración de polvo aérea",
-    "roadmapTitle": "De un garaje vacío a tu primer trabajo con beneficio.",
-    "stepLabel": "Paso {number}",
-    "ownToolLabel": "Paso {number} · Mi propia herramienta",
+    "title": "Un buen trabajo debería dejarte dinero en el bolsillo.",
+    "text": "Para carpinteros que hacen trabajos de pago. Tres cosas que ojalá hubiera resuelto en mi primer año y no en el décimo.",
+    "cta": "Ver los tres pasos",
+    "stepsTitle": "Tres pasos",
     "steps": {
-      "space": {
-        "title": "Espacio sin tirar el dinero",
-        "text": "Una distribución y un espacio que funcionen antes de gastar un céntimo en máquinas."
-      },
-      "machines": {
-        "title": "Máquinas que se pagan solas",
-        "text": "Qué comprar primero y qué dejar a un servicio de corte."
-      },
-      "cutting": {
-        "title": "Planes de corte sin desperdicio",
-        "text": "Para esto creé MebCut. Haz una foto de tu despiece y obtén el plan de corte en segundos.",
-        "cta": "Prueba MebCut gratis"
-      },
       "pricing": {
-        "title": "Presupuestar con beneficio",
-        "text": "Un precio que cubra los herrajes, tus horas y el margen."
+        "label": "Taller online",
+        "title": "Presupuesta un trabajo con beneficio",
+        "text": "Lo que me cuesta, lo que pido, lo que queda. Un método para cada cocina y cada armario que presupuestas.",
+        "cta": "Unirme a la lista de espera"
       },
-      "clients": {
-        "title": "Tus primeros clientes",
-        "text": "Dónde encontrarlos y cómo no venderte barato."
+      "mebcut": {
+        "label": "Mi propia herramienta",
+        "title": "Planifica tus cortes con MebCut",
+        "text": "Escribe tus piezas o haz una foto de una lista de corte a mano. Obtienes un plan de corte para tus tableros. El plan de corte es gratis.",
+        "cta": "Abrir MebCut"
       },
-      "evenings": {
-        "title": "Tardes en casa",
-        "text": "Procesos, para que todo el taller no dependa de ti."
+      "ai": {
+        "label": "Curso en vídeo",
+        "title": "Deja el papeleo a la IA",
+        "text": "Mediciones en obra, presupuestos, planos y publicaciones para tu taller. La IA hace los cálculos, tú los revisas.",
+        "cta": "Ver AI Woodworker"
       }
     },
-    "productsTitle": "Herramientas y guías para tu taller",
-    "mebcut": {
-      "label": "App · mebcut.com",
-      "text": "Planes de corte a partir de una foto y asistente de corte en el móvil.",
-      "price": "Gratis para empezar"
+    "starter": {
+      "label": "¿Aún no eres carpintero?",
+      "text": "Cómo empezar a hacer muebles para clientes casi sin inversión: diseñas, encargas el corte de los tableros, montas y cobras.",
+      "cta": "Consigue el ebook – {price}"
     },
-    "switchPath": "¿Construyes para ti? Ve al camino de casa",
-    "freeVideo": "Vídeo gratis"
+    "prompts": {
+      "label": "PDF gratis",
+      "title": "10 prompts de IA para carpinteros.",
+      "text": "Copia, pega y úsalos en tu próximo presupuesto.",
+      "submit": "Envíame los prompts"
+    }
   },
   "workshop": {
     "label": "Taller online · lanzamiento a principios de 2027",

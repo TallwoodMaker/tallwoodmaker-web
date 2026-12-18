@@ -29,10 +29,13 @@ const URL_FIELDS = [
 export default function LaunchWaitlistForm({
   waitlist,
   courseName,
+  submitLabel,
 }: {
   waitlist: LaunchWaitlist["key"];
   /** Course name, named in the consent text. */
   courseName: string;
+  /** Button text; "Join the waitlist" when left out. */
+  submitLabel?: string;
 }) {
   const t = useTranslations("waitlistForm");
   const tl = useTranslations("leadForm");
@@ -94,14 +97,14 @@ export default function LaunchWaitlistForm({
             placeholder={tl("placeholder")}
             aria-invalid={emailError || undefined}
             aria-describedby={emailError ? errorId : undefined}
-            className="h-[52px] min-w-0 flex-[1_1_240px] border-[1.5px] border-ink bg-white px-4 text-[16px] text-ink placeholder:text-ink-muted"
+            className="h-[52px] min-w-0 flex-[1_1_240px] border-2 border-ink bg-white px-4 text-[16px] text-ink placeholder:text-ink-muted"
           />
           <button
             type="submit"
             disabled={pending}
-            className="h-[52px] cursor-pointer bg-ink px-6 text-[16px] font-semibold text-cream disabled:cursor-default disabled:opacity-70"
+            className="h-[52px] cursor-pointer bg-ink px-6 text-[16px] font-bold text-white disabled:cursor-default disabled:opacity-70"
           >
-            {pending ? tl("sending") : t("submit")}
+            {pending ? tl("sending") : (submitLabel ?? t("submit"))}
           </button>
         </div>
         {/* Required consent: unticked by default. */}

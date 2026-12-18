@@ -260,49 +260,41 @@
     "videosAll": "Alle Videos"
   },
   "ownShop": {
-    "title": "Eine Werkstatt, die sich rechnet, statt dir <mark>die Abende zu fressen.</mark>",
-    "text": "15 Jahre Aufträge für Kunden: was du zuerst kaufst, was du verlangst und wie du einen Auftrag in Minuten planst statt an einem ganzen Abend.",
-    "ctaSteps": "Die 6 Schritte ansehen",
-    "ctaTools": "Werkzeuge & Anleitungen",
-    "photoAlt": "Die Werkstatt mit Breitbandschleifmaschine und Absaugung von oben",
-    "roadmapTitle": "Von der leeren Garage zum ersten Auftrag mit Gewinn.",
-    "stepLabel": "Schritt {number}",
-    "ownToolLabel": "Schritt {number} · Mein eigenes Tool",
+    "title": "Gute Arbeit soll dir Geld in der Tasche lassen.",
+    "text": "Für Schreiner, die bezahlte Aufträge annehmen. Drei Dinge, die ich gern im ersten Jahr geklärt hätte, nicht im zehnten.",
+    "cta": "Die drei Schritte ansehen",
+    "stepsTitle": "Drei Schritte",
     "steps": {
-      "space": {
-        "title": "Platz ohne verschwendetes Geld",
-        "text": "Aufteilung und Platz, die funktionieren, bevor du einen Cent in Maschinen steckst."
-      },
-      "machines": {
-        "title": "Maschinen, die sich selbst bezahlen",
-        "text": "Was du zuerst kaufst und was du dem Zuschnittservice überlässt."
-      },
-      "cutting": {
-        "title": "Zuschnittpläne ohne Verschnitt",
-        "text": "Genau dafür habe ich MebCut gebaut. Fotografier deine Zuschnittliste und du hast den Zuschnittplan in Sekunden.",
-        "cta": "MebCut kostenlos testen"
-      },
       "pricing": {
-        "title": "Mit Gewinn kalkulieren",
-        "text": "Ein Preis, der Beschläge, deine Stunden und die Marge abdeckt."
+        "label": "Online-Workshop",
+        "title": "Aufträge mit Gewinn kalkulieren",
+        "text": "Was es mich kostet, was ich verlange, was übrig bleibt. Eine Methode für jede Küche und jeden Schrank, den du anbietest.",
+        "cta": "Auf die Warteliste"
       },
-      "clients": {
-        "title": "Deine ersten Kunden",
-        "text": "Wo du sie findest und wie du dich nicht unter Wert verkaufst."
+      "mebcut": {
+        "label": "Mein eigenes Tool",
+        "title": "Plane deine Zuschnitte mit MebCut",
+        "text": "Tippe deine Teile ein oder fotografiere eine handgeschriebene Zuschnittliste. Du bekommst einen Schnittplan für deine Platten. Der Schnittplan ist kostenlos.",
+        "cta": "MebCut öffnen"
       },
-      "evenings": {
-        "title": "Abende zu Hause",
-        "text": "Abläufe, damit nicht die ganze Werkstatt an dir hängt."
+      "ai": {
+        "label": "Videokurs",
+        "title": "Überlass den Papierkram der KI",
+        "text": "Aufmaß, Angebote, Zeichnungen und Beiträge für deine Werkstatt. Die KI rechnet, du prüfst es.",
+        "cta": "AI Woodworker ansehen"
       }
     },
-    "productsTitle": "Werkzeuge & Anleitungen für deine Werkstatt",
-    "mebcut": {
-      "label": "App · mebcut.com",
-      "text": "Zuschnittpläne aus einem Foto, Zuschnittassistent auf dem Handy.",
-      "price": "Kostenlos starten"
+    "starter": {
+      "label": "Noch kein Schreiner?",
+      "text": "Wie du fast ohne Investition anfängst, Möbel für Kunden zu bauen: entwerfen, Platten zuschneiden lassen, zusammenbauen, Geld bekommen.",
+      "cta": "E-Book holen – {price}"
     },
-    "switchPath": "Du baust für dich selbst? Zum Weg für zu Hause",
-    "freeVideo": "Gratis-Video"
+    "prompts": {
+      "label": "Kostenloses PDF",
+      "title": "10 KI-Prompts für Schreiner.",
+      "text": "Kopieren, einfügen, beim nächsten Angebot verwenden.",
+      "submit": "Schick mir die Prompts"
+    }
   },
   "workshop": {
     "label": "Online-Workshop · Start Anfang 2027",

@@ -98,7 +98,7 @@ export default function LeadForm({
             placeholder={t("placeholder")}
             aria-invalid={hasError || undefined}
             aria-describedby={hasError ? errorId : undefined}
-            className={`h-[52px] min-w-0 flex-[1_1_240px] border-[1.5px] bg-white px-4 text-[16px] text-ink placeholder:text-ink-muted ${
+            className={`h-[52px] min-w-0 flex-[1_1_240px] border-2 bg-white px-4 text-[16px] text-ink placeholder:text-ink-muted ${
               tone === "dark" ? "border-cream bg-cream" : "border-ink"
             }`}
           />
@@ -106,7 +106,7 @@ export default function LeadForm({
             type="submit"
             disabled={pending}
             className={`h-[52px] cursor-pointer px-6 text-[16px] font-semibold disabled:cursor-default disabled:opacity-70 ${
-              tone === "dark" ? "bg-brand text-ink" : "bg-ink text-cream"
+              tone === "dark" ? "bg-brand text-ink" : "bg-ink text-white"
             }`}
           >
             {pending ? t("sending") : submitLabel}
@@ -124,7 +124,7 @@ export default function LeadForm({
               id={`${id}-list-locale`}
               name="listLocale"
               defaultValue={locale}
-              className={`h-11 cursor-pointer border-[1.5px] bg-white px-3 text-[15px] text-ink ${
+              className={`h-11 cursor-pointer border-2 bg-white px-3 text-[15px] text-ink ${
                 tone === "dark" ? "border-cream" : "border-ink"
               }`}
             >

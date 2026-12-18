@@ -260,49 +260,41 @@
     "videosAll": "Toutes les vidéos"
   },
   "ownShop": {
-    "title": "Monte un atelier rentable, pas un atelier qui <mark>te mange tes soirées.</mark>",
-    "text": "15 ans de chantiers pour des clients : quoi acheter en premier, combien facturer et comment préparer un chantier en quelques minutes au lieu d’une soirée entière.",
-    "ctaSteps": "Voir les 6 étapes",
-    "ctaTools": "Outils et guides",
-    "photoAlt": "L’atelier avec une ponceuse à large bande et une aspiration aérienne",
-    "roadmapTitle": "Du garage vide à ton premier chantier rentable.",
-    "stepLabel": "Étape {number}",
-    "ownToolLabel": "Étape {number} · Mon propre outil",
+    "title": "Un bon travail doit te laisser de l’argent en poche.",
+    "text": "Pour les menuisiers qui prennent des chantiers payés. Trois choses que j’aurais aimé régler dès ma première année, pas la dixième.",
+    "cta": "Voir les trois étapes",
+    "stepsTitle": "Trois étapes",
     "steps": {
-      "space": {
-        "title": "Un espace sans argent gaspillé",
-        "text": "Une implantation et un espace qui fonctionnent avant de dépenser un centime en machines."
-      },
-      "machines": {
-        "title": "Des machines qui se rentabilisent",
-        "text": "Quoi acheter en premier, et quoi laisser à un service de découpe."
-      },
-      "cutting": {
-        "title": "Des plans de découpe sans gaspillage",
-        "text": "J’ai créé MebCut pour ça. Prends en photo ta liste de débit et obtiens le plan de découpe en quelques secondes.",
-        "cta": "Essaie MebCut gratuitement"
-      },
       "pricing": {
-        "title": "Chiffrer avec du bénéfice",
-        "text": "Un prix qui couvre la quincaillerie, tes heures et la marge."
+        "label": "Atelier en ligne",
+        "title": "Chiffre un chantier avec du bénéfice",
+        "text": "Ce que ça me coûte, ce que je demande, ce qui reste. Une méthode pour chaque cuisine et chaque dressing que tu chiffres.",
+        "cta": "Rejoindre la liste d’attente"
       },
-      "clients": {
-        "title": "Tes premiers clients",
-        "text": "Où les trouver et comment ne pas te brader."
+      "mebcut": {
+        "label": "Mon propre outil",
+        "title": "Planifie tes découpes avec MebCut",
+        "text": "Saisis tes pièces ou prends en photo une liste de débit écrite à la main. Tu obtiens un plan de découpe pour tes panneaux. Le plan de découpe est gratuit.",
+        "cta": "Ouvrir MebCut"
       },
-      "evenings": {
-        "title": "Tes soirées à la maison",
-        "text": "Des process, pour que tout l’atelier ne repose pas sur toi."
+      "ai": {
+        "label": "Cours vidéo",
+        "title": "Laisse la paperasse à l’IA",
+        "text": "Relevés sur chantier, devis, plans et publications pour ton atelier. L’IA fait les calculs, tu vérifies.",
+        "cta": "Voir AI Woodworker"
       }
     },
-    "productsTitle": "Outils et guides pour ton atelier",
-    "mebcut": {
-      "label": "Appli · mebcut.com",
-      "text": "Des plans de découpe à partir d’une photo, un assistant de découpe sur ton téléphone.",
-      "price": "Gratuit pour commencer"
+    "starter": {
+      "label": "Pas encore menuisier ?",
+      "text": "Comment commencer à fabriquer des meubles pour des clients presque sans investissement : concevoir, faire découper les panneaux, assembler, être payé.",
+      "cta": "Obtenir l’ebook – {price}"
     },
-    "switchPath": "Tu fabriques pour toi ? Passe au parcours maison",
-    "freeVideo": "Vidéo gratuite"
+    "prompts": {
+      "label": "PDF gratuit",
+      "title": "10 prompts IA pour menuisiers.",
+      "text": "Copie, colle, utilise-les pour ton prochain devis.",
+      "submit": "Envoie-moi les prompts"
+    }
   },
   "workshop": {
     "label": "Atelier en ligne · lancement début 2027",

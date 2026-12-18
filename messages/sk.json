@@ -260,49 +260,41 @@
     "videosAll": "Všetky videá"
   },
   "ownShop": {
-    "title": "Postav si dielňu, ktorá zarába, nie takú, ktorá ti <mark>zožerie večery.</mark>",
-    "text": "15 rokov práce pre zákazníkov: čo kúpiť ako prvé, koľko si pýtať a ako naplánovať zákazku za pár minút namiesto celého večera.",
-    "ctaSteps": "Pozri si 6 krokov",
-    "ctaTools": "Nástroje a návody",
-    "photoAlt": "Dielňa so širokopásovou brúskou a odsávaním zhora",
-    "roadmapTitle": "Z prázdnej garáže po prvú zákazku so ziskom.",
-    "stepLabel": "Krok {number}",
-    "ownToolLabel": "Krok {number} · Môj vlastný nástroj",
+    "title": "Po dobrej práci by ti mali zostať peniaze vo vrecku.",
+    "text": "Pre stolárov, ktorí robia platené zákazky. Tri veci, ktoré by som si prial mať vyriešené už v prvom roku, nie v desiatom.",
+    "cta": "Pozrieť tri kroky",
+    "stepsTitle": "Tri kroky",
     "steps": {
-      "space": {
-        "title": "Priestor bez vyhodených peňazí",
-        "text": "Rozloženie a priestor, ktoré fungujú skôr, než minieš čo i len euro na stroje."
-      },
-      "machines": {
-        "title": "Stroje, ktoré sa zaplatia",
-        "text": "Čo kúpiť ako prvé a čo nechať na porez a olepovanie na mieru."
-      },
-      "cutting": {
-        "title": "Rezné plány bez odpadu",
-        "text": "Presne na toto som vytvoril MebCut. Odfoť kusovník a rezný plán máš za pár sekúnd.",
-        "cta": "Vyskúšaj MebCut zadarmo"
-      },
       "pricing": {
-        "title": "Cena so ziskom",
-        "text": "Cena, ktorá pokryje kovanie, tvoje hodiny aj maržu."
+        "label": "Online workshop",
+        "title": "Naceň zákazku so ziskom",
+        "text": "Čo ma to stojí, koľko si vypýtam, čo zostane. Jedna metóda na každú kuchyňu a skriňu, ktorú naceňuješ.",
+        "cta": "Pridať sa na čakaciu listinu"
       },
-      "clients": {
-        "title": "Prví zákazníci",
-        "text": "Kde ich nájsť a ako sa nepredať lacno."
+      "mebcut": {
+        "label": "Môj vlastný nástroj",
+        "title": "Plánuj nárezy s MebCut",
+        "text": "Zadaj dielce alebo odfoť ručne písaný zoznam. Dostaneš nárezový plán pre svoje dosky. Nárezový plán je zadarmo.",
+        "cta": "Otvoriť MebCut"
       },
-      "evenings": {
-        "title": "Večery doma",
-        "text": "Procesy, aby celá dielňa nestála len na tebe."
+      "ai": {
+        "label": "Videokurz",
+        "title": "Papiere nechaj na AI",
+        "text": "Zamerania, cenové ponuky, výkresy a príspevky pre tvoju dielňu. AI počíta, ty to skontroluješ.",
+        "cta": "Pozrieť AI Woodworker"
       }
     },
-    "productsTitle": "Nástroje a návody pre tvoju dielňu",
-    "mebcut": {
-      "label": "Aplikácia · mebcut.com",
-      "text": "Rezné plány z fotky, asistent na rezanie v mobile.",
-      "price": "Na začiatok zadarmo"
+    "starter": {
+      "label": "Ešte nie si stolár?",
+      "text": "Ako začať vyrábať nábytok pre zákazníkov takmer bez investície: navrhneš, dáš narezať dosky, poskladáš, dostaneš zaplatené.",
+      "cta": "Získať e-book – {price}"
     },
-    "switchPath": "Robíš pre seba? Prejdi na cestu Robím doma",
-    "freeVideo": "Video zadarmo"
+    "prompts": {
+      "label": "PDF zadarmo",
+      "title": "10 AI promptov pre stolárov.",
+      "text": "Skopíruj, vlož, použi pri ďalšej cenovej ponuke.",
+      "submit": "Pošli mi prompty"
+    }
   },
   "workshop": {
     "label": "Online workshop · spustenie začiatkom roka 2027",

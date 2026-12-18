@@ -260,49 +260,41 @@
     "videosAll": "All videos"
   },
   "ownShop": {
-    "title": "Build a workshop that pays, not one that <mark>eats your evenings.</mark>",
-    "text": "15 years of running jobs for clients: what to buy first, what to charge, and how to plan a job in minutes instead of a whole evening.",
-    "ctaSteps": "See the 6 steps",
-    "ctaTools": "Tools & guides",
-    "photoAlt": "The workshop with a wide-belt sander and overhead dust extraction",
-    "roadmapTitle": "From empty garage to your first job with profit.",
-    "stepLabel": "Step {number}",
-    "ownToolLabel": "Step {number} · My own tool",
+    "title": "Good work should leave money in your pocket.",
+    "text": "For woodworkers who take paid jobs. Three things I wish I had sorted out in my first year, not my tenth.",
+    "cta": "See the three steps",
+    "stepsTitle": "Three steps",
     "steps": {
-      "space": {
-        "title": "Space without wasted money",
-        "text": "Layout and space that work before you spend a cent on machines."
-      },
-      "machines": {
-        "title": "Machines that pay for themselves",
-        "text": "What to buy first, and what to leave to a cutting service."
-      },
-      "cutting": {
-        "title": "Cutting plans without waste",
-        "text": "I built MebCut for this. Snap a photo of your cut list and get the cutting plan in seconds.",
-        "cta": "Try MebCut free"
-      },
       "pricing": {
-        "title": "Price with profit",
-        "text": "A price that covers the hardware, your hours and the margin."
+        "label": "Online workshop",
+        "title": "Price a job with profit",
+        "text": "What it costs me, what I ask, what is left. One method for every kitchen and wardrobe you quote.",
+        "cta": "Join the waitlist"
       },
-      "clients": {
-        "title": "Your first clients",
-        "text": "Where to find them and how not to sell yourself cheap."
+      "mebcut": {
+        "label": "My own tool",
+        "title": "Plan your cuts with MebCut",
+        "text": "Type in your parts or take a photo of a handwritten cut list. You get a cutting plan for your panels. The cutting plan is free.",
+        "cta": "Open MebCut"
       },
-      "evenings": {
-        "title": "Evenings at home",
-        "text": "Processes, so the whole shop doesn't stand on you."
+      "ai": {
+        "label": "Video course",
+        "title": "Let AI do the paperwork",
+        "text": "Site measurements, quotes, drawings and posts for your shop. AI does the math, you check it.",
+        "cta": "See AI Woodworker"
       }
     },
-    "productsTitle": "Tools & guides for your shop",
-    "mebcut": {
-      "label": "App · mebcut.com",
-      "text": "Cutting plans from a photo, cutting assistant on your phone.",
-      "price": "Free to start"
+    "starter": {
+      "label": "Not a woodworker yet?",
+      "text": "How to start making furniture for clients with almost no investment: design it, have the panels cut, assemble, get paid.",
+      "cta": "Get the e-book – {price}"
     },
-    "switchPath": "Building for yourself? Go to the home path",
-    "freeVideo": "Free video"
+    "prompts": {
+      "label": "Free PDF",
+      "title": "10 AI prompts for woodworkers.",
+      "text": "Copy, paste, use on your next quote.",
+      "submit": "Send me the prompts"
+    }
   },
   "workshop": {
     "label": "Online workshop · launching in early 2027",

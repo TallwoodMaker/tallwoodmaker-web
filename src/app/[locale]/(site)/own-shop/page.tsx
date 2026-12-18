@@ -1,19 +1,17 @@
 import type { Metadata } from "next";
+import type { ReactNode } from "react";
 import Image from "next/image";
 import { useLocale, useTranslations } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { pageMetadata } from "@/i18n/metadata";
 import type { Locale } from "@/i18n/routing";
-import { MEBCUT_URL, SHOP_PATH_PRODUCT_IDS, SHOP_STEPS } from "@/config/paths";
+import { SHOP_ENABLED } from "@/lib/config";
+import { MEBCUT_URL } from "@/config/paths";
 import { formatPrice } from "@/lib/format";
-import {
-  bundleSaving,
-  getShopProduct,
-  type ShopProduct,
-} from "@/lib/shopProducts";
-import { PathProductCard } from "@/components/site/ProductCards";
-import ComingCourses from "@/components/site/CourseTeaser";
+import { getShopProduct } from "@/lib/shopProducts";
+import LaunchWaitlistForm from "@/components/site/LaunchWaitlistForm";
+import { Label, PhotoSlot } from "@/components/site/blocks";
 
 export async function generateMetadata({
   params,
@@ -36,203 +34,159 @@ export default async function OwnShopPage({
   return <OwnShop />;
 }
 
+const STEPS_ID = "steps";
+
+/** One of the three steps: big number on a yellow square, text, button. */
+function Step({
+  number,
+  label,
+  title,
+  text,
+  children,
+}: {
+  number: number;
+  label: string;
+  title: string;
+  text: string;
+  children: ReactNode;
+}) {
+  return (
+    <li className="grid gap-x-10 gap-y-5 border-t border-ink py-[clamp(32px,5vw,56px)] sm:grid-cols-[auto_minmax(0,1fr)] nav:grid-cols-[auto_minmax(0,1fr)_auto] nav:items-center">
+      <span
+        aria-hidden="true"
+        className="flex h-[clamp(72px,9vw,112px)] w-[clamp(72px,9vw,112px)] items-center justify-center bg-brand font-display text-[clamp(40px,5vw,64px)] leading-none"
+      >
+        {number}
+      </span>
+      <div className="flex min-w-0 flex-col items-start gap-3">
+        <Label>{label}</Label>
+        <h3 className="font-display text-[clamp(24px,2.8vw,34px)] leading-[1.1]">
+          <span className="sr-only">{number}. </span>
+          {title}
+        </h3>
+        <p className="max-w-[620px] text-[17px] leading-[1.55] text-ink-soft">
+          {text}
+        </p>
+      </div>
+      <div className="sm:col-start-2 nav:col-start-3">{children}</div>
+    </li>
+  );
+}
+
 function OwnShop() {
   const t = useTranslations("ownShop");
-  const tc = useTranslations("productCard");
-  const tw = useTranslations("workshop");
+  const ta = useTranslations("ai");
+  const tp = useTranslations("productTypes");
   const locale = useLocale();
 
-  const products = SHOP_PATH_PRODUCT_IDS.map((id) => getShopProduct(id)).filter(
-    (p): p is ShopProduct => !!p && p.available
-  );
+  const ebook = getShopProduct("ebook-zero-to-first-client");
+  const showEbook = SHOP_ENABLED && !!ebook && ebook.available && !ebook.hidden;
 
   return (
     <>
-      <section>
-        <div className="container-page section-px flex flex-wrap items-center gap-x-14 gap-y-10 pb-[clamp(40px,6vw,72px)] pt-[clamp(40px,7vw,72px)]">
-          <div className="flex min-w-0 flex-[1_1_560px] flex-col gap-[22px]">
-            <h1 className="text-[clamp(34px,4.6vw,56px)] font-bold leading-[1.03] tracking-[-0.02em]">
-              {t.rich("title", {
-                mark: (chunks) => <span>{chunks}</span>,
-              })}
-            </h1>
-            <p className="max-w-[620px] text-[19px] leading-[1.55]">
-              {t("text")}
-            </p>
-            <div className="mt-1.5 flex flex-wrap items-center gap-x-8 gap-y-2">
+      {/* No photo of an installation at a client's in the repository yet,
+          so a plain grey area. */}
+      <section className="container-page section-px grid gap-x-16 gap-y-10 pb-[clamp(48px,7vw,96px)] pt-[clamp(40px,6vw,80px)] nav:grid-cols-2 nav:items-center">
+        <div className="flex min-w-0 flex-col items-start gap-6">
+          <h1>{t("title")}</h1>
+          <p className="max-w-[560px] text-[19px] leading-[1.55] text-ink-soft">
+            {t("text")}
+          </p>
+          <a href={`#${STEPS_ID}`} className="btn btn-primary mt-2">
+            {t("cta")}
+          </a>
+        </div>
+        <PhotoSlot className="aspect-[4/3]" />
+      </section>
+
+      <section id={STEPS_ID} className="section-line scroll-mt-4">
+        <div className="container-page section-px pt-[clamp(48px,7vw,88px)]">
+          <h2 className="pb-[clamp(28px,4vw,48px)]">{t("stepsTitle")}</h2>
+          <ol className="flex flex-col">
+            {/* No price or date for the workshop in the code, so none here. */}
+            <Step
+              number={1}
+              label={t("steps.pricing.label")}
+              title={t("steps.pricing.title")}
+              text={t("steps.pricing.text")}
+            >
+              <Link href="/workshop" className="btn btn-secondary">
+                {t("steps.pricing.cta")}
+              </Link>
+            </Step>
+            <Step
+              number={2}
+              label={t("steps.mebcut.label")}
+              title={t("steps.mebcut.title")}
+              text={t("steps.mebcut.text")}
+            >
               <a
-                href="#roadmap"
-                className="inline-flex min-h-11 items-center bg-brand px-[22px] py-3 font-bold text-ink hover:bg-ink hover:text-cream"
+                href={MEBCUT_URL}
+                target="_blank"
+                rel="noopener"
+                className="btn btn-secondary"
               >
-                {t("ctaSteps")}
+                {t("steps.mebcut.cta")}
               </a>
-              <a
-                href="#products"
-                className="inline-flex min-h-11 items-center font-bold link-action"
-              >
-                {t("ctaTools")}
-              </a>
+            </Step>
+            <Step
+              number={3}
+              label={t("steps.ai.label")}
+              title={t("steps.ai.title")}
+              text={t("steps.ai.text")}
+            >
+              <Link href="/ai" className="btn btn-primary">
+                {t("steps.ai.cta")}
+              </Link>
+            </Step>
+          </ol>
+        </div>
+      </section>
+
+      {showEbook && ebook && (
+        <section className="section-line">
+          <div className="container-page section-px section-py grid gap-x-16 gap-y-10 nav:grid-cols-[minmax(0,1.2fr)_minmax(0,0.8fr)] nav:items-center">
+            <div className="flex min-w-0 flex-col items-start gap-5">
+              <Label>{t("starter.label")}</Label>
+              <h2>{ebook.title}</h2>
+              <p className="max-w-[600px] text-[18px] leading-[1.55] text-ink-soft">
+                {t("starter.text")}
+              </p>
+              <Link href={`/shop/${ebook.id}`} className="btn btn-yellow mt-2">
+                {t("starter.cta", {
+                  price: formatPrice(locale, ebook.priceEur),
+                })}
+              </Link>
             </div>
-          </div>
-          <div className="relative aspect-[4/3] min-w-0 flex-[1_1_460px] overflow-hidden bg-sand">
-            <Image
-              src="/images/workshop/workshop-9.jpg"
-              alt={t("photoAlt")}
-              fill
-              priority
-              sizes="(max-width: 960px) 100vw, 600px"
-              className="object-cover"
-            />
-          </div>
-        </div>
-      </section>
-
-      <section
-        id="roadmap"
-        className="container-page section-px section-py flex scroll-mt-4 flex-col gap-9 border-t border-border"
-      >
-        <h2 className="text-[clamp(24px,3vw,32px)] font-bold tracking-[-0.02em]">
-          {t("roadmapTitle")}
-        </h2>
-        <ol className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {SHOP_STEPS.map((step, i) => {
-            const number = String(i + 1).padStart(2, "0");
-            const ownTool = step.key === "cutting";
-            const product = step.productId
-              ? getShopProduct(step.productId)
-              : undefined;
-            return (
-              <li
-                key={step.key}
-                className={`flex flex-col gap-2.5 border bg-white p-6 ${
-                  ownTool ? "border-ink" : "border-border"
-                }`}
-              >
-                <span
-                  className={`text-[14px] ${ownTool ? "font-bold" : "text-ink-muted"}`}
-                >
-                  {ownTool
-                    ? t("ownToolLabel", { number })
-                    : t("stepLabel", { number })}
-                </span>
-                <h3 className="text-[22px] font-bold">
-                  {t(`steps.${step.key}.title`)}
-                </h3>
-                <p className="text-[15px] leading-[1.5]">
-                  {t(`steps.${step.key}.text`)}
-                </p>
-                {ownTool && (
-                  <a
-                    href={MEBCUT_URL}
-                    target="_blank"
-                    rel="noopener"
-                    className="mt-auto inline-flex min-h-11 items-center self-start text-[15px] font-bold link-action"
-                  >
-                    {t("steps.cutting.cta")}
-                  </a>
-                )}
-                {product?.available && (
-                  <Link
-                    href={`/shop/${product.id}`}
-                    className="mt-auto inline-flex min-h-11 items-center self-start text-[15px] font-bold link-action"
-                  >
-                    {product.title} · {formatPrice(locale, product.priceEur)}
-                  </Link>
-                )}
-                {step.videoUrl && (
-                  <a
-                    href={step.videoUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex min-h-11 items-center self-start text-[15px] underline underline-offset-4 hover:decoration-2"
-                  >
-                    {t("freeVideo")}
-                  </a>
-                )}
-              </li>
-            );
-          })}
-        </ol>
-      </section>
-
-      <section id="products" className="scroll-mt-4 border-t border-border">
-        <div className="container-page section-px section-py flex flex-col gap-8">
-          <h2 className="text-[clamp(24px,3vw,32px)] font-bold tracking-[-0.02em]">
-            {t("productsTitle")}
-          </h2>
-          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-            {products.map((product) => {
-              const saving = bundleSaving(product);
-              const featured = product.type === "bundle";
-              return (
-                <PathProductCard
-                  key={product.id}
-                  product={product}
-                  featured={featured}
-                  badge={
-                    featured && saving !== null
-                      ? tc("everything", { amount: saving })
-                      : undefined
-                  }
+            {ebook.imageUrl && (
+              <div className="relative aspect-[4/3] overflow-hidden bg-sand">
+                <Image
+                  src={ebook.imageUrl}
+                  alt={`${tp(ebook.type)}: ${ebook.title}`}
+                  fill
+                  sizes="(max-width: 900px) 100vw, 480px"
+                  className="object-contain p-6"
                 />
-              );
-            })}
-            <a
-              href={MEBCUT_URL}
-              target="_blank"
-              rel="noopener"
-              className="group flex flex-col gap-2.5 border border-border bg-white p-6 text-ink hover:border-ink hover:text-ink"
-            >
-              <span className="text-[14px] text-ink-muted">
-                {t("mebcut.label")}
-              </span>
-              <span className="font-display text-[22px] font-bold underline underline-offset-4 group-hover:decoration-2">
-                MebCut
-              </span>
-              <span className="text-[15px]">{t("mebcut.text")}</span>
-              <span className="mt-auto pt-2 text-[17px] font-semibold">
-                {t("mebcut.price")}
-              </span>
-            </a>
+              </div>
+            )}
           </div>
+        </section>
+      )}
+
+      <section className="bg-brand">
+        <div className="container-page section-px section-py grid gap-x-16 gap-y-8 nav:grid-cols-2 nav:items-center">
+          <div className="flex flex-col items-start gap-4">
+            <Label>{t("prompts.label")}</Label>
+            <h2>{t("prompts.title")}</h2>
+            <p className="text-[18px] leading-[1.5]">{t("prompts.text")}</p>
+          </div>
+          <LaunchWaitlistForm
+            waitlist="ai"
+            courseName={ta("name")}
+            submitLabel={t("prompts.submit")}
+          />
         </div>
       </section>
-
-      <ComingCourses courses={["ai"]} />
-
-      <section
-        id="waitlist"
-        className="container-page section-px section-py scroll-mt-4 border-t border-border"
-      >
-        <div className="flex flex-wrap items-center gap-9 border border-border bg-white p-[clamp(24px,4vw,32px)]">
-          <div className="flex min-w-0 flex-[1_1_480px] flex-col gap-3.5">
-            <div className="text-[15px] font-bold">{tw("label")}</div>
-            <h2 className="text-[clamp(24px,3vw,32px)] font-bold leading-[1.08] tracking-[-0.02em]">
-              {tw("title")}
-            </h2>
-            <p className="text-[17px] leading-[1.55]">
-              {tw("perk")}
-            </p>
-          </div>
-          <div className="min-w-0 flex-[1_1_380px]">
-            <Link
-              href="/workshop"
-              className="inline-flex min-h-[52px] w-full items-center justify-center bg-brand px-6 text-center text-[17px] font-bold text-ink hover:bg-ink hover:text-cream"
-            >
-              {tw("form.submit")}
-            </Link>
-          </div>
-        </div>
-      </section>
-
-      <div className="container-page section-px pb-8">
-        <Link
-          href="/build-at-home"
-          className="inline-flex min-h-11 items-center text-[16px] font-bold link-action"
-        >
-          {t("switchPath")}
-        </Link>
-      </div>
     </>
   );
 }
