@@ -15,11 +15,11 @@ export async function generateMetadata({
     locale: locale as Locale,
     path: "/terms",
     title: t("title"),
-    description: "The terms that govern purchases in the Shop, TallWoodMaker Premium, and Courses on tallwoodmaker.com.",
+    description: "The terms that govern purchases in the Shop, TallWoodMaker Community and Premium memberships, and Courses on tallwoodmaker.com.",
   });
 }
 
-const LAST_UPDATED = "December 16, 2026";
+const LAST_UPDATED = "December 18, 2026";
 
 // The date promised to pre-sale buyers, from the same config as /ai.
 const PRESALE_DELIVERY = formatLongDate("en", AI_PRESALE.deliveryBy);
@@ -38,10 +38,11 @@ const SECTIONS: { heading: string; paragraphs: string[] }[] = [
   {
     heading: "2. Our Services",
     paragraphs: [
-      "tallwoodmaker.com currently offers three kinds of Services, each also governed by its own section below:",
+      "tallwoodmaker.com currently offers the following kinds of Services, each also governed by its own section below:",
       "1. Shop — one-time purchases of digital products such as ebooks and dimensioned building plans, delivered electronically (Section 3).",
       "2. Premium — a recurring paid membership giving access to member-only content (Section 5).",
       "3. Courses — structured paid educational content, offered from time to time (Section 6).",
+      "4. Community — a recurring paid membership giving access to the members' area with posts, videos, downloads and comments (Section 12).",
       "We may add, change, or discontinue individual products or features within the Services at any time. Section 11 explains how we handle changes to these Terms themselves.",
     ],
   },
@@ -119,6 +120,23 @@ const SECTIONS: { heading: string; paragraphs: string[] }[] = [
       "11.1 Changes. We may update these Terms from time to time, for example to reflect changes in our Services or the law. We will post the updated Terms on this page with a new 'last updated' date. For material changes affecting an active Premium subscription (such as a price increase), we will also notify you in advance by email, and you may cancel before the change takes effect, as described in Section 5.5. Continuing to use the Services after a change takes effect means you accept the updated Terms.",
       "11.2 Contact us.",
       "TallWoodMaker s.r.o. Karpatske namestie 10A, 831 06 Bratislava - mestska cast Raca, Slovak Republic ICO: 51151201 - DIC: 2120609293 Registered in the Commercial Register of the Municipal Court Bratislava III, Section: Sro, Insert No. 123218/B Email: tom@tallwoodmaker.com",
+    ],
+  },
+  {
+    heading: "12. TallWoodMaker Community (Membership)",
+    paragraphs: [
+      "12.1 What it is. TallWoodMaker Community is a paid members' area with posts, videos, downloads and comments. Membership is a monthly subscription billed in advance through Stripe. It renews every month until you cancel.",
+      "12.2 Price. Founding members (the first 100 paying members) pay €6 per month for as long as their membership runs without interruption. If a founding membership ends (cancellation, a failed payment that is not resolved, or blocking), the founding price is not restored on a later membership. The regular price is €9 per month. Prices include VAT where it applies.",
+      "12.3 Cancellation. You can cancel at any time in your profile under 'Manage membership'. After cancelling you keep access until the end of the month you have paid for. Payments already made are not refunded, except where the law gives you that right.",
+      "12.4 Immediate access and right of withdrawal. Access starts immediately after payment. By ticking the box at checkout you ask for immediate access and acknowledge that you lose your 14-day right of withdrawal once access begins.",
+      "12.5 Your content. You keep the rights to everything you post (texts, photos, drawings, files). You post only content that is yours or that you have the right to share, and that does not contain other people's personal data without their consent.",
+      "12.6 Licence to run the community. By posting you give TallWoodMaker a non-exclusive, free licence, limited to running the community, to store, display, resize and translate your content for members for as long as it stays in the community. With your separate consent, or when the post is marked as shown publicly and you have agreed to it, a post may be shown on the public community page.",
+      "12.7 Deleting your content and account. You can delete any of your posts and comments at any time. You can delete your account in your profile; this removes your profile, posts, comments, results, guesses and photos, and ends your membership. Copies held in backups are removed as those backups expire.",
+      "12.8 Rules, moderation and blocking. The Community rules are part of these Terms. Members can report any post or comment. We may hide or delete content that breaks the rules or the law, and we may block a member who breaks them seriously or repeatedly. Blocking ends the membership; the current paid month is not refunded.",
+      "12.9 Reasons and objections. If your content is hidden or deleted, or you are blocked, you can ask for the reason and object by e-mail to tom@tallwoodmaker.com.",
+      "12.10 Advice is not a guarantee. Posts, videos, answers and price examples in the community, from Tom or from members, are shared experience and not professional advice for your specific situation. You are responsible for checking them and for your own work, in particular for safety, electrics, load-bearing parts and anything fixed to a wall. Price examples describe one job in one country and are no promise of income.",
+      "12.11 Automatic translation. Posts and comments are translated automatically so members can read them in their own language. Machine translation can contain mistakes; the original text is always available and is the one that counts.",
+      "12.12 Videos. Videos in the community are for members only and may not be downloaded, recorded or shared outside the community.",
     ],
   },
 ];

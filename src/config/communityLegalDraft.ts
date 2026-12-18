@@ -1,10 +1,11 @@
 /**
- * NÁVRH – NEPOUŽÍVA SA NA WEBE.
+ * NÁVRH – texty neprešli právnikom.
  *
- * Návrh doplnkov do Terms a Privacy pre TallWoodMaker Community
- * (zadanie-5, časť 10). Tento súbor nikto neimportuje: texty sa na webe
- * nezobrazujú, kým ich neskontroluje právnik a kým sa nepridajú do
- * stránok /terms a /privacy (messages/*.json).
+ * Doplnky do Terms a Privacy pre TallWoodMaker Community (zadanie-5,
+ * časť 10). Od 18. 12. 2026 sú na webe: /terms bod 12 a /privacy bod 11
+ * (texty sú priamo v tých stránkach, tento súbor nikto neimportuje).
+ * Pri zmene uprav stránky, nie tento súbor. Na webe sú vynechané dve
+ * poznámky v zátvorkách (počet dní záloh, doba uchovania u Anthropic).
  *
  * Čo má právnik posúdiť:
  *  1. Licenciu na obsah členov (rozsah, trvanie, čo po zmazaní).

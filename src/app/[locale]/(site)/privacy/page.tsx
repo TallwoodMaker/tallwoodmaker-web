@@ -17,7 +17,7 @@ export async function generateMetadata({
   });
 }
 
-const LAST_UPDATED = "October 29, 2026";
+const LAST_UPDATED = "December 18, 2026";
 
 const SECTIONS: { heading: string; paragraphs: string[] }[] = [
   {
@@ -94,6 +94,22 @@ const SECTIONS: { heading: string; paragraphs: string[] }[] = [
       "We may update this Privacy Policy from time to time, for example to reflect a new feature or a change in the law. We will post the updated policy on this page with a new 'last updated' date; if a change is material, we will also make reasonable efforts to notify you (for example, by email to registered users).",
       "Controller contact:",
       "TallWoodMaker s.r.o. Karpatske namestie 10A, 831 06 Bratislava - mestska cast Raca, Slovak Republic ICO: 51151201 - DIC: 2120609293 Registered in the Commercial Register of the Municipal Court Bratislava III, Section: Sro, Insert No. 123218/B Email: tom@tallwoodmaker.com",
+    ],
+  },
+  {
+    heading: "11. TallWoodMaker Community",
+    paragraphs: [
+      "11.1 What we process. Account and membership: your e-mail address, a sign-in identifier, your membership status, whether you are a founding member, and Stripe customer and subscription identifiers. Card details are handled by Stripe; we never see them.",
+      "Profile: the name you choose, and optionally your country and your room (Home or Shop). Other members see them next to your posts.",
+      "Content: your posts, comments, results, price guesses, reports, and the photos and files you upload. Location data is removed from photos when they are stored. A price guess is visible only to you; others see guesses only as anonymous totals.",
+      "Legal basis: performance of the membership contract (Article 6(1)(b) GDPR); our legitimate interest in keeping the community safe (moderation, reports, limits against abuse, Article 6(1)(f)); your consent for optional e-mails about comments (Article 6(1)(a)), which you can withdraw in your profile.",
+      "11.2 Who processes data for us. Stripe (payments), Supabase (database, sign-in and file storage), Vercel (hosting), Resend (e-mails).",
+      "Anthropic (automatic translation): the text of posts and comments is sent to Anthropic's API to be translated. No name, e-mail address or other account data is sent with it.",
+      "Bunny.net / BunnyWay d.o.o., Slovenia (video hosting and transcription): hosts Tom's videos and creates the transcript. When you watch a video, Bunny processes your IP address and technical data needed to deliver it.",
+      "Where a provider processes data outside the EU/EEA, the transfer is based on the EU-US Data Privacy Framework or standard contractual clauses (see Section 6).",
+      "11.3 How long we keep data. Your content stays until you delete it or delete your account. Deleting your account removes your profile, posts, comments, results, guesses and photos. Payment and invoice records are kept for the period required by accounting and tax law (see Section 7).",
+      "11.4 E-mails. You get a welcome e-mail after payment and one e-mail when Tom answers your request, because they are part of the service. E-mails about comments on your posts are off unless you turn them on in your profile.",
+      "11.5 Your rights. You have the right of access, rectification, erasure, restriction, portability and objection, and the right to complain to the supervisory authority (see Section 8). Write to tom@tallwoodmaker.com.",
     ],
   },
 ];
