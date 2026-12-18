@@ -220,18 +220,7 @@
       "workedWith": "He trabajado con",
       "asOf": "Datos de {date}",
       "monthlyViewsOn": "visualizaciones al mes en {platform}"
-    },
-    "coming": {
-      "title": "Llega en 2027"
     }
-  },
-  "gallery": {
-    "panelSaw": "Tom cargando un tablero en la seccionadora",
-    "edgeBander": "Tom pasando un panel por la canteadora",
-    "cnc": "Centro de mecanizado CNC en el taller",
-    "edgeBanderLine": "Canteadora con aspiración de polvo aérea",
-    "workshopWide": "Vista general del taller con estanterías de tableros y una prensa de platos calientes",
-    "shopFloor": "La nave del taller con una escuadradora y una tupí"
   },
   "buildAtHome": {
     "title": "Haz tu propia cocina sin taller.",

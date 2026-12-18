@@ -228,7 +228,7 @@ export default async function SubscribePage({
               )}
               <button
                 type="submit"
-                className="w-full cursor-pointer bg-brand px-6 py-3.5 text-[16px] font-bold text-ink"
+                className="w-full cursor-pointer bg-ink px-6 py-3.5 text-[16px] font-bold text-white enabled:hover:bg-brand enabled:hover:text-ink"
               >
                 {t("subscribeCta")}
               </button>

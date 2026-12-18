@@ -220,18 +220,7 @@
       "workedWith": "Worked with",
       "asOf": "as of {date}",
       "monthlyViewsOn": "monthly views on {platform}"
-    },
-    "coming": {
-      "title": "Coming in 2027"
     }
-  },
-  "gallery": {
-    "panelSaw": "Tom loading a board onto the panel saw",
-    "edgeBander": "Tom feeding a panel into the edge bander",
-    "cnc": "CNC machining center in the workshop",
-    "edgeBanderLine": "Edge banding machine with overhead dust extraction",
-    "workshopWide": "Wide view of the workshop with board racks and a hot press",
-    "shopFloor": "The shop floor with a sliding table saw and spindle moulder"
   },
   "buildAtHome": {
     "title": "Build your own kitchen without a workshop.",

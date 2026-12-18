@@ -48,7 +48,7 @@ function Workshop() {
           </p>
           <a
             href="#join"
-            className="inline-flex min-h-[52px] items-center justify-center self-stretch bg-brand px-6 text-[17px] font-bold text-ink hover:bg-ink hover:text-cream sm:self-start lg:hidden"
+            className="inline-flex min-h-[52px] items-center justify-center self-stretch bg-ink px-6 text-[17px] font-bold text-white hover:bg-brand hover:text-ink sm:self-start lg:hidden"
           >
             {t("form.submit")}
           </a>

@@ -220,18 +220,7 @@
       "workedWith": "Trabalhei com",
       "asOf": "Dados de {date}",
       "monthlyViewsOn": "visualizações por mês no {platform}"
-    },
-    "coming": {
-      "title": "Chega em 2027"
     }
-  },
-  "gallery": {
-    "panelSaw": "Tom a carregar uma placa na seccionadora",
-    "edgeBander": "Tom a passar um painel na orladora",
-    "cnc": "Centro de maquinação CNC na oficina",
-    "edgeBanderLine": "Orladora com aspiração por cima",
-    "workshopWide": "Vista geral da oficina com estantes de placas e uma prensa a quente",
-    "shopFloor": "O chão da oficina com uma esquadrejadora e uma tupia"
   },
   "buildAtHome": {
     "title": "Faz a tua própria cozinha sem oficina.",

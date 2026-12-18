@@ -220,18 +220,7 @@
       "workedWith": "Ils m’ont fait confiance",
       "asOf": "Mise à jour : {date}",
       "monthlyViewsOn": "vues par mois sur {platform}"
-    },
-    "coming": {
-      "title": "À venir en 2027"
     }
-  },
-  "gallery": {
-    "panelSaw": "Tom charge un panneau sur la scie à panneaux",
-    "edgeBander": "Tom passe un panneau dans la plaqueuse de chants",
-    "cnc": "Centre d’usinage CNC dans l’atelier",
-    "edgeBanderLine": "Plaqueuse de chants avec aspiration aérienne",
-    "workshopWide": "Vue large de l’atelier avec les racks à panneaux et une presse à chaud",
-    "shopFloor": "L’atelier avec une scie à format et une toupie"
   },
   "buildAtHome": {
     "title": "Fabrique ta cuisine sans atelier.",

@@ -123,7 +123,7 @@ export default function BrandInquiryForm() {
         type="submit"
         disabled={pending}
         aria-describedby={hasError ? errorId : undefined}
-        className="min-h-[52px] cursor-pointer self-start bg-brand px-7 text-[16px] font-bold text-ink enabled:hover:bg-ink enabled:hover:text-cream disabled:cursor-default disabled:opacity-70"
+        className="min-h-[52px] cursor-pointer self-start bg-ink px-7 text-[16px] font-bold text-white enabled:hover:bg-brand enabled:hover:text-ink disabled:cursor-default disabled:opacity-70"
       >
         {pending ? tl("sending") : tc("send")}
       </button>

@@ -16,7 +16,7 @@ export default function LocaleNotFound() {
         <p className="text-[17px] text-ink-muted">{t("text")}</p>
         <Link
           href="/"
-          className="inline-flex min-h-11 items-center bg-brand px-5 font-semibold text-ink hover:bg-ink hover:text-cream"
+          className="inline-flex min-h-11 items-center bg-ink px-5 font-bold text-white hover:bg-brand hover:text-ink"
         >
           {t("home")}
         </Link>

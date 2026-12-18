@@ -95,7 +95,7 @@ export default function CourseWaitlistForm() {
           <button
             type="submit"
             disabled={pending}
-            className="h-[52px] cursor-pointer bg-ink px-6 text-[16px] font-semibold text-cream disabled:cursor-default disabled:opacity-70"
+            className="h-[52px] cursor-pointer bg-ink px-6 text-[16px] font-bold text-white disabled:cursor-default disabled:opacity-70"
           >
             {pending ? t("sending") : "Join the waitlist"}
           </button>

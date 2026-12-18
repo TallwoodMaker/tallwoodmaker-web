@@ -81,35 +81,3 @@ export function ProductTile({ product }: { product: ShopProduct }) {
     </Link>
   );
 }
-
-/** Text card of the old path pages. Removed once those pages are rebuilt. */
-export function PathProductCard({
-  product,
-  badge,
-}: {
-  product: ShopProduct;
-  badge?: string;
-  featured?: boolean;
-}) {
-  const t = useTranslations("products");
-
-  return (
-    <Link
-      href={`/shop/${product.id}`}
-      className="group flex flex-col gap-2.5 border border-border bg-white p-6 text-ink hover:text-ink"
-    >
-      {badge && (
-        <span className="self-start bg-brand px-2.5 py-1 text-[12px] font-semibold text-ink">
-          {badge}
-        </span>
-      )}
-      <span className="font-display text-[22px] font-bold underline underline-offset-4 group-hover:decoration-2">
-        {product.title}
-      </span>
-      <span className="text-[15px]">{t(`${product.id}.short`)}</span>
-      <span className="mt-auto pt-2">
-        <ProductPrice product={product} />
-      </span>
-    </Link>
-  );
-}

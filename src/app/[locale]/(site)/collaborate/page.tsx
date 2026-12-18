@@ -162,7 +162,7 @@ export default async function CollaboratePage({
         <div className="flex flex-wrap items-center justify-center gap-4">
           <Link
             href="/contact"
-            className="inline-flex min-h-11 items-center bg-brand px-7 py-3.5 text-[15px] font-bold text-ink hover:bg-ink hover:text-cream"
+            className="inline-flex min-h-11 items-center bg-ink px-7 py-3.5 text-[15px] font-bold text-white hover:bg-brand hover:text-ink"
           >
             {t("talkCta")}
           </Link>

@@ -220,18 +220,7 @@
       "workedWith": "Współpracowałem z",
       "asOf": "Stan: {date}",
       "monthlyViewsOn": "wyświetleń miesięcznie na {platform}"
-    },
-    "coming": {
-      "title": "Już w 2027"
     }
-  },
-  "gallery": {
-    "panelSaw": "Tom kładzie płytę na piłę panelową",
-    "edgeBander": "Tom podaje formatkę do okleiniarki",
-    "cnc": "Centrum obróbcze CNC w warsztacie",
-    "edgeBanderLine": "Okleiniarka z odciągiem trocin pod sufitem",
-    "workshopWide": "Widok warsztatu z regałami na płyty i prasą na gorąco",
-    "shopFloor": "Hala warsztatu z formatówką i frezarką dolnowrzecionową"
   },
   "buildAtHome": {
     "title": "Zrób własną kuchnię bez warsztatu.",

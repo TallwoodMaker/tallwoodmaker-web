@@ -67,7 +67,7 @@ export default function OfferForm({
       <button
         type="submit"
         disabled={pending}
-        className="min-h-[52px] cursor-pointer self-start bg-ink px-7 text-[16px] font-semibold text-cream disabled:cursor-default disabled:opacity-70"
+        className="min-h-[52px] cursor-pointer self-start bg-ink px-7 text-[16px] font-bold text-white disabled:cursor-default disabled:opacity-70"
       >
         {pending ? "Redirecting…" : `Get it for ${formatPrice("en", total)}`}
       </button>

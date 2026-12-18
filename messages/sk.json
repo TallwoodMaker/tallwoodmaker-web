@@ -220,18 +220,7 @@
       "workedWith": "Spolupracoval som s",
       "asOf": "Stav: {date}",
       "monthlyViewsOn": "zhliadnutí mesačne na {platform}"
-    },
-    "coming": {
-      "title": "Chystám na rok 2027"
     }
-  },
-  "gallery": {
-    "panelSaw": "Tom nakladá dosku na deliacu pílu",
-    "edgeBander": "Tom zakladá dielec do olepovačky",
-    "cnc": "CNC obrábacie centrum v dielni",
-    "edgeBanderLine": "Olepovačka s odsávaním zhora",
-    "workshopWide": "Celkový pohľad na dielňu s regálmi na dosky a horúcim lisom",
-    "shopFloor": "Dielňa s formátovacou pílou a spodnou frézou"
   },
   "buildAtHome": {
     "title": "Postav si vlastnú kuchyňu bez dielne.",

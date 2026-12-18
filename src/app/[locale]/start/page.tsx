@@ -38,7 +38,7 @@ function Start() {
 
   return (
     <>
-      <header className="border-b border-border">
+      <header className="border-b-2 border-ink">
         <div className="container-page section-px py-4">
           <Logo label={tn("homeLink")} />
         </div>
@@ -47,7 +47,7 @@ function Start() {
         <section className="container-page section-px flex max-w-[860px] flex-col gap-6 py-[clamp(40px,7vw,72px)]">
           <h1 className="text-[clamp(38px,5.6vw,64px)] font-bold leading-[1.03] tracking-[-0.03em]">
             {t.rich("title", {
-              mark: (chunks) => <span className="highlight">{chunks}</span>,
+              mark: (chunks) => <span>{chunks}</span>,
             })}
           </h1>
           <p className="text-[18px] leading-[1.55] text-ink-soft">{t("text")}</p>

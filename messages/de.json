@@ -220,18 +220,7 @@
       "workedWith": "Zusammengearbeitet mit",
       "asOf": "Stand: {date}",
       "monthlyViewsOn": "Aufrufe pro Monat auf {platform}"
-    },
-    "coming": {
-      "title": "Neu in 2027"
     }
-  },
-  "gallery": {
-    "panelSaw": "Tom legt eine Platte auf die Plattensäge",
-    "edgeBander": "Tom führt ein Werkstück in die Kantenanleimmaschine ein",
-    "cnc": "CNC-Bearbeitungszentrum in der Werkstatt",
-    "edgeBanderLine": "Kantenanleimmaschine mit Absaugung von oben",
-    "workshopWide": "Weitwinkelansicht der Werkstatt mit Plattenregalen und einer Heißpresse",
-    "shopFloor": "Die Werkstatt mit Formatkreissäge und Tischfräse"
   },
   "buildAtHome": {
     "title": "Bau deine eigene Küche ohne Werkstatt.",

@@ -38,7 +38,7 @@ export default function WaitlistForm() {
         <button
           type="submit"
           disabled={pending}
-          className="cursor-pointer bg-brand px-6 py-3 text-[15px] font-bold text-ink disabled:cursor-default disabled:opacity-60"
+          className="cursor-pointer bg-ink px-6 py-3 text-[15px] font-bold text-white disabled:cursor-default disabled:opacity-60 enabled:hover:bg-brand enabled:hover:text-ink"
         >
           {pending ? t("subscribe.waitlist.joining") : t("subscribe.waitlist.join")}
         </button>
