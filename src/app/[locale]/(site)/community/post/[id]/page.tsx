@@ -231,7 +231,7 @@ export default async function PostPage({
                   className={`flex flex-col gap-1 border-t-4 pt-3 ${key === "asked" ? "border-brand" : "border-ink"}`}
                 >
                   <dt className="label-mono font-bold">{t(`price.${key}`)}</dt>
-                  <dd className="font-display text-[clamp(26px,3.4vw,34px)] font-bold leading-[1.1] tabular-nums">
+                  <dd className="font-display text-[clamp(26px,3.4vw,34px)] font-bold leading-[1.1]">
                     {formatPrice(locale, value)}
                   </dd>
                 </div>

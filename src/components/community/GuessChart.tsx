@@ -58,7 +58,7 @@ export default function GuessChart({
             className="grid grid-cols-[minmax(0,9.5rem)_minmax(0,1fr)] items-center gap-3 text-[14px]"
             title={`${labels.range(money(row.from), money(row.to))}: ${labels.count(row.total)}`}
           >
-            <span className="leading-[1.3] tabular-nums">
+            <span className="leading-[1.3]">
               {labels.range(money(row.from), money(row.to))}
             </span>
             <span className="flex min-w-0 items-center gap-2">
@@ -69,7 +69,7 @@ export default function GuessChart({
                   width: row.total ? `${Math.max(4, (row.total / max) * 100)}%` : "2px",
                 }}
               />
-              <span className="flex-none font-bold tabular-nums">
+              <span className="flex-none font-bold">
                 {row.total}
                 <span className="sr-only"> {labels.count(row.total)}</span>
               </span>

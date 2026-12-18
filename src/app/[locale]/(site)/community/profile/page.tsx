@@ -11,6 +11,7 @@ import {
 } from "@/lib/community/actions";
 import { MemberPage } from "@/components/community/parts";
 import ProfileForm from "@/components/community/ProfileForm";
+import { countryOptions } from "@/lib/community/countries";
 
 export const metadata: Metadata = { robots: { index: false, follow: false } };
 
@@ -56,6 +57,7 @@ export default async function ProfilePage({
         <ProfileForm
           displayName={profile.display_name}
           country={profile.country}
+          countries={countryOptions(locale)}
           room={profile.room}
           notifyComments={profile.notify_comments === true}
           first={first}

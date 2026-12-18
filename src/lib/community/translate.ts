@@ -1,4 +1,5 @@
 import "server-only";
+import { languageName } from "./countries";
 import { createHash } from "node:crypto";
 import Anthropic from "@anthropic-ai/sdk";
 import { createAdminClient } from "@/lib/supabase/admin";
@@ -238,6 +239,7 @@ export async function localize(
       text: translated,
       original: item.text,
       from: item.lang ?? undefined,
+      fromName: item.lang ? languageName(item.lang, locale) : undefined,
     });
   };
 

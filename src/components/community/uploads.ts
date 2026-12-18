@@ -27,10 +27,13 @@ export function useUploads(
   const add = useCallback(
     (picked: FileList | null) => {
       if (!picked?.length) return;
+      // Copy now: the picker empties its input right after this call, and
+      // that empties the browser's list too, before React runs the update.
+      const chosen = Array.from(picked);
       setError(null);
       setFiles((current) => {
         const next = [...current];
-        for (const file of Array.from(picked)) {
+        for (const file of chosen) {
           const image = !pdfOnly && IMAGE_TYPES.includes(file.type);
           const pdf = allowPdf && file.type === "application/pdf";
           if (!image && !pdf) {

@@ -1,16 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import { useLocale, useTranslations } from "next-intl";
+import { useTranslations } from "next-intl";
 import type { Shown } from "@/lib/community/types";
-
-function languageName(code: string, locale: string): string {
-  try {
-    return new Intl.DisplayNames([locale], { type: "language" }).of(code) ?? code;
-  } catch {
-    return code;
-  }
-}
 
 /**
  * A member's text in the reader's language. When it is a translation, a
@@ -29,7 +21,6 @@ export default function Translated({
   noteClassName?: string;
 }) {
   const t = useTranslations("community.translation");
-  const locale = useLocale();
   const [original, setOriginal] = useState(false);
   if (!shown.text && !shown.original) return null;
   const translated = shown.original !== undefined;
@@ -40,8 +31,8 @@ export default function Translated({
       <Tag className={`whitespace-pre-line break-words ${className}`}>{text}</Tag>
       {translated && (
         <p className={`mt-1.5 text-[13px] leading-[1.4] text-ink-muted ${noteClassName}`}>
-          {shown.from
-            ? t("from", { language: languageName(shown.from, locale) })
+          {shown.fromName
+            ? t("from", { language: shown.fromName })
             : t("translated")}
           {" · "}
           <button

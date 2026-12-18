@@ -1,29 +1,27 @@
 "use client";
 
-import { useMemo, useState, useTransition } from "react";
+import { useState, useTransition } from "react";
 import { useLocale, useTranslations } from "next-intl";
 import { useRouter } from "@/i18n/navigation";
 import { updateProfile } from "@/lib/community/actions";
 import type { Room } from "@/config/community";
+import type { CountryOption } from "@/lib/community/countries";
 
 const FIELD =
   "h-[52px] w-full border-2 border-ink bg-white px-4 text-[16px] text-ink";
 
-// ISO 3166-1 alpha-2; names come from the browser in the reader's language.
-const COUNTRIES =
-  "AD AE AL AM AR AT AU AZ BA BE BG BR BY CA CH CL CN CO CR CY CZ DE DK DO EC EE EG ES FI FR GB GE GR GT HR HU ID IE IL IN IS IT JP KR KZ LI LT LU LV MA MC MD ME MK MT MX MY NL NO NZ PA PE PH PL PT PY RO RS SA SE SG SI SK SM TH TR UA US UY VE VN ZA".split(
-    " "
-  );
-
 export default function ProfileForm({
   displayName,
   country,
+  countries,
   room,
   notifyComments,
   first,
 }: {
   displayName: string;
   country: string | null;
+  /** In the reader's language, sorted (made on the server). */
+  countries: CountryOption[];
   room: Room;
   notifyComments: boolean;
   /** First visit: the name is still the placeholder. */
@@ -36,17 +34,6 @@ export default function ProfileForm({
   const router = useRouter();
   const [state, setState] = useState<"idle" | "saved" | string>("idle");
   const [pending, startTransition] = useTransition();
-  const countries = useMemo(() => {
-    let names: Intl.DisplayNames | null = null;
-    try {
-      names = new Intl.DisplayNames([locale], { type: "region" });
-    } catch {
-      names = null;
-    }
-    return COUNTRIES.map((code) => ({ code, name: names?.of(code) ?? code })).sort(
-      (a, b) => a.name.localeCompare(b.name, locale)
-    );
-  }, [locale]);
 
   return (
     <form

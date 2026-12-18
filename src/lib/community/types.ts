@@ -119,4 +119,6 @@ export type Shown = {
   original?: string;
   /** Language of the original (ISO 639-1). */
   from?: string;
+  /** That language's name in the reader's language (made on the server). */
+  fromName?: string;
 };
