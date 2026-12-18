@@ -1,52 +1,137 @@
 @import "tailwindcss";
 
 /*
- * Look: workshop signage. White, black, one yellow, square shapes like the
- * logo. No rounding, no shadows, no gradients, no motion.
+ * Look: workshop signage. White, near-black, one yellow, square shapes like
+ * the logo. No rounding, no shadows, no gradients, no motion.
  *
- * The colour names are from the earlier design (cream, ink, sand, border);
+ * Yellow is only for: the logo, main buttons on dark and in the shop, the
+ * underline of the active menu item and of action links, one yellow band a
+ * page, and step numbers. Black sections are only for AI Woodworker.
+ *
+ * The colour names are from the earlier designs (cream, ink, sand, border);
  * only their values changed, so classes didn't have to be rewritten.
  */
 @theme inline {
   --font-sans: var(--font-schibsted), "Schibsted Grotesk", system-ui, sans-serif;
   --font-display: var(--font-schibsted), "Schibsted Grotesk", sans-serif;
+  --font-mono: var(--font-jetbrains), "JetBrains Mono", ui-monospace, monospace;
 
   /* Page background. */
   --color-cream: #ffffff;
   /* Text. */
-  --color-ink: #000000;
-  /* Secondary text — don't go lighter than this, it's the contrast floor
-     (6.7:1 on white, 6.0:1 on the light band). */
-  --color-ink-muted: #5c5c5c;
-  --color-ink-muted-2: #5c5c5c;
-  --color-ink-soft: #000000;
+  --color-ink: #111111;
+  /* Secondary text (7.5:1 on white). */
+  --color-ink-muted: #555555;
+  --color-ink-muted-2: #555555;
+  --color-ink-soft: #333333;
   /* Text and lines on black. */
   --color-on-dark: #ffffff;
-  --color-line-dark: #5c5c5c;
-  /* Light band. */
-  --color-sand: #f3f3f3;
+  --color-on-dark-muted: #c8c8c8;
+  --color-line-dark: #555555;
+  /* Where a photo is still missing, and behind product covers. */
+  --color-sand: #e8e6e0;
   /* Lines and frames. */
-  --color-border: #d9d9d9;
+  --color-border: #111111;
   /* The one brand colour. */
   --color-brand: #f2b705;
+
+  /* The menu moves into the full-screen panel below this width. */
+  --breakpoint-nav: 900px;
 }
 
-/* Site grid: shared max-width + fluid horizontal gutters used by every section. */
+/* Site grid: content is at most 1240px wide, with 32px gutters (20px on a
+   phone). Used by every section. */
 @utility container-page {
   margin-inline: auto;
-  max-width: 1280px;
+  max-width: 1304px;
 }
 @utility section-px {
-  padding-inline: clamp(16px, 4vw, 24px);
+  padding-inline: 20px;
+  @media (min-width: 640px) {
+    padding-inline: 32px;
+  }
 }
 /* The one vertical rhythm between sections. */
 @utility section-py {
-  padding-block: clamp(56px, 8vw, 96px);
+  padding-block: clamp(56px, 8vw, 104px);
+}
+/* A section starts with a 2px black line; smaller divisions use 1px. */
+@utility section-line {
+  border-top: 2px solid var(--color-ink);
+}
+
+/* Small label in capitals: "01 / BUILD AT HOME", "FREE PDF". */
+@utility label-mono {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
 }
 
 /*
- * A text link that asks for an action ("Start the home path", "See all
- * plans"): thick yellow underline, yellow background on hover and focus.
+ * Buttons. `btn` is the shape; add one of btn-primary (black, the main
+ * action on white), btn-secondary (2px black frame) or btn-yellow (on black
+ * sections and in the shop).
+ */
+@utility btn {
+  display: inline-flex;
+  min-height: 48px;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--color-ink);
+  padding: 10px 24px;
+  text-align: center;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.25;
+  &:disabled {
+    cursor: default;
+    opacity: 0.6;
+  }
+}
+@utility btn-primary {
+  background-color: var(--color-ink);
+  color: #ffffff;
+  &:hover:not(:disabled),
+  &:focus-visible {
+    background-color: #ffffff;
+    color: var(--color-ink);
+  }
+}
+@utility btn-secondary {
+  background-color: transparent;
+  color: var(--color-ink);
+  &:hover:not(:disabled),
+  &:focus-visible {
+    background-color: var(--color-ink);
+    color: #ffffff;
+  }
+}
+@utility btn-yellow {
+  border-color: var(--color-brand);
+  background-color: var(--color-brand);
+  color: var(--color-ink);
+  &:hover:not(:disabled),
+  &:focus-visible {
+    border-color: var(--color-ink);
+    background-color: var(--color-ink);
+    color: #ffffff;
+  }
+}
+/* On black the yellow button turns white instead of black. */
+.on-dark .btn-yellow:hover:not(:disabled),
+.on-dark .btn-yellow:focus-visible {
+  border-color: #ffffff;
+  background-color: #ffffff;
+  color: #111111;
+}
+
+/*
+ * A text link that asks for an action ("Start at home", "All plans and
+ * e-books"): thick yellow underline, yellow background on hover and focus.
  * Text stays black. Not for links inside running text or on the yellow band.
  */
 @utility link-action {
@@ -80,7 +165,7 @@ h3,
  * black ones (`on-dark` marks a black surface).
  */
 :focus-visible {
-  outline: 2px solid #000000;
+  outline: 2px solid #111111;
   outline-offset: 2px;
 }
 .on-dark :focus-visible,
@@ -109,12 +194,12 @@ h3,
     letter-spacing: -0.02em;
   }
   h1 {
-    font-size: clamp(34px, 4.6vw, 56px);
-    line-height: 1.08;
+    font-size: clamp(36px, 5vw, 64px);
+    line-height: 1.04;
   }
   h2 {
-    font-size: clamp(24px, 3vw, 32px);
-    line-height: 1.15;
+    font-size: clamp(26px, 3.2vw, 40px);
+    line-height: 1.1;
   }
 
   /* Running text stays a readable width, left-aligned. */
@@ -129,5 +214,10 @@ h3,
   }
   a:hover {
     color: var(--color-ink);
+  }
+  /* On black sections links are white. */
+  .on-dark a,
+  .on-dark a:hover {
+    color: #ffffff;
   }
 }

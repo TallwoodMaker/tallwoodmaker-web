@@ -1,8 +1,6 @@
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
-import { LogoMark } from "@/components/Logo";
 import CookieSettingsLink from "@/components/cookies/CookieSettingsLink";
-import { PREMIUM_ENABLED } from "@/lib/config";
 
 const SOCIAL_LINKS = [
   { label: "Instagram", href: "https://www.instagram.com/tallwoodmaker" },
@@ -10,133 +8,88 @@ const SOCIAL_LINKS = [
   { label: "TikTok", href: "https://www.tiktok.com/@tallwoodmaker" },
 ];
 
-const LINK_CLASS =
-  "inline-flex min-h-10 items-center text-left text-on-dark underline-offset-[5px] hover:text-on-dark hover:underline";
+const MAIN_LINK =
+  "inline-flex min-h-11 items-center text-[15px] font-bold text-ink underline-offset-[6px] hover:underline hover:decoration-brand hover:decoration-[3px]";
+const SMALL_LINK =
+  "inline-flex min-h-11 items-center text-left text-[14px] text-ink-muted underline-offset-4 hover:text-ink hover:underline";
 
-/** A column of links under a plain-text title. */
-function Column({
-  title,
-  children,
-  className = "",
-  listClassName = "flex flex-col",
-}: {
-  title: string;
-  children: React.ReactNode;
-  className?: string;
-  listClassName?: string;
-}) {
-  return (
-    <div className={className}>
-      <div className="mb-2 text-[15px] font-bold">{title}</div>
-      <ul className={`text-[15px] ${listClassName}`}>{children}</ul>
-    </div>
-  );
-}
-
+/**
+ * Site footer: name and motto on the left, the social profiles, For brands
+ * and Contact in the middle, the company on the right. Under a thin line:
+ * Videos and the legal pages.
+ */
 export default function Footer() {
   const t = useTranslations("footer");
   const tn = useTranslations("nav");
 
   return (
-    <footer className="on-dark border-t-[6px] border-brand bg-ink text-on-dark">
-      <div className="container-page section-px grid gap-x-8 gap-y-10 py-14 sm:grid-cols-2 lg:grid-cols-[1.2fr_1fr_1fr_1fr_1fr]">
-        <div className="flex flex-col items-start gap-4 sm:col-span-2 lg:col-span-1">
-          <LogoMark />
-          <span className="text-[14px]">
-            {t("copyright", { year: new Date().getFullYear() })}
+    <footer className="border-t-2 border-ink bg-white">
+      <div className="container-page section-px flex flex-col gap-x-10 gap-y-6 py-10 nav:flex-row nav:items-start nav:justify-between">
+        <div className="flex flex-col gap-1">
+          <span className="text-[22px] font-black leading-none tracking-[-0.02em]">
+            TallWoodMaker
           </span>
+          <span className="text-[15px] text-ink-muted">{tn("tagline")}</span>
         </div>
 
-        {/* The site's own pages, in two columns under one title. */}
-        <Column
-          title={tn("mainLabel")}
-          className="lg:col-span-2"
-          listClassName="grid grid-cols-2 gap-x-8"
-        >
-          <li>
-            <Link href="/" className={LINK_CLASS}>
-              {tn("start")}
-            </Link>
-          </li>
-          <li>
-            <Link href="/shop" className={LINK_CLASS}>
-              {tn("plans")}
-            </Link>
-          </li>
-          <li>
-            <Link href="/videos" className={LINK_CLASS}>
-              {tn("videos")}
-            </Link>
-          </li>
-          <li>
-            <Link href="/about" className={LINK_CLASS}>
-              {tn("about")}
-            </Link>
-          </li>
-          <li>
-            <Link href="/ai" className={LINK_CLASS}>
-              {t("aiCourse")}
-            </Link>
-          </li>
-          <li>
-            <Link href="/from-zero" className={LINK_CLASS}>
-              {t("fromZero")}
-            </Link>
-          </li>
-          {PREMIUM_ENABLED && (
+        <nav aria-label={t("linksLabel")}>
+          <ul className="flex flex-wrap gap-x-7">
+            {SOCIAL_LINKS.map(({ label, href }) => (
+              <li key={label}>
+                <a
+                  href={href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={MAIN_LINK}
+                >
+                  {label}
+                </a>
+              </li>
+            ))}
             <li>
-              <Link href="/premium" className={LINK_CLASS}>
-                {tn("premium")}
+              <Link href="/for-brands" className={MAIN_LINK}>
+                {t("forBrands")}
               </Link>
             </li>
-          )}
-          <li>
-            <Link href="/for-brands" className={LINK_CLASS}>
-              {t("forBrands")}
-            </Link>
-          </li>
-          <li>
-            <Link href="/contact" className={LINK_CLASS}>
-              {t("contact")}
-            </Link>
-          </li>
-        </Column>
-
-        <Column title={t("social")}>
-          {SOCIAL_LINKS.map(({ label, href }) => (
-            <li key={label}>
-              <a
-                href={href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className={LINK_CLASS}
-              >
-                {label}
-              </a>
+            <li>
+              <Link href="/contact" className={MAIN_LINK}>
+                {t("contact")}
+              </Link>
             </li>
-          ))}
-        </Column>
+          </ul>
+        </nav>
 
-        <Column title={t("legal")}>
+        <span className="text-[14px] text-ink-muted nav:pt-2.5">
+          {t("copyright")}
+        </span>
+      </div>
+
+      <div className="border-t border-ink">
+        <ul className="container-page section-px flex flex-wrap gap-x-7 py-3">
           <li>
-            <Link href="/terms" className={LINK_CLASS}>
+            <Link href="/videos" className={SMALL_LINK}>
+              {t("videos")}
+            </Link>
+          </li>
+          <li>
+            <Link href="/terms" className={SMALL_LINK}>
               {t("terms")}
             </Link>
           </li>
           <li>
-            <Link href="/privacy" className={LINK_CLASS}>
+            <Link href="/privacy" className={SMALL_LINK}>
               {t("privacy")}
             </Link>
           </li>
           <li>
-            <Link href="/cookies" className={LINK_CLASS}>
+            <Link href="/cookies" className={SMALL_LINK}>
               {t("cookiePolicy")}
             </Link>
           </li>
           <li>
-            <CookieSettingsLink className={`${LINK_CLASS} cursor-pointer`} />
+            <CookieSettingsLink className={`${SMALL_LINK} cursor-pointer`} />
           </li>
-        </Column>
+        </ul>
       </div>
     </footer>
   );
