@@ -15,11 +15,11 @@ export const COMMUNITY = {
   stripe: {
     founding: {
       test: "price_1UnxReCa2aoiD18oIjcpODHq",
-      live: null as string | null,
+      live: "price_1Uo027Ca2aoiD18omIag4MPI" as string | null,
     },
     standard: {
       test: "price_1UnxReCa2aoiD18oZEgKP9cR",
-      live: null as string | null,
+      live: "price_1Uo028Ca2aoiD18oxGWfCS07" as string | null,
     },
   },
   maxPhotos: 6,
