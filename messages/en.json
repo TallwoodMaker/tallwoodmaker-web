@@ -94,7 +94,9 @@
     },
     "community": {
       "title": "Community",
-      "description": "A members' community for people who build furniture, at home or for clients. Not open yet: leave your e-mail and I'll write once, when it opens."
+      "description": "A members' community for people who build furniture, at home or for clients. Not open yet: leave your e-mail and I'll write once, when it opens.",
+      "openTitle": "Community",
+      "openDescription": "A members' community run by a working carpenter. Real jobs, real numbers, real mistakes."
     }
   },
   "nav": {
@@ -826,6 +828,27 @@
         "body": "today is the last day to get {course} at the founding member price of {price}.\n\nFull course, all 7 modules, access by {deliveryBy}. Full refund if I don't deliver, and 14 days to change your mind after you get access.\n\nAfter today I won't email you about this offer again.\n\n[button]",
         "button": "Become a founding member"
       }
+    },
+    "community": {
+      "welcomeSubject": "Welcome to the TallWoodMaker community",
+      "welcomeText": "you're in. Thanks for joining.",
+      "welcomeFounding": "You're a founding member: €{price} a month for as long as you stay.",
+      "welcomeStandard": "Your membership is €{price} a month. You can cancel anytime.",
+      "welcomeButton": "Open the community",
+      "welcomeManage": "You can change your card or cancel anytime in your profile, under Manage membership.",
+      "footerMember": "You're getting this email because you're a member of the TallWoodMaker community.",
+      "answerSubject": "I answered your request",
+      "answerText": "I've looked at your request “{title}” and my answer is in the community.",
+      "answerButton": "See the answer",
+      "commentSubject": "New comment on your post",
+      "commentText": "{name} commented on your post “{title}”.",
+      "commentButton": "Read the comment",
+      "footerOptIn": "You get this email because you turned on comment e-mails in your community profile.",
+      "footerOptInLink": "Turn them off in your profile",
+      "openSubject": "The community is open",
+      "openText": "you asked me to write once, when the community opens. It's open now.",
+      "openPrice": "The first {seats} members pay €{founding} a month for as long as they stay. After that it's €{standard} a month. You can cancel anytime.",
+      "openButton": "See the community"
     }
   },
   "unsubscribe": {
@@ -931,6 +954,337 @@
         "title": "Plans and full builds",
         "text": "PDF plans with cut lists and the full-length build videos behind my reels."
       }
+    },
+    "types": {
+      "fromTheJob": "From the job",
+      "buildOfTheMonth": "Build of the month",
+      "lookAtThis": "Look at this",
+      "priceThisJob": "Price this job",
+      "whatWentWrong": "What went wrong",
+      "membersBuilds": "Members' builds"
+    },
+    "rooms": {
+      "home": "Home",
+      "shop": "Shop"
+    },
+    "formerMember": "Former member",
+    "nav": {
+      "label": "Community",
+      "feed": "Feed",
+      "library": "Library",
+      "new": "New post",
+      "profile": "Profile"
+    },
+    "sales": {
+      "label": "Members' community",
+      "title": "Ask, show and build together.",
+      "text": "A members' community run by a working carpenter. Real jobs, real numbers, real mistakes.",
+      "founding": "Founding member",
+      "member": "Member",
+      "priceFounding": "{price} / month, for as long as you stay",
+      "priceStandard": "{price} / month",
+      "seatsLeft": "{count} of {total} founding seats left",
+      "join": "Join the community",
+      "then": "Then {price} / month. Cancel anytime.",
+      "cancelAnytime": "Cancel anytime.",
+      "signIn": "Already a member? Sign in",
+      "insideTitle": "What happens inside",
+      "blocks": {
+        "fromTheJob": "Raw videos from my phone, straight from the job. No editing, just what I'm doing and why.",
+        "buildOfTheMonth": "One piece each month with a PDF plan, a cut list and my video. Build it, post your photos, see how others did.",
+        "lookAtThis": "Send me your drawing, cut list or quote. I answer with a short video or in writing.",
+        "priceThisJob": "I show a real job. You guess the price. Then I show what it cost me, what I asked and what was left.",
+        "whatWentWrong": "My own mistakes: what happened, what it cost and what I do differently today.",
+        "membersBuilds": "Your builds with photos, and questions from people who are doing the same thing."
+      },
+      "roomsTitle": "Two rooms",
+      "rooms": {
+        "home": {
+          "title": "Home",
+          "text": "For people who build for their own home, with ordinary tools and little space."
+        },
+        "shop": {
+          "title": "Shop",
+          "text": "For people who build for clients, or want to: pricing, quotes, production and customers."
+        }
+      },
+      "languageTitle": "Write in your own language",
+      "languageText": "Posts are translated automatically. Write in Polish, read in Spanish.",
+      "samplesTitle": "From inside"
+    },
+    "join": {
+      "title": "Join the community",
+      "stepEmail": "First, your e-mail",
+      "emailText": "I'll send you a sign-in link. No password. Members sign in the same way.",
+      "sendLink": "Send me the link",
+      "consent": "I want access right away and I understand that I lose my 14-day right of withdrawal once access begins. I agree to the <terms>Terms</terms> and the <rules>Community rules</rules>.",
+      "pending": "The payment hasn't come through yet. Give it a minute and reload this page.",
+      "errors": {
+        "consent": "Tick the box to continue.",
+        "unavailable": "Joining isn't possible right now. Try again later.",
+        "error": "Something went wrong and you were not charged. Try again.",
+        "blocked": "This account can't join the community."
+      },
+      "blocked": "This account can't join the community.",
+      "unpaid": "Your last payment didn't go through, so your access is paused. Update your card and you're back in.",
+      "fixPayment": "Update payment",
+      "ended": "Your membership has ended. You can join again here.",
+      "signedInAs": "Signed in as {email}",
+      "signOut": "Sign out",
+      "back": "Back to the community page"
+    },
+    "feed": {
+      "title": "Community feed",
+      "rooms": "Rooms",
+      "types": "Post types",
+      "all": "All",
+      "allTypes": "Everything",
+      "search": "Search posts and answers",
+      "searchButton": "Search",
+      "empty": "Nothing here yet.",
+      "noResults": "Nothing found. Try other words.",
+      "pages": "Pages",
+      "newer": "Newer",
+      "older": "Older",
+      "video": "Video",
+      "photos": "{count, plural, one {# photo} other {# photos}}",
+      "builds": "{count, plural, one {# member built it} other {# members built it}}",
+      "comments": "{count, plural, =0 {No comments} one {# comment} other {# comments}}"
+    },
+    "look": {
+      "waiting": "Waiting",
+      "answered": "Answered",
+      "private": "Only you and Tom",
+      "answerTitle": "Tom's answer",
+      "waitingNote": "Tom has your request. You'll get an e-mail when he answers."
+    },
+    "price": {
+      "open": "Guessing is open",
+      "revealed": "Price revealed",
+      "dimensions": "Dimensions",
+      "material": "Material",
+      "country": "Country",
+      "question": "What would you charge for this job?",
+      "yourGuess": "Your guess",
+      "yourGuessWas": "Your guess: {amount}",
+      "wait": "Tom will show the real numbers soon. Other members' guesses stay hidden until then.",
+      "revealTitle": "The real numbers",
+      "cost": "What it cost me",
+      "asked": "What I asked",
+      "left": "What was left",
+      "chartTitle": "{count, plural, one {How # member guessed} other {How # members guessed}}",
+      "guesses": "{count, plural, one {guess} other {guesses}}",
+      "range": "{from} to {to}",
+      "sending": "Saving…",
+      "submit": "Send my guess",
+      "oneGuess": "One guess, in euros. You can't change it afterwards."
+    },
+    "post": {
+      "back": "Back to the feed",
+      "hidden": "Hidden by the moderator",
+      "openPhoto": "Open photo {number}",
+      "plan": "PDF plan",
+      "cutlist": "Cut list",
+      "file": "Attachment"
+    },
+    "build": {
+      "deadline": "Build it by {date}",
+      "galleryTitle": "{count, plural, =0 {Members' results} one {# member built it} other {# members built it}}",
+      "empty": "Nobody has posted a result yet. Be the first.",
+      "timeSpent": "Time",
+      "materialCost": "Material cost",
+      "wouldChange": "What I'd do differently",
+      "button": "I built it",
+      "formTitle": "Show your result",
+      "photos": "Photos",
+      "body": "A few words about it",
+      "needPhotos": "Add at least one photo.",
+      "sending": "Sending…",
+      "submit": "Post my result",
+      "cancel": "Cancel"
+    },
+    "wrong": {
+      "happened": "What happened",
+      "cost": "What it cost",
+      "today": "What I do differently today"
+    },
+    "comments": {
+      "title": "{count, plural, =0 {Comments} one {# comment} other {# comments}}",
+      "questions": "{count, plural, =0 {Questions and answers} one {# question or answer} other {# questions and answers}}",
+      "reply": "Reply",
+      "add": "Add a comment",
+      "placeholder": "Write in your own language",
+      "sending": "Sending…",
+      "send": "Post comment",
+      "sendReply": "Post reply",
+      "cancel": "Cancel"
+    },
+    "actions": {
+      "report": "Report",
+      "reportReason": "What's wrong with it? (optional)",
+      "sendReport": "Send report",
+      "reported": "Reported. Tom will look at it.",
+      "delete": "Delete",
+      "cancel": "Cancel",
+      "failed": "That didn't work. Try again.",
+      "confirmDelete": {
+        "post": "Delete this post with its photos and comments? This can't be undone.",
+        "comment": "Delete this comment? This can't be undone.",
+        "build": "Delete your result with its photos? This can't be undone."
+      }
+    },
+    "errors": {
+      "auth": "Your session has ended. Sign in again.",
+      "invalid": "Something is missing or too long. Check the form.",
+      "limit": "That's the limit for today. Try again tomorrow.",
+      "limitMonth": "You've used your request for this month. The next one opens on the 1st.",
+      "exists": "You've already sent this.",
+      "closed": "Guessing is closed. The price has been revealed.",
+      "error": "Something went wrong. Try again."
+    },
+    "form": {
+      "title": "Title",
+      "titleHintLook": "e.g. Wardrobe quote for a client",
+      "titleHintBuild": "e.g. Hallway cabinet from chipboard",
+      "bodyLook": "What should Tom look at?",
+      "bodyBuild": "Text",
+      "ownLanguage": "Write in your own language. Others read it in theirs.",
+      "files": "Photos or PDF",
+      "photos": "Photos",
+      "room": "Room",
+      "who": "Who can see it",
+      "visibility": {
+        "members": "Show to all members",
+        "private": "Only me and Tom"
+      },
+      "requestsLeft": "{count, plural, one {# request left this month.} other {# requests left this month.}}",
+      "sending": "Sending…",
+      "submitLook": "Send to Tom",
+      "submitBuild": "Post",
+      "removeFile": "Remove",
+      "addMore": "Add more",
+      "addFiles": "Add photos or PDF",
+      "addPhotos": "Add photos",
+      "filesHint": "Up to 6 files. Photos up to 8 MB each, PDF up to 20 MB.",
+      "photosHint": "Up to 6 photos, 8 MB each. Your own photos only.",
+      "uploading": "Uploading {done} of {total}…",
+      "uploadError": {
+        "tooMany": "6 files at most.",
+        "type": "Only JPG, PNG or WebP photos (and PDF where it says so).",
+        "size": "That file is too big.",
+        "failed": "The upload didn't finish. Check your connection and try again."
+      }
+    },
+    "new": {
+      "title": "New post",
+      "kind": "Kind of post",
+      "buildText": "Show what you built, or ask about what you're building. Photos help.",
+      "lookText": "Send Tom your drawing, cut list or quote. He answers with a short video or in writing."
+    },
+    "video": {
+      "title": "Video",
+      "processing": "The video is being processed. It will be here in a few minutes.",
+      "failed": "This video could not be processed.",
+      "transcript": "What Tom says in the video"
+    },
+    "translation": {
+      "from": "Translated from {language}",
+      "translated": "Translated automatically",
+      "showOriginal": "Show original",
+      "showTranslation": "Show translation"
+    },
+    "profile": {
+      "title": "Your profile",
+      "welcomeTitle": "Welcome. What should we call you?",
+      "welcomeText": "Your payment went through and you're in. Pick the name other members will see, then go to the feed.",
+      "name": "Name",
+      "nameHint": "Shown next to your posts and comments. A first name is enough.",
+      "country": "Country (optional)",
+      "countryNone": "Don't show",
+      "room": "Your room",
+      "emails": "E-mails",
+      "notifyComments": "E-mail me when someone comments on my post",
+      "emailsHint": "Off unless you turn it on. You always get one e-mail when Tom answers your request.",
+      "save": "Save",
+      "saveFirst": "Save and go to the feed",
+      "saving": "Saving…",
+      "saved": "Saved.",
+      "edit": "Edit profile",
+      "posts": "Posts",
+      "noPosts": "No posts yet.",
+      "errors": {
+        "portal": "The membership page didn't open. Try again in a moment.",
+        "delete": "The account was not deleted. Type the word exactly and try again."
+      },
+      "membership": "Membership",
+      "planFounding": "Founding member · {price} / month, for as long as you stay",
+      "planStandard": "Member · {price} / month",
+      "renewsOn": "Renews on {date}.",
+      "endsOn": "Cancelled. You have access until {date}.",
+      "manage": "Manage membership",
+      "manageHint": "Change your card, see invoices or cancel. Cancelling takes two clicks and you keep access until the end of the paid month.",
+      "noSubscription": "No subscription on this account.",
+      "myPosts": "My posts",
+      "rules": "Community rules",
+      "signOut": "Sign out",
+      "deleteTitle": "Delete my account",
+      "deleteText": "This deletes your account with everything you wrote: posts, comments, results, guesses and photos. Your membership ends now and nothing more is charged. It can't be undone.",
+      "deleteConfirm": "Type {word} to confirm",
+      "deleteButton": "Delete my account and content"
+    },
+    "library": {
+      "title": "Library",
+      "text": "Full build videos, PDF plans and partner discount codes for members.",
+      "groups": {
+        "videos": "Full build videos",
+        "plans": "PDF plans",
+        "articles": "Articles",
+        "codes": "Partner discount codes"
+      },
+      "empty": "Nothing here yet.",
+      "download": "Download",
+      "read": "Read",
+      "openShop": "Open the partner's site"
+    },
+    "rules": {
+      "title": "Community rules",
+      "intro": "Short rules, so this stays a place worth coming back to. They apply to everyone, me included.",
+      "items": {
+        "civil": {
+          "title": "Be decent",
+          "text": "Disagree about the work, not about the person. No insults and no mocking of beginners."
+        },
+        "ads": {
+          "title": "No advertising",
+          "text": "Don't sell, recruit or promote here. A link that answers someone's question is fine."
+        },
+        "own": {
+          "title": "Your own photos and work",
+          "text": "Post only photos, drawings and texts that are yours or that you have the right to share."
+        },
+        "safety": {
+          "title": "Safety first",
+          "text": "Don't show or recommend removing guards or working in a way that can hurt someone. If you see it, say so."
+        },
+        "advice": {
+          "title": "Advice is not a guarantee",
+          "text": "What you read here, from me or from members, is experience shared in good faith. You check it and you are responsible for your own work, above all with electrics, load-bearing parts and anything fixed to a wall."
+        },
+        "private": {
+          "title": "What's inside stays inside",
+          "text": "Don't copy other members' posts, numbers or photos outside the community without asking them. No personal details of other people, and no names or addresses of customers."
+        },
+        "language": {
+          "title": "Write in your own language",
+          "text": "Posts are translated automatically, and a translation can be wrong. When something sounds odd, look at the original before you answer."
+        },
+        "moderation": {
+          "title": "If something is wrong, report it",
+          "text": "Every post and comment has a Report button. I can hide or delete content and block a member who breaks these rules. Blocking ends the membership."
+        }
+      },
+      "contact": "Questions about the rules? <link>Write to me</link>.",
+      "back": "Back to the community page"
     }
   }
 }

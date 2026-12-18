@@ -94,7 +94,9 @@
     },
     "community": {
       "title": "Communauté",
-      "description": "Une communauté de membres pour ceux qui fabriquent des meubles, chez eux ou pour des clients. Pas encore ouverte : laisse ton e-mail et je t’écrirai une fois, à l’ouverture."
+      "description": "Une communauté de membres pour ceux qui fabriquent des meubles, chez eux ou pour des clients. Pas encore ouverte : laisse ton e-mail et je t’écrirai une fois, à l’ouverture.",
+      "openTitle": "Communauté",
+      "openDescription": "Une communauté de membres animée par un menuisier en activité. De vrais chantiers, de vrais chiffres, de vraies erreurs."
     }
   },
   "nav": {
@@ -826,6 +828,27 @@
         "body": "Aujourd’hui est le dernier jour pour avoir {course} au prix de membre fondateur de {price}.\n\nLe cours complet, les 7 modules, accès au plus tard le {deliveryBy}. Remboursement intégral si je ne livre pas, et 14 jours pour changer d’avis après ton accès.\n\nAprès aujourd’hui, je ne t’écrirai plus au sujet de cette offre.\n\n[button]",
         "button": "Devenir membre fondateur"
       }
+    },
+    "community": {
+      "welcomeSubject": "Bienvenue dans la communauté TallWoodMaker",
+      "welcomeText": "tu es dedans. Merci de nous rejoindre.",
+      "welcomeFounding": "Tu es membre fondateur : {price} € par mois tant que tu restes.",
+      "welcomeStandard": "Ton abonnement coûte {price} € par mois. Tu peux résilier à tout moment.",
+      "welcomeButton": "Ouvrir la communauté",
+      "welcomeManage": "Tu peux changer de carte ou résilier à tout moment dans ton profil, sous « Gérer l’abonnement ».",
+      "footerMember": "Tu reçois cet e-mail parce que tu es membre de la communauté TallWoodMaker.",
+      "answerSubject": "J’ai répondu à ta demande",
+      "answerText": "j’ai regardé ta demande « {title} » et ma réponse est dans la communauté.",
+      "answerButton": "Voir la réponse",
+      "commentSubject": "Nouveau commentaire sur ta publication",
+      "commentText": "{name} a commenté ta publication « {title} ».",
+      "commentButton": "Lire le commentaire",
+      "footerOptIn": "Tu reçois cet e-mail parce que tu as activé les e-mails de commentaires dans ton profil.",
+      "footerOptInLink": "Les désactiver dans ton profil",
+      "openSubject": "La communauté est ouverte",
+      "openText": "tu m’as demandé d’écrire une fois, à l’ouverture de la communauté. Elle est ouverte.",
+      "openPrice": "Les {seats} premiers membres paient {founding} € par mois tant qu’ils restent. Ensuite, c’est {standard} € par mois. Tu peux résilier à tout moment.",
+      "openButton": "Voir la communauté"
     }
   },
   "unsubscribe": {
@@ -931,6 +954,337 @@
         "title": "Plans et réalisations complètes",
         "text": "Des plans PDF avec listes de débit et les vidéos complètes des réalisations derrière mes reels."
       }
+    },
+    "types": {
+      "fromTheJob": "Sur le chantier",
+      "buildOfTheMonth": "Projet du mois",
+      "lookAtThis": "Regarde ça",
+      "priceThisJob": "Chiffre ce chantier",
+      "whatWentWrong": "Ce qui a raté",
+      "membersBuilds": "Réalisations des membres"
+    },
+    "rooms": {
+      "home": "Maison",
+      "shop": "Atelier"
+    },
+    "formerMember": "Ancien membre",
+    "nav": {
+      "label": "Communauté",
+      "feed": "Fil",
+      "library": "Bibliothèque",
+      "new": "Publier",
+      "profile": "Profil"
+    },
+    "sales": {
+      "label": "Communauté de membres",
+      "title": "Demande, montre et construis avec les autres.",
+      "text": "Une communauté de membres animée par un menuisier en activité. De vrais chantiers, de vrais chiffres, de vraies erreurs.",
+      "founding": "Membre fondateur",
+      "member": "Membre",
+      "priceFounding": "{price} / mois, tant que tu restes",
+      "priceStandard": "{price} / mois",
+      "seatsLeft": "{count, plural, one {Il reste # place de fondateur sur {total}} other {Il reste # places de fondateur sur {total}}}",
+      "join": "Rejoindre la communauté",
+      "then": "Ensuite {price} / mois. Résiliable à tout moment.",
+      "cancelAnytime": "Résiliable à tout moment.",
+      "signIn": "Déjà membre ? Connecte-toi",
+      "insideTitle": "Ce qui se passe à l’intérieur",
+      "blocks": {
+        "fromTheJob": "Des vidéos brutes filmées au téléphone, directement sur le chantier. Sans montage, juste ce que je fais et pourquoi.",
+        "buildOfTheMonth": "Chaque mois, une pièce avec un plan PDF, une liste de débit et ma vidéo. Construis-la, poste tes photos et regarde comment les autres s’en sont sortis.",
+        "lookAtThis": "Envoie-moi ton plan, ta liste de débit ou ton devis. Je réponds par une courte vidéo ou par écrit.",
+        "priceThisJob": "Je montre un vrai chantier. Tu devines le prix. Ensuite je montre ce qu’il m’a coûté, ce que j’ai demandé et ce qu’il est resté.",
+        "whatWentWrong": "Mes propres erreurs : ce qui s’est passé, ce que ça a coûté et ce que je fais autrement aujourd’hui.",
+        "membersBuilds": "Tes réalisations en photos, et les questions de gens qui font la même chose que toi."
+      },
+      "roomsTitle": "Deux salles",
+      "rooms": {
+        "home": {
+          "title": "Maison",
+          "text": "Pour ceux qui construisent pour chez eux, avec des outils ordinaires et peu de place."
+        },
+        "shop": {
+          "title": "Atelier",
+          "text": "Pour ceux qui construisent pour des clients, ou veulent le faire : prix, devis, fabrication et clients."
+        }
+      },
+      "languageTitle": "Écris dans ta langue",
+      "languageText": "Les publications sont traduites automatiquement. Écris en polonais, lis en espagnol.",
+      "samplesTitle": "Vu de l’intérieur"
+    },
+    "join": {
+      "title": "Rejoins la communauté",
+      "stepEmail": "D’abord, ton e-mail",
+      "emailText": "Je t’envoie un lien de connexion. Pas de mot de passe. Les membres se connectent de la même façon.",
+      "sendLink": "Envoie-moi le lien",
+      "consent": "Je veux un accès immédiat et je comprends que je perds mon droit de rétractation de 14 jours dès que l’accès commence. J’accepte les <terms>Conditions</terms> et les <rules>Règles de la communauté</rules>.",
+      "pending": "Le paiement n’est pas encore arrivé. Attends une minute et recharge cette page.",
+      "errors": {
+        "consent": "Coche la case pour continuer.",
+        "unavailable": "L’inscription n’est pas possible pour le moment. Réessaie plus tard.",
+        "error": "Une erreur s’est produite et rien n’a été débité. Réessaie.",
+        "blocked": "Ce compte ne peut pas rejoindre la communauté."
+      },
+      "blocked": "Ce compte ne peut pas rejoindre la communauté.",
+      "unpaid": "Ton dernier paiement n’est pas passé, ton accès est donc suspendu. Mets ta carte à jour et tu retrouves l’accès.",
+      "fixPayment": "Mettre à jour le paiement",
+      "ended": "Ton abonnement est terminé. Tu peux revenir ici.",
+      "signedInAs": "Connecté en tant que {email}",
+      "signOut": "Se déconnecter",
+      "back": "Retour à la page de la communauté"
+    },
+    "feed": {
+      "title": "Fil de la communauté",
+      "rooms": "Salles",
+      "types": "Types de publication",
+      "all": "Tout",
+      "allTypes": "Tout",
+      "search": "Chercher dans les publications et les réponses",
+      "searchButton": "Chercher",
+      "empty": "Rien ici pour le moment.",
+      "noResults": "Rien trouvé. Essaie d’autres mots.",
+      "pages": "Pages",
+      "newer": "Plus récents",
+      "older": "Plus anciens",
+      "video": "Vidéo",
+      "photos": "{count, plural, one {# photo} other {# photos}}",
+      "builds": "{count, plural, one {# membre l’a construit} other {# membres l’ont construit}}",
+      "comments": "{count, plural, =0 {Aucun commentaire} one {# commentaire} other {# commentaires}}"
+    },
+    "look": {
+      "waiting": "En attente",
+      "answered": "Répondu",
+      "private": "Seulement toi et Tom",
+      "answerTitle": "Réponse de Tom",
+      "waitingNote": "Tom a ta demande. Tu recevras un e-mail quand il aura répondu."
+    },
+    "price": {
+      "open": "Pronostics ouverts",
+      "revealed": "Prix révélé",
+      "dimensions": "Dimensions",
+      "material": "Matériau",
+      "country": "Pays",
+      "question": "Combien demanderais-tu pour ce chantier ?",
+      "yourGuess": "Ton pronostic",
+      "yourGuessWas": "Ton pronostic : {amount}",
+      "wait": "Tom montrera bientôt les vrais chiffres. D’ici là, les pronostics des autres restent cachés.",
+      "revealTitle": "Les vrais chiffres",
+      "cost": "Ce que ça m’a coûté",
+      "asked": "Ce que j’ai demandé",
+      "left": "Ce qu’il est resté",
+      "chartTitle": "{count, plural, one {Le pronostic de # membre} other {Les pronostics de # membres}}",
+      "guesses": "{count, plural, one {pronostic} other {pronostics}}",
+      "range": "de {from} à {to}",
+      "sending": "Enregistrement…",
+      "submit": "Envoyer mon pronostic",
+      "oneGuess": "Un seul pronostic, en euros. Impossible de le modifier ensuite."
+    },
+    "post": {
+      "back": "Retour au fil",
+      "hidden": "Masqué par le modérateur",
+      "openPhoto": "Ouvrir la photo {number}",
+      "plan": "Plan PDF",
+      "cutlist": "Liste de débit",
+      "file": "Pièce jointe"
+    },
+    "build": {
+      "deadline": "À construire avant le {date}",
+      "galleryTitle": "{count, plural, =0 {Résultats des membres} one {# membre l’a construit} other {# membres l’ont construit}}",
+      "empty": "Personne n’a encore posté son résultat. Sois le premier.",
+      "timeSpent": "Temps",
+      "materialCost": "Coût des matériaux",
+      "wouldChange": "Ce que je ferais autrement",
+      "button": "Je l’ai construit",
+      "formTitle": "Montre ton résultat",
+      "photos": "Photos",
+      "body": "Quelques mots dessus",
+      "needPhotos": "Ajoute au moins une photo.",
+      "sending": "Envoi…",
+      "submit": "Publier mon résultat",
+      "cancel": "Annuler"
+    },
+    "wrong": {
+      "happened": "Ce qui s’est passé",
+      "cost": "Ce que ça a coûté",
+      "today": "Ce que je fais autrement aujourd’hui"
+    },
+    "comments": {
+      "title": "{count, plural, =0 {Commentaires} one {# commentaire} other {# commentaires}}",
+      "questions": "{count, plural, =0 {Questions et réponses} one {# question ou réponse} other {# questions et réponses}}",
+      "reply": "Répondre",
+      "add": "Ajouter un commentaire",
+      "placeholder": "Écris dans ta langue",
+      "sending": "Envoi…",
+      "send": "Publier le commentaire",
+      "sendReply": "Publier la réponse",
+      "cancel": "Annuler"
+    },
+    "actions": {
+      "report": "Signaler",
+      "reportReason": "Quel est le problème ? (facultatif)",
+      "sendReport": "Envoyer le signalement",
+      "reported": "Signalé. Tom va regarder.",
+      "delete": "Supprimer",
+      "cancel": "Annuler",
+      "failed": "Ça n’a pas marché. Réessaie.",
+      "confirmDelete": {
+        "post": "Supprimer cette publication avec ses photos et ses commentaires ? C’est définitif.",
+        "comment": "Supprimer ce commentaire ? C’est définitif.",
+        "build": "Supprimer ton résultat avec ses photos ? C’est définitif."
+      }
+    },
+    "errors": {
+      "auth": "Ta session a expiré. Reconnecte-toi.",
+      "invalid": "Il manque quelque chose ou c’est trop long. Vérifie le formulaire.",
+      "limit": "C’est la limite pour aujourd’hui. Réessaie demain.",
+      "limitMonth": "Tu as utilisé ta demande pour ce mois. La prochaine s’ouvre le 1er.",
+      "exists": "Tu l’as déjà envoyé.",
+      "closed": "Les pronostics sont clos. Le prix a été révélé.",
+      "error": "Une erreur s’est produite. Réessaie."
+    },
+    "form": {
+      "title": "Titre",
+      "titleHintLook": "p. ex. Devis d’une armoire pour un client",
+      "titleHintBuild": "p. ex. Meuble d’entrée en aggloméré",
+      "bodyLook": "Que doit regarder Tom ?",
+      "bodyBuild": "Texte",
+      "ownLanguage": "Écris dans ta langue. Les autres lisent dans la leur.",
+      "files": "Photos ou PDF",
+      "photos": "Photos",
+      "room": "Salle",
+      "who": "Qui peut le voir",
+      "visibility": {
+        "members": "Montrer à tous les membres",
+        "private": "Seulement moi et Tom"
+      },
+      "requestsLeft": "{count, plural, one {Il te reste # demande ce mois-ci.} other {Il te reste # demandes ce mois-ci.}}",
+      "sending": "Envoi…",
+      "submitLook": "Envoyer à Tom",
+      "submitBuild": "Publier",
+      "removeFile": "Retirer",
+      "addMore": "En ajouter",
+      "addFiles": "Ajouter des photos ou un PDF",
+      "addPhotos": "Ajouter des photos",
+      "filesHint": "Jusqu’à 6 fichiers. Photos de 8 Mo maximum, PDF de 20 Mo maximum.",
+      "photosHint": "Jusqu’à 6 photos de 8 Mo. Uniquement tes propres photos.",
+      "uploading": "Envoi de {done} sur {total}…",
+      "uploadError": {
+        "tooMany": "6 fichiers au maximum.",
+        "type": "Uniquement des photos JPG, PNG ou WebP (et des PDF là où c’est indiqué).",
+        "size": "Ce fichier est trop lourd.",
+        "failed": "L’envoi n’a pas abouti. Vérifie ta connexion et réessaie."
+      }
+    },
+    "new": {
+      "title": "Nouvelle publication",
+      "kind": "Type de publication",
+      "buildText": "Montre ce que tu as construit, ou pose une question sur ce que tu construis. Les photos aident.",
+      "lookText": "Envoie à Tom ton plan, ta liste de débit ou ton devis. Il répond par une courte vidéo ou par écrit."
+    },
+    "video": {
+      "title": "Vidéo",
+      "processing": "La vidéo est en cours de traitement. Elle sera là dans quelques minutes.",
+      "failed": "Cette vidéo n’a pas pu être traitée.",
+      "transcript": "Ce que Tom dit dans la vidéo"
+    },
+    "translation": {
+      "from": "Traduit de : {language}",
+      "translated": "Traduit automatiquement",
+      "showOriginal": "Voir l’original",
+      "showTranslation": "Voir la traduction"
+    },
+    "profile": {
+      "title": "Ton profil",
+      "welcomeTitle": "Bienvenue. Comment doit-on t’appeler ?",
+      "welcomeText": "Ton paiement est passé et tu es dedans. Choisis le nom que les autres membres verront, puis va voir le fil.",
+      "name": "Nom",
+      "nameHint": "Affiché à côté de tes publications et commentaires. Un prénom suffit.",
+      "country": "Pays (facultatif)",
+      "countryNone": "Ne pas afficher",
+      "room": "Ta salle",
+      "emails": "E-mails",
+      "notifyComments": "M’envoyer un e-mail quand quelqu’un commente ma publication",
+      "emailsHint": "Désactivé tant que tu ne l’actives pas. Tu reçois toujours un e-mail quand Tom répond à ta demande.",
+      "save": "Enregistrer",
+      "saveFirst": "Enregistrer et aller au fil",
+      "saving": "Enregistrement…",
+      "saved": "Enregistré.",
+      "edit": "Modifier le profil",
+      "posts": "Publications",
+      "noPosts": "Pas encore de publication.",
+      "errors": {
+        "portal": "La page de l’abonnement ne s’est pas ouverte. Réessaie dans un instant.",
+        "delete": "Le compte n’a pas été supprimé. Tape le mot exactement et réessaie."
+      },
+      "membership": "Abonnement",
+      "planFounding": "Membre fondateur · {price} / mois, tant que tu restes",
+      "planStandard": "Membre · {price} / mois",
+      "renewsOn": "Renouvellement le {date}.",
+      "endsOn": "Résilié. Tu as accès jusqu’au {date}.",
+      "manage": "Gérer l’abonnement",
+      "manageHint": "Change de carte, consulte tes factures ou résilie. Résilier prend deux clics et tu gardes l’accès jusqu’à la fin du mois payé.",
+      "noSubscription": "Aucun abonnement sur ce compte.",
+      "myPosts": "Mes publications",
+      "rules": "Règles de la communauté",
+      "signOut": "Se déconnecter",
+      "deleteTitle": "Supprimer mon compte",
+      "deleteText": "Cela supprime ton compte avec tout ce que tu as écrit : publications, commentaires, résultats, pronostics et photos. Ton abonnement s’arrête tout de suite et plus rien n’est débité. C’est définitif.",
+      "deleteConfirm": "Tape {word} pour confirmer",
+      "deleteButton": "Supprimer mon compte et mes contenus"
+    },
+    "library": {
+      "title": "Bibliothèque",
+      "text": "Vidéos complètes de réalisation, plans PDF et codes de réduction des partenaires pour les membres.",
+      "groups": {
+        "videos": "Vidéos complètes de réalisation",
+        "plans": "Plans PDF",
+        "articles": "Articles",
+        "codes": "Codes de réduction des partenaires"
+      },
+      "empty": "Rien ici pour le moment.",
+      "download": "Télécharger",
+      "read": "Lire",
+      "openShop": "Ouvrir le site du partenaire"
+    },
+    "rules": {
+      "title": "Règles de la communauté",
+      "intro": "Des règles courtes, pour que cet endroit reste un lieu où l’on a envie de revenir. Elles valent pour tout le monde, moi compris.",
+      "items": {
+        "civil": {
+          "title": "Reste correct",
+          "text": "On discute du travail, pas de la personne. Pas d’insultes, pas de moqueries envers les débutants."
+        },
+        "ads": {
+          "title": "Pas de publicité",
+          "text": "Ici, on ne vend pas, on ne recrute pas et on ne fait pas de promotion. Un lien qui répond à une question est le bienvenu."
+        },
+        "own": {
+          "title": "Tes propres photos et ton propre travail",
+          "text": "Ne publie que des photos, des plans et des textes qui sont à toi ou que tu as le droit de partager."
+        },
+        "safety": {
+          "title": "La sécurité d’abord",
+          "text": "Ne montre pas et ne recommande pas de retirer des protections ou de travailler d’une façon qui peut blesser quelqu’un. Si tu le vois, dis-le."
+        },
+        "advice": {
+          "title": "Un conseil n’est pas une garantie",
+          "text": "Ce que tu lis ici, de ma part ou de celle des membres, est une expérience partagée de bonne foi. C’est à toi de vérifier, et tu restes responsable de ton propre travail, surtout pour l’électricité, les éléments porteurs et tout ce qui est fixé au mur."
+        },
+        "private": {
+          "title": "Ce qui est dedans reste dedans",
+          "text": "Ne sors pas de la communauté les publications, les chiffres ou les photos d’autres membres sans leur demander. Pas de données personnelles d’autres personnes, ni noms ou adresses de clients."
+        },
+        "language": {
+          "title": "Écris dans ta langue",
+          "text": "Les publications sont traduites automatiquement, et une traduction peut être fausse. Si quelque chose sonne bizarre, regarde l’original avant de répondre."
+        },
+        "moderation": {
+          "title": "Si quelque chose ne va pas, signale-le",
+          "text": "Chaque publication et chaque commentaire a un bouton Signaler. Je peux masquer ou supprimer un contenu et bloquer un membre qui ne respecte pas ces règles. Le blocage met fin à l’abonnement."
+        }
+      },
+      "contact": "Des questions sur les règles ? <link>Écris-moi</link>.",
+      "back": "Retour à la page de la communauté"
     }
   }
 }

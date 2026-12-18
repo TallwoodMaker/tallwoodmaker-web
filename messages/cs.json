@@ -94,7 +94,9 @@
     },
     "community": {
       "title": "Komunita",
-      "description": "Členská komunita pro lidi, kteří vyrábějí nábytek, doma nebo pro zákazníky. Zatím neotevřeno: nech mi e-mail a napíšu ti jednou, až se otevře."
+      "description": "Členská komunita pro lidi, kteří vyrábějí nábytek, doma nebo pro zákazníky. Zatím neotevřeno: nech mi e-mail a napíšu ti jednou, až se otevře.",
+      "openTitle": "Komunita",
+      "openDescription": "Členská komunita, kterou vede truhlář z praxe. Skutečné zakázky, skutečná čísla, skutečné chyby."
     }
   },
   "nav": {
@@ -826,6 +828,27 @@
         "body": "dnes je poslední den, kdy můžeš získat kurz {course} za cenu {price} pro zakládající členy.\n\nCelý kurz, všech 7 modulů, přístup nejpozději {deliveryBy}. Vrátím ti celou částku, pokud kurz nedodám, a po získání přístupu máš 14 dní na rozmyšlenou.\n\nPo dnešku ti už o této nabídce nenapíšu.\n\n[button]",
         "button": "Staň se zakládajícím členem"
       }
+    },
+    "community": {
+      "welcomeSubject": "Vítej v komunitě TallWoodMaker",
+      "welcomeText": "jsi uvnitř. Díky, že ses přidal.",
+      "welcomeFounding": "Jsi zakládající člen: {price} € měsíčně, dokud zůstaneš.",
+      "welcomeStandard": "Členství stojí {price} € měsíčně. Zrušit ho můžeš kdykoli.",
+      "welcomeButton": "Otevřít komunitu",
+      "welcomeManage": "Kartu můžeš změnit nebo členství zrušit kdykoli ve svém profilu, v části „Spravovat členství“.",
+      "footerMember": "Tento e-mail dostáváš, protože jsi členem komunity TallWoodMaker.",
+      "answerSubject": "Odpověděl jsem na tvou žádost",
+      "answerText": "podíval jsem se na tvou žádost „{title}“ a odpověď najdeš v komunitě.",
+      "answerButton": "Zobrazit odpověď",
+      "commentSubject": "Nový komentář u tvého příspěvku",
+      "commentText": "{name} přidal(a) komentář k tvému příspěvku „{title}“.",
+      "commentButton": "Přečíst komentář",
+      "footerOptIn": "Tento e-mail dostáváš, protože sis v profilu komunity zapnul e-maily o komentářích.",
+      "footerOptInLink": "Vypnout v profilu",
+      "openSubject": "Komunita je otevřená",
+      "openText": "chtěl jsi, abych napsal jednou, až se komunita otevře. Teď je otevřená.",
+      "openPrice": "Prvních {seats} členů platí {founding} € měsíčně, dokud zůstanou. Potom to je {standard} € měsíčně. Zrušit můžeš kdykoli.",
+      "openButton": "Podívat se na komunitu"
     }
   },
   "unsubscribe": {
@@ -931,6 +954,337 @@
         "title": "Plány a celé stavby",
         "text": "PDF plány s nářezovými plány a celá videa ze staveb, ze kterých vznikají moje reels."
       }
+    },
+    "types": {
+      "fromTheJob": "Ze zakázky",
+      "buildOfTheMonth": "Stavba měsíce",
+      "lookAtThis": "Koukni na tohle",
+      "priceThisJob": "Naceň tuhle zakázku",
+      "whatWentWrong": "Co se nepovedlo",
+      "membersBuilds": "Stavby členů"
+    },
+    "rooms": {
+      "home": "Doma",
+      "shop": "Dílna"
+    },
+    "formerMember": "Bývalý člen",
+    "nav": {
+      "label": "Komunita",
+      "feed": "Příspěvky",
+      "library": "Knihovna",
+      "new": "Nový příspěvek",
+      "profile": "Profil"
+    },
+    "sales": {
+      "label": "Členská komunita",
+      "title": "Ptej se, ukazuj a stav společně.",
+      "text": "Členská komunita, kterou vede truhlář z praxe. Skutečné zakázky, skutečná čísla, skutečné chyby.",
+      "founding": "Zakládající člen",
+      "member": "Člen",
+      "priceFounding": "{price} / měsíc, dokud zůstaneš",
+      "priceStandard": "{price} / měsíc",
+      "seatsLeft": "{count, plural, one {Zbývá # z {total} zakladatelských míst} few {Zbývají # z {total} zakladatelských míst} other {Zbývá # z {total} zakladatelských míst}}",
+      "join": "Přidat se ke komunitě",
+      "then": "Potom {price} / měsíc. Zrušíš kdykoli.",
+      "cancelAnytime": "Zrušíš kdykoli.",
+      "signIn": "Už jsi člen? Přihlas se",
+      "insideTitle": "Co se děje uvnitř",
+      "blocks": {
+        "fromTheJob": "Syrová videa z mobilu přímo ze zakázky. Bez střihu, jen co zrovna dělám a proč.",
+        "buildOfTheMonth": "Každý měsíc jeden kus s PDF plánem, nářezovým plánem a mým videem. Postav ho, přidej fotky a podívej se, jak to dopadlo ostatním.",
+        "lookAtThis": "Pošli mi svůj výkres, nářezový plán nebo cenovou nabídku. Odpovím krátkým videem nebo písemně.",
+        "priceThisJob": "Ukážu skutečnou zakázku. Ty tipneš cenu. Pak ukážu, kolik mě stála, kolik jsem si řekl a kolik zbylo.",
+        "whatWentWrong": "Moje vlastní chyby: co se stalo, kolik to stálo a co dnes dělám jinak.",
+        "membersBuilds": "Tvoje stavby s fotkami a otázky lidí, kteří dělají totéž co ty."
+      },
+      "roomsTitle": "Dvě místnosti",
+      "rooms": {
+        "home": {
+          "title": "Doma",
+          "text": "Pro ty, kdo staví pro vlastní domov, s běžným nářadím a na malém prostoru."
+        },
+        "shop": {
+          "title": "Dílna",
+          "text": "Pro ty, kdo staví pro zákazníky nebo s tím chtějí začít: ceny, nabídky, výroba a zákazníci."
+        }
+      },
+      "languageTitle": "Piš ve svém jazyce",
+      "languageText": "Příspěvky se překládají automaticky. Piš polsky, čti španělsky.",
+      "samplesTitle": "Zevnitř"
+    },
+    "join": {
+      "title": "Přidej se ke komunitě",
+      "stepEmail": "Nejdřív tvůj e-mail",
+      "emailText": "Pošlu ti přihlašovací odkaz. Bez hesla. Členové se přihlašují stejně.",
+      "sendLink": "Pošli mi odkaz",
+      "consent": "Chci přístup hned a beru na vědomí, že jeho zahájením ztrácím právo odstoupit od smlouvy do 14 dnů. Souhlasím s <terms>Obchodními podmínkami</terms> a <rules>Pravidly komunity</rules>.",
+      "pending": "Platba ještě nedorazila. Počkej minutu a načti stránku znovu.",
+      "errors": {
+        "consent": "Pro pokračování zaškrtni políčko.",
+        "unavailable": "Přidat se teď nejde. Zkus to později.",
+        "error": "Něco se pokazilo a nic ti nebylo strženo. Zkus to znovu.",
+        "blocked": "Tento účet se ke komunitě přidat nemůže."
+      },
+      "blocked": "Tento účet se ke komunitě přidat nemůže.",
+      "unpaid": "Poslední platba neprošla, tvůj přístup je proto pozastavený. Aktualizuj kartu a jsi zpátky.",
+      "fixPayment": "Aktualizovat platbu",
+      "ended": "Tvoje členství skončilo. Tady se můžeš přidat znovu.",
+      "signedInAs": "Přihlášen jako {email}",
+      "signOut": "Odhlásit se",
+      "back": "Zpět na stránku komunity"
+    },
+    "feed": {
+      "title": "Příspěvky komunity",
+      "rooms": "Místnosti",
+      "types": "Typy příspěvků",
+      "all": "Vše",
+      "allTypes": "Všechno",
+      "search": "Hledat v příspěvcích a odpovědích",
+      "searchButton": "Hledat",
+      "empty": "Zatím tu nic není.",
+      "noResults": "Nic se nenašlo. Zkus jiná slova.",
+      "pages": "Stránky",
+      "newer": "Novější",
+      "older": "Starší",
+      "video": "Video",
+      "photos": "{count, plural, one {# fotka} few {# fotky} other {# fotek}}",
+      "builds": "{count, plural, one {Postavil # člen} few {Postavili # členové} other {Postavilo # členů}}",
+      "comments": "{count, plural, =0 {Bez komentářů} one {# komentář} few {# komentáře} other {# komentářů}}"
+    },
+    "look": {
+      "waiting": "Čeká",
+      "answered": "Zodpovězeno",
+      "private": "Jen ty a Tom",
+      "answerTitle": "Tomova odpověď",
+      "waitingNote": "Tom má tvou žádost. Až odpoví, přijde ti e-mail."
+    },
+    "price": {
+      "open": "Tipuje se",
+      "revealed": "Cena odhalena",
+      "dimensions": "Rozměry",
+      "material": "Materiál",
+      "country": "Země",
+      "question": "Kolik by sis řekl za tuhle zakázku?",
+      "yourGuess": "Tvůj tip",
+      "yourGuessWas": "Tvůj tip: {amount}",
+      "wait": "Tom brzy ukáže skutečná čísla. Tipy ostatních do té doby neuvidíš.",
+      "revealTitle": "Skutečná čísla",
+      "cost": "Kolik mě to stálo",
+      "asked": "Kolik jsem si řekl",
+      "left": "Kolik zbylo",
+      "chartTitle": "{count, plural, one {Jak tipoval # člen} few {Jak tipovali # členové} other {Jak tipovalo # členů}}",
+      "guesses": "{count, plural, one {tip} few {tipy} other {tipů}}",
+      "range": "{from} až {to}",
+      "sending": "Ukládám…",
+      "submit": "Odeslat tip",
+      "oneGuess": "Jeden tip, v eurech. Potom už ho nezměníš."
+    },
+    "post": {
+      "back": "Zpět na příspěvky",
+      "hidden": "Skryto moderátorem",
+      "openPhoto": "Otevřít fotku {number}",
+      "plan": "PDF plán",
+      "cutlist": "Nářezový plán",
+      "file": "Příloha"
+    },
+    "build": {
+      "deadline": "Postav do {date}",
+      "galleryTitle": "{count, plural, =0 {Výsledky členů} one {Postavil # člen} few {Postavili # členové} other {Postavilo # členů}}",
+      "empty": "Zatím nikdo výsledek nepřidal. Buď první.",
+      "timeSpent": "Čas",
+      "materialCost": "Cena materiálu",
+      "wouldChange": "Co bych udělal jinak",
+      "button": "Postavil jsem to",
+      "formTitle": "Ukaž svůj výsledek",
+      "photos": "Fotky",
+      "body": "Pár slov k tomu",
+      "needPhotos": "Přidej aspoň jednu fotku.",
+      "sending": "Odesílám…",
+      "submit": "Přidat výsledek",
+      "cancel": "Zrušit"
+    },
+    "wrong": {
+      "happened": "Co se stalo",
+      "cost": "Kolik to stálo",
+      "today": "Co dnes dělám jinak"
+    },
+    "comments": {
+      "title": "{count, plural, =0 {Komentáře} one {# komentář} few {# komentáře} other {# komentářů}}",
+      "questions": "{count, plural, =0 {Otázky a odpovědi} one {# otázka nebo odpověď} few {# otázky a odpovědi} other {# otázek a odpovědí}}",
+      "reply": "Odpovědět",
+      "add": "Přidat komentář",
+      "placeholder": "Piš ve svém jazyce",
+      "sending": "Odesílám…",
+      "send": "Přidat komentář",
+      "sendReply": "Přidat odpověď",
+      "cancel": "Zrušit"
+    },
+    "actions": {
+      "report": "Nahlásit",
+      "reportReason": "Co je s tím špatně? (nepovinné)",
+      "sendReport": "Odeslat nahlášení",
+      "reported": "Nahlášeno. Tom se na to podívá.",
+      "delete": "Smazat",
+      "cancel": "Zrušit",
+      "failed": "Nepovedlo se. Zkus to znovu.",
+      "confirmDelete": {
+        "post": "Smazat tento příspěvek i s fotkami a komentáři? Nejde to vrátit.",
+        "comment": "Smazat tento komentář? Nejde to vrátit.",
+        "build": "Smazat tvůj výsledek i s fotkami? Nejde to vrátit."
+      }
+    },
+    "errors": {
+      "auth": "Přihlášení vypršelo. Přihlas se znovu.",
+      "invalid": "Něco chybí nebo je moc dlouhé. Zkontroluj formulář.",
+      "limit": "To je limit pro dnešek. Zkus to zítra.",
+      "limitMonth": "Žádost na tento měsíc už jsi využil. Další půjde poslat od 1. dne.",
+      "exists": "Tohle už jsi odeslal.",
+      "closed": "Tipování skončilo. Cena je odhalená.",
+      "error": "Něco se pokazilo. Zkus to znovu."
+    },
+    "form": {
+      "title": "Název",
+      "titleHintLook": "např. Nabídka na skříň pro zákazníka",
+      "titleHintBuild": "např. Skříňka do předsíně z lamina",
+      "bodyLook": "Na co se má Tom podívat?",
+      "bodyBuild": "Text",
+      "ownLanguage": "Piš ve svém jazyce. Ostatní to čtou ve svém.",
+      "files": "Fotky nebo PDF",
+      "photos": "Fotky",
+      "room": "Místnost",
+      "who": "Kdo to uvidí",
+      "visibility": {
+        "members": "Ukázat všem členům",
+        "private": "Jen já a Tom"
+      },
+      "requestsLeft": "{count, plural, one {Tento měsíc ti zbývá # žádost.} few {Tento měsíc ti zbývají # žádosti.} other {Tento měsíc ti zbývá # žádostí.}}",
+      "sending": "Odesílám…",
+      "submitLook": "Poslat Tomovi",
+      "submitBuild": "Zveřejnit",
+      "removeFile": "Odebrat",
+      "addMore": "Přidat další",
+      "addFiles": "Přidat fotky nebo PDF",
+      "addPhotos": "Přidat fotky",
+      "filesHint": "Až 6 souborů. Fotky do 8 MB, PDF do 20 MB.",
+      "photosHint": "Až 6 fotek, každá do 8 MB. Jen vlastní fotky.",
+      "uploading": "Nahrávám {done} z {total}…",
+      "uploadError": {
+        "tooMany": "Nejvýš 6 souborů.",
+        "type": "Jen fotky JPG, PNG nebo WebP (a PDF tam, kde je to uvedeno).",
+        "size": "Ten soubor je moc velký.",
+        "failed": "Nahrávání se nedokončilo. Zkontroluj připojení a zkus to znovu."
+      }
+    },
+    "new": {
+      "title": "Nový příspěvek",
+      "kind": "Typ příspěvku",
+      "buildText": "Ukaž, co jsi postavil, nebo se zeptej na to, co právě stavíš. Fotky pomůžou.",
+      "lookText": "Pošli Tomovi svůj výkres, nářezový plán nebo cenovou nabídku. Odpoví krátkým videem nebo písemně."
+    },
+    "video": {
+      "title": "Video",
+      "processing": "Video se zpracovává. Za pár minut tu bude.",
+      "failed": "Toto video se nepodařilo zpracovat.",
+      "transcript": "Co Tom ve videu říká"
+    },
+    "translation": {
+      "from": "Přeloženo z jazyka: {language}",
+      "translated": "Přeloženo automaticky",
+      "showOriginal": "Zobrazit originál",
+      "showTranslation": "Zobrazit překlad"
+    },
+    "profile": {
+      "title": "Tvůj profil",
+      "welcomeTitle": "Vítej. Jak ti máme říkat?",
+      "welcomeText": "Platba prošla a jsi uvnitř. Vyber si jméno, které uvidí ostatní členové, a pokračuj na příspěvky.",
+      "name": "Jméno",
+      "nameHint": "Zobrazuje se u tvých příspěvků a komentářů. Stačí křestní jméno.",
+      "country": "Země (nepovinné)",
+      "countryNone": "Nezobrazovat",
+      "room": "Tvoje místnost",
+      "emails": "E-maily",
+      "notifyComments": "Poslat mi e-mail, když někdo okomentuje můj příspěvek",
+      "emailsHint": "Vypnuto, dokud si to nezapneš. Když Tom odpoví na tvou žádost, e-mail ti přijde vždy.",
+      "save": "Uložit",
+      "saveFirst": "Uložit a jít na příspěvky",
+      "saving": "Ukládám…",
+      "saved": "Uloženo.",
+      "edit": "Upravit profil",
+      "posts": "Příspěvky",
+      "noPosts": "Zatím žádné příspěvky.",
+      "errors": {
+        "portal": "Stránku členství se nepodařilo otevřít. Zkus to za chvíli.",
+        "delete": "Účet se nesmazal. Napiš slovo přesně a zkus to znovu."
+      },
+      "membership": "Členství",
+      "planFounding": "Zakládající člen · {price} / měsíc, dokud zůstaneš",
+      "planStandard": "Člen · {price} / měsíc",
+      "renewsOn": "Obnoví se {date}.",
+      "endsOn": "Zrušeno. Přístup máš do {date}.",
+      "manage": "Spravovat členství",
+      "manageHint": "Změň kartu, podívej se na faktury nebo členství zruš. Zrušení jsou dvě kliknutí a přístup ti zůstane do konce zaplaceného měsíce.",
+      "noSubscription": "Tento účet nemá předplatné.",
+      "myPosts": "Moje příspěvky",
+      "rules": "Pravidla komunity",
+      "signOut": "Odhlásit se",
+      "deleteTitle": "Smazat můj účet",
+      "deleteText": "Tím se smaže tvůj účet se vším, co jsi napsal: příspěvky, komentáře, výsledky, tipy i fotky. Členství končí hned a nic dalšího se nestrhne. Nejde to vrátit.",
+      "deleteConfirm": "Pro potvrzení napiš {word}",
+      "deleteButton": "Smazat můj účet a obsah"
+    },
+    "library": {
+      "title": "Knihovna",
+      "text": "Kompletní videa ze stavby, PDF plány a slevové kódy partnerů pro členy.",
+      "groups": {
+        "videos": "Kompletní videa ze stavby",
+        "plans": "PDF plány",
+        "articles": "Články",
+        "codes": "Slevové kódy partnerů"
+      },
+      "empty": "Zatím tu nic není.",
+      "download": "Stáhnout",
+      "read": "Číst",
+      "openShop": "Otevřít web partnera"
+    },
+    "rules": {
+      "title": "Pravidla komunity",
+      "intro": "Krátká pravidla, aby to tu zůstalo místem, kam se člověk rád vrací. Platí pro všechny, i pro mě.",
+      "items": {
+        "civil": {
+          "title": "Chovej se slušně",
+          "text": "Přít se můžeš o práci, ne o člověka. Žádné urážky a žádné zesměšňování začátečníků."
+        },
+        "ads": {
+          "title": "Žádná reklama",
+          "text": "Tady se neprodává, nenabírá a nepropaguje. Odkaz, který odpovídá na něčí otázku, je v pořádku."
+        },
+        "own": {
+          "title": "Vlastní fotky a vlastní práce",
+          "text": "Zveřejňuj jen fotky, výkresy a texty, které jsou tvoje nebo které smíš sdílet."
+        },
+        "safety": {
+          "title": "Bezpečnost na prvním místě",
+          "text": "Neukazuj a nedoporučuj sundávání krytů ani práci způsobem, který může někomu ublížit. Když to uvidíš, řekni to."
+        },
+        "advice": {
+          "title": "Rada není záruka",
+          "text": "Co tu čteš, ode mě nebo od členů, je zkušenost sdílená v dobré víře. Ověřuješ si ji sám a za svou práci odpovídáš sám, hlavně u elektřiny, nosných dílů a všeho, co visí na zdi."
+        },
+        "private": {
+          "title": "Co je uvnitř, zůstane uvnitř",
+          "text": "Nevynášej příspěvky, čísla ani fotky jiných členů mimo komunitu, aniž by ses jich zeptal. Žádné osobní údaje jiných lidí, žádná jména ani adresy zákazníků."
+        },
+        "language": {
+          "title": "Piš ve svém jazyce",
+          "text": "Příspěvky se překládají automaticky a překlad může být špatně. Když něco zní divně, podívej se na originál, než odpovíš."
+        },
+        "moderation": {
+          "title": "Když něco nesedí, nahlas to",
+          "text": "Každý příspěvek i komentář má tlačítko Nahlásit. Obsah můžu skrýt nebo smazat a člena, který tato pravidla porušuje, zablokovat. Zablokováním členství končí."
+        }
+      },
+      "contact": "Máš otázky k pravidlům? <link>Napiš mi</link>.",
+      "back": "Zpět na stránku komunity"
     }
   }
 }

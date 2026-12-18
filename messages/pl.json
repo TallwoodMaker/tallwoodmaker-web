@@ -94,7 +94,9 @@
     },
     "community": {
       "title": "Społeczność",
-      "description": "Społeczność dla osób, które robią meble, w domu albo dla klientów. Jeszcze nieotwarta: zostaw e-mail, a napiszę raz, kiedy ruszy."
+      "description": "Społeczność dla osób, które robią meble, w domu albo dla klientów. Jeszcze nieotwarta: zostaw e-mail, a napiszę raz, kiedy ruszy.",
+      "openTitle": "Społeczność",
+      "openDescription": "Społeczność prowadzona przez czynnego stolarza. Prawdziwe zlecenia, prawdziwe liczby, prawdziwe błędy."
     }
   },
   "nav": {
@@ -826,6 +828,27 @@
         "body": "dziś jest ostatni dzień, żeby dostać kurs {course} w cenie {price} dla założycieli.\n\nCały kurs, wszystkie 7 modułów, dostęp najpóźniej {deliveryBy}. Pełny zwrot pieniędzy, jeśli nie dostarczę kursu, i 14 dni na zmianę zdania od uzyskania dostępu.\n\nPo dzisiejszym dniu nie napiszę już do Ciebie w sprawie tej oferty.\n\n[button]",
         "button": "Zostań członkiem założycielem"
       }
+    },
+    "community": {
+      "welcomeSubject": "Witaj w społeczności TallWoodMaker",
+      "welcomeText": "jesteś w środku. Dzięki, że dołączasz.",
+      "welcomeFounding": "Jesteś członkiem założycielem: {price} € miesięcznie, dopóki zostajesz.",
+      "welcomeStandard": "Twoje członkostwo kosztuje {price} € miesięcznie. Możesz zrezygnować w każdej chwili.",
+      "welcomeButton": "Otwórz społeczność",
+      "welcomeManage": "Kartę możesz zmienić albo zrezygnować w każdej chwili w swoim profilu, w sekcji „Zarządzaj członkostwem”.",
+      "footerMember": "Dostajesz tego e-maila, bo jesteś członkiem społeczności TallWoodMaker.",
+      "answerSubject": "Odpowiedziałem na twoją prośbę",
+      "answerText": "obejrzałem twoją prośbę „{title}”, odpowiedź czeka w społeczności.",
+      "answerButton": "Zobacz odpowiedź",
+      "commentSubject": "Nowy komentarz do twojego wpisu",
+      "commentText": "{name} skomentował(a) twój wpis „{title}”.",
+      "commentButton": "Przeczytaj komentarz",
+      "footerOptIn": "Dostajesz tego e-maila, bo w profilu społeczności włączyłeś e-maile o komentarzach.",
+      "footerOptInLink": "Wyłącz je w swoim profilu",
+      "openSubject": "Społeczność jest otwarta",
+      "openText": "prosiłeś, żebym napisał raz, gdy społeczność ruszy. Właśnie ruszyła.",
+      "openPrice": "Pierwszych {seats} członków płaci {founding} € miesięcznie, dopóki zostają. Potem to {standard} € miesięcznie. Możesz zrezygnować w każdej chwili.",
+      "openButton": "Zobacz społeczność"
     }
   },
   "unsubscribe": {
@@ -931,6 +954,337 @@
         "title": "Plany i pełne realizacje",
         "text": "Plany PDF z listami formatek i pełne filmy z realizacji, z których powstają moje rolki."
       }
+    },
+    "types": {
+      "fromTheJob": "Prosto z roboty",
+      "buildOfTheMonth": "Projekt miesiąca",
+      "lookAtThis": "Rzuć na to okiem",
+      "priceThisJob": "Wyceń to zlecenie",
+      "whatWentWrong": "Co poszło nie tak",
+      "membersBuilds": "Projekty członków"
+    },
+    "rooms": {
+      "home": "Dom",
+      "shop": "Warsztat"
+    },
+    "formerMember": "Były członek",
+    "nav": {
+      "label": "Społeczność",
+      "feed": "Aktualności",
+      "library": "Biblioteka",
+      "new": "Nowy wpis",
+      "profile": "Profil"
+    },
+    "sales": {
+      "label": "Społeczność członków",
+      "title": "Pytaj, pokazuj i buduj razem z innymi.",
+      "text": "Społeczność prowadzona przez czynnego stolarza. Prawdziwe zlecenia, prawdziwe liczby, prawdziwe błędy.",
+      "founding": "Członek założyciel",
+      "member": "Członek",
+      "priceFounding": "{price} / miesiąc, dopóki zostajesz",
+      "priceStandard": "{price} / miesiąc",
+      "seatsLeft": "{count, plural, one {Zostało # z {total} miejsc założycielskich} few {Zostały # z {total} miejsc założycielskich} other {Zostało # z {total} miejsc założycielskich}}",
+      "join": "Dołącz do społeczności",
+      "then": "Potem {price} / miesiąc. Rezygnujesz, kiedy chcesz.",
+      "cancelAnytime": "Rezygnujesz, kiedy chcesz.",
+      "signIn": "Jesteś już członkiem? Zaloguj się",
+      "insideTitle": "Co się dzieje w środku",
+      "blocks": {
+        "fromTheJob": "Surowe filmy z telefonu, prosto ze zlecenia. Bez montażu, tylko to, co robię i dlaczego.",
+        "buildOfTheMonth": "Co miesiąc jeden mebel z planem PDF, listą formatek i moim filmem. Zbuduj go, wrzuć zdjęcia i zobacz, jak poszło innym.",
+        "lookAtThis": "Wyślij mi swój rysunek, listę formatek albo wycenę. Odpowiadam krótkim filmem albo na piśmie.",
+        "priceThisJob": "Pokazuję prawdziwe zlecenie. Ty zgadujesz cenę. Potem pokazuję, ile mnie kosztowało, ile wziąłem i ile zostało.",
+        "whatWentWrong": "Moje własne błędy: co się stało, ile to kosztowało i co dziś robię inaczej.",
+        "membersBuilds": "Twoje projekty ze zdjęciami i pytania ludzi, którzy robią to samo co ty."
+      },
+      "roomsTitle": "Dwa pokoje",
+      "rooms": {
+        "home": {
+          "title": "Dom",
+          "text": "Dla tych, którzy budują do własnego domu, zwykłymi narzędziami i na małej przestrzeni."
+        },
+        "shop": {
+          "title": "Warsztat",
+          "text": "Dla tych, którzy budują dla klientów albo chcą zacząć: ceny, wyceny, produkcja i klienci."
+        }
+      },
+      "languageTitle": "Pisz w swoim języku",
+      "languageText": "Wpisy są tłumaczone automatycznie. Piszesz po polsku, czytasz po hiszpańsku.",
+      "samplesTitle": "Ze środka"
+    },
+    "join": {
+      "title": "Dołącz do społeczności",
+      "stepEmail": "Najpierw twój e-mail",
+      "emailText": "Wyślę ci link do logowania. Bez hasła. Członkowie logują się tak samo.",
+      "sendLink": "Wyślij mi link",
+      "consent": "Chcę dostępu od razu i rozumiem, że z chwilą jego rozpoczęcia tracę 14-dniowe prawo odstąpienia od umowy. Akceptuję <terms>Regulamin</terms> i <rules>Zasady społeczności</rules>.",
+      "pending": "Płatność jeszcze nie dotarła. Poczekaj minutę i odśwież tę stronę.",
+      "errors": {
+        "consent": "Zaznacz pole, żeby przejść dalej.",
+        "unavailable": "Dołączenie nie jest teraz możliwe. Spróbuj później.",
+        "error": "Coś poszło nie tak, nic nie zostało pobrane. Spróbuj ponownie.",
+        "blocked": "To konto nie może dołączyć do społeczności."
+      },
+      "blocked": "To konto nie może dołączyć do społeczności.",
+      "unpaid": "Ostatnia płatność nie przeszła, więc twój dostęp jest wstrzymany. Zaktualizuj kartę i wracasz.",
+      "fixPayment": "Zaktualizuj płatność",
+      "ended": "Twoje członkostwo się skończyło. Tutaj możesz dołączyć ponownie.",
+      "signedInAs": "Zalogowano jako {email}",
+      "signOut": "Wyloguj się",
+      "back": "Wróć na stronę społeczności"
+    },
+    "feed": {
+      "title": "Aktualności społeczności",
+      "rooms": "Pokoje",
+      "types": "Rodzaje wpisów",
+      "all": "Wszystko",
+      "allTypes": "Wszystko",
+      "search": "Szukaj we wpisach i odpowiedziach",
+      "searchButton": "Szukaj",
+      "empty": "Jeszcze nic tu nie ma.",
+      "noResults": "Nic nie znaleziono. Spróbuj innych słów.",
+      "pages": "Strony",
+      "newer": "Nowsze",
+      "older": "Starsze",
+      "video": "Film",
+      "photos": "{count, plural, one {# zdjęcie} few {# zdjęcia} other {# zdjęć}}",
+      "builds": "{count, plural, one {Zbudowała # osoba} few {Zbudowały # osoby} other {Zbudowało # osób}}",
+      "comments": "{count, plural, =0 {Brak komentarzy} one {# komentarz} few {# komentarze} other {# komentarzy}}"
+    },
+    "look": {
+      "waiting": "Czeka",
+      "answered": "Odpowiedziano",
+      "private": "Tylko ty i Tom",
+      "answerTitle": "Odpowiedź Toma",
+      "waitingNote": "Tom ma twoją prośbę. Dostaniesz e-mail, gdy odpowie."
+    },
+    "price": {
+      "open": "Można zgadywać",
+      "revealed": "Cena ujawniona",
+      "dimensions": "Wymiary",
+      "material": "Materiał",
+      "country": "Kraj",
+      "question": "Ile wziąłbyś za to zlecenie?",
+      "yourGuess": "Twój typ",
+      "yourGuessWas": "Twój typ: {amount}",
+      "wait": "Tom wkrótce pokaże prawdziwe liczby. Do tego czasu typy innych są ukryte.",
+      "revealTitle": "Prawdziwe liczby",
+      "cost": "Ile mnie kosztowało",
+      "asked": "Ile wziąłem",
+      "left": "Ile zostało",
+      "chartTitle": "{count, plural, one {Jak typowała # osoba} few {Jak typowały # osoby} other {Jak typowało # osób}}",
+      "guesses": "{count, plural, one {typ} few {typy} other {typów}}",
+      "range": "{from} do {to}",
+      "sending": "Zapisuję…",
+      "submit": "Wyślij mój typ",
+      "oneGuess": "Jeden typ, w euro. Potem nie można go zmienić."
+    },
+    "post": {
+      "back": "Wróć do aktualności",
+      "hidden": "Ukryte przez moderatora",
+      "openPhoto": "Otwórz zdjęcie {number}",
+      "plan": "Plan PDF",
+      "cutlist": "Lista formatek",
+      "file": "Załącznik"
+    },
+    "build": {
+      "deadline": "Zbuduj do {date}",
+      "galleryTitle": "{count, plural, =0 {Wyniki członków} one {Zbudowała # osoba} few {Zbudowały # osoby} other {Zbudowało # osób}}",
+      "empty": "Nikt jeszcze nie pokazał wyniku. Bądź pierwszy.",
+      "timeSpent": "Czas",
+      "materialCost": "Koszt materiału",
+      "wouldChange": "Co zrobiłbym inaczej",
+      "button": "Zbudowałem to",
+      "formTitle": "Pokaż swój wynik",
+      "photos": "Zdjęcia",
+      "body": "Kilka słów o projekcie",
+      "needPhotos": "Dodaj przynajmniej jedno zdjęcie.",
+      "sending": "Wysyłam…",
+      "submit": "Opublikuj mój wynik",
+      "cancel": "Anuluj"
+    },
+    "wrong": {
+      "happened": "Co się stało",
+      "cost": "Ile to kosztowało",
+      "today": "Co dziś robię inaczej"
+    },
+    "comments": {
+      "title": "{count, plural, =0 {Komentarze} one {# komentarz} few {# komentarze} other {# komentarzy}}",
+      "questions": "{count, plural, =0 {Pytania i odpowiedzi} one {# pytanie lub odpowiedź} few {# pytania i odpowiedzi} other {# pytań i odpowiedzi}}",
+      "reply": "Odpowiedz",
+      "add": "Dodaj komentarz",
+      "placeholder": "Pisz w swoim języku",
+      "sending": "Wysyłam…",
+      "send": "Opublikuj komentarz",
+      "sendReply": "Opublikuj odpowiedź",
+      "cancel": "Anuluj"
+    },
+    "actions": {
+      "report": "Zgłoś",
+      "reportReason": "Co jest nie tak? (opcjonalnie)",
+      "sendReport": "Wyślij zgłoszenie",
+      "reported": "Zgłoszono. Tom to sprawdzi.",
+      "delete": "Usuń",
+      "cancel": "Anuluj",
+      "failed": "Nie udało się. Spróbuj ponownie.",
+      "confirmDelete": {
+        "post": "Usunąć ten wpis razem ze zdjęciami i komentarzami? Tego nie da się cofnąć.",
+        "comment": "Usunąć ten komentarz? Tego nie da się cofnąć.",
+        "build": "Usunąć twój wynik razem ze zdjęciami? Tego nie da się cofnąć."
+      }
+    },
+    "errors": {
+      "auth": "Sesja wygasła. Zaloguj się ponownie.",
+      "invalid": "Czegoś brakuje albo jest za długie. Sprawdź formularz.",
+      "limit": "To limit na dziś. Spróbuj jutro.",
+      "limitMonth": "Wykorzystałeś prośbę na ten miesiąc. Następna będzie możliwa od 1. dnia miesiąca.",
+      "exists": "To już zostało wysłane.",
+      "closed": "Typowanie zakończone. Cena została ujawniona.",
+      "error": "Coś poszło nie tak. Spróbuj ponownie."
+    },
+    "form": {
+      "title": "Tytuł",
+      "titleHintLook": "np. Wycena szafy dla klienta",
+      "titleHintBuild": "np. Szafka do przedpokoju z płyty",
+      "bodyLook": "Na co ma spojrzeć Tom?",
+      "bodyBuild": "Tekst",
+      "ownLanguage": "Pisz w swoim języku. Inni przeczytają w swoim.",
+      "files": "Zdjęcia lub PDF",
+      "photos": "Zdjęcia",
+      "room": "Pokój",
+      "who": "Kto może to zobaczyć",
+      "visibility": {
+        "members": "Pokaż wszystkim członkom",
+        "private": "Tylko ja i Tom"
+      },
+      "requestsLeft": "{count, plural, one {Została ci # prośba w tym miesiącu.} few {Zostały ci # prośby w tym miesiącu.} other {Zostało ci # próśb w tym miesiącu.}}",
+      "sending": "Wysyłam…",
+      "submitLook": "Wyślij do Toma",
+      "submitBuild": "Opublikuj",
+      "removeFile": "Usuń",
+      "addMore": "Dodaj kolejne",
+      "addFiles": "Dodaj zdjęcia lub PDF",
+      "addPhotos": "Dodaj zdjęcia",
+      "filesHint": "Do 6 plików. Zdjęcia do 8 MB każde, PDF do 20 MB.",
+      "photosHint": "Do 6 zdjęć, każde do 8 MB. Tylko własne zdjęcia.",
+      "uploading": "Przesyłam {done} z {total}…",
+      "uploadError": {
+        "tooMany": "Najwyżej 6 plików.",
+        "type": "Tylko zdjęcia JPG, PNG lub WebP (i PDF tam, gdzie to zaznaczono).",
+        "size": "Ten plik jest za duży.",
+        "failed": "Przesyłanie się nie udało. Sprawdź połączenie i spróbuj ponownie."
+      }
+    },
+    "new": {
+      "title": "Nowy wpis",
+      "kind": "Rodzaj wpisu",
+      "buildText": "Pokaż, co zbudowałeś, albo zapytaj o to, co właśnie budujesz. Zdjęcia pomagają.",
+      "lookText": "Wyślij Tomowi swój rysunek, listę formatek albo wycenę. Odpowie krótkim filmem albo na piśmie."
+    },
+    "video": {
+      "title": "Film",
+      "processing": "Film jest przetwarzany. Będzie tu za kilka minut.",
+      "failed": "Nie udało się przetworzyć tego filmu.",
+      "transcript": "Co Tom mówi w filmie"
+    },
+    "translation": {
+      "from": "Przetłumaczono z: {language}",
+      "translated": "Przetłumaczono automatycznie",
+      "showOriginal": "Pokaż oryginał",
+      "showTranslation": "Pokaż tłumaczenie"
+    },
+    "profile": {
+      "title": "Twój profil",
+      "welcomeTitle": "Witaj. Jak mamy cię nazywać?",
+      "welcomeText": "Płatność przeszła i jesteś w środku. Wybierz nazwę, którą zobaczą inni, i przejdź do aktualności.",
+      "name": "Nazwa",
+      "nameHint": "Widoczna przy twoich wpisach i komentarzach. Wystarczy imię.",
+      "country": "Kraj (opcjonalnie)",
+      "countryNone": "Nie pokazuj",
+      "room": "Twój pokój",
+      "emails": "E-maile",
+      "notifyComments": "Wyślij mi e-mail, gdy ktoś skomentuje mój wpis",
+      "emailsHint": "Wyłączone, dopóki sam nie włączysz. Zawsze dostaniesz jeden e-mail, gdy Tom odpowie na twoją prośbę.",
+      "save": "Zapisz",
+      "saveFirst": "Zapisz i przejdź do aktualności",
+      "saving": "Zapisuję…",
+      "saved": "Zapisano.",
+      "edit": "Edytuj profil",
+      "posts": "Wpisy",
+      "noPosts": "Jeszcze żadnych wpisów.",
+      "errors": {
+        "portal": "Strona członkostwa się nie otworzyła. Spróbuj za chwilę.",
+        "delete": "Konto nie zostało usunięte. Wpisz słowo dokładnie i spróbuj ponownie."
+      },
+      "membership": "Członkostwo",
+      "planFounding": "Członek założyciel · {price} / miesiąc, dopóki zostajesz",
+      "planStandard": "Członek · {price} / miesiąc",
+      "renewsOn": "Odnawia się {date}.",
+      "endsOn": "Anulowane. Masz dostęp do {date}.",
+      "manage": "Zarządzaj członkostwem",
+      "manageHint": "Zmień kartę, zobacz faktury albo zrezygnuj. Rezygnacja to dwa kliknięcia, a dostęp masz do końca opłaconego miesiąca.",
+      "noSubscription": "To konto nie ma subskrypcji.",
+      "myPosts": "Moje wpisy",
+      "rules": "Zasady społeczności",
+      "signOut": "Wyloguj się",
+      "deleteTitle": "Usuń moje konto",
+      "deleteText": "To usuwa twoje konto ze wszystkim, co napisałeś: wpisy, komentarze, wyniki, typy i zdjęcia. Członkostwo kończy się od razu i nic więcej nie zostanie pobrane. Tego nie da się cofnąć.",
+      "deleteConfirm": "Wpisz {word}, żeby potwierdzić",
+      "deleteButton": "Usuń moje konto i treści"
+    },
+    "library": {
+      "title": "Biblioteka",
+      "text": "Pełne filmy z budowy, plany PDF i kody rabatowe partnerów dla członków.",
+      "groups": {
+        "videos": "Pełne filmy z budowy",
+        "plans": "Plany PDF",
+        "articles": "Artykuły",
+        "codes": "Kody rabatowe partnerów"
+      },
+      "empty": "Jeszcze nic tu nie ma.",
+      "download": "Pobierz",
+      "read": "Czytaj",
+      "openShop": "Otwórz stronę partnera"
+    },
+    "rules": {
+      "title": "Zasady społeczności",
+      "intro": "Krótkie zasady, żeby to było miejsce, do którego chce się wracać. Obowiązują wszystkich, mnie też.",
+      "items": {
+        "civil": {
+          "title": "Zachowuj się przyzwoicie",
+          "text": "Spieraj się o robotę, nie o człowieka. Bez obelg i bez wyśmiewania początkujących."
+        },
+        "ads": {
+          "title": "Bez reklam",
+          "text": "Tu się nie sprzedaje, nie rekrutuje i nie promuje. Link, który odpowiada na czyjeś pytanie, jest w porządku."
+        },
+        "own": {
+          "title": "Własne zdjęcia i własna praca",
+          "text": "Publikuj tylko zdjęcia, rysunki i teksty, które są twoje albo którymi masz prawo się dzielić."
+        },
+        "safety": {
+          "title": "Bezpieczeństwo przede wszystkim",
+          "text": "Nie pokazuj i nie polecaj zdejmowania osłon ani pracy w sposób, który może komuś zrobić krzywdę. Jeśli coś takiego widzisz, powiedz."
+        },
+        "advice": {
+          "title": "Rada to nie gwarancja",
+          "text": "To, co tu czytasz, ode mnie albo od członków, to doświadczenie przekazane w dobrej wierze. Sam je sprawdzasz i sam odpowiadasz za swoją pracę, zwłaszcza przy elektryce, elementach nośnych i wszystkim, co wisi na ścianie."
+        },
+        "private": {
+          "title": "Co w środku, zostaje w środku",
+          "text": "Nie wynoś poza społeczność wpisów, liczb ani zdjęć innych członków bez pytania ich o zgodę. Żadnych danych osobowych innych ludzi, żadnych nazwisk ani adresów klientów."
+        },
+        "language": {
+          "title": "Pisz w swoim języku",
+          "text": "Wpisy są tłumaczone automatycznie, a tłumaczenie może być błędne. Gdy coś brzmi dziwnie, zajrzyj do oryginału, zanim odpowiesz."
+        },
+        "moderation": {
+          "title": "Jeśli coś jest nie tak, zgłoś to",
+          "text": "Każdy wpis i każdy komentarz ma przycisk Zgłoś. Mogę ukryć albo usunąć treść i zablokować członka, który łamie te zasady. Blokada kończy członkostwo."
+        }
+      },
+      "contact": "Pytania o zasady? <link>Napisz do mnie</link>.",
+      "back": "Wróć na stronę społeczności"
     }
   }
 }
