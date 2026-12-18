@@ -1222,7 +1222,7 @@
       "renewsOn": "Odnawia się {date}.",
       "endsOn": "Anulowane. Masz dostęp do {date}.",
       "manage": "Zarządzaj członkostwem",
-      "manageHint": "Zmień kartę, zobacz faktury albo zrezygnuj. Rezygnacja to dwa kliknięcia, a dostęp masz do końca opłaconego miesiąca.",
+      "manageHint": "Zmień kartę, zobacz faktury albo zrezygnuj. Możesz zrezygnować w każdej chwili, a dostęp masz do końca opłaconego miesiąca.",
       "noSubscription": "To konto nie ma subskrypcji.",
       "myPosts": "Moje wpisy",
       "rules": "Zasady społeczności",

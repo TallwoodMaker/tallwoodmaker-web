@@ -1222,7 +1222,7 @@
       "renewsOn": "Renouvellement le {date}.",
       "endsOn": "Résilié. Tu as accès jusqu’au {date}.",
       "manage": "Gérer l’abonnement",
-      "manageHint": "Change de carte, consulte tes factures ou résilie. Résilier prend deux clics et tu gardes l’accès jusqu’à la fin du mois payé.",
+      "manageHint": "Change de carte, consulte tes factures ou résilie. Tu peux résilier à tout moment et tu gardes l’accès jusqu’à la fin du mois payé.",
       "noSubscription": "Aucun abonnement sur ce compte.",
       "myPosts": "Mes publications",
       "rules": "Règles de la communauté",

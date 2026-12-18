@@ -1222,7 +1222,7 @@
       "renewsOn": "Obnoví sa {date}.",
       "endsOn": "Zrušené. Prístup máš do {date}.",
       "manage": "Spravovať členstvo",
-      "manageHint": "Zmeň kartu, pozri si faktúry alebo členstvo zruš. Zrušenie sú dve kliknutia a prístup ti zostane do konca zaplateného mesiaca.",
+      "manageHint": "Zmeň kartu, pozri si faktúry alebo členstvo zruš. Zrušiť môžeš kedykoľvek a prístup ti zostane do konca zaplateného mesiaca.",
       "noSubscription": "Tento účet nemá predplatné.",
       "myPosts": "Moje príspevky",
       "rules": "Pravidlá komunity",

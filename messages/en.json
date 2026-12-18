@@ -1222,7 +1222,7 @@
       "renewsOn": "Renews on {date}.",
       "endsOn": "Cancelled. You have access until {date}.",
       "manage": "Manage membership",
-      "manageHint": "Change your card, see invoices or cancel. Cancelling takes two clicks and you keep access until the end of the paid month.",
+      "manageHint": "Change your card, see invoices or cancel. You can cancel anytime and you keep access until the end of the paid month.",
       "noSubscription": "No subscription on this account.",
       "myPosts": "My posts",
       "rules": "Community rules",

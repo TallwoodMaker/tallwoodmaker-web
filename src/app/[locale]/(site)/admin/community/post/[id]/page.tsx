@@ -223,7 +223,7 @@ export default async function AdminCommunityPostPage({
           title={post.revealed_at ? "Reveal (published)" : "Reveal the price"}
           note={
             amounts.length
-              ? `${amounts.length} guesses so far, from €${amounts[0]} to €${amounts[amounts.length - 1]}.`
+              ? `${amounts.length} ${amounts.length === 1 ? "guess" : "guesses"} so far, from €${amounts[0]} to €${amounts[amounts.length - 1]}.`
               : "No guesses yet."
           }
         >

@@ -1222,7 +1222,7 @@
       "renewsOn": "Se renueva el {date}.",
       "endsOn": "Cancelada. Tienes acceso hasta el {date}.",
       "manage": "Gestionar la membresía",
-      "manageHint": "Cambia la tarjeta, consulta las facturas o cancela. Cancelar son dos clics y conservas el acceso hasta el final del mes pagado.",
+      "manageHint": "Cambia la tarjeta, consulta las facturas o cancela. Puedes cancelar cuando quieras y conservas el acceso hasta el final del mes pagado.",
       "noSubscription": "Esta cuenta no tiene suscripción.",
       "myPosts": "Mis publicaciones",
       "rules": "Normas de la comunidad",

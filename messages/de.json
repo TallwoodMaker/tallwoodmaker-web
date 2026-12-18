@@ -1222,7 +1222,7 @@
       "renewsOn": "Verlängert sich am {date}.",
       "endsOn": "Gekündigt. Du hast Zugang bis zum {date}.",
       "manage": "Mitgliedschaft verwalten",
-      "manageHint": "Karte ändern, Rechnungen ansehen oder kündigen. Kündigen dauert zwei Klicks, und du behältst den Zugang bis zum Ende des bezahlten Monats.",
+      "manageHint": "Karte ändern, Rechnungen ansehen oder kündigen. Du kannst jederzeit kündigen und behältst den Zugang bis zum Ende des bezahlten Monats.",
       "noSubscription": "Kein Abo in diesem Konto.",
       "myPosts": "Meine Beiträge",
       "rules": "Community-Regeln",
