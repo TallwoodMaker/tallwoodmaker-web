@@ -91,6 +91,10 @@
     "zero": {
       "title": "Möbel von null: der Online-Kurs",
       "description": "Entwerfen, Platten zuschneiden lassen, zu Hause zusammenbauen. Ein Schritt-für-Schritt-Kurs, kommt 2027."
+    },
+    "community": {
+      "title": "Community",
+      "description": "Eine Mitglieder-Community für Leute, die Möbel bauen, zuhause oder für Kunden. Noch nicht geöffnet: Hinterlass deine E-Mail und ich schreibe dir einmal, wenn sie öffnet."
     }
   },
   "nav": {
@@ -986,5 +990,27 @@
     },
     "teaser": "Bau deine ersten Möbel ohne große Werkstatt",
     "opens": "Kommt 2027"
+  },
+  "community": {
+    "label": "Noch nicht geöffnet",
+    "title": "Ein Ort zum Fragen, Zeigen und gemeinsamen Bauen.",
+    "text": "Ich baue eine Mitglieder-Community für Leute auf, die Möbel bauen, zuhause oder für Kunden. Hinterlass deine E-Mail und ich schreibe dir einmal, wenn sie öffnet.",
+    "submit": "Sag mir Bescheid, wenn sie öffnet",
+    "success": "Du stehst auf der Liste. Ich schreibe dir, wenn sie öffnet.",
+    "membersTitle": "Was Mitglieder bekommen",
+    "members": {
+      "ask": {
+        "title": "Fragen und eine Antwort bekommen",
+        "text": "Stell deine Zeichnung oder dein Problem ein. Ich antworte, und andere Mitglieder auch."
+      },
+      "live": {
+        "title": "Jeden Monat Live-Fragerunde",
+        "text": "Eine Stunde, deine Fragen, aufgezeichnet für alle, die nicht dabei sein können."
+      },
+      "plans": {
+        "title": "Pläne und komplette Bauten",
+        "text": "PDF-Pläne mit Zuschnittlisten und die Bauvideos in voller Länge hinter meinen Reels."
+      }
+    }
   }
 }

@@ -31,6 +31,7 @@ type Lead = {
   ai_presale_at: string | null;
   ai_presale_session: string | null;
   zero_waitlist: boolean;
+  community_waitlist: boolean;
   ai_toolkit_purchased_at: string | null;
   created_at: string;
 };
@@ -83,7 +84,7 @@ export default async function AdminLeadsPage() {
   const { data, error } = await createAdminClient()
     .from("leads")
     .select(
-      "id, email, source, path, locale, ref, marketing_consent, starter_sent_at, unsubscribed_at, course_waitlist, ai_waitlist, ai_waitlist_at, ai_presale, ai_presale_at, ai_presale_session, zero_waitlist, ai_toolkit_purchased_at, created_at"
+      "id, email, source, path, locale, ref, marketing_consent, starter_sent_at, unsubscribed_at, course_waitlist, ai_waitlist, ai_waitlist_at, ai_presale, ai_presale_at, ai_presale_session, zero_waitlist, community_waitlist, ai_toolkit_purchased_at, created_at"
     )
     .order("created_at", { ascending: false })
     .limit(5000);
@@ -101,6 +102,7 @@ export default async function AdminLeadsPage() {
   // people are counted by email, not by row.
   const aiWaitlist = people(leads, (l) => l.ai_waitlist);
   const zeroWaitlist = people(leads, (l) => l.zero_waitlist);
+  const communityWaitlist = people(leads, (l) => l.community_waitlist);
   const toolkitBuyers = people(leads, (l) => !!l.ai_toolkit_purchased_at);
   const toolkitFromWaitlist = [...toolkitBuyers].filter((email) =>
     aiWaitlist.has(email)
@@ -142,10 +144,14 @@ export default async function AdminLeadsPage() {
           a paid AI Toolkit order. The percentage is the share of the AI
           waitlist that bought the toolkit.
         </p>
-        <div className="grid gap-4 sm:grid-cols-4">
+        <div className="grid gap-4 sm:grid-cols-5">
           {[
             { label: "AI waitlist", value: String(aiWaitlist.size) },
             { label: "From Zero waitlist", value: String(zeroWaitlist.size) },
+            {
+              label: "Community waitlist",
+              value: String(communityWaitlist.size),
+            },
             { label: "Toolkit purchases", value: String(toolkitBuyers.size) },
             {
               label: "AI waitlist → toolkit",

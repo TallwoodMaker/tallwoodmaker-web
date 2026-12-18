@@ -91,6 +91,10 @@
     "zero": {
       "title": "Des meubles à partir de zéro : le cours en ligne",
       "description": "Dessine, fais découper les panneaux, assemble chez toi. Un cours pas à pas qui arrive en 2027."
+    },
+    "community": {
+      "title": "Communauté",
+      "description": "Une communauté de membres pour ceux qui fabriquent des meubles, chez eux ou pour des clients. Pas encore ouverte : laisse ton e-mail et je t’écrirai une fois, à l’ouverture."
     }
   },
   "nav": {
@@ -986,5 +990,27 @@
     },
     "teaser": "Fabrique tes premiers meubles sans grand atelier",
     "opens": "À venir en 2027"
+  },
+  "community": {
+    "label": "Pas encore ouverte",
+    "title": "Un endroit pour demander, montrer et construire ensemble.",
+    "text": "Je monte une communauté de membres pour ceux qui fabriquent des meubles, chez eux ou pour des clients. Laisse ton e-mail et je t’écrirai une fois, à l’ouverture.",
+    "submit": "Préviens-moi à l’ouverture",
+    "success": "Tu es sur la liste. Je t’écrirai à l’ouverture.",
+    "membersTitle": "Ce que reçoivent les membres",
+    "members": {
+      "ask": {
+        "title": "Pose ta question, obtiens une réponse",
+        "text": "Publie ton plan ou ton problème. Je réponds, et les autres membres aussi."
+      },
+      "live": {
+        "title": "Questions-réponses en direct chaque mois",
+        "text": "Une heure, tes questions, enregistré pour ceux qui ne peuvent pas venir."
+      },
+      "plans": {
+        "title": "Plans et réalisations complètes",
+        "text": "Des plans PDF avec listes de débit et les vidéos complètes des réalisations derrière mes reels."
+      }
+    }
   }
 }

@@ -22,6 +22,7 @@ const STATIC_ROUTES: {
   { path: "/workshop", changeFrequency: "monthly", priority: 0.8 },
   { path: "/ai", changeFrequency: "monthly", priority: 0.8 },
   { path: "/from-zero", changeFrequency: "monthly", priority: 0.8 },
+  { path: "/community", changeFrequency: "monthly", priority: 0.8 },
   { path: "/shop", changeFrequency: "weekly", priority: 0.9 },
   { path: "/videos", changeFrequency: "weekly", priority: 0.7 },
   { path: "/about", changeFrequency: "monthly", priority: 0.8 },

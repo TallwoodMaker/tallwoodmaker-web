@@ -91,6 +91,10 @@
     "zero": {
       "title": "Furniture From Zero: the online course",
       "description": "Design it, have the boards cut, assemble at home. A step-by-step course coming in 2027."
+    },
+    "community": {
+      "title": "Community",
+      "description": "A members' community for people who build furniture, at home or for clients. Not open yet: leave your e-mail and I'll write once, when it opens."
     }
   },
   "nav": {
@@ -986,5 +990,27 @@
     },
     "teaser": "Build your first furniture without a big workshop",
     "opens": "Coming in 2027"
+  },
+  "community": {
+    "label": "Not open yet",
+    "title": "A place to ask, show and build together.",
+    "text": "I'm putting together a members' community for people who build furniture, at home or for clients. Leave your e-mail and I'll write once, when it opens.",
+    "submit": "Tell me when it opens",
+    "success": "You're on the list. I'll e-mail you when it opens.",
+    "membersTitle": "What members get",
+    "members": {
+      "ask": {
+        "title": "Ask and get an answer",
+        "text": "Post your drawing or your problem. I answer, and so do other members."
+      },
+      "live": {
+        "title": "Live Q&A every month",
+        "text": "One hour, your questions, recorded for those who can't make it."
+      },
+      "plans": {
+        "title": "Plans and full builds",
+        "text": "PDF plans with cut lists and the full-length build videos behind my reels."
+      }
+    }
   }
 }

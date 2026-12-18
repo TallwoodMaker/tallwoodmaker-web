@@ -91,6 +91,10 @@
     "zero": {
       "title": "Muebles desde cero: el curso online",
       "description": "Diséñalo, encarga el corte de los tableros y móntalo en casa. Un curso paso a paso que llega en 2027."
+    },
+    "community": {
+      "title": "Comunidad",
+      "description": "Una comunidad de miembros para gente que hace muebles, en casa o para clientes. Aún no está abierta: deja tu correo y te escribiré una vez, cuando abra."
     }
   },
   "nav": {
@@ -986,5 +990,27 @@
     },
     "teaser": "Construye tus primeros muebles sin un gran taller",
     "opens": "Llega en 2027"
+  },
+  "community": {
+    "label": "Aún no está abierta",
+    "title": "Un lugar para preguntar, enseñar y construir juntos.",
+    "text": "Estoy montando una comunidad de miembros para gente que hace muebles, en casa o para clientes. Deja tu correo y te escribiré una vez, cuando abra.",
+    "submit": "Avísame cuando abra",
+    "success": "Estás en la lista. Te escribiré cuando abra.",
+    "membersTitle": "Lo que reciben los miembros",
+    "members": {
+      "ask": {
+        "title": "Pregunta y recibe respuesta",
+        "text": "Publica tu plano o tu problema. Respondo yo, y también otros miembros."
+      },
+      "live": {
+        "title": "Preguntas y respuestas en directo cada mes",
+        "text": "Una hora, tus preguntas, grabado para quien no pueda asistir."
+      },
+      "plans": {
+        "title": "Planos y montajes completos",
+        "text": "Planos en PDF con listas de corte y los vídeos completos de los montajes que hay detrás de mis reels."
+      }
+    }
   }
 }

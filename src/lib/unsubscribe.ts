@@ -33,11 +33,14 @@ export async function unsubscribeByToken(
   const { error: updateError } = await supabase
     .from("leads")
     // Also off the course waitlists: a flag set after this point means they
-    // joined again later (src/lib/courseWaitlist.ts, launchWaitlist.ts).
+    // joined again later (src/lib/courseWaitlist.ts, launchWaitlist.ts,
+    // communityWaitlist.ts).
     .update({
       unsubscribed_at: new Date().toISOString(),
       course_waitlist: false,
       course_waitlist_at: null,
+      community_waitlist: false,
+      community_waitlist_at: null,
       ...Object.fromEntries(
         Object.keys(LAUNCH_WAITLISTS).flatMap((key) => [
           [`${key}_waitlist`, false],

@@ -91,6 +91,10 @@
     "zero": {
       "title": "Nábytok od nuly: online kurz",
       "description": "Navrhni, daj si narezať dosky, zlož doma. Kurz krok za krokom, chystám ho na rok 2027."
+    },
+    "community": {
+      "title": "Komunita",
+      "description": "Členská komunita pre ľudí, ktorí vyrábajú nábytok, doma alebo pre zákazníkov. Zatiaľ neotvorené: nechaj mi e-mail a napíšem ti raz, keď sa otvorí."
     }
   },
   "nav": {
@@ -986,5 +990,27 @@
     },
     "teaser": "Postav si prvý nábytok bez veľkej dielne",
     "opens": "Chystám na rok 2027"
+  },
+  "community": {
+    "label": "Zatiaľ neotvorené",
+    "title": "Miesto, kde sa môžeš pýtať, ukázať svoju prácu a stavať spoločne.",
+    "text": "Dávam dokopy členskú komunitu pre ľudí, ktorí vyrábajú nábytok, doma alebo pre zákazníkov. Nechaj mi e-mail a napíšem ti raz, keď sa otvorí.",
+    "submit": "Daj mi vedieť, keď sa otvorí",
+    "success": "Si na zozname. Napíšem ti, keď sa otvorí.",
+    "membersTitle": "Čo členovia získajú",
+    "members": {
+      "ask": {
+        "title": "Opýtaj sa a dostaneš odpoveď",
+        "text": "Pošli svoj výkres alebo problém. Odpoviem ja aj ostatní členovia."
+      },
+      "live": {
+        "title": "Živé otázky a odpovede každý mesiac",
+        "text": "Jedna hodina, tvoje otázky, so záznamom pre tých, čo nestihnú."
+      },
+      "plans": {
+        "title": "Plány a celé stavby",
+        "text": "PDF plány s nárezovými plánmi a celé videá zo stavieb, z ktorých vznikajú moje reels."
+      }
+    }
   }
 }

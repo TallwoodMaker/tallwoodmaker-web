@@ -91,6 +91,10 @@
     "zero": {
       "title": "Meble od zera: kurs online",
       "description": "Zaprojektuj, zleć pocięcie płyt, złóż w domu. Kurs krok po kroku, start w 2027 roku."
+    },
+    "community": {
+      "title": "Społeczność",
+      "description": "Społeczność dla osób, które robią meble, w domu albo dla klientów. Jeszcze nieotwarta: zostaw e-mail, a napiszę raz, kiedy ruszy."
     }
   },
   "nav": {
@@ -986,5 +990,27 @@
     },
     "teaser": "Zbuduj swoje pierwsze meble bez dużego warsztatu",
     "opens": "Już w 2027"
+  },
+  "community": {
+    "label": "Jeszcze nieotwarta",
+    "title": "Miejsce, gdzie można pytać, pokazywać i budować razem.",
+    "text": "Tworzę społeczność dla osób, które robią meble, w domu albo dla klientów. Zostaw e-mail, a napiszę raz, kiedy ruszy.",
+    "submit": "Daj mi znać, kiedy ruszy",
+    "success": "Jesteś na liście. Napiszę, kiedy ruszy.",
+    "membersTitle": "Co dostają członkowie",
+    "members": {
+      "ask": {
+        "title": "Zapytaj i dostań odpowiedź",
+        "text": "Wrzuć swój rysunek albo problem. Odpowiadam ja i inni członkowie."
+      },
+      "live": {
+        "title": "Sesja pytań i odpowiedzi na żywo co miesiąc",
+        "text": "Godzina, twoje pytania, nagranie dla tych, którzy nie mogą być."
+      },
+      "plans": {
+        "title": "Plany i pełne realizacje",
+        "text": "Plany PDF z listami formatek i pełne filmy z realizacji, z których powstają moje rolki."
+      }
+    }
   }
 }
