@@ -9,6 +9,10 @@ import {
   upsertSubscriber,
   updateSubscriberByStripeCustomerId,
 } from "@/lib/subscribers";
+import {
+  isCommunitySubscription,
+  syncCommunitySubscription,
+} from "@/lib/community/billing";
 
 // Billing periods live on subscription items (not the subscription itself)
 // as of the current Stripe API version — see node_modules/stripe's
@@ -78,6 +82,16 @@ export async function POST(request: Request) {
           ? session.subscription
           : session.subscription?.id;
 
+      // Community membership: its own table, never the Premium one.
+      if (session.metadata?.kind === "community") {
+        if (subscriptionId) {
+          await syncCommunitySubscription(
+            await stripe.subscriptions.retrieve(subscriptionId)
+          );
+        }
+        break;
+      }
+
       if (email && customerId && subscriptionId) {
         const subscription = await stripe.subscriptions.retrieve(
           subscriptionId
@@ -94,6 +108,10 @@ export async function POST(request: Request) {
     case "customer.subscription.updated":
     case "customer.subscription.deleted": {
       const subscription = event.data.object as Stripe.Subscription;
+      if (isCommunitySubscription(subscription)) {
+        await syncCommunitySubscription(subscription);
+        break;
+      }
       const customerId =
         typeof subscription.customer === "string"
           ? subscription.customer
