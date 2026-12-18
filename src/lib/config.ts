@@ -7,6 +7,15 @@ export const COURSE_ENABLED = false;
 export const HOME_PROJECTS_ENABLED = false;
 
 /**
+ * The paid members' community (zadanie-5). While false, /community is the
+ * waitlist page it has been so far and everything under /community/...
+ * sends visitors back to it; only the admin can get in, to prepare posts
+ * before opening. Off unless the environment variable COMMUNITY_OPEN is
+ * exactly "true".
+ */
+export const COMMUNITY_OPEN = process.env.COMMUNITY_OPEN === "true";
+
+/**
  * Premium membership. While false it is hidden everywhere: no menu, footer
  * or sitemap entry, /premium and everything under it redirects (307) to the
  * homepage, and its server actions refuse to run. The code, the Stripe
