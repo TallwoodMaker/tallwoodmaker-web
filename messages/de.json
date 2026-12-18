@@ -955,7 +955,17 @@
       "terms": "Mit der Bestellung stimmst du den <terms>Nutzungsbedingungen</terms> zu.",
       "unavailable": "Der Vorverkauf ist beendet oder alle Gründungsplätze sind vergeben.",
       "waitlistTitle": "Noch nicht so weit? Hol dir 10 kostenlose KI-Prompts für Holzwerker."
-    }
+    },
+    "founding": "Gründungsmitglied",
+    "learnTitle": "Was du lernst",
+    "cantTitle": "Was KI in der Werkstatt nicht kann",
+    "cant": {
+      "build": "Die KI kann nicht für dich schreinern.",
+      "measure": "Du misst weiterhin selbst und prüfst jede Zahl.",
+      "responsibility": "Die Verantwortung für den Auftrag trägst du."
+    },
+    "follow": "Folge dem Projekt:",
+    "promptsTitle": "10 kostenlose KI-Prompts für Schreiner."
   },
   "waitlistForm": {
     "title": "Auf die Warteliste",

@@ -955,7 +955,17 @@
       "terms": "Ao encomendar, aceitas os <terms>Termos de Serviço</terms>.",
       "unavailable": "A pré-venda terminou ou todos os lugares de fundador estão ocupados.",
       "waitlistTitle": "Ainda não? Recebe 10 prompts de IA grátis para marceneiros."
-    }
+    },
+    "founding": "Membro fundador",
+    "learnTitle": "O que aprendes",
+    "cantTitle": "O que a IA não consegue fazer na oficina",
+    "cant": {
+      "build": "A IA não consegue fazer a marcenaria.",
+      "measure": "Continuas a medir e a verificar cada número.",
+      "responsibility": "A responsabilidade pelo trabalho é tua."
+    },
+    "follow": "Segue o projeto:",
+    "promptsTitle": "10 prompts de IA grátis para marceneiros."
   },
   "waitlistForm": {
     "title": "Entra na lista de espera",

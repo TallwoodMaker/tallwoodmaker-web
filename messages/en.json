@@ -955,7 +955,17 @@
       "terms": "By ordering you agree to the <terms>Terms of Service</terms>.",
       "unavailable": "The pre-sale has ended or all founding places are taken.",
       "waitlistTitle": "Not ready yet? Get 10 free AI prompts for woodworkers."
-    }
+    },
+    "founding": "Founding member",
+    "learnTitle": "What you learn",
+    "cantTitle": "What AI can't do in the shop",
+    "cant": {
+      "build": "AI can't do the woodworking.",
+      "measure": "You still measure and check every number.",
+      "responsibility": "You take responsibility for the job."
+    },
+    "follow": "Follow the project:",
+    "promptsTitle": "10 free AI prompts for woodworkers."
   },
   "waitlistForm": {
     "title": "Join the waitlist",

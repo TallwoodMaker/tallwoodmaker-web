@@ -955,7 +955,17 @@
       "terms": "Objednávkou súhlasíš s <terms>obchodnými podmienkami</terms>.",
       "unavailable": "Predpredaj sa skončil alebo sú všetky zakladajúce miesta obsadené.",
       "waitlistTitle": "Ešte nie si rozhodnutý? Získaj 10 AI promptov pre stolárov zadarmo."
-    }
+    },
+    "founding": "Zakladajúci člen",
+    "learnTitle": "Čo sa naučíš",
+    "cantTitle": "Čo AI v dielni nedokáže",
+    "cant": {
+      "build": "AI za teba stolárčinu neurobí.",
+      "measure": "Stále meriaš sám a kontroluješ každé číslo.",
+      "responsibility": "Zodpovednosť za zákazku nesieš ty."
+    },
+    "follow": "Sleduj projekt:",
+    "promptsTitle": "10 AI promptov pre stolárov zadarmo."
   },
   "waitlistForm": {
     "title": "Pridaj sa na čakaciu listinu",

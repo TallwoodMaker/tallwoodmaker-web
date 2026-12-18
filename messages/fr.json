@@ -955,7 +955,17 @@
       "terms": "En commandant, tu acceptes les <terms>Conditions d’utilisation</terms>.",
       "unavailable": "La prévente est terminée ou toutes les places de fondateur sont prises.",
       "waitlistTitle": "Pas encore prêt ? Reçois 10 prompts IA gratuits pour menuisiers."
-    }
+    },
+    "founding": "Membre fondateur",
+    "learnTitle": "Ce que tu apprends",
+    "cantTitle": "Ce que l’IA ne peut pas faire à l’atelier",
+    "cant": {
+      "build": "L’IA ne peut pas faire la menuiserie.",
+      "measure": "C’est toujours toi qui mesures et qui vérifies chaque chiffre.",
+      "responsibility": "C’est toi qui assumes la responsabilité du chantier."
+    },
+    "follow": "Suis le projet :",
+    "promptsTitle": "10 prompts IA gratuits pour menuisiers."
   },
   "waitlistForm": {
     "title": "Rejoins la liste d’attente",

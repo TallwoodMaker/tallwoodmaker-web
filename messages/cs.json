@@ -955,7 +955,17 @@
       "terms": "Objednávkou souhlasíš s <terms>obchodními podmínkami</terms>.",
       "unavailable": "Předprodej skončil nebo jsou všechna zakládající místa obsazená.",
       "waitlistTitle": "Ještě nejsi rozhodnutý? Získej 10 AI promptů pro truhláře zdarma."
-    }
+    },
+    "founding": "Zakládající člen",
+    "learnTitle": "Co se naučíš",
+    "cantTitle": "Co AI v dílně neumí",
+    "cant": {
+      "build": "AI za tebe truhlařinu neudělá.",
+      "measure": "Pořád měříš sám a kontroluješ každé číslo.",
+      "responsibility": "Odpovědnost za zakázku neseš ty."
+    },
+    "follow": "Sleduj projekt:",
+    "promptsTitle": "10 AI promptů pro truhláře zdarma."
   },
   "waitlistForm": {
     "title": "Přidej se na čekací listinu",

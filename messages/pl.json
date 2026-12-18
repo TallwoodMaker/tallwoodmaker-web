@@ -955,7 +955,17 @@
       "terms": "Składając zamówienie, akceptujesz <terms>Regulamin</terms>.",
       "unavailable": "Przedsprzedaż się zakończyła albo wszystkie miejsca dla założycieli są zajęte.",
       "waitlistTitle": "Jeszcze nie teraz? Odbierz 10 darmowych promptów AI dla stolarzy."
-    }
+    },
+    "founding": "Członek założyciel",
+    "learnTitle": "Czego się nauczysz",
+    "cantTitle": "Czego AI nie zrobi w warsztacie",
+    "cant": {
+      "build": "AI nie wykona za ciebie stolarki.",
+      "measure": "Nadal sam mierzysz i sprawdzasz każdą liczbę.",
+      "responsibility": "Odpowiedzialność za zlecenie bierzesz ty."
+    },
+    "follow": "Śledź projekt:",
+    "promptsTitle": "10 darmowych promptów AI dla stolarzy."
   },
   "waitlistForm": {
     "title": "Zapisz się na listę oczekujących",

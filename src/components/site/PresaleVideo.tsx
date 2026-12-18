@@ -4,7 +4,7 @@ import { useState } from "react";
 
 /**
  * The pre-sale video on /ai. Nothing is requested from YouTube until the
- * visitor presses play: before that it is a plain dark box with a play
+ * visitor presses play: before that it is a plain framed box with a play
  * button (no thumbnail from YouTube either). After the click the player
  * loads from youtube-nocookie.com, YouTube's privacy-enhanced mode.
  */
@@ -25,7 +25,7 @@ export default function PresaleVideo({
 
   return (
     <div className="flex flex-col gap-2.5">
-      <div className="relative aspect-video w-full overflow-hidden bg-ink">
+      <div className="relative aspect-video w-full overflow-hidden border-2 border-white bg-ink">
         {playing ? (
           <iframe
             src={`https://www.youtube-nocookie.com/embed/${encodeURIComponent(youtubeId)}?autoplay=1&rel=0`}
@@ -39,7 +39,7 @@ export default function PresaleVideo({
           <button
             type="button"
             onClick={() => setPlaying(true)}
-            className="group absolute inset-0 flex cursor-pointer flex-col items-center justify-center gap-4 text-cream"
+            className="group absolute inset-0 flex cursor-pointer flex-col items-center justify-center gap-4 text-white"
           >
             <span className="flex h-[76px] w-[76px] items-center justify-center bg-brand text-ink">
               <svg
@@ -50,11 +50,11 @@ export default function PresaleVideo({
                 <path d="M8 5v14l11-7z" />
               </svg>
             </span>
-            <span className="text-[16px] font-semibold">{playLabel}</span>
+            <span className="label-mono">{playLabel}</span>
           </button>
         )}
       </div>
-      <p className="text-[13px] leading-[1.5] text-ink-muted">{note}</p>
+      <p className="text-[13px] leading-[1.5] text-on-dark-muted">{note}</p>
     </div>
   );
 }

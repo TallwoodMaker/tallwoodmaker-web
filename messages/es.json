@@ -955,7 +955,17 @@
       "terms": "Al hacer el pedido aceptas los <terms>Términos del servicio</terms>.",
       "unavailable": "La preventa ha terminado o todas las plazas de fundador están ocupadas.",
       "waitlistTitle": "¿Todavía no? Consigue 10 prompts de IA gratis para carpinteros."
-    }
+    },
+    "founding": "Miembro fundador",
+    "learnTitle": "Lo que aprendes",
+    "cantTitle": "Lo que la IA no puede hacer en el taller",
+    "cant": {
+      "build": "La IA no puede hacer la carpintería.",
+      "measure": "Tú sigues midiendo y revisando cada número.",
+      "responsibility": "La responsabilidad del trabajo es tuya."
+    },
+    "follow": "Sigue el proyecto:",
+    "promptsTitle": "10 prompts de IA gratis para carpinteros."
   },
   "waitlistForm": {
     "title": "Únete a la lista de espera",
