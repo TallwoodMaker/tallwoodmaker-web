@@ -204,14 +204,10 @@
       "seeAll": "Všetky plány a e-booky"
     },
     "about": {
-      "title": "Som Tom. 207 cm, odtiaľ ten názov.",
+      "title": "Som Tom. 207 cm, odtiaľ ten názov.",
       "text": "Už {years} rokov vyrábam kuchyne, nábytok a celé interiéry pre zákazníkov na Slovensku. Teraz tú prácu natáčam a učím, čo viem. Všetko tu vychádza zo skutočných zákaziek.",
       "cta": "Viac o mne",
-      "portraitAlt": "Portrét Toma v dielni s pílovým kotúčom v ruke",
-      "p1": "Už 15 rokov robím pre zákazníkov kuchyne, skrine a kompletné interiéry. Všetko, čo natáčam, je skutočná zákazka, nie kulisy. Delím sa o to, čo mi trvalo roky, kým som sa naučil: plány, čísla aj chyby, aby si ich ty mohol preskočiť.",
-      "p2": "Či robíš svoju prvú kuchyňu doma, alebo zariaďuješ svoju prvú dielňu, začni tu.",
-      "homeCta": "Robím doma",
-      "shopCta": "Zariaďujem si dielňu"
+      "portraitAlt": "Portrét Toma v dielni s pílovým kotúčom v ruke"
     },
     "proof": {
       "label": "V číslach",
@@ -379,98 +375,31 @@
     }
   },
   "about": {
-    "title": "Ahoj, som Tom.",
+    "title": "Som Tom Skasko. 207 cm, odtiaľ ten názov.",
+    "p1": "Som stolár zo Svidníka na Slovensku. Už {years} rokov vyrábam kuchyne na mieru, nábytok a celé interiéry pre zákazníkov.",
+    "p2": "Dnes tú prácu natáčam a učím ju: ľudí, ktorí si chcú postaviť nábytok doma, aj stolárov, ktorí chcú, aby ich dielňa zarábala viac.",
     "photoAlt": "Tom, TallWoodMaker, s pílovým kotúčom v dielni",
-    "storyP1": "K stolárčine som sa dostal tak, že som opravil starú policu, ktorá mala ísť na smetisko. Prvý kus vyšiel krivý, druhý bol lepší a tretí skončil na internete. Odtiaľ to prerástlo do každodennej práce v dielni.",
-    "storyP2": "Obsah, ktorý robím, nie je len zostrih najlepších momentov. Ukazujem rozmery, ktoré nevyšli, nástroje, ktoré si zaslúžia viac pozornosti, a rozhodnutia urobené priamo pri píle.",
-    "process": {
-      "title": "Postup",
-      "text": "Od návrhu po povrchovú úpravu: každý krok zdokumentovaný, aj s chybami."
+    "stats": {
+      "years": "rokov v remesle",
+      "followers": "sledovateľov na Instagrame, TikToku a YouTube",
+      "languages": "jazykov na tomto webe"
     },
-    "tools": {
-      "title": "Náradie",
-      "text": "Kombinácia ručného náradia a strojov. Vysvetľujem čo a prečo."
+    "jobsTitle": "Skutočné zákazky",
+    "jobs": {
+      "kitchen": "Hotová kuchyňa na mieru",
+      "living": "Hotová obývacia stena",
+      "dining": "Hotová jedáleň"
     },
-    "community": {
-      "title": "Komunita",
-      "text": "Otázky z komentárov sa často stanú témou ďalšieho videa."
+    "brands": {
+      "label": "Pre značky",
+      "title": "Nástroje, ktoré testujem, testujem na skutočných zákazkách.",
+      "text": "Uprednostňujem dlhú spoluprácu a hovorím, čo si o nástroji myslím.",
+      "cta": "Spolupracuj so mnou"
     },
-    "wideAlt": "Celkový pohľad na dielňu so širokopásovou brúskou a odsávaním zhora",
-    "galleryTitle": "Galéria",
-    "galleryText": "Pohľad do dielne: stroje, postup a ľudia za každou zákazkou.",
-    "galleryItems": {
-      "cnc": {
-        "title": "CNC stroj Biesse Rover",
-        "category": "CNC stroj",
-        "alt": "CNC obrábacie centrum Biesse Rover A Smart v dielni"
-      },
-      "edgeBanding": {
-        "title": "Olepovanie hrán v praxi",
-        "category": "Olepovanie hrán",
-        "alt": "Olepovačka nanáša hranu na dielec"
-      },
-      "feedingEdgeBander": {
-        "title": "Zakladanie do olepovačky",
-        "category": "Olepovanie hrán",
-        "alt": "Tom zakladá dielec do olepovačky"
-      },
-      "onPanelSaw": {
-        "title": "Pri deliacej píle",
-        "category": "Deliaca píla",
-        "alt": "Tom nakladá dosku na deliacu pílu Biesse Selco"
-      },
-      "panelSaw": {
-        "title": "Deliaca píla Biesse Selco",
-        "category": "Deliaca píla",
-        "alt": "Deliaca píla Biesse Selco WN2 s odkladacími stolmi"
-      },
-      "break": {
-        "title": "Prestávka v dielni",
-        "category": "Zákulisie",
-        "alt": "Tom stojí v dielni vedľa naukladaných odrezkov dosiek"
-      },
-      "controls": {
-        "title": "Ovládanie olepovačky",
-        "category": "Olepovanie hrán",
-        "alt": "Ovládací panel olepovačky Cehisa"
-      },
-      "storage": {
-        "title": "Sklad dosiek a horúci lis",
-        "category": "Pohľad na dielňu",
-        "alt": "Celkový pohľad na dielňu s regálmi na dosky a horúcim lisom"
-      },
-      "dust": {
-        "title": "Odsávanie a brúsna linka",
-        "category": "Pohľad na dielňu",
-        "alt": "Pohľad na dielňu so širokopásovou brúskou a potrubím odsávania zhora"
-      },
-      "slidingSaw": {
-        "title": "Formátovacia píla",
-        "category": "Pohľad na dielňu",
-        "alt": "Pohľad na dielňu s formátovacou pílou a spodnou frézou"
-      },
-      "fravol": {
-        "title": "Olepovačka Fravol",
-        "category": "Olepovanie hrán",
-        "alt": "Olepovačka Fravol s potrubím odsávania zhora"
-      },
-      "floor": {
-        "title": "Priestor dielne",
-        "category": "Pohľad na dielňu",
-        "alt": "Olepovačka Fravol a rozvod odsávania pod stropom dielne"
-      }
-    },
-    "videoTitle": "Videá a sociálne siete",
-    "videoText": "Každý týždeň nové video. Kratšie zostrihy pribúdajú denne na Instagrame a TikToku.",
-    "youtubeCardTitle": "Pozri na YouTube",
-    "youtubeCardText": "Každý týždeň nové video, priamo z dielne.",
-    "instagramCardTitle": "Sleduj na Instagrame",
-    "instagramCardText": "Denné zostrihy, reels a zákulisie z dielne.",
-    "tiktokCardTitle": "Pozri na TikToku",
-    "tiktokCardText": "Najnovšie TikToky nájdeš na stránke Videá.",
-    "tiktokCardCta": "Videá",
-    "facebookText": "Týždenné zhrnutia a živé vysielania z dielne.",
-    "followBuild": "Sleduj výrobu"
+    "contact": {
+      "label": "Kontakt",
+      "title": "Napíš mi."
+    }
   },
   "shop": {
     "title": "Obchod",

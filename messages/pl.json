@@ -204,14 +204,10 @@
       "seeAll": "Wszystkie plany i ebooki"
     },
     "about": {
-      "title": "Jestem Tom. 207 cm, stąd nazwa.",
+      "title": "Jestem Tom. 207 cm, stąd nazwa.",
       "text": "Od {years} lat robię kuchnie, meble i całe wnętrza dla klientów na Słowacji. Teraz filmuję tę pracę i uczę tego, co umiem. Wszystko tutaj pochodzi z prawdziwych zleceń.",
       "cta": "Więcej o mnie",
-      "portraitAlt": "Portret Toma w warsztacie, z tarczą piły w rękach",
-      "p1": "Od 15 lat robię dla klientów kuchnie, szafy i całe wnętrza. Wszystko, co nagrywam, to prawdziwe zlecenia, a nie scenografia. Dzielę się tym, czego uczyłem się latami: planami, liczbami i błędami, żebyś ty mógł je ominąć.",
-      "p2": "Czy budujesz pierwszą kuchnię w domu, czy zakładasz pierwszy warsztat, zacznij tutaj.",
-      "homeCta": "Buduję w domu",
-      "shopCta": "Zakładam warsztat"
+      "portraitAlt": "Portret Toma w warsztacie, z tarczą piły w rękach"
     },
     "proof": {
       "label": "W liczbach",
@@ -379,98 +375,31 @@
     }
   },
   "about": {
-    "title": "Cześć, jestem Tom.",
+    "title": "Jestem Tom Skasko. 207 cm, stąd nazwa.",
+    "p1": "Jestem stolarzem ze Svidníka na Słowacji. Od {years} lat robię kuchnie na wymiar, meble i całe wnętrza dla klientów.",
+    "p2": "Dziś filmuję tę pracę i jej uczę: ludzi, którzy chcą sami zrobić meble w domu, i stolarzy, którzy chcą, żeby ich warsztat zarabiał więcej.",
     "photoAlt": "Tom, TallWoodMaker, z tarczą piły w warsztacie",
-    "storyP1": "Do stolarki trafiłem, naprawiając starą półkę, która miała iść na śmietnik. Pierwsza rzecz wyszła krzywo, druga lepiej, a trzecia trafiła do internetu. Z tego wyrosła codzienna praca w warsztacie.",
-    "storyP2": "Moje treści to nie tylko najlepsze momenty. Pokazuję wymiary, które się nie sprawdziły, narzędzia, które zasługują na więcej uwagi, i decyzje podejmowane przy samej pile.",
-    "process": {
-      "title": "Proces",
-      "text": "Od projektu do wykończenia: każdy krok udokumentowany, łącznie z błędami."
+    "stats": {
+      "years": "lat w zawodzie",
+      "followers": "obserwujących na Instagramie, TikToku i YouTube",
+      "languages": "języków na tej stronie"
     },
-    "tools": {
-      "title": "Narzędzia",
-      "text": "Mieszanka narzędzi ręcznych i maszyn. Tłumaczę co i dlaczego."
+    "jobsTitle": "Prawdziwe zlecenia",
+    "jobs": {
+      "kitchen": "Gotowa kuchnia na wymiar",
+      "living": "Gotowa zabudowa w salonie",
+      "dining": "Gotowa jadalnia"
     },
-    "community": {
-      "title": "Społeczność",
-      "text": "Pytania z komentarzy często stają się tematem kolejnego filmu."
+    "brands": {
+      "label": "Dla marek",
+      "title": "Narzędzia, które testuję, testuję na prawdziwych zleceniach.",
+      "text": "Wolę długą współpracę i mówię, co myślę o narzędziu.",
+      "cta": "Współpracuj ze mną"
     },
-    "wideAlt": "Widok warsztatu ze szlifierką szerokotaśmową i odciągiem pod sufitem",
-    "galleryTitle": "Galeria",
-    "galleryText": "Zajrzyj do warsztatu: maszyny, proces i ludzie stojący za każdą realizacją.",
-    "galleryItems": {
-      "cnc": {
-        "title": "Maszyna CNC Biesse Rover",
-        "category": "Maszyna CNC",
-        "alt": "Centrum obróbcze CNC Biesse Rover A Smart w warsztacie"
-      },
-      "edgeBanding": {
-        "title": "Oklejanie obrzeży w toku",
-        "category": "Oklejanie obrzeży",
-        "alt": "Okleiniarka nakładająca obrzeże na formatkę"
-      },
-      "feedingEdgeBander": {
-        "title": "Podawanie do okleiniarki",
-        "category": "Oklejanie obrzeży",
-        "alt": "Tom podaje formatkę do okleiniarki"
-      },
-      "onPanelSaw": {
-        "title": "Przy pile panelowej",
-        "category": "Piła panelowa",
-        "alt": "Tom kładzie płytę na piłę panelową Biesse Selco"
-      },
-      "panelSaw": {
-        "title": "Piła panelowa Biesse Selco",
-        "category": "Piła panelowa",
-        "alt": "Piła panelowa Biesse Selco WN2 ze stołami odbiorczymi"
-      },
-      "break": {
-        "title": "Przerwa w warsztacie",
-        "category": "Za kulisami",
-        "alt": "Tom stoi w warsztacie obok ułożonych odpadów płyt"
-      },
-      "controls": {
-        "title": "Panel sterowania okleiniarki",
-        "category": "Oklejanie obrzeży",
-        "alt": "Panel sterowania okleiniarki Cehisa"
-      },
-      "storage": {
-        "title": "Magazyn płyt i prasa na gorąco",
-        "category": "Warsztat",
-        "alt": "Widok warsztatu z regałami na płyty i prasą na gorąco"
-      },
-      "dust": {
-        "title": "Odciąg i linia szlifująca",
-        "category": "Warsztat",
-        "alt": "Widok warsztatu ze szlifierką szerokotaśmową i kanałami odciągu pod sufitem"
-      },
-      "slidingSaw": {
-        "title": "Formatówka",
-        "category": "Warsztat",
-        "alt": "Widok warsztatu z formatówką i frezarką dolnowrzecionową"
-      },
-      "fravol": {
-        "title": "Okleiniarka Fravol",
-        "category": "Oklejanie obrzeży",
-        "alt": "Okleiniarka Fravol z rurami odciągu pod sufitem"
-      },
-      "floor": {
-        "title": "Hala warsztatu",
-        "category": "Warsztat",
-        "alt": "Okleiniarka Fravol i sieć kanałów odciągu pod sufitem warsztatu"
-      }
-    },
-    "videoTitle": "Filmy i social media",
-    "videoText": "Nowy film co tydzień. Krótsze klipy codziennie na Instagramie i TikToku.",
-    "youtubeCardTitle": "Oglądaj na YouTube",
-    "youtubeCardText": "Nowy film co tydzień, prosto z warsztatu.",
-    "instagramCardTitle": "Obserwuj na Instagramie",
-    "instagramCardText": "Codzienne klipy, rolki i kulisy z warsztatu.",
-    "tiktokCardTitle": "Oglądaj na TikToku",
-    "tiktokCardText": "Najnowsze TikToki znajdziesz na stronie Filmy.",
-    "tiktokCardCta": "Filmy",
-    "facebookText": "Cotygodniowe podsumowania i transmisje na żywo z warsztatu.",
-    "followBuild": "Śledź budowę"
+    "contact": {
+      "label": "Kontakt",
+      "title": "Napisz do mnie."
+    }
   },
   "shop": {
     "title": "Sklep",

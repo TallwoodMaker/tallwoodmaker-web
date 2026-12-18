@@ -204,14 +204,10 @@
       "seeAll": "Todos los planos y ebooks"
     },
     "about": {
-      "title": "Soy Tom. 207 cm, de ahí el nombre.",
+      "title": "Soy Tom. 207 cm, de ahí el nombre.",
       "text": "Llevo {years} años haciendo cocinas, muebles e interiores completos para clientes en Eslovaquia. Ahora grabo el trabajo y enseño lo que sé. Todo lo que hay aquí sale de trabajos reales.",
       "cta": "Más sobre mí",
-      "portraitAlt": "Retrato de Tom en el taller, sujetando un disco de sierra",
-      "p1": "Llevo 15 años haciendo cocinas, armarios e interiores completos para clientes. Todo lo que grabo es un trabajo real, no un decorado. Comparto lo que me costó años aprender, los planos, los números y los errores, para que tú te los ahorres.",
-      "p2": "Tanto si vas a hacer tu primera cocina en casa como tu primer taller, empieza aquí.",
-      "homeCta": "Construyo en casa",
-      "shopCta": "Estoy montando mi taller"
+      "portraitAlt": "Retrato de Tom en el taller, sujetando un disco de sierra"
     },
     "proof": {
       "label": "En cifras",
@@ -379,98 +375,31 @@
     }
   },
   "about": {
-    "title": "Hola, soy Tom.",
+    "title": "Soy Tom Skasko. 207 cm, de ahí el nombre.",
+    "p1": "Soy carpintero de Svidník, Eslovaquia. Llevo {years} años haciendo cocinas a medida, muebles e interiores completos para clientes.",
+    "p2": "Hoy grabo ese trabajo y lo enseño: a quien quiere hacer sus propios muebles en casa y a carpinteros que quieren que su taller gane más.",
     "photoAlt": "Tom, TallWoodMaker, sujetando un disco de sierra en el taller",
-    "storyP1": "Empecé en la carpintería arreglando una estantería vieja que iba camino del vertedero. La primera pieza salió torcida, la segunda mejor y la tercera acabó en internet. A partir de ahí se convirtió en trabajo diario en el taller.",
-    "storyP2": "El contenido que hago no es solo una selección de los mejores momentos. Enseño las medidas que no salieron, las herramientas que merecen más atención y las decisiones que se toman en la misma sierra.",
-    "process": {
-      "title": "Proceso",
-      "text": "Del diseño al acabado: cada paso documentado, errores incluidos."
+    "stats": {
+      "years": "años en el oficio",
+      "followers": "seguidores entre Instagram, TikTok y YouTube",
+      "languages": "idiomas en este sitio"
     },
-    "tools": {
-      "title": "Herramientas",
-      "text": "Una mezcla de herramientas manuales y máquinas. Explico qué uso y por qué."
+    "jobsTitle": "Trabajos reales",
+    "jobs": {
+      "kitchen": "Una cocina a medida terminada",
+      "living": "Un mueble de salón terminado",
+      "dining": "Un comedor terminado"
     },
-    "community": {
-      "title": "Comunidad",
-      "text": "Las preguntas de los comentarios suelen convertirse en el tema del siguiente vídeo."
+    "brands": {
+      "label": "Para marcas",
+      "title": "Las herramientas que pruebo, las pruebo en trabajos reales.",
+      "text": "Prefiero las colaboraciones largas y digo lo que pienso de la herramienta.",
+      "cta": "Trabaja conmigo"
     },
-    "wideAlt": "Vista general del taller con una lijadora de banda ancha y aspiración de polvo aérea",
-    "galleryTitle": "Galería",
-    "galleryText": "Un vistazo al interior del taller: las máquinas, el proceso y las personas detrás de cada trabajo.",
-    "galleryItems": {
-      "cnc": {
-        "title": "Máquina CNC Biesse Rover",
-        "category": "Máquina CNC",
-        "alt": "Centro de mecanizado CNC Biesse Rover A Smart en el taller"
-      },
-      "edgeBanding": {
-        "title": "Canteado en marcha",
-        "category": "Canteado",
-        "alt": "Canteadora aplicando canto a un panel"
-      },
-      "feedingEdgeBander": {
-        "title": "Alimentando la canteadora",
-        "category": "Canteado",
-        "alt": "Tom pasando un panel por la canteadora"
-      },
-      "onPanelSaw": {
-        "title": "En la seccionadora",
-        "category": "Seccionadora",
-        "alt": "Tom cargando un tablero en la seccionadora Biesse Selco"
-      },
-      "panelSaw": {
-        "title": "Seccionadora Biesse Selco",
-        "category": "Seccionadora",
-        "alt": "Seccionadora Biesse Selco WN2 y mesas de salida"
-      },
-      "break": {
-        "title": "Un descanso en el taller",
-        "category": "Entre bastidores",
-        "alt": "Tom de pie en el taller junto a retales de tablero apilados"
-      },
-      "controls": {
-        "title": "Mandos de la canteadora",
-        "category": "Canteado",
-        "alt": "Panel de control de la canteadora Cehisa"
-      },
-      "storage": {
-        "title": "Almacén de tableros y prensa de platos calientes",
-        "category": "Vista del taller",
-        "alt": "Vista general del taller con estanterías de tableros y una prensa de platos calientes"
-      },
-      "dust": {
-        "title": "Aspiración y línea de lijado",
-        "category": "Vista del taller",
-        "alt": "Vista del taller con una lijadora de banda ancha y conductos de aspiración aéreos"
-      },
-      "slidingSaw": {
-        "title": "Escuadradora",
-        "category": "Vista del taller",
-        "alt": "Vista del taller con una escuadradora y una tupí"
-      },
-      "fravol": {
-        "title": "Canteadora Fravol",
-        "category": "Canteado",
-        "alt": "Canteadora Fravol con tubos de aspiración aéreos"
-      },
-      "floor": {
-        "title": "La nave del taller",
-        "category": "Vista del taller",
-        "alt": "Canteadora Fravol y la red de conductos aéreos del taller"
-      }
-    },
-    "videoTitle": "Vídeo y redes",
-    "videoText": "Un vídeo nuevo cada semana. Los clips más cortos salen a diario en Instagram y TikTok.",
-    "youtubeCardTitle": "Ver en YouTube",
-    "youtubeCardText": "Un vídeo nuevo cada semana, directo del taller.",
-    "instagramCardTitle": "Sígueme en Instagram",
-    "instagramCardText": "Clips diarios, reels y lo que no se ve del taller.",
-    "tiktokCardTitle": "Ver en TikTok",
-    "tiktokCardText": "Los últimos TikToks están en la página de Vídeos.",
-    "tiktokCardCta": "Vídeos",
-    "facebookText": "Resúmenes semanales y directos desde el taller.",
-    "followBuild": "Sigue el proyecto"
+    "contact": {
+      "label": "Contacto",
+      "title": "Escríbeme."
+    }
   },
   "shop": {
     "title": "Tienda",

@@ -204,14 +204,10 @@
       "seeAll": "All plans and e-books"
     },
     "about": {
-      "title": "I'm Tom. 207 cm, hence the name.",
+      "title": "I'm Tom. 207 cm, hence the name.",
       "text": "For {years} years I have built kitchens, furniture and whole interiors for clients in Slovakia. Now I film the work and teach what I know. Everything here comes from real jobs.",
       "cta": "More about me",
-      "portraitAlt": "Portrait of Tom in the workshop, holding a saw blade",
-      "p1": "I've built kitchens, wardrobes and full interiors for clients for 15 years. Everything I film is a real job, not a set. I share what took me years to learn, the plans, the numbers and the mistakes, so you can skip them.",
-      "p2": "Whether you're building your first kitchen at home or your first workshop, start here.",
-      "homeCta": "I build at home",
-      "shopCta": "I'm setting up my shop"
+      "portraitAlt": "Portrait of Tom in the workshop, holding a saw blade"
     },
     "proof": {
       "label": "In numbers",
@@ -379,98 +375,31 @@
     }
   },
   "about": {
-    "title": "Hi, I'm Tom.",
+    "title": "I'm Tom Skasko. 207 cm, hence the name.",
+    "p1": "I'm a carpenter from Svidník, Slovakia. For {years} years I have built custom kitchens, furniture and whole interiors for clients.",
+    "p2": "Today I film that work and teach it: to people who want to build their own furniture at home, and to woodworkers who want their shop to earn more.",
     "photoAlt": "Tom, TallWoodMaker, holding a saw blade in the workshop",
-    "storyP1": "I got into woodworking by fixing an old shelf that was headed for the dump. The first piece came out crooked, the second was better, and the third ended up online. From there it grew into daily shop work.",
-    "storyP2": "The content I make isn't just a highlight reel. I show the measurements that didn't work, the tools that deserve more attention, and the calls made right at the saw.",
-    "process": {
-      "title": "Process",
-      "text": "From design to finish: every step documented, including the mistakes."
+    "stats": {
+      "years": "years in the trade",
+      "followers": "followers across Instagram, TikTok and YouTube",
+      "languages": "languages on this site"
     },
-    "tools": {
-      "title": "Tools",
-      "text": "A mix of hand tools and machines. I explain what and why."
+    "jobsTitle": "Real jobs",
+    "jobs": {
+      "kitchen": "A finished custom kitchen",
+      "living": "A finished living room wall unit",
+      "dining": "A finished dining area"
     },
-    "community": {
-      "title": "Community",
-      "text": "Questions from the comments often become the next video's topic."
+    "brands": {
+      "label": "For brands",
+      "title": "Tools I test, I test on real jobs.",
+      "text": "I prefer long partnerships and I say what I think of the tool.",
+      "cta": "Work with me"
     },
-    "wideAlt": "Wide view of the workshop with a wide-belt sander and overhead dust extraction",
-    "galleryTitle": "Gallery",
-    "galleryText": "A look inside the shop: the machines, the process and the people behind every build.",
-    "galleryItems": {
-      "cnc": {
-        "title": "Biesse Rover CNC machine",
-        "category": "CNC machine",
-        "alt": "Biesse Rover A Smart CNC machining center in the workshop"
-      },
-      "edgeBanding": {
-        "title": "Edge banding in progress",
-        "category": "Edge banding",
-        "alt": "Edge banding machine applying banding to a panel"
-      },
-      "feedingEdgeBander": {
-        "title": "Feeding the edge bander",
-        "category": "Edge banding",
-        "alt": "Tom feeding a panel into the edge banding machine"
-      },
-      "onPanelSaw": {
-        "title": "On the panel saw",
-        "category": "Panel saw",
-        "alt": "Tom loading a board onto the Biesse Selco panel saw"
-      },
-      "panelSaw": {
-        "title": "Biesse Selco panel saw",
-        "category": "Panel saw",
-        "alt": "Biesse Selco WN2 panel saw and outfeed tables"
-      },
-      "break": {
-        "title": "A break in the shop",
-        "category": "Behind the scenes",
-        "alt": "Tom standing in the workshop next to stacked panel offcuts"
-      },
-      "controls": {
-        "title": "Edge bander controls",
-        "category": "Edge banding",
-        "alt": "Cehisa edge banding machine control panel"
-      },
-      "storage": {
-        "title": "Board storage & hot press",
-        "category": "Workshop overview",
-        "alt": "Wide view of the workshop with board racks and a hot press"
-      },
-      "dust": {
-        "title": "Dust extraction & sanding line",
-        "category": "Workshop overview",
-        "alt": "Workshop overview with a wide-belt sander and overhead dust extraction ducting"
-      },
-      "slidingSaw": {
-        "title": "Sliding table saw",
-        "category": "Workshop overview",
-        "alt": "Workshop overview with a sliding table saw and spindle moulder"
-      },
-      "fravol": {
-        "title": "Fravol edge bander",
-        "category": "Edge banding",
-        "alt": "Fravol edge banding machine with overhead dust extraction piping"
-      },
-      "floor": {
-        "title": "The shop floor",
-        "category": "Workshop overview",
-        "alt": "Fravol edge bander and the shop's overhead ducting network"
-      }
-    },
-    "videoTitle": "Video & social",
-    "videoText": "New video every week. Shorter cuts land daily on Instagram and TikTok.",
-    "youtubeCardTitle": "Watch on YouTube",
-    "youtubeCardText": "New video every week, straight from the shop.",
-    "instagramCardTitle": "Follow on Instagram",
-    "instagramCardText": "Daily cuts, reels and behind-the-scenes from the shop.",
-    "tiktokCardTitle": "Watch on TikTok",
-    "tiktokCardText": "The latest TikToks are on the Videos page.",
-    "tiktokCardCta": "Videos",
-    "facebookText": "Weekly recaps and live streams from the shop.",
-    "followBuild": "Follow the build"
+    "contact": {
+      "label": "Contact",
+      "title": "Write to me."
+    }
   },
   "shop": {
     "title": "Shop",

@@ -204,14 +204,10 @@
       "seeAll": "Tous les plans et ebooks"
     },
     "about": {
-      "title": "Je suis Tom. 207 cm, d’où le nom.",
+      "title": "Je suis Tom. 207 cm, d’où le nom.",
       "text": "Depuis {years} ans, je fabrique des cuisines, des meubles et des intérieurs complets pour des clients en Slovaquie. Aujourd’hui je filme ce travail et j’enseigne ce que je sais. Tout ce qui est ici vient de vrais chantiers.",
       "cta": "En savoir plus sur moi",
-      "portraitAlt": "Portrait de Tom dans l’atelier, une lame de scie à la main",
-      "p1": "Depuis 15 ans, je fabrique des cuisines, des dressings et des agencements complets pour des clients. Tout ce que je filme est un vrai chantier, pas un décor. Je partage ce qui m’a pris des années à apprendre, les plans, les chiffres et les erreurs, pour que tu puisses les éviter.",
-      "p2": "Que tu fabriques ta première cuisine chez toi ou que tu montes ton premier atelier, commence ici.",
-      "homeCta": "Je fabrique chez moi",
-      "shopCta": "Je monte mon atelier"
+      "portraitAlt": "Portrait de Tom dans l’atelier, une lame de scie à la main"
     },
     "proof": {
       "label": "En chiffres",
@@ -379,98 +375,31 @@
     }
   },
   "about": {
-    "title": "Salut, moi c’est Tom.",
+    "title": "Je suis Tom Skasko. 207 cm, d’où le nom.",
+    "p1": "Je suis menuisier à Svidník, en Slovaquie. Depuis {years} ans, je fabrique des cuisines sur mesure, des meubles et des intérieurs complets pour des clients.",
+    "p2": "Aujourd’hui je filme ce travail et je l’enseigne : à ceux qui veulent fabriquer leurs meubles chez eux, et aux menuisiers qui veulent que leur atelier rapporte plus.",
     "photoAlt": "Tom, TallWoodMaker, une lame de scie à la main dans l’atelier",
-    "storyP1": "Je suis arrivé à la menuiserie en réparant une vieille étagère qui partait à la déchetterie. La première pièce est sortie de travers, la deuxième était mieux, et la troisième a fini en ligne. De là, c’est devenu un travail quotidien à l’atelier.",
-    "storyP2": "Le contenu que je fais n’est pas qu’un best-of. Je montre les cotes qui n’ont pas marché, les outils qui méritent plus d’attention et les décisions prises directement à la scie.",
-    "process": {
-      "title": "Méthode",
-      "text": "De la conception à la finition : chaque étape documentée, erreurs comprises."
+    "stats": {
+      "years": "ans de métier",
+      "followers": "abonnés sur Instagram, TikTok et YouTube",
+      "languages": "langues sur ce site"
     },
-    "tools": {
-      "title": "Outils",
-      "text": "Un mélange d’outils à main et de machines. J’explique quoi et pourquoi."
+    "jobsTitle": "De vrais chantiers",
+    "jobs": {
+      "kitchen": "Une cuisine sur mesure terminée",
+      "living": "Un meuble de salon terminé",
+      "dining": "Un coin repas terminé"
     },
-    "community": {
-      "title": "Communauté",
-      "text": "Les questions des commentaires deviennent souvent le sujet de la vidéo suivante."
+    "brands": {
+      "label": "Pour les marques",
+      "title": "Les outils que je teste, je les teste sur de vrais chantiers.",
+      "text": "Je préfère les partenariats longs et je dis ce que je pense de l’outil.",
+      "cta": "Travailler avec moi"
     },
-    "wideAlt": "Vue large de l’atelier avec une ponceuse à large bande et une aspiration aérienne",
-    "galleryTitle": "Galerie",
-    "galleryText": "Un aperçu de l’atelier : les machines, la méthode et les gens derrière chaque fabrication.",
-    "galleryItems": {
-      "cnc": {
-        "title": "Machine CNC Biesse Rover",
-        "category": "Machine CNC",
-        "alt": "Centre d’usinage CNC Biesse Rover A Smart dans l’atelier"
-      },
-      "edgeBanding": {
-        "title": "Placage de chants en cours",
-        "category": "Placage de chants",
-        "alt": "Plaqueuse de chants appliquant un chant sur un panneau"
-      },
-      "feedingEdgeBander": {
-        "title": "Alimenter la plaqueuse de chants",
-        "category": "Placage de chants",
-        "alt": "Tom passe un panneau dans la plaqueuse de chants"
-      },
-      "onPanelSaw": {
-        "title": "À la scie à panneaux",
-        "category": "Scie à panneaux",
-        "alt": "Tom charge un panneau sur la scie à panneaux Biesse Selco"
-      },
-      "panelSaw": {
-        "title": "Scie à panneaux Biesse Selco",
-        "category": "Scie à panneaux",
-        "alt": "Scie à panneaux Biesse Selco WN2 et tables de sortie"
-      },
-      "break": {
-        "title": "Une pause à l’atelier",
-        "category": "Coulisses",
-        "alt": "Tom debout dans l’atelier à côté de chutes de panneaux empilées"
-      },
-      "controls": {
-        "title": "Commandes de la plaqueuse de chants",
-        "category": "Placage de chants",
-        "alt": "Pupitre de commande de la plaqueuse de chants Cehisa"
-      },
-      "storage": {
-        "title": "Stockage des panneaux et presse à chaud",
-        "category": "Vue de l’atelier",
-        "alt": "Vue large de l’atelier avec les racks à panneaux et une presse à chaud"
-      },
-      "dust": {
-        "title": "Aspiration et ligne de ponçage",
-        "category": "Vue de l’atelier",
-        "alt": "Vue de l’atelier avec une ponceuse à large bande et les gaines d’aspiration aériennes"
-      },
-      "slidingSaw": {
-        "title": "Scie à format",
-        "category": "Vue de l’atelier",
-        "alt": "Vue de l’atelier avec une scie à format et une toupie"
-      },
-      "fravol": {
-        "title": "Plaqueuse de chants Fravol",
-        "category": "Placage de chants",
-        "alt": "Plaqueuse de chants Fravol avec les conduits d’aspiration aériens"
-      },
-      "floor": {
-        "title": "L’atelier",
-        "category": "Vue de l’atelier",
-        "alt": "Plaqueuse de chants Fravol et le réseau de gaines aériennes de l’atelier"
-      }
-    },
-    "videoTitle": "Vidéo et réseaux",
-    "videoText": "Une nouvelle vidéo chaque semaine. Des formats courts tous les jours sur Instagram et TikTok.",
-    "youtubeCardTitle": "Regarder sur YouTube",
-    "youtubeCardText": "Une nouvelle vidéo chaque semaine, directement de l’atelier.",
-    "instagramCardTitle": "Suivre sur Instagram",
-    "instagramCardText": "Extraits quotidiens, reels et coulisses de l’atelier.",
-    "tiktokCardTitle": "Regarder sur TikTok",
-    "tiktokCardText": "Les derniers TikTok sont sur la page Vidéos.",
-    "tiktokCardCta": "Vidéos",
-    "facebookText": "Récaps hebdomadaires et lives depuis l’atelier.",
-    "followBuild": "Suivre la fabrication"
+    "contact": {
+      "label": "Contact",
+      "title": "Écris-moi."
+    }
   },
   "shop": {
     "title": "Boutique",

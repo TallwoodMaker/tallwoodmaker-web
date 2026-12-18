@@ -204,14 +204,10 @@
       "seeAll": "Alle Pläne und E-Books"
     },
     "about": {
-      "title": "Ich bin Tom. 207 cm, daher der Name.",
+      "title": "Ich bin Tom. 207 cm, daher der Name.",
       "text": "Seit {years} Jahren baue ich Küchen, Möbel und ganze Innenausbauten für Kunden in der Slowakei. Jetzt filme ich die Arbeit und gebe weiter, was ich weiß. Alles hier stammt aus echten Aufträgen.",
       "cta": "Mehr über mich",
-      "portraitAlt": "Porträt von Tom in der Werkstatt mit einem Sägeblatt in der Hand",
-      "p1": "Seit 15 Jahren baue ich Küchen, Schränke und komplette Innenausbauten für Kunden. Alles, was ich filme, ist ein echter Auftrag, keine Kulisse. Ich teile, wofür ich Jahre gebraucht habe, die Pläne, die Zahlen und die Fehler, damit du sie dir sparen kannst.",
-      "p2": "Ob du deine erste Küche zu Hause baust oder deine erste Werkstatt einrichtest: Fang hier an.",
-      "homeCta": "Ich baue zu Hause",
-      "shopCta": "Ich baue meine Werkstatt auf"
+      "portraitAlt": "Porträt von Tom in der Werkstatt mit einem Sägeblatt in der Hand"
     },
     "proof": {
       "label": "In Zahlen",
@@ -379,98 +375,31 @@
     }
   },
   "about": {
-    "title": "Hallo, ich bin Tom.",
+    "title": "Ich bin Tom Skasko. 207 cm, daher der Name.",
+    "p1": "Ich bin Schreiner aus Svidník in der Slowakei. Seit {years} Jahren baue ich Küchen nach Maß, Möbel und ganze Innenausbauten für Kunden.",
+    "p2": "Heute filme ich diese Arbeit und gebe sie weiter: an Leute, die ihre Möbel zuhause selbst bauen wollen, und an Schreiner, die mit ihrer Werkstatt mehr verdienen wollen.",
     "photoAlt": "Tom, TallWoodMaker, mit einem Sägeblatt in der Werkstatt",
-    "storyP1": "Zum Holz bin ich gekommen, weil ich ein altes Regal repariert habe, das auf dem Sperrmüll landen sollte. Das erste Stück wurde schief, das zweite besser, und das dritte landete im Internet. Daraus wurde nach und nach die tägliche Arbeit in der Werkstatt.",
-    "storyP2": "Meine Inhalte sind nicht nur ein Zusammenschnitt der besten Momente. Ich zeige die Maße, die nicht gepasst haben, die Werkzeuge, die mehr Aufmerksamkeit verdienen, und die Entscheidungen, die direkt an der Säge fallen.",
-    "process": {
-      "title": "Ablauf",
-      "text": "Vom Entwurf bis zur Oberfläche: jeder Schritt dokumentiert, auch die Fehler."
+    "stats": {
+      "years": "Jahre im Handwerk",
+      "followers": "Follower auf Instagram, TikTok und YouTube",
+      "languages": "Sprachen auf dieser Seite"
     },
-    "tools": {
-      "title": "Werkzeuge",
-      "text": "Eine Mischung aus Handwerkzeug und Maschinen. Ich erkläre, was und warum."
+    "jobsTitle": "Echte Aufträge",
+    "jobs": {
+      "kitchen": "Eine fertige Küche nach Maß",
+      "living": "Eine fertige Wohnwand",
+      "dining": "Ein fertiger Essbereich"
     },
-    "community": {
-      "title": "Community",
-      "text": "Fragen aus den Kommentaren werden oft zum Thema des nächsten Videos."
+    "brands": {
+      "label": "Für Marken",
+      "title": "Werkzeuge, die ich teste, teste ich bei echten Aufträgen.",
+      "text": "Ich bevorzuge lange Partnerschaften und sage, was ich von dem Werkzeug halte.",
+      "cta": "Mit mir arbeiten"
     },
-    "wideAlt": "Weitwinkelansicht der Werkstatt mit Breitbandschleifmaschine und Absaugung von oben",
-    "galleryTitle": "Galerie",
-    "galleryText": "Ein Blick in die Werkstatt: die Maschinen, der Ablauf und die Menschen hinter jedem Projekt.",
-    "galleryItems": {
-      "cnc": {
-        "title": "Biesse Rover CNC-Maschine",
-        "category": "CNC-Maschine",
-        "alt": "Biesse Rover A Smart CNC-Bearbeitungszentrum in der Werkstatt"
-      },
-      "edgeBanding": {
-        "title": "Beim Bekanten",
-        "category": "Bekanten",
-        "alt": "Kantenanleimmaschine bringt die Kante auf ein Werkstück auf"
-      },
-      "feedingEdgeBander": {
-        "title": "An der Kantenanleimmaschine",
-        "category": "Bekanten",
-        "alt": "Tom führt ein Werkstück in die Kantenanleimmaschine ein"
-      },
-      "onPanelSaw": {
-        "title": "An der Plattenaufteilsäge",
-        "category": "Plattenaufteilsäge",
-        "alt": "Tom legt eine Platte auf die Biesse Selco Plattenaufteilsäge"
-      },
-      "panelSaw": {
-        "title": "Biesse Selco Plattenaufteilsäge",
-        "category": "Plattenaufteilsäge",
-        "alt": "Biesse Selco WN2 Plattenaufteilsäge mit Abnahmetischen"
-      },
-      "break": {
-        "title": "Pause in der Werkstatt",
-        "category": "Hinter den Kulissen",
-        "alt": "Tom steht in der Werkstatt neben gestapelten Plattenresten"
-      },
-      "controls": {
-        "title": "Steuerung der Kantenanleimmaschine",
-        "category": "Bekanten",
-        "alt": "Bedienfeld der Cehisa Kantenanleimmaschine"
-      },
-      "storage": {
-        "title": "Plattenlager & Heißpresse",
-        "category": "Werkstattübersicht",
-        "alt": "Weitwinkelansicht der Werkstatt mit Plattenregalen und einer Heißpresse"
-      },
-      "dust": {
-        "title": "Absaugung & Schleifstraße",
-        "category": "Werkstattübersicht",
-        "alt": "Werkstattübersicht mit Breitbandschleifmaschine und Absaugrohren unter der Decke"
-      },
-      "slidingSaw": {
-        "title": "Formatkreissäge",
-        "category": "Werkstattübersicht",
-        "alt": "Werkstattübersicht mit Formatkreissäge und Tischfräse"
-      },
-      "fravol": {
-        "title": "Fravol Kantenanleimmaschine",
-        "category": "Bekanten",
-        "alt": "Fravol Kantenanleimmaschine mit Absaugrohren von oben"
-      },
-      "floor": {
-        "title": "Die Werkstatt",
-        "category": "Werkstattübersicht",
-        "alt": "Fravol Kantenanleimmaschine und das Absaugrohrnetz unter der Werkstattdecke"
-      }
-    },
-    "videoTitle": "Video & Social Media",
-    "videoText": "Jede Woche ein neues Video. Kürzere Clips kommen täglich auf Instagram und TikTok.",
-    "youtubeCardTitle": "Auf YouTube ansehen",
-    "youtubeCardText": "Jede Woche ein neues Video, direkt aus der Werkstatt.",
-    "instagramCardTitle": "Auf Instagram folgen",
-    "instagramCardText": "Tägliche Clips, Reels und Blicke hinter die Kulissen der Werkstatt.",
-    "tiktokCardTitle": "Auf TikTok ansehen",
-    "tiktokCardText": "Die neuesten TikToks findest du auf der Videoseite.",
-    "tiktokCardCta": "Videos",
-    "facebookText": "Wöchentliche Rückblicke und Livestreams aus der Werkstatt.",
-    "followBuild": "Dem Projekt folgen"
+    "contact": {
+      "label": "Kontakt",
+      "title": "Schreib mir."
+    }
   },
   "shop": {
     "title": "Shop",

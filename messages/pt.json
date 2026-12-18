@@ -204,14 +204,10 @@
       "seeAll": "Todos os planos e ebooks"
     },
     "about": {
-      "title": "Sou o Tom. 207 cm, daí o nome.",
+      "title": "Sou o Tom. 207 cm, daí o nome.",
       "text": "Há {years} anos que faço cozinhas, móveis e interiores completos para clientes na Eslováquia. Agora filmo o trabalho e ensino o que sei. Tudo o que está aqui vem de trabalhos reais.",
       "cta": "Mais sobre mim",
-      "portraitAlt": "Retrato do Tom na oficina, a segurar uma lâmina de serra",
-      "p1": "Há 15 anos que faço cozinhas, roupeiros e interiores completos para clientes. Tudo o que filmo é um trabalho real, não um cenário. Partilho o que levei anos a aprender, os planos, os números e os erros, para que os possas evitar.",
-      "p2": "Quer estejas a construir a tua primeira cozinha em casa ou a tua primeira oficina, começa aqui.",
-      "homeCta": "Construo em casa",
-      "shopCta": "Estou a montar a minha oficina"
+      "portraitAlt": "Retrato do Tom na oficina, a segurar uma lâmina de serra"
     },
     "proof": {
       "label": "Em números",
@@ -379,98 +375,31 @@
     }
   },
   "about": {
-    "title": "Olá, sou o Tom.",
+    "title": "Sou o Tom Skasko. 207 cm, daí o nome.",
+    "p1": "Sou marceneiro de Svidník, na Eslováquia. Há {years} anos que faço cozinhas por medida, móveis e interiores completos para clientes.",
+    "p2": "Hoje filmo esse trabalho e ensino-o: a quem quer fazer os seus próprios móveis em casa e a marceneiros que querem que a oficina renda mais.",
     "photoAlt": "Tom, TallWoodMaker, a segurar uma lâmina de serra na oficina",
-    "storyP1": "Comecei na marcenaria a arranjar uma estante velha que ia para o lixo. A primeira peça saiu torta, a segunda saiu melhor e a terceira acabou na internet. A partir daí, cresceu até ao trabalho diário na oficina.",
-    "storyP2": "O conteúdo que faço não é só os melhores momentos. Mostro as medidas que não resultaram, as ferramentas que merecem mais atenção e as decisões tomadas mesmo ali, na serra.",
-    "process": {
-      "title": "Processo",
-      "text": "Do projeto ao acabamento: cada passo documentado, incluindo os erros."
+    "stats": {
+      "years": "anos no ofício",
+      "followers": "seguidores no Instagram, TikTok e YouTube",
+      "languages": "idiomas neste site"
     },
-    "tools": {
-      "title": "Ferramentas",
-      "text": "Uma mistura de ferramentas manuais e máquinas. Explico o quê e porquê."
+    "jobsTitle": "Trabalhos reais",
+    "jobs": {
+      "kitchen": "Uma cozinha por medida acabada",
+      "living": "Um móvel de sala acabado",
+      "dining": "Uma zona de refeições acabada"
     },
-    "community": {
-      "title": "Comunidade",
-      "text": "As perguntas nos comentários tornam-se muitas vezes o tema do próximo vídeo."
+    "brands": {
+      "label": "Para marcas",
+      "title": "As ferramentas que testo, testo em trabalhos reais.",
+      "text": "Prefiro parcerias longas e digo o que penso da ferramenta.",
+      "cta": "Trabalha comigo"
     },
-    "wideAlt": "Vista geral da oficina com uma lixadora de banda larga e aspiração por cima",
-    "galleryTitle": "Galeria",
-    "galleryText": "Um olhar por dentro da oficina: as máquinas, o processo e as pessoas por trás de cada trabalho.",
-    "galleryItems": {
-      "cnc": {
-        "title": "CNC Biesse Rover",
-        "category": "Máquina CNC",
-        "alt": "Centro de maquinação CNC Biesse Rover A Smart na oficina"
-      },
-      "edgeBanding": {
-        "title": "Orlagem em curso",
-        "category": "Orlagem",
-        "alt": "Orladora a aplicar orla num painel"
-      },
-      "feedingEdgeBander": {
-        "title": "A alimentar a orladora",
-        "category": "Orlagem",
-        "alt": "Tom a passar um painel na orladora"
-      },
-      "onPanelSaw": {
-        "title": "Na seccionadora",
-        "category": "Seccionadora",
-        "alt": "Tom a carregar uma placa na seccionadora Biesse Selco"
-      },
-      "panelSaw": {
-        "title": "Seccionadora Biesse Selco",
-        "category": "Seccionadora",
-        "alt": "Seccionadora Biesse Selco WN2 e mesas de saída"
-      },
-      "break": {
-        "title": "Uma pausa na oficina",
-        "category": "Bastidores",
-        "alt": "Tom de pé na oficina ao lado de sobras de painéis empilhadas"
-      },
-      "controls": {
-        "title": "Comandos da orladora",
-        "category": "Orlagem",
-        "alt": "Painel de comando da orladora Cehisa"
-      },
-      "storage": {
-        "title": "Armazenamento de placas e prensa a quente",
-        "category": "Vista da oficina",
-        "alt": "Vista geral da oficina com estantes de placas e uma prensa a quente"
-      },
-      "dust": {
-        "title": "Aspiração e linha de lixagem",
-        "category": "Vista da oficina",
-        "alt": "Vista da oficina com uma lixadora de banda larga e condutas de aspiração por cima"
-      },
-      "slidingSaw": {
-        "title": "Esquadrejadora",
-        "category": "Vista da oficina",
-        "alt": "Vista da oficina com uma esquadrejadora e uma tupia"
-      },
-      "fravol": {
-        "title": "Orladora Fravol",
-        "category": "Orlagem",
-        "alt": "Orladora Fravol com tubagem de aspiração por cima"
-      },
-      "floor": {
-        "title": "O chão da oficina",
-        "category": "Vista da oficina",
-        "alt": "Orladora Fravol e a rede de condutas por cima da oficina"
-      }
-    },
-    "videoTitle": "Vídeo e redes sociais",
-    "videoText": "Vídeo novo todas as semanas. Cortes mais curtos todos os dias no Instagram e no TikTok.",
-    "youtubeCardTitle": "Ver no YouTube",
-    "youtubeCardText": "Vídeo novo todas as semanas, direto da oficina.",
-    "instagramCardTitle": "Seguir no Instagram",
-    "instagramCardText": "Cortes diários, reels e bastidores da oficina.",
-    "tiktokCardTitle": "Ver no TikTok",
-    "tiktokCardText": "Os TikToks mais recentes estão na página Vídeos.",
-    "tiktokCardCta": "Vídeos",
-    "facebookText": "Resumos semanais e diretos da oficina.",
-    "followBuild": "Acompanha a construção"
+    "contact": {
+      "label": "Contacto",
+      "title": "Escreve-me."
+    }
   },
   "shop": {
     "title": "Loja",

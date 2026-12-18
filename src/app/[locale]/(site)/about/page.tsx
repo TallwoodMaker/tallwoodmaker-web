@@ -1,30 +1,18 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { getTranslations, setRequestLocale } from "next-intl/server";
-import { Link } from "@/i18n/navigation";
 import { pageMetadata } from "@/i18n/metadata";
-import type { Locale } from "@/i18n/routing";
-import {
-  YouTubeIcon,
-  InstagramIcon,
-  TikTokIcon,
-} from "@/components/SocialIcons";
-import { getLatestYouTubeVideos } from "@/lib/youtube";
+import { LOCALES, type Locale } from "@/i18n/routing";
+import { BRAND_INQUIRY_EMAIL } from "@/config/brands";
+import { STATS, totalFollowers } from "@/config/stats";
+import { formatProofCount } from "@/lib/format";
+import { ArrowLink, Label, YellowTag } from "@/components/site/blocks";
 
-// Copy (title/category/alt) lives in messages under about.galleryItems.<key>.
-const GALLERY_ITEMS = [
-  { src: "/images/workshop/workshop-1.jpg", key: "cnc" },
-  { src: "/images/workshop/workshop-2.jpg", key: "edgeBanding" },
-  { src: "/images/workshop/workshop-3.jpg", key: "feedingEdgeBander" },
-  { src: "/images/workshop/workshop-4.jpg", key: "onPanelSaw" },
-  { src: "/images/workshop/workshop-5.jpg", key: "panelSaw" },
-  { src: "/images/workshop/workshop-6.jpg", key: "break" },
-  { src: "/images/workshop/workshop-7.jpg", key: "controls" },
-  { src: "/images/workshop/workshop-8.jpg", key: "storage" },
-  { src: "/images/workshop/workshop-9.jpg", key: "dust" },
-  { src: "/images/workshop/workshop-10.jpg", key: "slidingSaw" },
-  { src: "/images/workshop/workshop-11.jpg", key: "fravol" },
-  { src: "/images/workshop/workshop-12.jpg", key: "floor" },
+// Finished jobs for clients (public/projects). Alt texts: about.jobs.<key>.
+const JOBS = [
+  { src: "/projects/kitchen-wide.jpg", key: "kitchen" },
+  { src: "/projects/living-wall.jpg", key: "living" },
+  { src: "/projects/dining.jpg", key: "dining" },
 ] as const;
 
 export async function generateMetadata({
@@ -44,224 +32,110 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations("about");
-  const th = await getTranslations("home.about");
-  const youtubeVideos = await getLatestYouTubeVideos(3);
+  const tn = await getTranslations("nav");
+
+  const years = STATS.years;
+  const followers = totalFollowers();
+  // A number that isn't in src/config/stats.ts is left out, never guessed.
+  const stats = [
+    years !== null && { value: String(years), label: t("stats.years") },
+    followers !== null && {
+      value: formatProofCount(followers),
+      label: t("stats.followers"),
+    },
+    { value: String(LOCALES.length), label: t("stats.languages") },
+  ].filter((stat): stat is { value: string; label: string } => !!stat);
 
   return (
     <>
-      <section className="container-page section-px section-py grid grid-cols-[repeat(auto-fit,minmax(min(340px,100%),1fr))] items-center gap-14">
-        <div className="flex flex-col gap-5">
-          <h1 className="text-[clamp(34px,4.6vw,56px)] font-bold leading-[1.05] tracking-[-0.02em]">
-            {t("title")}
-          </h1>
-          <p className="max-w-[560px] text-[18px] leading-[1.6]">
-            {th("p1")}
-          </p>
-          <p className="max-w-[560px] text-[18px] leading-[1.6]">
-            {th("p2")}
-          </p>
-          <div className="mt-1.5 flex flex-wrap gap-x-8 gap-y-1">
-            <Link
-              href="/build-at-home"
-              className="inline-flex min-h-11 items-center font-bold link-action"
-            >
-              {th("homeCta")}
-            </Link>
-            <Link
-              href="/own-shop"
-              className="inline-flex min-h-11 items-center font-bold link-action"
-            >
-              {th("shopCta")}
-            </Link>
-          </div>
-        </div>
-        <div className="relative aspect-[4/5] w-full overflow-hidden bg-sand">
+      <section className="container-page section-px grid gap-x-16 gap-y-10 pb-[clamp(48px,7vw,96px)] pt-[clamp(40px,6vw,80px)] nav:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] nav:items-center">
+        <div className="relative aspect-[4/5] w-full max-w-[480px] overflow-hidden bg-sand">
           <Image
             src="/images/workshop/hero-centered.jpg"
             alt={t("photoAlt")}
             fill
             priority
+            sizes="(max-width: 640px) 100vw, 480px"
             className="object-cover"
-            sizes="(max-width: 768px) 100vw, 50vw"
           />
+        </div>
+        <div className="flex min-w-0 flex-col items-start gap-6">
+          <h1>{t("title")}</h1>
+          <p className="max-w-[620px] text-[19px] leading-[1.6] text-ink-soft">
+            {t("p1", { years: years ?? "" })}
+          </p>
+          <p className="max-w-[620px] text-[19px] leading-[1.6] text-ink-soft">
+            {t("p2")}
+          </p>
+          <YellowTag>{tn("tagline")}</YellowTag>
         </div>
       </section>
 
-      <section className="container-page section-px section-py mx-auto max-w-[900px] border-t border-border">
-        <p className="mb-6 text-[17px] leading-[1.75] text-ink-soft">{t("storyP1")}</p>
-        <p className="text-[17px] leading-[1.75] text-ink-soft">{t("storyP2")}</p>
-      </section>
-
-      <section className="container-page section-px section-py grid grid-cols-[repeat(auto-fit,minmax(240px,1fr))] gap-10 border-t border-border">
-        {(["process", "tools", "community"] as const).map((key) => (
-          <div key={key}>
-            <h3 className="mb-3 text-[19px] font-bold">{t(`${key}.title`)}</h3>
-            <p className="text-[15px] leading-[1.6] text-ink-muted">{t(`${key}.text`)}</p>
-          </div>
-        ))}
-      </section>
-
-      <section className="container-page section-px section-py border-t border-border">
-        <div className="relative aspect-[16/7] w-full overflow-hidden">
-          <Image
-            src="/images/workshop/workshop-9.jpg"
-            alt={t("wideAlt")}
-            fill
-            className="object-cover"
-            sizes="100vw"
-          />
-        </div>
-      </section>
-
-      <section className="container-page section-px section-py border-t border-border">
-        <h2 className="mb-4 text-[clamp(24px,3vw,32px)] font-bold leading-[1.1] tracking-[-0.02em]">
-          {t("galleryTitle")}
-        </h2>
-        <p className="mb-10 max-w-[560px] text-[17px] leading-[1.6] text-ink-muted">
-          {t("galleryText")}
-        </p>
-        <div className="grid grid-cols-[repeat(auto-fit,minmax(min(280px,100%),1fr))] gap-x-6 gap-y-8">
-          {GALLERY_ITEMS.map((item) => (
-            <div key={item.src}>
-              <div className="relative mb-3.5 aspect-[4/3] overflow-hidden">
-                <Image
-                  src={item.src}
-                  alt={t(`galleryItems.${item.key}.alt`)}
-                  fill
-                  className="object-cover"
-                  sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 25vw"
-                />
-              </div>
-              <div className="mb-0.5 text-[15px] font-semibold">
-                {t(`galleryItems.${item.key}.title`)}
-              </div>
-              <div className="text-sm text-ink-muted">
-                {t(`galleryItems.${item.key}.category`)}
-              </div>
+      <section className="section-line">
+        <dl className="container-page section-px grid nav:grid-cols-3">
+          {stats.map((stat, i) => (
+            <div
+              key={stat.label}
+              className={`flex flex-col gap-2 py-[clamp(28px,4vw,48px)] ${
+                i > 0
+                  ? "border-t border-ink nav:border-l nav:border-t-0 nav:pl-10"
+                  : ""
+              } ${i < stats.length - 1 ? "nav:pr-10" : ""}`}
+            >
+              <dt className="order-2 text-[16px] leading-[1.45] text-ink-soft">
+                {stat.label}
+              </dt>
+              <dd className="font-display text-[clamp(48px,6vw,80px)] leading-none">
+                {stat.value}
+              </dd>
             </div>
           ))}
+        </dl>
+      </section>
+
+      <section className="section-line">
+        <div className="container-page section-px section-py flex flex-col gap-10">
+          <h2>{t("jobsTitle")}</h2>
+          <div className="grid gap-6 nav:grid-cols-3">
+            {JOBS.map((job) => (
+              <div
+                key={job.key}
+                className="relative aspect-[4/3] overflow-hidden bg-sand"
+              >
+                <Image
+                  src={job.src}
+                  alt={t(`jobs.${job.key}`)}
+                  fill
+                  sizes="(max-width: 900px) 100vw, 400px"
+                  className="object-cover"
+                />
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 
-      <section id="video" className="container-page section-px section-py border-t border-border">
-        <h2 className="mb-4 text-[clamp(24px,3vw,32px)] font-bold leading-[1.1] tracking-[-0.02em]">
-          {t("videoTitle")}
-        </h2>
-        <p className="mb-10 max-w-[560px] text-[17px] leading-[1.6] text-ink-muted">
-          {t("videoText")}
-        </p>
-
-        <div className="mb-12">
-          <div className="mb-6 flex flex-wrap items-baseline justify-between gap-3">
-            <h3 className="text-2xl font-bold">YouTube</h3>
-            <span className="text-[15px] text-ink-muted">@tallwoodmaker</span>
+      <section className="section-line">
+        <div className="container-page section-px grid nav:grid-cols-2">
+          <div className="flex flex-col items-start gap-4 py-[clamp(40px,6vw,80px)] nav:pr-16">
+            <Label>{t("brands.label")}</Label>
+            <h2>{t("brands.title")}</h2>
+            <p className="text-[18px] leading-[1.55] text-ink-soft">
+              {t("brands.text")}
+            </p>
+            <ArrowLink href="/for-brands">{t("brands.cta")}</ArrowLink>
           </div>
-          {youtubeVideos ? (
-            <div className="grid grid-cols-[repeat(auto-fit,minmax(240px,1fr))] gap-6">
-              {youtubeVideos.map((video) => (
-                <a
-                  key={video.id}
-                  href={video.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group text-ink hover:text-ink"
-                >
-                  <div className="mb-3 aspect-video overflow-hidden">
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img
-                      src={video.thumbnail}
-                      alt={video.title}
-                      className="h-full w-full object-cover"
-                    />
-                  </div>
-                  <div className="text-[15px] font-semibold">{video.title}</div>
-                </a>
-              ))}
-            </div>
-          ) : (
+          <div className="flex flex-col items-start gap-4 border-t border-ink py-[clamp(40px,6vw,80px)] nav:border-l nav:border-t-0 nav:pl-16">
+            <Label>{t("contact.label")}</Label>
+            <h2>{t("contact.title")}</h2>
             <a
-              href="https://youtube.com/@tallwoodmaker"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex flex-wrap items-center justify-between gap-4 border border-border p-7 text-ink hover:text-ink"
+              href={`mailto:${BRAND_INQUIRY_EMAIL}`}
+              className="inline-flex min-h-11 items-center break-all text-[18px] font-bold link-action"
             >
-              <div className="flex items-center gap-4">
-                <YouTubeIcon className="shrink-0 text-ink" />
-                <div>
-                  <h4 className="mb-1.5 text-xl font-bold">{t("youtubeCardTitle")}</h4>
-                  <p className="text-[15px] text-ink-muted">{t("youtubeCardText")}</p>
-                </div>
-              </div>
-              <span className="text-[15px] font-bold underline underline-offset-4">
-                TallWoodMaker
-              </span>
+              {BRAND_INQUIRY_EMAIL}
             </a>
-          )}
-        </div>
-
-        <div className="mb-12">
-          <div className="mb-6 flex flex-wrap items-baseline justify-between gap-3">
-            <h3 className="text-2xl font-bold">Instagram</h3>
-            <span className="text-[15px] text-ink-muted">@tallwoodmaker</span>
           </div>
-          <a
-            href="https://instagram.com/tallwoodmaker"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex flex-wrap items-center justify-between gap-4 border border-border p-7 text-ink hover:text-ink"
-          >
-            <div className="flex items-center gap-4">
-              <InstagramIcon className="shrink-0 text-ink" />
-              <div>
-                <h4 className="mb-1.5 text-xl font-bold">{t("instagramCardTitle")}</h4>
-                <p className="text-[15px] text-ink-muted">{t("instagramCardText")}</p>
-              </div>
-            </div>
-            <span className="text-[15px] font-bold underline underline-offset-4">
-              @tallwoodmaker
-            </span>
-          </a>
         </div>
-
-        {/* The TikTok embed itself moved to /videos (same lazy-load). */}
-        <div className="mb-12">
-          <div className="mb-6 flex flex-wrap items-baseline justify-between gap-3">
-            <h3 className="text-2xl font-bold">TikTok</h3>
-            <span className="text-[15px] text-ink-muted">@tallwoodmaker</span>
-          </div>
-          <Link
-            href="/videos"
-            className="flex flex-wrap items-center justify-between gap-4 border border-border p-7 text-ink hover:text-ink"
-          >
-            <div className="flex items-center gap-4">
-              <TikTokIcon className="shrink-0 text-ink" />
-              <div>
-                <h4 className="mb-1.5 text-xl font-bold">{t("tiktokCardTitle")}</h4>
-                <p className="text-[15px] text-ink-muted">{t("tiktokCardText")}</p>
-              </div>
-            </div>
-            <span className="text-[15px] font-bold underline underline-offset-4">
-              {t("tiktokCardCta")}
-            </span>
-          </Link>
-        </div>
-
-        <div className="flex flex-wrap items-center justify-between gap-4 border border-border p-7">
-          <div>
-            <h3 className="mb-1.5 text-xl font-bold">Facebook</h3>
-            <p className="text-[15px] text-ink-muted">{t("facebookText")}</p>
-          </div>
-          <span className="text-[15px] font-bold">TallWoodMaker</span>
-        </div>
-      </section>
-
-      <section className="container-page section-px pb-[clamp(56px,8vw,96px)]">
-        <Link
-          href="/videos"
-          className="inline-flex min-h-11 items-center bg-brand px-[22px] py-3 font-bold text-ink hover:bg-ink hover:text-cream"
-        >
-          {t("followBuild")}
-        </Link>
       </section>
     </>
   );
